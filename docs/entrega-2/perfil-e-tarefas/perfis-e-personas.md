@@ -10,7 +10,7 @@
 | Eduardo Ribeiro Gomes da Silva (ex-integrante) | Revisão da v1.0 | — | — |
 | Gabriel Robson Nunes Neiva da Silva (ex-integrante) | Revisão da v2.1 | — | [Reunião 01 (27/09/2026)](https://youtu.be/jhhM3LJIpgA) |
 | Henrique Schneider Fernandes da Rosa | Consolidação dos três perfis e personas (v2.0); padronização das citações e comprovação visual (v2.1) | [Commit d53cf07](https://github.com/Interacao-Humano-Computador/2026.2-Grupo03/commit/d53cf07); [commit 530579c](https://github.com/Interacao-Humano-Computador/2026.2-Grupo03/commit/530579c) | [Reunião 01 (27/09/2026)](https://youtu.be/jhhM3LJIpgA) |
-| João Vitor Tavares de Sá Lima | — | — | — |
+| João Vitor Tavares de Sá Lima | Caracterização do agendamento de biometria no perfil Condutor Habilitado, elaboração da proto-persona Carlos e redação do cenário de reagendamento (v2.8) | [Persona](#persona-carlos) e [cenário](#cenario-carlos) | — |
 
 Fonte: elaborado pelos autores (2026).
 
@@ -27,16 +27,17 @@ Fonte: elaborado pelos autores (2026).
 | 15/10/2026 | 2.3 | Padronização da estrutura (tabela de contribuição, seções numeradas), correção das páginas citadas após conferência no livro, inclusão das fotos das pp. 135 e 175 como Figuras 1 e 2, substituição do marcador `caminho_imagem…` e inclusão da seção de uso de IA | Henrique Schneider | Alexandre Vilar |
 | 17/10/2026 | 2.4 | Inclusão da foto da p. 134 de Barbosa e Silva (2010) como Figura 3 e revisão das citações | Henrique Schneider | Alexandre Vilar |
 | 10/11/2026 | 2.5 | Substituição do revisor genérico ou vazio por Gabriel Robson no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
-
 | 22/11/2026 | 2.6 | Citação do portal do Detran-DF e da NBR 6023, que estavam só nas referências, a partir da inspeção de Fagan da Entrega 8 | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
 | 22/11/2026 | 2.7 | Troca do revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar e João Vitor no histórico de versões; sinalização dos ex-integrantes na tabela de contribuição | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
+| 29/11/2026 | 2.8 | Adição do recorte de biometria ao perfil Condutor Habilitado, da proto-persona Carlos e de seu cenário de reagendamento | João Vitor | — |
+
 Fonte: elaborado pelos autores (2026).
 
 ## 1. Introdução e Escopo
 
 Este documento apresenta a caracterização dos **Perfis de Usuário** e do elenco de **Personas** desenvolvidos para fundamentar o design de Interação Humano-Computador (IHC) do portal do Detran-DF. A definição desses artefatos assegura que as decisões de projeto atendam aos objetivos reais de cidadãos, candidatos à habilitação e servidores do órgão. O portal analisado é o do Detran-DF (Departamento de Trânsito do Distrito Federal, 2026).
 
-O objetivo deste documento é identificar as categorias de usuários do portal do Detran-DF, descrever suas necessidades e vincular uma persona representativa a cada categoria. O perfil caracteriza quem utiliza o serviço e com qual finalidade; a persona apresenta um personagem fictício (*proto-persona*) que torna concretos o contexto, os objetivos, as atitudes e as dificuldades de um integrante desse perfil.
+O objetivo deste documento é identificar as categorias de usuários do portal do Detran-DF, descrever suas necessidades e vincular personas representativas a essas categorias. O perfil caracteriza quem utiliza o serviço e com qual finalidade; a persona apresenta um personagem fictício (*proto-persona*) que torna concretos o contexto, os objetivos, as atitudes e as dificuldades de um integrante desse perfil.
 
 O recorte contempla o portal público do Detran-DF e, conceitualmente, sistemas institucionais restritos associados às atividades de agentes do órgão.
 
@@ -144,6 +145,7 @@ Fonte: elaborado pelos autores (2026), com base em Barbosa e Silva (2010).
 * **Objetivos e Tarefas:** Consultar informações da CNH e pontuação, esclarecer dúvidas sobre habilitação e localizar o serviço adequado. Como tarefas secundárias, guardar resultados, consultar orientações e procurar atendimento.
 * **Conhecimento, Frequência e Contexto:** Conhecimento de trânsito superior à familiaridade com procedimentos administrativos. Acesso via celular ou computador, de forma autônoma ou assistida.
 * **Possíveis Obstáculos:** Siglas pouco conhecidas, dificuldade para distinguir serviços semelhantes, recuperação de acesso e incerteza sobre a conclusão da solicitação.
+* **Recorte de agendamento de biometria:** Condutores que precisam marcar a coleta biométrica acessam o serviço de forma pontual. A escolha da unidade, da data e do horário depende da disponibilidade para comparecer. Quando surge um imprevisto, precisam localizar a marcação, conseguir outro horário e saber qual agendamento está válido.
 
 #### B. Persona Vinculada: João Paulo (O Condutor com Pouco Tempo)
 * **Status:** Persona Primária (Representa o condutor comum).
@@ -160,6 +162,28 @@ Fonte: elaborado pelos autores (2026), com base em Barbosa e Silva (2010).
 4. Se necessário, procura o serviço indicado ou um canal de atendimento.
 5. Guarda o registro disponível e sabe como retomar a consulta.
 * **Resultado Esperado:** Resumo claro da situação, explicação de termos técnicos e boa usabilidade em dispositivos móveis.
+
+<a id="persona-carlos"></a>
+
+#### D. Persona Vinculada: Carlos (O Condutor que Precisa Encaixar a Biometria na Rotina)
+
+* **Status:** Proto-persona secundária do perfil Condutor Habilitado, com foco no agendamento e no gerenciamento da biometria.
+* **Identidade:** Carlos Mendes, 32 anos, morador de Samambaia. Tem ensino médio completo e trabalha como auxiliar de logística em escala de turnos.
+* **Frase de Impacto (*Quote*):**
+  > *"Se meu turno mudar, quero conseguir trocar o horário e saber qual data ficou valendo."*
+* **Relação com Tecnologia e Contexto:** Usa WhatsApp e aplicativos bancários diariamente. Acessa o portal do Detran-DF quando precisa resolver um serviço e costuma preencher formulários no notebook em casa. Acompanha mensagens pelo celular.
+* **Objetivos e Tarefas:** Agendar a coleta biométrica em uma unidade de fácil acesso e ajustar o horário se o trabalho impedir o comparecimento.
+* **Relacionamentos:** Consulta a escala e combina folgas ou trocas de turno com o supervisor e os colegas.
+* **Frequência e Expectativas:** Usa o agendamento de forma pontual. Espera conferir unidade, data e horário antes de confirmar e, se precisar alterar a marcação, receber uma confirmação clara com os novos dados.
+
+#### E. Fluxo de Tarefa da Persona (Carlos)
+
+1. Consulta sua escala e acessa o agendamento presencial no Portal Detran-DF.
+2. Seleciona Biometria, escolhe unidade, data e horário e informa o número de WhatsApp.
+3. Confere os dados e confirma o agendamento.
+4. Recebe o lembrete no WhatsApp. Diante de uma mudança de turno, seleciona **Reagendar** e escolhe outra data e horário.
+5. Confirma a alteração e confere a nova marcação na conversa.
+* **Resultado Esperado:** Carlos identifica a data e o horário válidos e compreende que a vaga anterior foi liberada.
 
 ### 4.2. Perfil 2: Candidato à Habilitação
 
@@ -218,14 +242,15 @@ A Tabela 5 resume o foco e o critério de sucesso de cada persona.
 | Perfil / Persona | Foco Principal da Interação | Critério de Sucesso |
 | :--- | :--- | :--- |
 | **Condutor Habilitado**<br>(João Paulo) | Acompanhar a situação da CNH e resolver pendências. | Compreende o resultado da consulta e identifica a próxima ação sem perder tempo. |
+| **Condutor Habilitado**<br>(Carlos) | Agendar e reagendar a coleta biométrica. | Identifica a data e o horário válidos após o reagendamento. |
 | **Candidato à Habilitação**<br>(Camila) | Aprendizagem e orientação para obtenção da 1ª CNH. | Identifica o próximo passo oficial e o canal adequado para atendimento. |
 | **Servidor / Agente do Detran**<br>(Ricardo) | Execução de atividades institucionais autorizadas. | Verifica o estado e a rastreabilidade da operação sem duplicidade. |
 
-Fonte: elaborado pelos autores (2026), com base em Rosa (2026).
+Fonte: elaborado pelos autores (2026), com base em Rosa (2026) e no [storyboard de João Vitor](../../entrega-5/integrantes/joao-vitor/storyboard.md) para o caso de Carlos.
 
 ## 6. Cenários de Uso das Personas
 
-Os cenários a seguir descrevem situações de uso das três proto-personas e organizam cada narrativa pelos sete elementos característicos de um cenário: ambiente ou contexto, atores, objetivos, planejamento, ações, eventos e avaliação.
+Os cenários a seguir descrevem situações de uso das quatro proto-personas e organizam cada narrativa pelos sete elementos característicos de um cenário: ambiente ou contexto, atores, objetivos, planejamento, ações, eventos e avaliação.
 
 ### 6.1. Cenário de João Paulo
 **Consulta da Situação da CNH Durante uma Pausa no Trabalho**
@@ -294,6 +319,32 @@ Como não sabe se a operação foi concluída, Ricardo decide verificar o estado
 * **Eventos:** O sistema apresenta um aviso de validação. Depois da correção e da confirmação, a conexão é interrompida antes da visualização do resultado. Ao retomar o acesso, Ricardo encontra as informações disponíveis sobre o estado da operação ou identifica que precisa de suporte para esclarecê-lo.
 * **Avaliação:** Ricardo interpreta o aviso para identificar a correção necessária. Após a interrupção, reconhece que a ausência de confirmação visível não permite concluir se o envio ocorreu. Avalia a tarefa como concluída quando consegue verificar o estado do registro e sua correção; se isso não for possível, identifica o encaminhamento institucional adequado.
 
+<a id="cenario-carlos"></a>
+
+### 6.4. Cenário de Carlos
+
+**Reagendamento da biometria após mudança de turno**
+
+> **Natureza do cenário:** Situação hipotética construída a partir do storyboard e do protótipo de papel do agendamento de biometria.
+
+**Narrativa do Cenário**
+
+Em casa, Carlos acessa o Portal Detran-DF pelo notebook para marcar a coleta biométrica durante o processo de renovação da CNH. Ele seleciona **Biometria**, escolhe uma unidade e um horário compatível com sua escala, informa seu número de WhatsApp e confere os dados antes de confirmar.
+
+Perto da data marcada, seu supervisor altera o turno e Carlos percebe que estará trabalhando no horário reservado. Quando recebe o lembrete no WhatsApp, toca em **Reagendar**, escolhe uma nova data e um novo horário e confirma a mudança. A conversa mostra os dados do novo atendimento e informa que a vaga anterior foi liberada.
+
+**Elementos Característicos do Cenário**
+
+* **Ambiente ou Contexto:** Carlos agenda a biometria pelo notebook em casa e usa o celular para reagendar após a mudança na escala de trabalho.
+* **Atores:** Carlos Mendes, de 32 anos, auxiliar de logística, usa o portal e o WhatsApp. O supervisor comunica a mudança de turno.
+* **Objetivos:** Marcar a coleta biométrica e manter um horário compatível com o trabalho.
+* **Planejamento:** Carlos consulta sua escala antes de marcar o atendimento e, diante do imprevisto, verifica quais horários disponíveis cabem na nova escala.
+* **Ações:** Seleciona o serviço, escolhe unidade, data e horário, informa o contato e confirma no portal. No WhatsApp, abre o lembrete, seleciona **Reagendar** e confirma outro horário.
+* **Eventos:** O supervisor comunica a mudança de turno. Carlos recebe um lembrete do atendimento e, após a alteração, a confirmação do reagendamento.
+* **Avaliação:** Carlos considera a tarefa concluída quando consegue identificar a data e o horário válidos e entende que a vaga anterior foi liberada.
+
+Fonte: elaborado por João Vitor (2026), com base no [storyboard](../../entrega-5/integrantes/joao-vitor/storyboard.md) e no [protótipo de papel](../../entrega-6/integrantes/joao-vitor/prototipo-papel.md).
+
 ## 7. Validação Proposta e Próximos Passos
 
 Como estas personas foram inicialmente modeladas como **proto-personas** (hipóteses de trabalho), recomenda-se a execução das seguintes etapas em entregas futuras:
@@ -328,3 +379,5 @@ Em 10/11/2026 e 15/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic)
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para citar no texto o portal do Detran-DF e a NBR 6023, que estavam só nas referências, a partir da inspeção de Fagan da Entrega 8. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
 
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para trocar o revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar e João Vitor no histórico de versões e sinalizar os ex-integrantes na tabela de contribuição; os revisores foram indicados por Henrique Schneider. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 29/11/2026, João Vitor utilizou o ChatGPT (OpenAI) como apoio à redação e à organização da ficha de Carlos e do cenário de reagendamento, com base no storyboard e no protótipo de papel elaborados por João Vitor.
