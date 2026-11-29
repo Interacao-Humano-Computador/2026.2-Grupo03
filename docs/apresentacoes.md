@@ -8,7 +8,7 @@
 | --- | --- | --- | --- |
 | Alexandre Vilar Valadares Fonsêca | Nenhuma até esta versão | — | — |
 | Gabriel Robson Nunes Neiva da Silva (ex-integrante) | Nenhuma até esta versão | — | — |
-| Henrique Schneider Fernandes da Rosa | Correção do título (versão 0.2) e inclusão das tabelas de vídeos por entrega (versões 1.0 e 1.1) e do vídeo da Entrega 5 (versão 1.2) | [Commit 530579c](https://github.com/Interacao-Humano-Computador/2026.2-Grupo03/commit/530579c) | — |
+| Henrique Schneider Fernandes da Rosa | Correção do título (versão 0.2) e inclusão das tabelas de vídeos por entrega (versões 1.0 e 1.1), do vídeo da Entrega 5 (versão 1.2) e dos vídeos das Entregas 5 e 6 e das inspeções do Grupo 08 e do próprio grupo (versão 1.5); correção dos integrantes do vídeo da Entrega 1 e da inspeção do Grupo 02 (versão 1.6) | [Commit 530579c](https://github.com/Interacao-Humano-Computador/2026.2-Grupo03/commit/530579c) | — |
 | João Vitor Tavares de Sá Lima | Nenhuma até esta versão | — | — |
 
 Fonte: elaborado pelos autores (2026). A versão 0.1 da página foi criada pelo ex-integrante Eduardo Ribeiro Gomes da Silva (Tabela 2).
@@ -26,6 +26,8 @@ Fonte: elaborado pelos autores (2026). A versão 0.1 da página foi criada pelo 
 | 25/10/2026 | 1.2 | Inclusão do vídeo de apresentação da Entrega 5 (parte de Henrique Schneider) na Tabela 3 | Henrique Schneider, com apoio do Claude (IA generativa) | João Vitor |
 | 10/11/2026 | 1.3 | Substituição do revisor genérico ou vazio por Gabriel Robson no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
 | 22/11/2026 | 1.4 | Troca do revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões; sinalização dos ex-integrantes na tabela de contribuição | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
+| 29/11/2026 | 1.5 | Inclusão dos vídeos de apresentação de João Vitor (Entrega 5) e de Henrique Schneider (Entrega 6) na Tabela 3 e dos vídeos das inspeções do Grupo 08 e do próprio grupo na Tabela 4, com ajuste do título e do texto da Seção 3 | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
+| 29/11/2026 | 1.6 | Correção dos integrantes do vídeo da Entrega 1, na Tabela 3, e da gravação da inspeção do Grupo 02, na Tabela 4, a partir das próprias gravações, com ajuste das fontes das duas tabelas | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
 
 Fonte: elaborado pelos autores (2026).
 
@@ -43,29 +45,32 @@ A Tabela 3 lista as apresentações das entregas, com a data da apresentação e
 
 | Entrega | Data da apresentação em aula | Vídeo | Integrantes na gravação | Material de apoio |
 | --- | :---: | --- | --- | --- |
-| 1 – Planejamento do Projeto | 08/09/2026 | [YouTube](https://www.youtube.com/watch?v=ecoCELlSg28), conforme o relatório da entrega; gravação original no Microsoft Teams em 07/09/2026 | Alexandre Vilar, Eduardo Ribeiro e João Vitor (nomes no arquivo da gravação) | [Relatório](assets/pdfs/entregas/relatorio-entrega-1-grupo-03.pdf); [slides no Canva](https://www.canva.com/design/DAHUjL3ND-o/NyeDPJoKl3vCB5C3SUNhJQ/edit) |
+| 1 – Planejamento do Projeto | 08/09/2026 | [YouTube](https://www.youtube.com/watch?v=ecoCELlSg28), conforme o relatório da entrega; gravação original no Microsoft Teams em 07/09/2026 | YouTube: Henrique Schneider. Teams: Alexandre Vilar, Eduardo Ribeiro e João Vitor (nomes no arquivo da gravação) | [Relatório](assets/pdfs/entregas/relatorio-entrega-1-grupo-03.pdf); [slides no Canva](https://www.canva.com/design/DAHUjL3ND-o/NyeDPJoKl3vCB5C3SUNhJQ/edit) |
 | 2 – Perfil do Usuário, Aspectos Éticos e Análise de Tarefas | 29/09/2026 | — | — | [Relatório](assets/pdfs/entregas/relatorio-entrega-2-grupo-03.pdf) |
 | 3 – Princípios Gerais, Metas de Usabilidade e Guia de Estilo | 08/10/2026 | — | — | — |
 | 4 – Planejamento da Avaliação do Storyboard e da Análise de Tarefas | 15/10/2026 | — | — | [Relatório](assets/pdfs/entregas/relatorio-entrega-4-grupo-03.pdf) |
-| 5 – Relato do Storyboard e da HTA e Planejamento do Protótipo de Papel | 27/10/2026 | [YouTube](https://youtu.be/m-QXJ-4WZkI) (parte de Henrique Schneider) | Henrique Schneider | [Relatório](entrega-5/relatorio-do-grupo.md) |
+| 5 – Relato do Storyboard e da HTA e Planejamento do Protótipo de Papel | 27/10/2026 | [YouTube](https://youtu.be/m-QXJ-4WZkI) (parte de Henrique Schneider); [YouTube](https://youtu.be/28PRTzyCLf0) (parte de João Vitor) | Henrique Schneider e João Vitor | [Relatório](entrega-5/relatorio-do-grupo.md) |
+| 6 – Relato do Protótipo de Papel e Planejamento do Protótipo de Alta Fidelidade | 05/11/2026 | [YouTube](https://youtu.be/sI_3rqIQbCU) (parte de Henrique Schneider) | Henrique Schneider | [Relatório](entrega-6/relatorio.md) |
 
-Fonte: elaborado pelos autores (2026), com as datas do Plano de Ensino (SALES, 2026, pp. 4–5) e o link do vídeo da Entrega 1 informado no relatório entregue (GRUPO 03, 2026, p. 2).
+Fonte: elaborado pelos autores (2026), com as datas do Plano de Ensino (SALES, 2026, pp. 4–5), o link do vídeo da Entrega 1 informado no relatório entregue (GRUPO 03, 2026, p. 2) e a identificação, no próprio vídeo, de quem aparece nele.
 
-## 3. Inspeções de outros grupos
+## 3. Inspeções
 
-A Tabela 4 lista as gravações das inspeções que o grupo fez nas entregas de outros grupos.
+A Tabela 4 lista as gravações das inspeções que o grupo fez nas entregas de outros grupos e da inspeção do próprio grupo, na Entrega 8.
 
 **Tabela 4 – Vídeos das inspeções**
 
 | Entrega | Grupo inspecionado | Data | Vídeo | Integrantes na gravação |
 | --- | --- | :---: | --- | --- |
 | 1 | Grupo 05 | 07/09/2026 | Gravado no Microsoft Teams | Alexandre Vilar, Eduardo Ribeiro e João Vitor (nomes no arquivo da gravação) |
-| 2 | Grupo 02 | 02/10/2026 | [YouTube](https://youtu.be/xNhCVgt2FE4) | — |
+| 2 | Grupo 02 | 02/10/2026 | [YouTube](https://youtu.be/xNhCVgt2FE4) | Henrique Schneider, Alexandre Vilar, Gabriel Robson e João Vitor |
 | 3 | Grupo 07 (dupla) | 10/10/2026 | [YouTube](https://www.youtube.com/watch?v=ObXAAFdPD_I) | Alexandre Vilar e João Vitor |
 | 3 | Grupo 07 (individual) | 10/10/2026 | [YouTube](https://youtu.be/TYv1vovnuYc) | Henrique Schneider |
 | 4 | Grupo 01 | 14/10/2026 | [YouTube](https://www.youtube.com/watch?v=uZxKqHfh_zI) | Henrique Schneider, Alexandre Vilar, Gabriel Robson e João Vitor |
+| 5 | Grupo 08 | 26/10/2026 | [YouTube](https://youtu.be/4tzU4B-RVis) | Henrique Schneider |
+| 8 | Grupo 03 (o próprio grupo) | 22/11/2026 | [YouTube](https://youtu.be/PXa3Pye4lW4) | Alexandre Vilar, Henrique Schneider e João Vitor |
 
-Fonte: elaborado pelos autores (2026), com base nos relatórios de inspeção e nas atas.
+Fonte: elaborado pelos autores (2026), com base nos relatórios de inspeção, nas atas e, na inspeção do Grupo 02, nos nomes exibidos na própria gravação.
 
 ## 4. Reuniões do grupo
 
@@ -93,3 +98,7 @@ SALES, André Barros de. *Plano de Ensino: Interação Humano Computador (FGA017
 Em 10/11/2026 e 15/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para substituir, no histórico de versões, o revisor genérico ou vazio por Gabriel Robson, indicado por Henrique Schneider como revisor, sem alterar o conteúdo da página.
 
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para trocar o revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões e sinalizar os ex-integrantes na tabela de contribuição; os revisores foram indicados por Henrique Schneider. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 29/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para localizar no site vídeos que não estavam nesta página, incluí-los nas Tabelas 3 e 4 e ajustar o título e o texto da Seção 3, com os dados das páginas do site, do Plano de Ensino e do YouTube. Henrique Schneider confirmou que o vídeo de João Vitor é a apresentação da Entrega 5 e indicou o revisor da versão. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Ainda em 29/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para corrigir os integrantes do vídeo da Entrega 1 e da gravação da inspeção do Grupo 02, identificados pela apresentação falada nas legendas automáticas e pela descrição do primeiro vídeo e pelos nomes exibidos na tela no segundo, sem reconhecimento facial. Henrique Schneider indicou o revisor da versão. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
