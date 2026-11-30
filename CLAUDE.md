@@ -69,6 +69,7 @@ Instruções para qualquer IA que trabalhe neste repositório. A base continua s
 | 30/11/2026 | Planilha, aba Documentos: as 208 linhas antigas atualizadas até o commit `2f83688` (160 com versão, revisão, última alteração e número de commits novos; 7 com a seção do menu). A coluna de revisores mantém quem já constava como revisor declarado e acrescenta “revisão pendente” quando a última versão aguarda revisão. |
 | 30/11/2026 | Merge da `develop` na `main` (commit `5f5b45b`), pedido por Henrique Schneider. O conflito em `perfis-e-personas.md` foi resolvido com a versão da `develop`, que já continha o commit `ad83003`. Publicação concluída: as 295 páginas do menu respondem no site. Na planilha, a coluna Situação das 92 páginas novas passou a “no ar” e a nota da aba Progresso registra o merge. |
 | 30/11/2026 | João Vitor, Entrega 6: especificação de alta fidelidade da biometria (v2.0), elaborada em 30/11 a partir da HTA, do papel e da versão navegável da Entrega 7. Inclui recortes de Preece, Rogers e Sharp e de Barbosa e Silva, diagrama do fluxo, telas, critérios T1–T4 e checklist. A visão geral vincula a especificação. Revisão e registro da sessão definitiva em papel pendentes. A especificação de Alexandre continua sinalizada como ausente. |
+| 30/11/2026 | Planilha: participação de João Vitor pela especificação de biometria lançada na aba Participações, contando 1 com link na Matriz E106. Completude marca o documento como feito na develop e sinaliza a revisão e a especificação ainda ausente de Alexandre. A lista de pendências registra a sessão definitiva em papel e a revisão do novo documento. |
 
 ## Histórico de versões
 
@@ -84,3 +85,4 @@ Instruções para qualquer IA que trabalhe neste repositório. A base continua s
 | 30/11/2026 | 1.7 | Registro da atualização das linhas antigas da aba Documentos | Henrique Schneider | [VERIFICAR: revisor] |
 | 30/11/2026 | 1.8 | Registro do merge na `main` e da publicação do site | Henrique Schneider | [VERIFICAR: revisor] |
 | 30/11/2026 | 1.9 | Registro da especificação de alta fidelidade da biometria de João Vitor | João Vitor Tavares de Sá Lima | [VERIFICAR: revisor] |
+| 30/11/2026 | 1.10 | Registro do lançamento da especificação de João Vitor na planilha e da atualização das pendências | João Vitor Tavares de Sá Lima | [VERIFICAR: revisor] |
