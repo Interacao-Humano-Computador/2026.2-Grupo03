@@ -8,7 +8,7 @@ Tarefa: agendar a prova teórica com reserva de horário · Portal do Detran-DF 
 
 | Integrante | Contribuição | Atividade (link) | Gravação (link) |
 | --- | --- | --- | --- |
-| Henrique Schneider Fernandes da Rosa | Elaboração da HTA (diagrama, tabela, planos e correspondência com o storyboard) e registro do resultado das entrevistas; HTA do processo atual e comparação com a versão proposta (Seção 7) | [Visão geral](index.md); [HTA do processo atual](#7-hta-do-processo-atual) | [Vídeos das entrevistas](video-entrevista.md) |
+| Henrique Schneider Fernandes da Rosa | Elaboração da HTA (diagrama, tabela, planos e correspondência com o storyboard) e registro do resultado das entrevistas; HTA do processo atual e comparação com a versão proposta (página própria) | [Visão geral](index.md); [HTA do processo atual](hta-atual.md) | [Vídeos das entrevistas](video-entrevista.md) |
 
 Fonte: elaborado pelo autor (2026).
 
@@ -23,12 +23,13 @@ Fonte: elaborado pelo autor (2026).
 | 25/10/2026 | 1.2    | Inclusão do resultado da segunda entrevista (P2) na Tabela 5; registro da entrada, da ação e do feedback das operações 1.1, 1.2, 3.1 a 3.3 e 4.1 (problema PH03 do relatório do grupo); novo problema na operação 1.2 (serviço difícil de encontrar no gov.br) | Henrique Schneider Fernandes da Rosa, com apoio do Claude (IA generativa) | João Vitor |
 | 22/11/2026 | 1.3 | Troca do revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
 | 29/11/2026 | 1.4 | Inclusão da Seção 7, com a HTA do processo atual (diagrama, tabela e comparação com a versão proposta), a partir da página oficial da CNH do DF e das entrevistas de 25/10/2026 | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
+| 30/11/2026 | 1.5 | A HTA do processo atual passou para página própria; a seção 7 ficou com o link | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
 
 Fonte: elaborado pelo autor (2026).
 
 ## 1. Introdução
 
-Esta HTA decompõe a tarefa que o storyboard do autor ilustra: a candidata à primeira habilitação agenda a prova teórica no portal do Detran-DF. A decomposição descreve a versão proposta no reprojeto, em que o horário é reservado antes do pagamento e a prova é confirmada automaticamente depois que o PIX compensa. Os problemas da versão atual que motivaram a proposta aparecem na Tabela 3 como hipóteses, e o resultado da entrevista de avaliação do storyboard para cada uma está na Tabela 5. A Seção 7 decompõe o processo atual, para que a comparação entre o que a candidata faz hoje e a proposta fique visível.
+Esta HTA decompõe a tarefa que o storyboard do autor ilustra: a candidata à primeira habilitação agenda a prova teórica no portal do Detran-DF. A decomposição descreve a versão proposta no reprojeto, em que o horário é reservado antes do pagamento e a prova é confirmada automaticamente depois que o PIX compensa. Os problemas da versão atual que motivaram a proposta aparecem na Tabela 3 como hipóteses, e o resultado da entrevista de avaliação do storyboard para cada uma está na Tabela 5. A [HTA do processo atual](hta-atual.md) permite comparar o que a candidata faz hoje com a proposta.
 
 O objetivo da análise, no sentido do primeiro passo de Diaper (2003 apud Barbosa; Silva, 2010, cap. 6, seç. 6.4.1, p. 195), é modificar um sistema existente: identificar em que ponto do agendamento a candidata corre o risco de não atingir o objetivo e sustentar a recomendação de reprojeto.
 
@@ -132,97 +133,15 @@ Fonte: elaborado pelo autor (2026). As perguntas estão no roteiro de entrevista
 
 ## 7. HTA do processo atual
 
-As seções 3 e 4 descrevem a versão proposta. Esta seção decompõe o mesmo objetivo como a candidata o cumpre hoje, porque a análise de tarefas serve para “modificar um sistema existente” e precisa partir do que existe (Diaper, 2003 apud Barbosa; Silva, 2010, cap. 6, seç. 6.4.1, p. 195). A notação é a mesma da Figura 3.
-
-### 7.1 Fontes e limites
-
-A decomposição combina três fontes:
-
-1. **Página oficial da CNH do DF** (Detran-DF, 2026), consultada em 29/11/2026. Ela dá a ordem das etapas da primeira habilitação: a coleta biométrica, a avaliação psicológica e o exame médico vêm antes do exame teórico, que é presencial (Figuras 6 e 7), e há cobrança pelo exame teórico (Figura 8).
-2. **Entrevistas de 25/10/2026** (P1 e P2), registradas no relato da avaliação do storyboard (Rosa, 2026, Tabela 8). Os problemas 01 a 04 dessa tabela são do processo atual e aparecem aqui com o código PH.
-3. **Análise de tarefas do grupo na Entrega 2**, para o acesso com a conta gov.br (Grupo 03, Relatório da Entrega 2, seç. 2.3.2, pp. 14–15).
-
-!!! warning "Ação de Henrique Schneider"
-    As telas do agendamento no Portal de Serviços do Detran-DF exigem login e não foram percorridas para esta versão. Por isso, a ordem “pagar a taxa e depois escolher a data” (objetivos 3 e 4) vem do relato de P1, e a tela de confirmação (objetivo 5) não foi observada.
-    **[AÇÃO DO INTEGRANTE: entrar no Portal de Serviços com a própria conta gov.br, percorrer o agendamento da prova teórica até a escolha da data, sem confirmar, e registrar as telas para conferir os objetivos 3 a 5.]**
-
-**Figura 5 – Diagrama HTA do agendamento da prova teórica no processo atual**
-
-![Diagrama HTA do processo atual: 0. Agendar a prova teórica, com os objetivos 1. Acessar o serviço, 2. Conferir a situação do processo, 3. Pagar a taxa do exame, 4. Escolher data e unidade e 5. Guardar a confirmação; os nós 1.2, 2, 3.3 e 4.1 aparecem em vermelho, com os problemas PH01 a PH04](arquivos/hta-processo-atual-prova-teorica.svg)
-
-Fonte: elaborado pelo autor (2026), com a notação de Barbosa e Silva (2010, p. 193), as etapas de Detran-DF (2026) e os problemas de Rosa (2026, Tabela 8).
-
-**Figura 6 – Etapa 6 da obtenção da CNH no DF: agendamento da coleta biométrica**
-
-![Etapa 6, Atendimento no Detran-DF: agende a coleta biométrica pelo Portal de Serviços do Detran/DF ou aplicativo Detran-DF Digital](arquivos/fonte-detran-cnh-df-etapa6-biometria.png)
-
-Fonte: Detran-DF (2026), seção “Como obter sua CNH do DF”, grupo “Exames”. Captura de 29/11/2026.
-
-**Figura 7 – Etapas 8 e 9: exame médico e exame teórico presencial**
-
-![Etapas 8, Exame Médico com profissional credenciado, e 9, Exame Teórico, exame presencial](arquivos/fonte-detran-cnh-df-etapas8-9-exame-teorico.png)
-
-Fonte: Detran-DF (2026), seção “Como obter sua CNH do DF”, grupo “Exames”. Captura de 29/11/2026.
-
-**Figura 8 – Resposta oficial sobre o exame teórico e a cobrança**
-
-![Pergunta O exame teórico mudou? A prova tem 30 questões, uma hora para responder, mínimo de 20 acertos; na reprovação na primeira tentativa não há cobrança para o segundo exame, que volta a ser cobrado do terceiro em diante](arquivos/fonte-detran-cnh-df-faq-exame-teorico.png)
-
-Fonte: Detran-DF (2026), seção “Dúvidas frequentes”. Captura de 29/11/2026.
-
-### 7.2 Tabela da HTA do processo atual
-
-A Tabela 6 segue o formato da Tabela 3. As minutagens são das gravações das entrevistas de 25/10/2026.
-
-**Tabela 6 – HTA do processo atual em tabela**
-
-| Objetivos / operações | Problemas e recomendações |
-| --- | --- |
-| **0. Agendar a prova teórica (processo atual)**; 1\>2\>3\>4\>5 | *input*: requerimento de primeira habilitação aberto no aplicativo CNH do Brasil e curso teórico concluído (Detran-DF, 2026, etapas 3 e 5); *feedback*: data, horário e local da prova definidos; *plano*: acessar o serviço, conferir a situação do processo, pagar a taxa e só então escolher a data; *problema (PH02 e PH03, P1)*: entre o pagamento e o agendamento, P1 esperou quase um mês e teve medo de perder a vaga (4:08–4:57; 12:57–15:25); P2 agendou em minutos (4:53–5:08); *recomendação*: reservar o horário antes do pagamento (objetivo 4 da Tabela 3) |
-| **1. Acessar o serviço** 1\>2 | *plano*: entrar com a conta gov.br e depois localizar o agendamento da prova |
-| 1.1 Entrar com o gov.br | *input*: conta gov.br nível prata ou ouro, exigida para usar o aplicativo CNH do Brasil (Detran-DF, 2026, etapa 2); *ação*: informar CPF e senha ou entrar pelo aplicativo gov.br; *feedback*: candidata identificada; *problema (E2)*: sessão que expira com mensagens de erro genéricas (Grupo 03, Rel. E2, p. 15) |
-| 1.2 Localizar o agendamento da prova | *input*: candidata identificada; *ação*: procurar o serviço de habilitação e o agendamento da prova pelo site, canal relatado por P2; *feedback*: tela de agendamento aberta; *problema (PH04, P1 e P2)*: o serviço não aparece de início, exige busca e o termo “habilitação” é genérico; P1 considera o gov.br confuso e delega o agendamento (P1: 3:30; 18:39–19:28 · P2: 7:59–10:31); *recomendação*: nome específico e destaque entre os serviços mais acessados (operação 1.2 da Tabela 3) |
-| **2. Conferir a situação do processo** 1\>2 | *input*: etapas anteriores ao exame teórico: coleta biométrica, avaliação psicológica e exame médico (Detran-DF, 2026, etapas 6 a 8; Figuras 6 e 7); *feedback*: etapas anteriores concluídas; *plano*: consultar a situação; se houver pendência, resolvê-la (2.2) e voltar a 2.1; *problema (PH01, P1)*: P1 não sabia dos pré-requisitos e soube da biometria por amigas: “basicamente tudo me pegou de surpresa” (7:14–8:26); a página oficial afirma que os aplicativos permitem acompanhar cada fase, mas P1 não encontrou onde conferir; *recomendação*: lista de pré-requisitos com o estado de cada um antes do calendário (objetivo 2 da Tabela 3) |
-| 2.1 Consultar as etapas no aplicativo | *ação*: abrir o processo no aplicativo CNH do Brasil ou no Detran-DF Digital; *feedback*: etapas com a situação de cada uma |
-| 2.2 Resolver pendências | *ação*: agendar a coleta biométrica pelo Portal de Serviços ou pelo Detran-DF Digital e fazer o exame médico e a avaliação psicológica com credenciados (Detran-DF, 2026, etapas 6 a 8); *feedback*: etapa concluída; *observação*: cada pendência é uma tarefa própria, fora desta HTA |
-| **3. Pagar a taxa do exame** 1\>2\>3 | *input*: processo sem pendências; *feedback*: taxa compensada; *plano*: emitir a cobrança, pagar e aguardar a compensação; *fonte da ordem*: relato de P1 (4:08–4:57); a página oficial confirma que há cobrança pelo exame teórico (Figura 8), mas não diz em que momento; **[AÇÃO DO INTEGRANTE: conferir no Portal de Serviços]** |
-| 3.1 Emitir a cobrança; 3.2 Pagar a taxa | *ação*: gerar a cobrança no portal e pagar no banco, fora do portal; *feedback*: comprovante do banco |
-| 3.3 Aguardar a compensação | *feedback*: agendamento liberado; *problema (PH02 e PH03, P1)*: espera de quase um mês (4:44) e medo de perder a vaga, porque as vagas são disputadas (12:57–15:25); *recomendação*: reservar o horário antes do pagamento e confirmar depois da compensação (objetivos 4 e 5 da Tabela 3) |
-| **4. Escolher data e unidade** 1\>2 | *input*: taxa compensada; *feedback*: data e local marcados; *plano*: ver as datas oferecidas; se nenhuma servir, voltar mais tarde a 4.1; *problema (PH02, P1)*: no máximo duas datas (5:40–6:16); P2 viu muitas opções (5:18–5:35); *recomendação*: disponibilidade por unidade num calendário, com a data livre mais próxima (objetivo 3 da Tabela 3) |
-| 4.1 Ver as datas oferecidas; 4.2 Escolher uma data | *ação*: abrir as vagas e tocar na data desejada; *feedback*: data selecionada |
-| **5. Guardar a confirmação** | *ação*: salvar ou anotar data, horário e local; *feedback*: comprovante do agendamento; *observação*: nenhum participante descreveu a tela de confirmação do processo atual; **[AÇÃO DO INTEGRANTE: registrar a tela]** |
-
-Fonte: elaborado pelo autor (2026), no formato da Tabela 6.3 de Barbosa e Silva (2010, p. 194), com Detran-DF (2026), Rosa (2026, Tabela 8) e Grupo 03 (Relatório da Entrega 2, pp. 14–15).
-
-### 7.3 Processo atual e versão proposta
-
-A Tabela 7 coloca lado a lado os dois diagramas (Figuras 4 e 5) e mostra a que problema cada mudança responde.
-
-**Tabela 7 – Processo atual e versão proposta**
-
-| Etapa | Processo atual (Figura 5) | Versão proposta (Figura 4) | Problema |
-| --- | --- | --- | --- |
-| Acesso | Buscar o serviço no gov.br, com termo genérico | Serviço com nome específico, em destaque | PH04 |
-| Pré-requisitos | A candidata descobre a pendência sozinha | Lista com o estado de cada item antes do calendário | PH01 |
-| Pagamento e data | Paga, espera a compensação e só então escolhe a data | Escolhe e reserva o horário, paga no prazo da reserva e a prova se confirma | PH02, PH03 |
-| Oferta de datas | Poucas datas, conforme a unidade | Calendário por unidade com a data livre mais próxima | PH02 |
-| Confirmação | Não observada | Notificação com comprovante e documentos para levar | — |
-
-Fonte: elaborado pelo autor (2026), a partir das Tabelas 3 e 6.
-
-### 7.4 Validação
-
-Os objetivos 0 a 4 da Tabela 6 já foram verificados junto às partes interessadas pelas perguntas sobre a experiência real (P1 a P5 e P10 do roteiro), com os resultados da Tabela 5, como recomendam Barbosa e Silva (2010, cap. 6, seç. 6.4.1, p. 196, passo 5). Faltam a conferência das telas com login (Seção 7.1) e a inspeção técnica da Seção 6.
+A decomposição do processo atual, com diagrama, tabela e comparação com a versão desta página, está em [HTA do processo atual](hta-atual.md).
 
 ## Documento em PDF
 
-A versão em PDF deste artefato está disponível para download: [HTA – Agendamento da prova teórica (v1.2)](arquivos/hta-agendamento-prova-teorica.pdf). O PDF não contém a Seção 7, incluída na versão 1.4.
+A versão em PDF deste artefato está disponível para download: [HTA – Agendamento da prova teórica (v1.2)](arquivos/hta-agendamento-prova-teorica.pdf). O PDF não contém a HTA do processo atual, publicada em página própria.
 
 ## Referências
 
 BARBOSA, Simone Diniz Junqueira; SILVA, Bruno Santana da. *Interação Humano-Computador*. Rio de Janeiro: Elsevier, 2010.
-
-DETRAN-DF. *CNH do DF*: sua CNH no DF mais acessível do que nunca. Brasília: Departamento de Trânsito do Distrito Federal, 2026. Disponível em: https://cnh-df.detran.df.gov.br/. Acesso em: 29 nov. 2026.
 
 GRUPO 03. *Relatório da Entrega 2*: Perfil do Usuário, Aspectos Éticos e Análise de Tarefas. Brasília: Universidade de Brasília, 2026.
 
@@ -241,3 +160,5 @@ Conforme o Código de Conduta da SBC adotado no Plano de Ensino (Sales, 2026, p.
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para trocar o revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões; os revisores foram indicados por Henrique Schneider. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
 
 Em 29/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider na Seção 7: consulta e captura da página oficial da CNH do DF, desenho do diagrama da Figura 5, redação das Tabelas 6 e 7 a partir dos problemas e minutagens já registrados no relato das entrevistas e indicação das conferências que dependem de acesso com login. Nenhum dado de participante foi criado. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para mover a HTA do processo atual para página própria e ajustar os links. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

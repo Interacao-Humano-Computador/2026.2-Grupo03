@@ -18,9 +18,10 @@ Fonte: elaborado pelo autor (2026).
 | --- | --- | --- | --- | --- |
 | 25/10/2026 | 1.0 | Publicação da parte de Henrique Schneider no planejamento da avaliação do protótipo de papel (seções 3.8.1 e 4.4 do relatório do grupo) | Henrique Schneider, com apoio do Claude (IA generativa) | João Vitor |
 | 10/11/2026 | 1.1 | Inclusão dos links para o roteiro da sessão e para o protótipo de alta fidelidade no Figma, que correspondem às telas e às peças deste planejamento (nova Seção 5) | Henrique Schneider, com apoio do Claude (IA generativa) | João Vitor |
-
 | 22/11/2026 | 1.2 | Inclusão da introdução, a partir da inspeção de Fagan da Entrega 8 | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
 | 22/11/2026 | 1.3 | Troca do revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
+| 29/11/2026 | 1.4 | Correção da tabela do histórico, que estava partida por uma linha em branco, e da remissão ao cronograma do relatório da Entrega 5, renumerado como Tabela 21 | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
+
 Fonte: elaborado pelo autor (2026).
 
 ## Introdução
@@ -90,7 +91,7 @@ O relato dos resultados da avaliação do protótipo de papel será apresentado 
 | Revisão cruzada | Henrique Schneider | 02/11/2026 | 02/11/2026 |
 | Publicação no GitHub Pages | Henrique Schneider | 03/11/2026 | 03/11/2026 |
 
-Fonte: Relatório da Entrega 5 (GRUPO 03, 2026b, Tabela 19).
+Fonte: Relatório da Entrega 5 (GRUPO 03, 2026b, Tabela 21).
 
 O planejamento coletivo (Framework DECIDE) está no [capítulo 3 do relatório do grupo](../../relatorio-do-grupo.md#3-planejamento-da-avaliacao-do-prototipo-de-papel-framework-decide).
 
@@ -117,3 +118,5 @@ SALES, André Barros de. *Plano de Ensino*: Interação Humano Computador (FGA01
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para incluir a introdução, que apresenta as seções já existentes, a partir da inspeção de Fagan da Entrega 8, sem alterar o conteúdo do autor. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
 
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para trocar o revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões; os revisores foram indicados por Henrique Schneider. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 29/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para juntar a tabela do histórico de versões, que aparecia partida em duas por uma linha em branco, sem alterar o conteúdo. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

@@ -20,6 +20,7 @@ Fonte: elaborado pelos autores (2026).
 | Data | Versão | Descrição | Autor(es) | Revisor(es) |
 | --- | --- | --- | --- | --- |
 | 23/11/2026 | 0.1 | Criação da página com as fichas de inspeção da Lista de Inspeção G02 (24 fichas e 427 julgamentos) | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
+| 29/11/2026 | 0.2 | Inclusão de legenda numerada em cada ficha (Tabelas 5 a 28), de chamada no texto da Seção 3 e de fonte completa nas fichas | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
 
 Fonte: elaborado pelos autores (2026).
 
@@ -63,6 +64,8 @@ Fonte: elaborado pelos autores (2026). As contagens são ocorrências de itens, 
 
 ## 3. Listas de inspeção por artefato
 
+Cada unidade inspecionada tem uma ficha em forma de tabela: as Tabelas 5 a 28 trazem, na ordem das seções 3.1 a 3.24, a avaliação de cada item com a descrição do problema e a sugestão de ação corretiva.
+
 ### 3.1 E7-001 – Relato dos Resultados da Avaliação do Protótipo de Alta Fidelidade
 
 Natureza: Capa/índice \| Arquivo/recurso: entrega7.html
@@ -70,6 +73,8 @@ Natureza: Capa/índice \| Arquivo/recurso: entrega7.html
 [Abrir a unidade inspecionada](https://interacao-humano-computador.github.io/2026.2-Grupo02/entrega7.html)
 
 Registro de versão localizado: 1.6 \| 19/11/2026 \| Inclusão da visão geral e do protótipo de alta fidelidade da Avaliação de Disciplinas (Victor Andreozzi de La Rocque Couto): menu, Artefatos…
+
+**Tabela 5 – Ficha de inspeção E7-001 – Relato dos Resultados da Avaliação do Protótipo de Alta Fidelidade**
 
 | Item | Descrição | Avaliação | Descrição do problema | Sugestão de ação corretiva |
 | :---: | --- | :---: | --- | --- |
@@ -91,7 +96,7 @@ Registro de versão localizado: 1.6 \| 19/11/2026 \| Inclusão da visão geral e
 | P8 | Tópicos do projeto final | Não se aplica | Ver capa da entrega e T-FINAL: critério coletivo. | — |
 | C1 | O conteúdo cumpre a finalidade específica do artefato? [Critério operacional; conferir bibliografia da técnica] | A confirmar | A ficha cobre os requisitos documentais; a adequação técnica deste conteúdo exige o critério específico do… | Complementar com critérios da técnica identificada, sem deduzir validade só pela… |
 
-Fonte: artefato vinculado.
+Fonte: elaborado pelos autores (2026), com base na unidade inspecionada, vinculada acima da ficha.
 
 ### 3.2 E7-002 – Aval do professor e complexidade do Street View
 
@@ -100,6 +105,8 @@ Natureza: Artefato documental \| Arquivo/recurso: entrega7_aval-professor.html
 [Abrir a unidade inspecionada](https://interacao-humano-computador.github.io/2026.2-Grupo02/entrega7_aval-professor.html)
 
 Registro de versão localizado: 0.2 \| 16/11/2026 \| Links e respostas ao aval atualizados para as novas seções do relato, do planejamento e do Anexo G \| Matheus do Vale Lameira \| Matheus do…
+
+**Tabela 6 – Ficha de inspeção E7-002 – Aval do professor e complexidade do Street View**
 
 | Item | Descrição | Avaliação | Descrição do problema | Sugestão de ação corretiva |
 | :---: | --- | :---: | --- | --- |
@@ -121,7 +128,7 @@ Registro de versão localizado: 0.2 \| 16/11/2026 \| Links e respostas ao aval a
 | P8 | Tópicos do projeto final | Não se aplica | Ver capa da entrega e T-FINAL: critério coletivo. | — |
 | C1 | O conteúdo cumpre a finalidade específica do artefato? [Critério operacional; conferir bibliografia da técnica] | A confirmar | A ficha cobre os requisitos documentais; a adequação técnica deste conteúdo exige o critério específico do… | Complementar com critérios da técnica identificada, sem deduzir validade só pela… |
 
-Fonte: artefato vinculado.
+Fonte: elaborado pelos autores (2026), com base na unidade inspecionada, vinculada acima da ficha.
 
 ### 3.3 E7-003 – Legenda dos códigos
 
@@ -130,6 +137,8 @@ Natureza: Artefato documental \| Arquivo/recurso: entrega7_legenda.html
 [Abrir a unidade inspecionada](https://interacao-humano-computador.github.io/2026.2-Grupo02/entrega7_legenda.html)
 
 Registro de versão localizado: 0.2 \| 16/11/2026 \| Links da legenda atualizados para as seções do relato, do planejamento e do Anexo G após a reorganização das páginas de Matheus \| Matheus do…
+
+**Tabela 7 – Ficha de inspeção E7-003 – Legenda dos códigos**
 
 | Item | Descrição | Avaliação | Descrição do problema | Sugestão de ação corretiva |
 | :---: | --- | :---: | --- | --- |
@@ -151,7 +160,7 @@ Registro de versão localizado: 0.2 \| 16/11/2026 \| Links da legenda atualizado
 | P8 | Tópicos do projeto final | Não se aplica | Ver capa da entrega e T-FINAL: critério coletivo. | — |
 | C1 | O conteúdo cumpre a finalidade específica do artefato? [Critério operacional; conferir bibliografia da técnica] | A confirmar | A ficha cobre os requisitos documentais; a adequação técnica deste conteúdo exige o critério específico do… | Complementar com critérios da técnica identificada, sem deduzir validade só pela… |
 
-Fonte: artefato vinculado.
+Fonte: elaborado pelos autores (2026), com base na unidade inspecionada, vinculada acima da ficha.
 
 ### 3.4 E7-004 – Lista de verificação: documentação e acessibilidade do site (aval do professor)
 
@@ -160,6 +169,8 @@ Natureza: Lista/registro de inspeção \| Arquivo/recurso: entrega7_lv-aval-prof
 [Abrir a unidade inspecionada](https://interacao-humano-computador.github.io/2026.2-Grupo02/entrega7_lv-aval-professor.html)
 
 Registro de versão localizado: 1.0 \| 16/11/2026 \| Publicação dos itens 12 a 15 (seção B) da lista de verificação, a partir do documento Lista_Verificacao_Entrega7_Inspecao_Grupo2.pdf, sem…
+
+**Tabela 8 – Ficha de inspeção E7-004 – Lista de verificação: documentação e acessibilidade do site (aval do professor)**
 
 | Item | Descrição | Avaliação | Descrição do problema | Sugestão de ação corretiva |
 | :---: | --- | :---: | --- | --- |
@@ -182,7 +193,7 @@ Registro de versão localizado: 1.0 \| 16/11/2026 \| Publicação dos itens 12 a
 | C1 | A lista identifica critérios e fundamentação? [Instrumento de inspeção fornecido; Fagan, 1976] | Conforme | Trecho: “vantagens e desvantagens? Fonte: Página: 7, Plano de Ensino, Interação Humano-Computador, Turma 01,…” | — |
 | C2 | As marcações têm evidência verificável e versão? [Adaptação operacional de Fagan, 1976] | A confirmar | A presença de respostas não demonstra que correspondem à versão inspecionada do outro grupo. | Confrontar cada resposta com URL, versão/data e evidência do artefato avaliado. |
 
-Fonte: artefato vinculado.
+Fonte: elaborado pelos autores (2026), com base na unidade inspecionada, vinculada acima da ficha.
 
 ### 3.5 E7-005 – Lista de verificação: relato dos resultados do teste de usabilidade (protótipo de alta fidelidade)
 
@@ -191,6 +202,8 @@ Natureza: Lista/registro de inspeção \| Arquivo/recurso: entrega7_lv-relato-al
 [Abrir a unidade inspecionada](https://interacao-humano-computador.github.io/2026.2-Grupo02/entrega7_lv-relato-alta-fidelidade.html)
 
 Registro de versão localizado: 1.0 \| 16/11/2026 \| Publicação dos itens 1 a 11 (seção A) da lista de verificação, a partir do documento Lista_Verificacao_Entrega7_Inspecao_Grupo2.pdf, sem…
+
+**Tabela 9 – Ficha de inspeção E7-005 – Lista de verificação: relato dos resultados do teste de usabilidade (protótipo de alta fidelidade)**
 
 | Item | Descrição | Avaliação | Descrição do problema | Sugestão de ação corretiva |
 | :---: | --- | :---: | --- | --- |
@@ -213,7 +226,7 @@ Registro de versão localizado: 1.0 \| 16/11/2026 \| Publicação dos itens 1 a 
 | C1 | A lista identifica critérios e fundamentação? [Instrumento de inspeção fornecido; Fagan, 1976] | Conforme | Trecho: “de teste de usabilidade? Fonte: Página: 343, Capítulo 10. Métodos de Avaliação de IHC. Livro:…” | — |
 | C2 | As marcações têm evidência verificável e versão? [Adaptação operacional de Fagan, 1976] | A confirmar | A presença de respostas não demonstra que correspondem à versão inspecionada do outro grupo. | Confrontar cada resposta com URL, versão/data e evidência do artefato avaliado. |
 
-Fonte: artefato vinculado.
+Fonte: elaborado pelos autores (2026), com base na unidade inspecionada, vinculada acima da ficha.
 
 ### 3.6 E7-006 – Lista de verificação da Entrega 7
 
@@ -222,6 +235,8 @@ Natureza: Lista/registro de inspeção \| Arquivo/recurso: entrega7_lv-visao.htm
 [Abrir a unidade inspecionada](https://interacao-humano-computador.github.io/2026.2-Grupo02/entrega7_lv-visao.html)
 
 Registro de versão localizado: 1.0 \| 16/11/2026 \| Publicação da lista de verificação da Entrega 7, a partir do documento Lista_Verificacao_Entrega7_Inspecao_Grupo2.pdf, com a síntese da…
+
+**Tabela 10 – Ficha de inspeção E7-006 – Lista de verificação da Entrega 7**
 
 | Item | Descrição | Avaliação | Descrição do problema | Sugestão de ação corretiva |
 | :---: | --- | :---: | --- | --- |
@@ -244,7 +259,7 @@ Registro de versão localizado: 1.0 \| 16/11/2026 \| Publicação da lista de ve
 | C1 | A lista identifica critérios e fundamentação? [Instrumento de inspeção fornecido; Fagan, 1976] | Conforme | Trecho: “efato inspecionado, e traz a fonte (página e capítulo do livro, página do Plano de Ensino ou minuto…” | — |
 | C2 | As marcações têm evidência verificável e versão? [Adaptação operacional de Fagan, 1976] | A confirmar | A presença de respostas não demonstra que correspondem à versão inspecionada do outro grupo. | Confrontar cada resposta com URL, versão/data e evidência do artefato avaliado. |
 
-Fonte: artefato vinculado.
+Fonte: elaborado pelos autores (2026), com base na unidade inspecionada, vinculada acima da ficha.
 
 ### 3.7 E7-007 – Anexo A: termo de consentimento (TCLE) da avaliação de alta fidelidade
 
@@ -253,6 +268,8 @@ Natureza: Artefato documental \| Arquivo/recurso: entrega7_relato-f-anexo-tcle.h
 [Abrir a unidade inspecionada](https://interacao-humano-computador.github.io/2026.2-Grupo02/entrega7_relato-f-anexo-tcle.html)
 
 Registro de versão localizado: 1.0 \| 15/11/2026 \| Publicação do termo de consentimento (TCLE) da avaliação do protótipo de alta fidelidade, a partir do Anexo A.2 da Entrega 6, identificado…
+
+**Tabela 11 – Ficha de inspeção E7-007 – Anexo A: termo de consentimento (TCLE) da avaliação de alta fidelidade**
 
 | Item | Descrição | Avaliação | Descrição do problema | Sugestão de ação corretiva |
 | :---: | --- | :---: | --- | --- |
@@ -275,7 +292,7 @@ Registro de versão localizado: 1.0 \| 15/11/2026 \| Publicação do termo de co
 | C1 | Há voluntariedade, desistência e confidencialidade? [Barbosa; Silva, 2010, cap. 5, seção de aspectos éticos] | Conforme | Trecho: “da disciplina e ao projeto NoFluxoUnB. O seu anonimato será preservado em todos os documentos: no…” | — |
 | C2 | A aplicação ética foi documentada? [Barbosa; Silva, 2010, cap. 5] | A confirmar | A minuta e a descrição de cuidados não comprovam aplicação/consentimento efetivo. | Manter os consentimentos sob guarda apropriada e registrar sua aplicação sem… |
 
-Fonte: artefato vinculado.
+Fonte: elaborado pelos autores (2026), com base na unidade inspecionada, vinculada acima da ficha.
 
 ### 3.8 E7-008 – Planejamento da avaliação do protótipo de alta fidelidade (método de Krug)
 
@@ -284,6 +301,8 @@ Natureza: Artefato documental \| Arquivo/recurso: entrega7_relato-f-planejamento
 [Abrir a unidade inspecionada](https://interacao-humano-computador.github.io/2026.2-Grupo02/entrega7_relato-f-planejamento-alta-fidelidade.html)
 
 Registro de versão localizado: 1.0 \| 15/11/2026 \| Publicação do planejamento da avaliação do protótipo de alta fidelidade com o método de Krug e 3 participantes, a partir do planejamento da…
+
+**Tabela 12 – Ficha de inspeção E7-008 – Planejamento da avaliação do protótipo de alta fidelidade (método de Krug)**
 
 | Item | Descrição | Avaliação | Descrição do problema | Sugestão de ação corretiva |
 | :---: | --- | :---: | --- | --- |
@@ -306,7 +325,7 @@ Registro de versão localizado: 1.0 \| 15/11/2026 \| Publicação do planejament
 | C1 | O planejamento cobre as seis fases do DECIDE? [Barbosa; Silva, 2010, pp. 312–313] | A confirmar | O DECIDE é mencionado; é preciso confrontar o conteúdo de cada fase, inclusive o material complementar… | Conferir D objetivos; E perguntas; C método; I práticas; D ética; E… |
 | C2 | O planejamento explicita procedimentos ou registros a produzir? [Barbosa; Silva, 2010, pp. 306–312] | Conforme | Trecho: “avaliação do protótipo de alta fidelidade · Anexo A: termo de consentimento (TCLE) da avaliação de…” | — |
 
-Fonte: artefato vinculado.
+Fonte: elaborado pelos autores (2026), com base na unidade inspecionada, vinculada acima da ficha.
 
 ### 3.9 E7-009 – Visão geral e protótipo de alta fidelidade
 
@@ -315,6 +334,8 @@ Natureza: Artefato documental \| Arquivo/recurso: entrega7_relato-f-prototipo-al
 [Abrir a unidade inspecionada](https://interacao-humano-computador.github.io/2026.2-Grupo02/entrega7_relato-f-prototipo-alta-fidelidade.html)
 
 Registro de versão localizado: 1.1 \| 19/11/2026 \| Inclusão do perfil de usuário (Tabelas 1 e 2) e da rastreabilidade entre storyboard, HTA, CTT, protótipo de papel e alta fidelidade (Tabela…
+
+**Tabela 13 – Ficha de inspeção E7-009 – Visão geral e protótipo de alta fidelidade**
 
 | Item | Descrição | Avaliação | Descrição do problema | Sugestão de ação corretiva |
 | :---: | --- | :---: | --- | --- |
@@ -337,7 +358,7 @@ Registro de versão localizado: 1.1 \| 19/11/2026 \| Inclusão do perfil de usu�
 | C1 | O planejamento cobre as seis fases do DECIDE? [Barbosa; Silva, 2010, pp. 312–313] | A confirmar | O DECIDE é mencionado; é preciso confrontar o conteúdo de cada fase, inclusive o material complementar… | Conferir D objetivos; E perguntas; C método; I práticas; D ética; E… |
 | C2 | O planejamento explicita procedimentos ou registros a produzir? [Barbosa; Silva, 2010, pp. 306–312] | Conforme | Trecho: “avaliação do protótipo de alta fidelidade · Anexo A: termo de consentimento (TCLE) da avaliação de…” | — |
 
-Fonte: artefato vinculado.
+Fonte: elaborado pelos autores (2026), com base na unidade inspecionada, vinculada acima da ficha.
 
 ### 3.10 E7-010 – Relato dos resultados da avaliação do protótipo de alta fidelidade
 
@@ -346,6 +367,8 @@ Natureza: Artefato documental \| Arquivo/recurso: entrega7_relato-f-relato-alta-
 [Abrir a unidade inspecionada](https://interacao-humano-computador.github.io/2026.2-Grupo02/entrega7_relato-f-relato-alta-fidelidade.html)
 
 Registro de versão localizado: 1.1 \| 19/11/2026 \| Correção do local do problema AF-P1 (a data é escolhida na janela de registro da G1; o histórico fica na G2) e link para o perfil de usuário…
+
+**Tabela 14 – Ficha de inspeção E7-010 – Relato dos resultados da avaliação do protótipo de alta fidelidade**
 
 | Item | Descrição | Avaliação | Descrição do problema | Sugestão de ação corretiva |
 | :---: | --- | :---: | --- | --- |
@@ -369,7 +392,7 @@ Registro de versão localizado: 1.1 \| 19/11/2026 \| Correção do local do prob
 | C2 | As medidas e o contexto planejados estão completos? [Barbosa; Silva, 2010, pp. 310–312] | Não conforme | Há dados ou confirmações pendentes: “Desvio: modalidade \| O planejamento previa sessão presencial. As…” | Completar apenas a partir de evidências existentes; manter ausências declaradas e… |
 | C3 | Há problemas, prioridade e recomendações de reprojeto? [Barbosa; Silva, 2010, pp. 310–312, 361–362] | Conforme | Trecho: “seção 5 5. Lista de problemas e categorias A severidade segue a escala de 1 (cosmético) a 4…” | — |
 
-Fonte: artefato vinculado.
+Fonte: elaborado pelos autores (2026), com base na unidade inspecionada, vinculada acima da ficha.
 
 ### 3.11 E7-011 – Anexo G: guia de aplicação da sessão (preparação, roteiro e depois da sessão)
 
@@ -378,6 +401,8 @@ Natureza: Artefato documental \| Arquivo/recurso: entrega7_relato-m-anexo-g-guia
 [Abrir a unidade inspecionada](https://interacao-humano-computador.github.io/2026.2-Grupo02/entrega7_relato-m-anexo-g-guia-aplicacao.html)
 
 Registro de versão localizado: 1.0 \| 16/11/2026 \| Criação do anexo G com o guia de aplicação da sessão, movido da página de planejamento \| Matheus do Vale Lameira \| Matheus do Vale Lameira \|…
+
+**Tabela 15 – Ficha de inspeção E7-011 – Anexo G: guia de aplicação da sessão (preparação, roteiro e depois da sessão)**
 
 | Item | Descrição | Avaliação | Descrição do problema | Sugestão de ação corretiva |
 | :---: | --- | :---: | --- | --- |
@@ -399,7 +424,7 @@ Registro de versão localizado: 1.0 \| 16/11/2026 \| Criação do anexo G com o 
 | P8 | Tópicos do projeto final | Não se aplica | Ver capa da entrega e T-FINAL: critério coletivo. | — |
 | C2 | O planejamento explicita procedimentos ou registros a produzir? [Barbosa; Silva, 2010, pp. 306–312] | Conforme | Trecho: “Anexo G: guia de aplicação da sessão (preparação, roteiro e depois da sessão) Autor: Matheus do Vale…” | — |
 
-Fonte: artefato vinculado.
+Fonte: elaborado pelos autores (2026), com base na unidade inspecionada, vinculada acima da ficha.
 
 ### 3.12 E7-012 – Anexos A a C: termo, questionário, instruções e cartão de satisfação
 
@@ -408,6 +433,8 @@ Natureza: Artefato documental \| Arquivo/recurso: entrega7_relato-m-anexos-a-c.h
 [Abrir a unidade inspecionada](https://interacao-humano-computador.github.io/2026.2-Grupo02/entrega7_relato-m-anexos-a-c.html)
 
 Registro de versão localizado: 0.2 \| 16/11/2026 \| Reorganização da página: índice dos anexos, linha “Usado em” para cada um, questionário de P01 e P02 reunido em uma tabela e tabelas…
+
+**Tabela 16 – Ficha de inspeção E7-012 – Anexos A a C: termo, questionário, instruções e cartão de satisfação**
 
 | Item | Descrição | Avaliação | Descrição do problema | Sugestão de ação corretiva |
 | :---: | --- | :---: | --- | --- |
@@ -429,7 +456,7 @@ Registro de versão localizado: 0.2 \| 16/11/2026 \| Reorganização da página:
 | P8 | Tópicos do projeto final | Não se aplica | Ver capa da entrega e T-FINAL: critério coletivo. | — |
 | C2 | O planejamento explicita procedimentos ou registros a produzir? [Barbosa; Silva, 2010, pp. 306–312] | Conforme | Trecho: “Anexos A a C: termo, questionário, instruções e cartão de satisfação Autor: Matheus do Vale Lameira,…” | — |
 
-Fonte: artefato vinculado.
+Fonte: elaborado pelos autores (2026), com base na unidade inspecionada, vinculada acima da ficha.
 
 ### 3.13 E7-013 – Anexos D a F: formulários de observação, roteiro e ficha de calibração
 
@@ -438,6 +465,8 @@ Natureza: Artefato documental \| Arquivo/recurso: entrega7_relato-m-anexos-d-f.h
 [Abrir a unidade inspecionada](https://interacao-humano-computador.github.io/2026.2-Grupo02/entrega7_relato-m-anexos-d-f.html)
 
 Registro de versão localizado: 0.2 \| 16/11/2026 \| Reorganização da página: índice dos anexos, linha “Usado em” para cada um, formulários D.2 de P01 e P02 reunidos bloco a bloco com colunas…
+
+**Tabela 17 – Ficha de inspeção E7-013 – Anexos D a F: formulários de observação, roteiro e ficha de calibração**
 
 | Item | Descrição | Avaliação | Descrição do problema | Sugestão de ação corretiva |
 | :---: | --- | :---: | --- | --- |
@@ -459,7 +488,7 @@ Registro de versão localizado: 0.2 \| 16/11/2026 \| Reorganização da página:
 | P8 | Tópicos do projeto final | Não se aplica | Ver capa da entrega e T-FINAL: critério coletivo. | — |
 | C2 | O planejamento explicita procedimentos ou registros a produzir? [Barbosa; Silva, 2010, pp. 306–312] | Conforme | Trecho: “Anexos D a F: formulários de observação, roteiro e ficha de calibração Autor: Matheus do Vale…” | — |
 
-Fonte: artefato vinculado.
+Fonte: elaborado pelos autores (2026), com base na unidade inspecionada, vinculada acima da ficha.
 
 ### 3.14 E7-014 – Planejamento da avaliação do protótipo de alta fidelidade
 
@@ -468,6 +497,8 @@ Natureza: Artefato documental \| Arquivo/recurso: entrega7_relato-m-planejamento
 [Abrir a unidade inspecionada](https://interacao-humano-computador.github.io/2026.2-Grupo02/entrega7_relato-m-planejamento-alta-fidelidade.html)
 
 Registro de versão localizado: 0.2 \| 16/11/2026 \| Reorganização do planejamento em formato curto (decisão, mudanças em relação à Entrega 6, objetivos e metas, registro dos dados, ambiente e…
+
+**Tabela 18 – Ficha de inspeção E7-014 – Planejamento da avaliação do protótipo de alta fidelidade**
 
 | Item | Descrição | Avaliação | Descrição do problema | Sugestão de ação corretiva |
 | :---: | --- | :---: | --- | --- |
@@ -490,7 +521,7 @@ Registro de versão localizado: 0.2 \| 16/11/2026 \| Reorganização do planejam
 | C1 | O planejamento cobre as seis fases do DECIDE? [Barbosa; Silva, 2010, pp. 312–313] | A confirmar | O DECIDE é mencionado; é preciso confrontar o conteúdo de cada fase, inclusive o material complementar… | Conferir D objetivos; E perguntas; C método; I práticas; D ética; E… |
 | C2 | O planejamento explicita procedimentos ou registros a produzir? [Barbosa; Silva, 2010, pp. 306–312] | Conforme | Trecho: “avaliação do protótipo de alta fidelidade · Anexos A a C: termo, questionário, instruções e cartão…” | — |
 
-Fonte: artefato vinculado.
+Fonte: elaborado pelos autores (2026), com base na unidade inspecionada, vinculada acima da ficha.
 
 ### 3.15 E7-015 – Visão geral e protótipo de alta fidelidade
 
@@ -499,6 +530,8 @@ Natureza: Artefato documental \| Arquivo/recurso: entrega7_relato-m-prototipo-al
 [Abrir a unidade inspecionada](https://interacao-humano-computador.github.io/2026.2-Grupo02/entrega7_relato-m-prototipo-alta-fidelidade.html)
 
 Registro de versão localizado: 0.2 \| 16/11/2026 \| Reorganização da página no modelo de relato: funcionalidade e escopo, protótipo (como abrir e usar para a T1, dados e limites) e recursos…
+
+**Tabela 19 – Ficha de inspeção E7-015 – Visão geral e protótipo de alta fidelidade**
 
 | Item | Descrição | Avaliação | Descrição do problema | Sugestão de ação corretiva |
 | :---: | --- | :---: | --- | --- |
@@ -520,7 +553,7 @@ Registro de versão localizado: 0.2 \| 16/11/2026 \| Reorganização da página 
 | P8 | Tópicos do projeto final | Não se aplica | Ver capa da entrega e T-FINAL: critério coletivo. | — |
 | C2 | O planejamento explicita procedimentos ou registros a produzir? [Barbosa; Silva, 2010, pp. 306–312] | Conforme | Trecho: “avaliação do protótipo de alta fidelidade · Anexos A a C: termo, questionário, instruções e cartão…” | — |
 
-Fonte: artefato vinculado.
+Fonte: elaborado pelos autores (2026), com base na unidade inspecionada, vinculada acima da ficha.
 
 ### 3.16 E7-016 – Relato dos resultados da avaliação do protótipo de alta fidelidade
 
@@ -529,6 +562,8 @@ Natureza: Artefato documental \| Arquivo/recurso: entrega7_relato-m-relato-alta-
 [Abrir a unidade inspecionada](https://interacao-humano-computador.github.io/2026.2-Grupo02/entrega7_relato-m-relato-alta-fidelidade.html)
 
 Registro de versão localizado: 0.2 \| 16/11/2026 \| Reorganização do relato em seções de 1 a 11 (objetivo, metodologia, participantes, dados, problemas, análise, comparação com o papel,…
+
+**Tabela 20 – Ficha de inspeção E7-016 – Relato dos resultados da avaliação do protótipo de alta fidelidade**
 
 | Item | Descrição | Avaliação | Descrição do problema | Sugestão de ação corretiva |
 | :---: | --- | :---: | --- | --- |
@@ -553,7 +588,7 @@ Registro de versão localizado: 0.2 \| 16/11/2026 \| Reorganização do relato e
 | C3 | Há problemas, prioridade e recomendações de reprojeto? [Barbosa; Silva, 2010, pp. 310–312, 361–362] | Conforme | Trecho: “bjetivo desta rodada é obter indícios para o reprojeto, e não significância estatística (p. 305). O…” | — |
 | C4 | O piloto incluiu participante alheio ao planejamento? [Barbosa; Silva, 2010, pp. 307–308] | Não conforme | O relato descreve “teste-piloto [...] sem participante”. A calibração técnica não cobre a simulação de uma… | Realizar piloto com pessoa não envolvida no planejamento; excluir seus dados da… |
 
-Fonte: artefato vinculado.
+Fonte: elaborado pelos autores (2026), com base na unidade inspecionada, vinculada acima da ficha.
 
 ### 3.17 E7-017 – Relato dos resultados da avaliação do protótipo de alta fidelidade
 
@@ -562,6 +597,8 @@ Natureza: Artefato documental \| Arquivo/recurso: entrega7_relato-v-alta-fidelid
 [Abrir a unidade inspecionada](https://interacao-humano-computador.github.io/2026.2-Grupo02/entrega7_relato-v-alta-fidelidade.html)
 
 Registro de versão localizado: 1.4 \| 19/11/2026 \| Link para a visão geral e o protótipo de alta fidelidade no cabeçalho e na navegação entre artefatos \| Victor Andreozzi de La Rocque Couto \|…
+
+**Tabela 21 – Ficha de inspeção E7-017 – Relato dos resultados da avaliação do protótipo de alta fidelidade**
 
 | Item | Descrição | Avaliação | Descrição do problema | Sugestão de ação corretiva |
 | :---: | --- | :---: | --- | --- |
@@ -585,7 +622,7 @@ Registro de versão localizado: 1.4 \| 19/11/2026 \| Link para a visão geral e 
 | C2 | As medidas e o contexto planejados estão completos? [Barbosa; Silva, 2010, pp. 310–312] | A confirmar | A completude e a consistência das medidas dependem dos instrumentos preenchidos. | Completar apenas a partir de evidências existentes; manter ausências declaradas e… |
 | C3 | Há problemas, prioridade e recomendações de reprojeto? [Barbosa; Silva, 2010, pp. 310–312, 361–362] | Conforme | Trecho: “nálise, lista de problemas e planejamento do reprojeto. 1. Objetivos e escopo da avaliação Em um…” | — |
 
-Fonte: artefato vinculado.
+Fonte: elaborado pelos autores (2026), com base na unidade inspecionada, vinculada acima da ficha.
 
 ### 3.18 E7-018 – Visão geral e protótipo de alta fidelidade
 
@@ -594,6 +631,8 @@ Natureza: Artefato documental \| Arquivo/recurso: entrega7_relato-v-prototipo-al
 [Abrir a unidade inspecionada](https://interacao-humano-computador.github.io/2026.2-Grupo02/entrega7_relato-v-prototipo-alta-fidelidade.html)
 
 Registro de versão localizado: 1.0 \| 19/11/2026 \| Publicação da visão geral e do protótipo de alta fidelidade da Avaliação de Disciplinas, para a Entrega 7, com as heurísticas de Nielsen…
+
+**Tabela 22 – Ficha de inspeção E7-018 – Visão geral e protótipo de alta fidelidade**
 
 | Item | Descrição | Avaliação | Descrição do problema | Sugestão de ação corretiva |
 | :---: | --- | :---: | --- | --- |
@@ -615,7 +654,7 @@ Registro de versão localizado: 1.0 \| 19/11/2026 \| Publicação da visão gera
 | P8 | Tópicos do projeto final | Não se aplica | Ver capa da entrega e T-FINAL: critério coletivo. | — |
 | C2 | O planejamento explicita procedimentos ou registros a produzir? [Barbosa; Silva, 2010, pp. 306–312] | Conforme | Trecho: “T1 e T2 ), a página da disciplina ( T3 ), o formulário ( T4 ), a revisão ( T5 ) e a confirmação ( T6…” | — |
 
-Fonte: artefato vinculado.
+Fonte: elaborado pelos autores (2026), com base na unidade inspecionada, vinculada acima da ficha.
 
 ### 3.19 E7-019 – Entrega7_Parte_Individual_Victor_Andreozzi
 
@@ -624,6 +663,8 @@ Natureza: Anexo PDF \| Arquivo/recurso: frontend/docs/Entrega7_Parte_Individual_
 [Abrir a unidade inspecionada](https://interacao-humano-computador.github.io/2026.2-Grupo02/docs/Entrega7_Parte_Individual_Victor_Andreozzi.pdf)
 
 Extensão: 24 páginas. Leitura textual realizada; critérios dependentes de inspeção visual integral permanecem A confirmar.
+
+**Tabela 23 – Ficha de inspeção E7-019 – Entrega7_Parte_Individual_Victor_Andreozzi**
 
 | Item | Descrição | Avaliação | Descrição do problema | Sugestão de ação corretiva |
 | :---: | --- | :---: | --- | --- |
@@ -645,7 +686,7 @@ Extensão: 24 páginas. Leitura textual realizada; critérios dependentes de ins
 | P8 | Tópicos do projeto final | Não se aplica | Ver capa da entrega e T-FINAL: critério coletivo. | — |
 | C1 | O conteúdo cumpre a finalidade específica do artefato? [Critério operacional; conferir bibliografia da técnica] | A confirmar | A ficha cobre os requisitos documentais; a adequação técnica deste conteúdo exige o critério específico do… | Complementar com critérios da técnica identificada, sem deduzir validade só pela… |
 
-Fonte: artefato vinculado.
+Fonte: elaborado pelos autores (2026), com base na unidade inspecionada, vinculada acima da ficha.
 
 ### 3.20 E7-020 – Grupo2FelipeLopesPedrozaEtapa7PrototipoAltaFidelidadeGerenciadorDeFaltas
 
@@ -654,6 +695,8 @@ Natureza: Anexo PDF \| Arquivo/recurso: frontend/docs/Grupo2FelipeLopesPedrozaEt
 [Abrir a unidade inspecionada](https://interacao-humano-computador.github.io/2026.2-Grupo02/docs/Grupo2FelipeLopesPedrozaEtapa7PrototipoAltaFidelidadeGerenciadorDeFaltas.pdf)
 
 Extensão: 12 páginas. Leitura textual realizada; critérios dependentes de inspeção visual integral permanecem A confirmar.
+
+**Tabela 24 – Ficha de inspeção E7-020 – Grupo2FelipeLopesPedrozaEtapa7PrototipoAltaFidelidadeGerenciadorDeFaltas**
 
 | Item | Descrição | Avaliação | Descrição do problema | Sugestão de ação corretiva |
 | :---: | --- | :---: | --- | --- |
@@ -675,7 +718,7 @@ Extensão: 12 páginas. Leitura textual realizada; critérios dependentes de ins
 | P8 | Tópicos do projeto final | Não se aplica | Ver capa da entrega e T-FINAL: critério coletivo. | — |
 | C1 | O conteúdo cumpre a finalidade específica do artefato? [Critério operacional; conferir bibliografia da técnica] | A confirmar | A ficha cobre os requisitos documentais; a adequação técnica deste conteúdo exige o critério específico do… | Complementar com critérios da técnica identificada, sem deduzir validade só pela… |
 
-Fonte: artefato vinculado.
+Fonte: elaborado pelos autores (2026), com base na unidade inspecionada, vinculada acima da ficha.
 
 ### 3.21 E7-021 – Grupo2MatheusdoValeEtapa7RelatoAvaliacaoAltaFidelidade
 
@@ -684,6 +727,8 @@ Natureza: Anexo PDF \| Arquivo/recurso: frontend/docs/Grupo2MatheusdoValeEtapa7R
 [Abrir a unidade inspecionada](https://interacao-humano-computador.github.io/2026.2-Grupo02/docs/Grupo2MatheusdoValeEtapa7RelatoAvaliacaoAltaFidelidade.pdf)
 
 Extensão: 25 páginas. Leitura textual realizada; critérios dependentes de inspeção visual integral permanecem A confirmar.
+
+**Tabela 25 – Ficha de inspeção E7-021 – Grupo2MatheusdoValeEtapa7RelatoAvaliacaoAltaFidelidade**
 
 | Item | Descrição | Avaliação | Descrição do problema | Sugestão de ação corretiva |
 | :---: | --- | :---: | --- | --- |
@@ -707,7 +752,7 @@ Extensão: 25 páginas. Leitura textual realizada; critérios dependentes de ins
 | C2 | As medidas e o contexto planejados estão completos? [Barbosa; Silva, 2010, pp. 310–312] | A confirmar | A completude e a consistência das medidas dependem dos instrumentos preenchidos. | Completar apenas a partir de evidências existentes; manter ausências declaradas e… |
 | C3 | Há problemas, prioridade e recomendações de reprojeto? [Barbosa; Silva, 2010, pp. 310–312, 361–362] | Conforme | Trecho: “4 Os seis quadros 360; 5 Registro, ajuda e severidade; 6 Depois da sessão; 7 Desvios a registrar…” | — |
 
-Fonte: artefato vinculado.
+Fonte: elaborado pelos autores (2026), com base na unidade inspecionada, vinculada acima da ficha.
 
 ### 3.22 E7-022 – LVGrupo2MatheusdoValeEntrega7Inspecao+1
 
@@ -716,6 +761,8 @@ Natureza: Lista/registro de inspeção \| Arquivo/recurso: frontend/docs/LVGrupo
 [Abrir a unidade inspecionada](https://interacao-humano-computador.github.io/2026.2-Grupo02/docs/LVGrupo2MatheusdoValeEntrega7Inspecao+1.pdf)
 
 Extensão: 6 páginas. Leitura textual realizada; critérios dependentes de inspeção visual integral permanecem A confirmar.
+
+**Tabela 26 – Ficha de inspeção E7-022 – LVGrupo2MatheusdoValeEntrega7Inspecao+1**
 
 | Item | Descrição | Avaliação | Descrição do problema | Sugestão de ação corretiva |
 | :---: | --- | :---: | --- | --- |
@@ -738,7 +785,7 @@ Extensão: 6 páginas. Leitura textual realizada; critérios dependentes de insp
 | C1 | A lista identifica critérios e fundamentação? [Instrumento de inspeção fornecido; Fagan, 1976] | Conforme | Trecho: “o projeto. Cada item traz a fonte (página e capítulo, ou o trecho do áudio do aval) e o trecho…” | — |
 | C2 | As marcações têm evidência verificável e versão? [Adaptação operacional de Fagan, 1976] | A confirmar | A presença de respostas não demonstra que correspondem à versão inspecionada do outro grupo. | Confrontar cada resposta com URL, versão/data e evidência do artefato avaliado. |
 
-Fonte: artefato vinculado.
+Fonte: elaborado pelos autores (2026), com base na unidade inspecionada, vinculada acima da ficha.
 
 ### 3.23 E7-023 – Lista_Verificacao_Entrega7_Inspecao_Grupo2
 
@@ -747,6 +794,8 @@ Natureza: Lista/registro de inspeção \| Arquivo/recurso: frontend/docs/Lista_V
 [Abrir a unidade inspecionada](https://interacao-humano-computador.github.io/2026.2-Grupo02/docs/Lista_Verificacao_Entrega7_Inspecao_Grupo2.pdf)
 
 Extensão: 6 páginas. Leitura textual realizada; critérios dependentes de inspeção visual integral permanecem A confirmar.
+
+**Tabela 27 – Ficha de inspeção E7-023 – Lista_Verificacao_Entrega7_Inspecao_Grupo2**
 
 | Item | Descrição | Avaliação | Descrição do problema | Sugestão de ação corretiva |
 | :---: | --- | :---: | --- | --- |
@@ -769,7 +818,7 @@ Extensão: 6 páginas. Leitura textual realizada; critérios dependentes de insp
 | C1 | A lista identifica critérios e fundamentação? [Instrumento de inspeção fornecido; Fagan, 1976] | Conforme | Trecho: “o projeto. Cada item traz a fonte (página e capítulo, ou o trecho do áudio do aval) e o trecho…” | — |
 | C2 | As marcações têm evidência verificável e versão? [Adaptação operacional de Fagan, 1976] | A confirmar | A presença de respostas não demonstra que correspondem à versão inspecionada do outro grupo. | Confrontar cada resposta com URL, versão/data e evidência do artefato avaliado. |
 
-Fonte: artefato vinculado.
+Fonte: elaborado pelos autores (2026), com base na unidade inspecionada, vinculada acima da ficha.
 
 ### 3.24 E7-024 – Entrega 7: Relato dos Resultados da Avaliação do Protótipo de Alta Fidelidade
 
@@ -778,6 +827,8 @@ Natureza: Lista/registro de inspeção \| Arquivo/recurso: inspecao7.html
 [Abrir a unidade inspecionada](https://interacao-humano-computador.github.io/2026.2-Grupo02/inspecao7.html)
 
 Registro de versão localizado: 1.0 \| 16/11/2026 \| Publicação da inspeção da Entrega 7 do Grupo 3, a partir do PDF da lista de verificação aplicada e da ata de 16/11/2026, com os gráficos do…
+
+**Tabela 28 – Ficha de inspeção E7-024 – Entrega 7: Relato dos Resultados da Avaliação do Protótipo de Alta Fidelidade**
 
 | Item | Descrição | Avaliação | Descrição do problema | Sugestão de ação corretiva |
 | :---: | --- | :---: | --- | --- |
@@ -800,7 +851,7 @@ Registro de versão localizado: 1.0 \| 16/11/2026 \| Publicação da inspeção 
 | C1 | A lista identifica critérios e fundamentação? [Instrumento de inspeção fornecido; Fagan, 1976] | Conforme | Trecho: “orme ou Não se aplica, com a fonte (página e capítulo do livro, página do Plano de Ensino ou minuto…” | — |
 | C2 | As marcações têm evidência verificável e versão? [Adaptação operacional de Fagan, 1976] | A confirmar | A presença de respostas não demonstra que correspondem à versão inspecionada do outro grupo. | Confrontar cada resposta com URL, versão/data e evidência do artefato avaliado. |
 
-Fonte: artefato vinculado.
+Fonte: elaborado pelos autores (2026), com base na unidade inspecionada, vinculada acima da ficha.
 
 
 ## Referências
@@ -812,3 +863,5 @@ SERRANO, Milene; SERRANO, Maurício. *Requisitos*: aula 23: análise, verificaç
 ## Agradecimentos e uso de IA generativa
 
 **Uso de IA generativa nesta página.** Em 23/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi utilizado para organizar as fichas da Lista de Inspeção G02, de Alexandre Vilar, nesta página, sem alterar o conteúdo das avaliações. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 29/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir as legendas numeradas das fichas, a chamada no texto e a fonte completa, sem alterar as avaliações. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

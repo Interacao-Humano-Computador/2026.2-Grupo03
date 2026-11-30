@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="470" viewBox="0 0 900 470" font-family="DejaVu Sans, Arial, sans-serif">
+<defs><marker id="s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1F1F1F"/></marker></defs>
+<rect width="900" height="470" fill="#FFFFFF"/>
+<rect x="20" y="20" width="272" height="78" rx="10" fill="#005A9C" stroke="#9CA3AF"/>
+<text x="20" y="120" font-size="16" text-anchor="start" fill="#1F1F1F" font-weight="bold">Primária  #005A9C</text>
+<text x="20" y="142" font-size="14" text-anchor="start" fill="#4B5563">botões principais e links</text>
+<rect x="312" y="20" width="272" height="78" rx="10" fill="#003F6B" stroke="#9CA3AF"/>
+<text x="312" y="120" font-size="16" text-anchor="start" fill="#1F1F1F" font-weight="bold">Primária (hover)  #003F6B</text>
+<text x="312" y="142" font-size="14" text-anchor="start" fill="#4B5563">ação sob o ponteiro</text>
+<rect x="604" y="20" width="272" height="78" rx="10" fill="#1F2937" stroke="#9CA3AF"/>
+<text x="604" y="120" font-size="16" text-anchor="start" fill="#1F1F1F" font-weight="bold">Texto  #1F2937</text>
+<text x="604" y="142" font-size="14" text-anchor="start" fill="#4B5563">títulos e conteúdo</text>
+<rect x="20" y="168" width="272" height="78" rx="10" fill="#4B5563" stroke="#9CA3AF"/>
+<text x="20" y="268" font-size="16" text-anchor="start" fill="#1F1F1F" font-weight="bold">Texto secundário  #4B5563</text>
+<text x="20" y="290" font-size="14" text-anchor="start" fill="#4B5563">ajuda</text>
+<rect x="312" y="168" width="272" height="78" rx="10" fill="#F3F4F6" stroke="#9CA3AF"/>
+<text x="312" y="268" font-size="16" text-anchor="start" fill="#1F1F1F" font-weight="bold">Fundo  #F3F4F6</text>
+<text x="312" y="290" font-size="14" text-anchor="start" fill="#4B5563">separação de áreas</text>
+<rect x="604" y="168" width="272" height="78" rx="10" fill="#6B7280" stroke="#9CA3AF"/>
+<text x="604" y="268" font-size="16" text-anchor="start" fill="#1F1F1F" font-weight="bold">Borda  #6B7280</text>
+<text x="604" y="290" font-size="14" text-anchor="start" fill="#4B5563">campos</text>
+<rect x="20" y="316" width="272" height="78" rx="10" fill="#166534" stroke="#9CA3AF"/>
+<text x="20" y="416" font-size="16" text-anchor="start" fill="#1F1F1F" font-weight="bold">Sucesso  #166534</text>
+<text x="20" y="438" font-size="14" text-anchor="start" fill="#4B5563">confirmação com texto</text>
+<rect x="312" y="316" width="272" height="78" rx="10" fill="#B91C1C" stroke="#9CA3AF"/>
+<text x="312" y="416" font-size="16" text-anchor="start" fill="#1F1F1F" font-weight="bold">Erro  #B91C1C</text>
+<text x="312" y="438" font-size="14" text-anchor="start" fill="#4B5563">mensagem e campo</text>
+<rect x="604" y="316" width="272" height="78" rx="10" fill="#92400E" stroke="#9CA3AF"/>
+<text x="604" y="416" font-size="16" text-anchor="start" fill="#1F1F1F" font-weight="bold">Atenção  #92400E</text>
+<text x="604" y="438" font-size="14" text-anchor="start" fill="#4B5563">aviso com texto</text>
+</svg>

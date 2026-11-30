@@ -22,9 +22,10 @@ Fonte: elaborado pelo autor (2026).
 | 25/10/2026 | 2.0    | Preenchimento com os dados da entrevista de 25/10/2026 (participante P1): perfil e condições da sessão, sumário das respostas, interpretação, resultado das hipóteses da HTA, lista de problemas e planejamento do reprojeto; registro dos desvios e das limitações da sessão | Henrique Schneider Fernandes da Rosa, com apoio do Claude (IA generativa) | Alexandre Vilar |
 | 25/10/2026 | 3.0    | Inclusão da segunda sessão (participante P2): perfil, respostas, comparação entre os participantes (recorrências e divergências), novos problemas 06 e 07, atualização das hipóteses, do reprojeto e das limitações                                                           | Henrique Schneider Fernandes da Rosa, com apoio do Claude (IA generativa) | Alexandre Vilar |
 | 25/10/2026 | 3.1    | Inclusão do link da gravação da sessão com P2 (YouTube, não listado), no lugar do marcador provisório, para publicação no GitHub Pages                                                                                                                                        | Henrique Schneider Fernandes da Rosa, com apoio do Claude (IA generativa) | Alexandre Vilar |
-
 | 22/11/2026 | 3.2 | Inclusão da introdução, a partir da inspeção de Fagan da Entrega 8 | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
 | 22/11/2026 | 3.3 | Troca do revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
+| 29/11/2026 | 3.4 | Correção da tabela do histórico, que estava partida por uma linha em branco | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
+
 Fonte: elaborado pelo autor (2026).
 
 ## Introdução
@@ -252,3 +253,5 @@ Conforme o Código de Conduta da SBC adotado no Plano de Ensino (Sales, 2026, p.
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para incluir a introdução, que apresenta as seções já existentes, a partir da inspeção de Fagan da Entrega 8, sem alterar o conteúdo do autor. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
 
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para trocar o revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar no histórico de versões; os revisores foram indicados por Henrique Schneider. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 29/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para juntar a tabela do histórico de versões, que aparecia partida em duas por uma linha em branco, sem alterar o conteúdo. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

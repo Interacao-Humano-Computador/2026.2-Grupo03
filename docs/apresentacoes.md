@@ -28,6 +28,7 @@ Fonte: elaborado pelos autores (2026). A versão 0.1 da página foi criada pelo 
 | 22/11/2026 | 1.4 | Troca do revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões; sinalização dos ex-integrantes na tabela de contribuição | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
 | 29/11/2026 | 1.5 | Inclusão dos vídeos de apresentação de João Vitor (Entrega 5) e de Henrique Schneider (Entrega 6) na Tabela 3 e dos vídeos das inspeções do Grupo 08 e do próprio grupo na Tabela 4, com ajuste do título e do texto da Seção 3 | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
 | 29/11/2026 | 1.6 | Correção dos integrantes do vídeo da Entrega 1, na Tabela 3, e da gravação da inspeção do Grupo 02, na Tabela 4, a partir das próprias gravações, com ajuste das fontes das duas tabelas | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
+| 30/11/2026 | 1.7 | Inclusão dos links para os tempos dos vídeos | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
 
 Fonte: elaborado pelos autores (2026).
 
@@ -85,6 +86,21 @@ A Tabela 5 lista as gravações das reuniões registradas em ata.
 
 Fonte: elaborado pelos autores (2026), com base nas atas.
 
+!!! tip "Tempos para a correção"
+    Cada vídeo tem uma tabela com os tempos dos principais momentos:
+
+    - [Avaliação individual do portal (inspeção heurística) – vídeo da Entrega 1](videos-tempos.md#v-ecocellsg28) (23:57)
+    - [Reunião 01 – apresentação e validação da Entrega 2](videos-tempos.md#v-jhhm3ljipga) (22:56)
+    - [Apresentação da Entrega 5 – parte de Henrique](videos-tempos.md#v-m-qxj-4wzki) (13:06)
+    - [Apresentação da Entrega 5 – parte de João Vitor](videos-tempos.md#v-28prtzyclf0) (9:17)
+    - [Apresentação da Entrega 6 – parte de Henrique](videos-tempos.md#v-si_3rqiqbcu) (9:13)
+    - [Inspeção do Grupo 02 (Entrega 2)](videos-tempos.md#v-xnhcvgt2fe4) (30:31)
+    - [Inspeção do Grupo 07 (dupla)](videos-tempos.md#v-obxaafdpd_i) (17:40)
+    - [Inspeção do Grupo 07 (individual)](videos-tempos.md#v-tyv1vovnuyc) (25:05)
+    - [Inspeção do Grupo 01 e Reunião 02](videos-tempos.md#v-uzxkqhfh_zi) (29:11)
+    - [Inspeção do Grupo 08 (Entrega 5)](videos-tempos.md#v-4tzu4b-rvis) (32:10)
+    - [Inspeção de Fagan do próprio grupo](videos-tempos.md#v-pxa3pye4lw4) (2:00:08)
+
 ## Referências
 
 GRUPO 03. *Relatório da Entrega 1*: planejamento do projeto: Detran-DF. Brasília: Universidade de Brasília, 2026. Disponível em: [PDF](assets/pdfs/entregas/relatorio-entrega-1-grupo-03.pdf).
@@ -102,3 +118,5 @@ Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado pa
 Em 29/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para localizar no site vídeos que não estavam nesta página, incluí-los nas Tabelas 3 e 4 e ajustar o título e o texto da Seção 3, com os dados das páginas do site, do Plano de Ensino e do YouTube. Henrique Schneider confirmou que o vídeo de João Vitor é a apresentação da Entrega 5 e indicou o revisor da versão. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
 
 Ainda em 29/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para corrigir os integrantes do vídeo da Entrega 1 e da gravação da inspeção do Grupo 02, identificados pela apresentação falada nas legendas automáticas e pela descrição do primeiro vídeo e pelos nomes exibidos na tela no segundo, sem reconhecimento facial. Henrique Schneider indicou o revisor da versão. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir os links da tabela de tempos de cada vídeo, sem alterar o conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

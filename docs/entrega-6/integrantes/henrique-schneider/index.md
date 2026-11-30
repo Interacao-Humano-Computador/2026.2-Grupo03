@@ -21,6 +21,7 @@ Fonte: elaborado pelo autor (2026).
 | 10/11/2026 | 1.2 | Registro do protótipo de alta fidelidade construído no Figma (link na Tabela 3); novas versões da especificação (v1.3) e do planejamento do teste de usabilidade (v1.3) | Henrique Schneider, com apoio do Claude (IA generativa) | João Vitor |
 | 22/11/2026 | 1.3 | Troca do revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
 | 29/11/2026 | 1.4 | Inclusão da lista de verificação individual da Entrega 6 na Tabela 3 | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
+| 30/11/2026 | 1.5 | Inclusão, na Tabela 3, do planejamento da avaliação do papel pelo DECIDE e da página do vídeo da avaliação | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
 
 Fonte: elaborado pelo autor (2026).
 
@@ -36,6 +37,8 @@ O teste-piloto e a Sessão 1 da avaliação do protótipo de papel foram realiza
 
 | Material | Conteúdo | Página ou arquivo |
 | --- | --- | --- |
+| Planejamento da avaliação do papel (DECIDE) | As seis atividades do DECIDE com links para o roteiro | [Abrir planejamento](planejamento-papel.md) |
+| Vídeo da avaliação | Gravações do teste-piloto e da Sessão 1 | [Abrir vídeos](video-avaliacao.md) |
 | Roteiro da sessão do protótipo de papel (v1.5) | Método, questões, participantes, ética, teste-piloto, roteiro em 10 etapas, cartões de tarefa, folha do observador, tabelas de problemas corrigidos (PC01, PC02) e não corrigidos (PN01 a PN04) da Sessão 1 e correspondência entre as telas do papel e os quadros do Figma (Apêndice E) | [Abrir roteiro](prototipo-papel.md) |
 | Material do participante – protótipo de papel (v1.1) | Apresentação do estudo, TCLE em duas vias e autorização de gravação de áudio, rosto e vídeo | [PDF](arquivos/tcle-prototipo-papel.pdf) |
 | Especificação do protótipo de alta fidelidade (v1.3) | Protótipo vertical: escopo, requisitos do guia de estilo, fluxo, Telas 0 a 5, estados e atalhos do avaliador por tarefa, checklist de construção e registro do protótipo construído (Seção 10) | [Abrir especificação](especificacao-alta-fidelidade.md) |
@@ -77,3 +80,5 @@ SALES, André Barros de. *Plano de Ensino*: Interação Humano Computador (FGA01
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para trocar o revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões; os revisores foram indicados por Henrique Schneider. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
 
 Em 29/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir na Tabela 3 a linha da lista de verificação individual. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para acrescentar à Tabela 3 as duas páginas. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

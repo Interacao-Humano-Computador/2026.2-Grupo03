@@ -23,9 +23,11 @@ Fonte: elaborado pelos autores (2026), com base nas páginas de verificação de
 | 17/10/2026 | 2.0 | Reestruturação como página-guia da aba: quadro por entrega com os endereços atuais, listas individuais dos integrantes, inspeções realizadas (quadro trazido da antiga página Verificação, versão 1.2) e orientações de aplicação | Henrique Schneider | João Vitor |
 | 19/10/2026 | 2.1 | Inclusão das listas de verificação individuais de Gabriel Robson no Quadro 2 | Henrique Schneider | João Vitor |
 | 10/11/2026 | 2.2 | Substituição do revisor genérico ou vazio por Gabriel Robson no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
-
 | 22/11/2026 | 2.3 | Inclusão das Entregas 5 a 8 no Quadro 1 e da inspeção do Grupo 08 no Quadro 3, a partir da inspeção de Fagan da Entrega 8 | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
 | 22/11/2026 | 2.4 | Troca do revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões; sinalização dos ex-integrantes na tabela de contribuição | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
+| 29/11/2026 | 2.5 | Correção da tabela do histórico, que estava partida por uma linha em branco | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
+| 30/11/2026 | 2.6 | Separação por grupo inspecionado (Tabela 3 e uma página por grupo), inclusão das listas individuais de Henrique Schneider no Quadro 2 e passagem da lista do Projeto Final para a aba da Entrega 8 | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
+
 Fonte: elaborado pelos autores (2026).
 
 ## 1. Introdução
@@ -66,6 +68,8 @@ Além das listas do grupo, os integrantes elaboraram listas de verificação ind
 
 | Entrega | Integrante | Lista | Itens | Página |
 | :---: | --- | --- | :---: | --- |
+| 1 | Henrique Schneider | Planejamento da avaliação com o framework DECIDE | 11 | [Lista – DECIDE](../entrega-1/integrantes/henrique-schneider/lista-decide.md) |
+| 1 | Henrique Schneider | Métodos de avaliação de IHC | 10 | [Lista – Métodos de avaliação](../entrega-1/integrantes/henrique-schneider/lista-metodos-avaliacao.md) |
 | 1 | Alexandre Vilar | Planejamento da avaliação com o framework DECIDE | 12 | [Lista – DECIDE](../entrega-1/integrantes/alexandre-vilar/lista-decide.md) |
 | 1 | João Vitor | Planejamento da avaliação com o framework DECIDE | 13 | [Lista – DECIDE](../entrega-1/integrantes/joao-vitor/lista-decide.md) |
 | 1 | João Vitor | Métodos de avaliação de IHC | 15 | [Lista – Métodos de avaliação](../entrega-1/integrantes/joao-vitor/lista-metodos-avaliacao.md) |
@@ -74,6 +78,11 @@ Além das listas do grupo, os integrantes elaboraram listas de verificação ind
 | 2 | Alexandre Vilar | Elenco de personas | 8 | [Lista – Elenco de personas](../entrega-2/integrantes/alexandre-vilar/lista-elenco-personas.md) |
 | 2 | Alexandre Vilar | Análise Hierárquica de Tarefas (HTA) | 10 | [Lista – HTA](../entrega-2/integrantes/alexandre-vilar/lista-hta.md) |
 | 2 | Alexandre Vilar | Árvores de Tarefas Concorrentes (CTT) | 14 | [Lista – CTT](../entrega-2/integrantes/alexandre-vilar/lista-ctt.md) |
+| 2 | Henrique Schneider | Perfil de usuário | 8 | [Lista – Perfil de usuário](../entrega-2/integrantes/henrique-schneider/lista-perfil-usuario.md) |
+| 2 | Henrique Schneider | Personas | 8 | [Lista – Personas](../entrega-2/integrantes/henrique-schneider/lista-personas.md) |
+| 2 | Henrique Schneider | Elenco de personas | 7 | [Lista – Elenco de personas](../entrega-2/integrantes/henrique-schneider/lista-elenco-personas.md) |
+| 2 | Henrique Schneider | Análise Hierárquica de Tarefas (HTA) | 9 | [Lista – HTA](../entrega-2/integrantes/henrique-schneider/lista-hta.md) |
+| 2 | Henrique Schneider | Árvores de Tarefas Concorrentes (CTT) | 8 | [Lista – CTT](../entrega-2/integrantes/henrique-schneider/lista-ctt.md) |
 | 2 | Gabriel Robson | Personas | 12 | [Lista – Personas](../entrega-2/integrantes/gabriel-robson/lista-personas.md) |
 | 2 | Gabriel Robson | Elenco de personas | 8 | [Lista – Elenco de personas](../entrega-2/integrantes/gabriel-robson/lista-elenco-personas.md) |
 | 2 | Gabriel Robson | Análise Hierárquica de Tarefas (HTA) | 8 | [Lista – HTA](../entrega-2/integrantes/gabriel-robson/lista-hta.md) |
@@ -83,11 +92,30 @@ Além das listas do grupo, os integrantes elaboraram listas de verificação ind
 | 2 | João Vitor | Análise Hierárquica de Tarefas (HTA) | 9 | [Lista – HTA](../entrega-2/integrantes/joao-vitor/lista-hta.md) |
 | 2 | João Vitor | Árvores de Tarefas Concorrentes (CTT) | 9 | [Lista – CTT](../entrega-2/integrantes/joao-vitor/lista-ctt.md) |
 | 4 | Alexandre Vilar | Storyboard | 12 | [Lista – Storyboard](../entrega-4/integrantes/alexandre-vilar/lista-storyboard.md) |
+| 4 | Henrique Schneider | Storyboard | 9 | [Lista – Storyboard](../entrega-4/integrantes/henrique-schneider/lista-storyboard.md) |
 | 4 | João Vitor | Storyboard | 11 | [Lista – Storyboard](../entrega-4/integrantes/joao-vitor/lista-storyboard.md) |
 
 Fonte: elaborado pelos autores (2026), com base nas páginas de material dos integrantes.
 
-## 4. Inspeções realizadas pelo grupo
+## 4. Inspeções por grupo
+
+Cada grupo inspecionado ou a inspecionar tem a própria página, reunida na Tabela 3.
+
+**Tabela 3 – Grupos inspecionados pelo Grupo 03**
+
+| Grupo | Entregas | Situação | Página |
+| --- | :---: | --- | --- |
+| Grupo 01 | 4 | Feita | [Abrir](grupo-01.md) |
+| Grupo 02 | 2 e 8 | Entrega 2 feita; reunião da Entrega 8 pendente | [Abrir](grupo-02.md) |
+| Grupo 05 | 1 e 8 | Entrega 1 feita; reunião da Entrega 8 pendente | [Abrir](grupo-05.md) |
+| Grupo 07 | 3 | Feita | [Abrir](grupo-07.md) |
+| Grupo 08 | 5 e 6 | Entrega 5 feita; Entrega 6 sem registro | [Abrir](grupo-08.md) |
+| Pendências | 6, 7 e 8 | A fazer | [Abrir](grupos-pendentes.md) |
+| Grupo 03 (próprio) | 1 a 3 e 8 | Autoavaliação e inspeção de Fagan | [Autoavaliação](autoavaliacao.md); [Entrega 8](../entrega-8/inspecao-grupo-03.md) |
+
+Fonte: elaborado pelos autores (2026).
+
+## 5. Inspeções realizadas pelo grupo
 
 As inspeções seguem o cronograma do Plano de Ensino, que prevê a "Inspeção da Entrega da apresentação do projeto" de cada etapa (SALES, 2026, pp. 4–5). O Quadro 3 resume as inspeções que o Grupo 03 realizou nas entregas de outros grupos.
 
@@ -103,7 +131,7 @@ As inspeções seguem o cronograma do Plano de Ensino, que prevê a "Inspeção 
 
 Fonte: elaborado pelos autores (2026), com as datas do Plano de Ensino (SALES, 2026, pp. 4–5) e dos relatórios de inspeção.
 
-## 5. Itens de verificação por integrante
+## 6. Itens de verificação por integrante
 
 O Quadro 4 soma os itens de verificação que cada integrante criou para as inspeções e que têm autor registrado.
 
@@ -118,7 +146,7 @@ O Quadro 4 soma os itens de verificação que cada integrante criou para as insp
 
 Fonte: elaborado pelos autores (2026), com base nas páginas de verificação das Entregas 3 e 4.
 
-## 6. Como aplicar uma lista
+## 7. Como aplicar uma lista
 
 1. Abra a página de listas da entrega e copie os itens que vão ser aplicados (professor, monitoria e grupo).
 2. Para cada item, registre a resposta (**Sim**, **Não** ou **Incompleto**), a evidência (link da página avaliada ou minuto do vídeo) e a versão, a data e a hora da avaliação. Registre observações quando houver erro, ausência ou necessidade de correção.
@@ -147,3 +175,7 @@ Em 10/11/2026 e 15/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic)
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para incluir no Quadro 1 as listas das Entregas 5 a 8 e no Quadro 3 a inspeção do Grupo 08, a partir das páginas já publicadas, a partir da inspeção de Fagan da Entrega 8. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
 
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para trocar o revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões e sinalizar os ex-integrantes na tabela de contribuição; os revisores foram indicados por Henrique Schneider. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 29/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para juntar a tabela do histórico de versões, que aparecia partida em duas por uma linha em branco, sem alterar o conteúdo. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para criar as páginas por grupo, a Tabela 3 e as linhas das listas individuais. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

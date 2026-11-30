@@ -20,9 +20,11 @@ Fonte: minha elaboração (2026).
 | 12/11/2026 | 1.1 | Reescrevi os textos em primeira pessoa e organizei minha verificação individual | Alexandre Vilar Valadares Fonsêca, com apoio do ChatGPT | João Vitor |
 | 15/11/2026 | 1.2 | Analisei as duas entrevistas e o teste técnico e publiquei os resultados com evidências | Alexandre Vilar Valadares Fonsêca, com apoio do ChatGPT | João Vitor |
 | 15/11/2026 | 1.3 | Integrei a entrevista P03 e sua captura de tela, com a sugestão de histórico de agendamentos | Alexandre Vilar Valadares Fonsêca, com apoio do ChatGPT | João Vitor |
-
 | 22/11/2026 | 1.4 | Inclusão da introdução e padronização das legendas, a partir da inspeção de Fagan da Entrega 8 | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
 | 22/11/2026 | 1.5 | Troca do revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
+| 29/11/2026 | 1.6 | Correção da tabela do histórico, que estava partida por uma linha em branco | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
+| 30/11/2026 | 1.7 | Inclusão dos links para os tempos dos vídeos | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
+
 Fonte: registro desta versão (2026).
 
 ## Introdução
@@ -203,6 +205,15 @@ Fonte: minha análise das transcrições automáticas e dos registros complement
 
 A principal contribuição desta entrevista foi revelar a necessidade de **acompanhar agendamentos já realizados**, além de criar um novo. Vou usar essa sugestão para especificar o próximo redesign e avaliar se uma entrada de histórico é encontrada e compreendida. A reação ao número de locais disponíveis não foi tratada como dificuldade ou erro, pois a participante não relatou impedimento para selecionar o local.
 
+!!! tip "Tempos para a correção"
+    Cada vídeo tem uma tabela com os tempos dos principais momentos:
+
+    - [Teste do protótipo (1) – Alexandre](../../../videos-tempos.md#v-wnjldlcpovm) (3:29)
+    - [Teste do protótipo (2) – Alexandre](../../../videos-tempos.md#v-ep_x7x6znqu) (2:59)
+    - [Teste do protótipo (3) – Alexandre](../../../videos-tempos.md#v-trlhldjqtz0) (3:21)
+    - [Teste do protótipo (3), gravação de tela – Alexandre](../../../videos-tempos.md#v-lpn_usezsbu) (3:29)
+    - [Teste-piloto do protótipo – Alexandre](../../../videos-tempos.md#v-3rgfdkvybgu) (0:31)
+
 ## Referências
 
 BARBOSA, Simone Diniz Junqueira et al. **Interação Humano-Computador e Experiência do Usuário.** 1. ed. Autopublicação, 2021. Seções 7.4 (p. 126-128), 11.7 (p. 258-263), 11.8 (p. 264) e 12.2.1 (p. 288-290).
@@ -218,3 +229,7 @@ Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado pa
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para padronizar as legendas das tabelas e figuras (travessão, legenda em negrito antes da figura e fonte depois dela), a partir da inspeção de Fagan da Entrega 8, sem alterar o conteúdo do autor. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
 
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para trocar o revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões; os revisores foram indicados por Henrique Schneider. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 29/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para juntar a tabela do histórico de versões, que aparecia partida em duas por uma linha em branco, sem alterar o conteúdo. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir os links da tabela de tempos de cada vídeo, sem alterar o conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

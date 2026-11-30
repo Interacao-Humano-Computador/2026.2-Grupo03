@@ -20,6 +20,7 @@ Fonte: elaborado pelos autores (2026).
 | Data | Versão | Descrição | Autor(es) | Revisor(es) |
 | --- | --- | --- | --- | --- |
 | 23/11/2026 | 0.1 | Criação da página com as fichas de inspeção da Lista de Inspeção G02 (20 fichas e 355 julgamentos) | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
+| 29/11/2026 | 0.2 | Inclusão de legenda numerada em cada ficha (Tabelas 5 a 24), de chamada no texto da Seção 3 e de fonte completa nas fichas | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
 
 Fonte: elaborado pelos autores (2026).
 
@@ -63,6 +64,8 @@ Fonte: elaborado pelos autores (2026). As contagens são ocorrências de itens, 
 
 ## 3. Listas de inspeção por artefato
 
+Cada unidade inspecionada tem uma ficha em forma de tabela: as Tabelas 5 a 24 trazem, na ordem das seções 3.1 a 3.20, a avaliação de cada item com a descrição do problema e a sugestão de ação corretiva.
+
 ### 3.1 E3-001 – Entrega 3
 
 Natureza: Capa/índice \| Arquivo/recurso: entrega3.html
@@ -70,6 +73,8 @@ Natureza: Capa/índice \| Arquivo/recurso: entrega3.html
 [Abrir a unidade inspecionada](https://interacao-humano-computador.github.io/2026.2-Grupo02/entrega3.html)
 
 Registro de versão localizado: 1.4 \| 06/10/2026 \| Reinclusão da introdução e das referências próprias de cada artefato e das chamadas das tabelas no texto, em blocos separados do texto do…
+
+**Tabela 5 – Ficha de inspeção E3-001 – Entrega 3**
 
 | Item | Descrição | Avaliação | Descrição do problema | Sugestão de ação corretiva |
 | :---: | --- | :---: | --- | --- |
@@ -91,7 +96,7 @@ Registro de versão localizado: 1.4 \| 06/10/2026 \| Reinclusão da introdução
 | P8 | Tópicos do projeto final | Não se aplica | Ver capa da entrega e T-FINAL: critério coletivo. | — |
 | C1 | O conteúdo cumpre a finalidade específica do artefato? [Critério operacional; conferir bibliografia da técnica] | A confirmar | A ficha cobre os requisitos documentais; a adequação técnica deste conteúdo exige o critério específico do… | Complementar com critérios da técnica identificada, sem deduzir validade só pela… |
 
-Fonte: artefato vinculado.
+Fonte: elaborado pelos autores (2026), com base na unidade inspecionada, vinculada acima da ficha.
 
 ### 3.2 E3-002 – Tabela de Contribuição
 
@@ -100,6 +105,8 @@ Natureza: Artefato documental \| Arquivo/recurso: entrega3_contribuicao.html
 [Abrir a unidade inspecionada](https://interacao-humano-computador.github.io/2026.2-Grupo02/entrega3_contribuicao.html)
 
 Registro de versão localizado: 1.4 \| 06/10/2026 \| Reinclusão da introdução e das referências próprias de cada artefato e das chamadas das tabelas no texto, em blocos separados do texto do…
+
+**Tabela 6 – Ficha de inspeção E3-002 – Tabela de Contribuição**
 
 | Item | Descrição | Avaliação | Descrição do problema | Sugestão de ação corretiva |
 | :---: | --- | :---: | --- | --- |
@@ -121,7 +128,7 @@ Registro de versão localizado: 1.4 \| 06/10/2026 \| Reinclusão da introdução
 | P8 | Tópicos do projeto final | Não se aplica | Ver capa da entrega e T-FINAL: critério coletivo. | — |
 | C1 | O conteúdo cumpre a finalidade específica do artefato? [Critério operacional; conferir bibliografia da técnica] | A confirmar | A ficha cobre os requisitos documentais; a adequação técnica deste conteúdo exige o critério específico do… | Complementar com critérios da técnica identificada, sem deduzir validade só pela… |
 
-Fonte: artefato vinculado.
+Fonte: elaborado pelos autores (2026), com base na unidade inspecionada, vinculada acima da ficha.
 
 ### 3.3 E3-003 – 5. Guia de estilo
 
@@ -130,6 +137,8 @@ Natureza: Artefato documental \| Arquivo/recurso: entrega3_guia.html
 [Abrir a unidade inspecionada](https://interacao-humano-computador.github.io/2026.2-Grupo02/entrega3_guia.html)
 
 Registro de versão localizado: 1.4 \| 06/10/2026 \| Reinclusão da introdução e das referências próprias de cada artefato e das chamadas das tabelas no texto, em blocos separados do texto do…
+
+**Tabela 7 – Ficha de inspeção E3-003 – 5. Guia de estilo**
 
 | Item | Descrição | Avaliação | Descrição do problema | Sugestão de ação corretiva |
 | :---: | --- | :---: | --- | --- |
@@ -152,7 +161,7 @@ Registro de versão localizado: 1.4 \| 06/10/2026 \| Reinclusão da introdução
 | C1 | O guia registra interface, interação e vocabulário? [Barbosa; Silva, 2010, pp. 282–284] | Conforme | Trecho: “rões de interação e de ação; e a Tabela 7, a terminologia padronizada. Um guia de estilo reúne os…” | — |
 | C2 | As decisões têm justificativa e manutenção? [Barbosa; Silva, 2010, pp. 282–284] | Conforme | Trecho: “produto, com o vínculo de cada decisão à sua origem. Parte dos resultados de análise (as personas,…” | — |
 
-Fonte: artefato vinculado.
+Fonte: elaborado pelos autores (2026), com base na unidade inspecionada, vinculada acima da ficha.
 
 ### 3.4 E3-004 – 1. Introdução
 
@@ -161,6 +170,8 @@ Natureza: Artefato documental \| Arquivo/recurso: entrega3_intro.html
 [Abrir a unidade inspecionada](https://interacao-humano-computador.github.io/2026.2-Grupo02/entrega3_intro.html)
 
 Registro de versão localizado: 1.4 \| 06/10/2026 \| Reinclusão da introdução e das referências próprias de cada artefato e das chamadas das tabelas no texto, em blocos separados do texto do…
+
+**Tabela 8 – Ficha de inspeção E3-004 – 1. Introdução**
 
 | Item | Descrição | Avaliação | Descrição do problema | Sugestão de ação corretiva |
 | :---: | --- | :---: | --- | --- |
@@ -182,7 +193,7 @@ Registro de versão localizado: 1.4 \| 06/10/2026 \| Reinclusão da introdução
 | P8 | Tópicos do projeto final | Não se aplica | Ver capa da entrega e T-FINAL: critério coletivo. | — |
 | C1 | O conteúdo cumpre a finalidade específica do artefato? [Critério operacional; conferir bibliografia da técnica] | A confirmar | A ficha cobre os requisitos documentais; a adequação técnica deste conteúdo exige o critério específico do… | Complementar com critérios da técnica identificada, sem deduzir validade só pela… |
 
-Fonte: artefato vinculado.
+Fonte: elaborado pelos autores (2026), com base na unidade inspecionada, vinculada acima da ficha.
 
 ### 3.5 E3-005 – Lista de verificação — Guia de estilo
 
@@ -191,6 +202,8 @@ Natureza: Lista/registro de inspeção \| Arquivo/recurso: entrega3_lv-guia.html
 [Abrir a unidade inspecionada](https://interacao-humano-computador.github.io/2026.2-Grupo02/entrega3_lv-guia.html)
 
 Registro de versão localizado: 1.4 \| 06/10/2026 \| Reinclusão da introdução e das referências próprias de cada artefato e das chamadas das tabelas no texto, em blocos separados do texto do…
+
+**Tabela 9 – Ficha de inspeção E3-005 – Lista de verificação — Guia de estilo**
 
 | Item | Descrição | Avaliação | Descrição do problema | Sugestão de ação corretiva |
 | :---: | --- | :---: | --- | --- |
@@ -213,7 +226,7 @@ Registro de versão localizado: 1.4 \| 06/10/2026 \| Reinclusão da introdução
 | C1 | A lista identifica critérios e fundamentação? [Instrumento de inspeção fornecido; Fagan, 1976] | Conforme | Trecho: “oduto” Fonte Página 282 (página 287 do PDF), Capítulo 8 – Princípios e Diretrizes para o Design de… | — |
 | C2 | As marcações têm evidência verificável e versão? [Adaptação operacional de Fagan, 1976] | A confirmar | A presença de respostas não demonstra que correspondem à versão inspecionada do outro grupo. | Confrontar cada resposta com URL, versão/data e evidência do artefato avaliado. |
 
-Fonte: artefato vinculado.
+Fonte: elaborado pelos autores (2026), com base na unidade inspecionada, vinculada acima da ficha.
 
 ### 3.6 E3-006 – Lista de verificação — Metas de usabilidade
 
@@ -222,6 +235,8 @@ Natureza: Lista/registro de inspeção \| Arquivo/recurso: entrega3_lv-metas.htm
 [Abrir a unidade inspecionada](https://interacao-humano-computador.github.io/2026.2-Grupo02/entrega3_lv-metas.html)
 
 Registro de versão localizado: 1.4 \| 06/10/2026 \| Reinclusão da introdução e das referências próprias de cada artefato e das chamadas das tabelas no texto, em blocos separados do texto do…
+
+**Tabela 10 – Ficha de inspeção E3-006 – Lista de verificação — Metas de usabilidade**
 
 | Item | Descrição | Avaliação | Descrição do problema | Sugestão de ação corretiva |
 | :---: | --- | :---: | --- | --- |
@@ -244,7 +259,7 @@ Registro de versão localizado: 1.4 \| 06/10/2026 \| Reinclusão da introdução
 | C1 | A lista identifica critérios e fundamentação? [Instrumento de inspeção fornecido; Fagan, 1976] | Conforme | Trecho: “nhecido” Fonte Página 28 (página 35 do PDF), Capítulo 2 – Conceitos Básicos, 2.2 Qualidade em IHC.… | — |
 | C2 | As marcações têm evidência verificável e versão? [Adaptação operacional de Fagan, 1976] | A confirmar | A presença de respostas não demonstra que correspondem à versão inspecionada do outro grupo. | Confrontar cada resposta com URL, versão/data e evidência do artefato avaliado. |
 
-Fonte: artefato vinculado.
+Fonte: elaborado pelos autores (2026), com base na unidade inspecionada, vinculada acima da ficha.
 
 ### 3.7 E3-007 – Lista de verificação — Características da plataforma
 
@@ -253,6 +268,8 @@ Natureza: Lista/registro de inspeção \| Arquivo/recurso: entrega3_lv-plataform
 [Abrir a unidade inspecionada](https://interacao-humano-computador.github.io/2026.2-Grupo02/entrega3_lv-plataforma.html)
 
 Registro de versão localizado: 1.4 \| 06/10/2026 \| Reinclusão da introdução e das referências próprias de cada artefato e das chamadas das tabelas no texto, em blocos separados do texto do…
+
+**Tabela 11 – Ficha de inspeção E3-007 – Lista de verificação — Características da plataforma**
 
 | Item | Descrição | Avaliação | Descrição do problema | Sugestão de ação corretiva |
 | :---: | --- | :---: | --- | --- |
@@ -275,7 +292,7 @@ Registro de versão localizado: 1.4 \| 06/10/2026 \| Reinclusão da introdução
 | C1 | A lista identifica critérios e fundamentação? [Instrumento de inspeção fornecido; Fagan, 1976] | Conforme | Trecho: “veis)” Fonte Página 108 (página 114 do PDF), Capítulo 4 – Processos de Design de IHC, 4.3.2… | — |
 | C2 | As marcações têm evidência verificável e versão? [Adaptação operacional de Fagan, 1976] | A confirmar | A presença de respostas não demonstra que correspondem à versão inspecionada do outro grupo. | Confrontar cada resposta com URL, versão/data e evidência do artefato avaliado. |
 
-Fonte: artefato vinculado.
+Fonte: elaborado pelos autores (2026), com base na unidade inspecionada, vinculada acima da ficha.
 
 ### 3.8 E3-008 – Lista de verificação — Princípios gerais de projeto
 
@@ -284,6 +301,8 @@ Natureza: Lista/registro de inspeção \| Arquivo/recurso: entrega3_lv-principio
 [Abrir a unidade inspecionada](https://interacao-humano-computador.github.io/2026.2-Grupo02/entrega3_lv-principios.html)
 
 Registro de versão localizado: 1.4 \| 06/10/2026 \| Reinclusão da introdução e das referências próprias de cada artefato e das chamadas das tabelas no texto, em blocos separados do texto do…
+
+**Tabela 12 – Ficha de inspeção E3-008 – Lista de verificação — Princípios gerais de projeto**
 
 | Item | Descrição | Avaliação | Descrição do problema | Sugestão de ação corretiva |
 | :---: | --- | :---: | --- | --- |
@@ -306,7 +325,7 @@ Registro de versão localizado: 1.4 \| 06/10/2026 \| Reinclusão da introdução
 | C1 | A lista identifica critérios e fundamentação? [Instrumento de inspeção fornecido; Fagan, 1976] | Conforme | Trecho: “refas” Fonte Página 264 (página 269 do PDF), Capítulo 8 – Princípios e Diretrizes para o Design de… | — |
 | C2 | As marcações têm evidência verificável e versão? [Adaptação operacional de Fagan, 1976] | A confirmar | A presença de respostas não demonstra que correspondem à versão inspecionada do outro grupo. | Confrontar cada resposta com URL, versão/data e evidência do artefato avaliado. |
 
-Fonte: artefato vinculado.
+Fonte: elaborado pelos autores (2026), com base na unidade inspecionada, vinculada acima da ficha.
 
 ### 3.9 E3-009 – 4. Metas de usabilidade
 
@@ -315,6 +334,8 @@ Natureza: Artefato documental \| Arquivo/recurso: entrega3_metas.html
 [Abrir a unidade inspecionada](https://interacao-humano-computador.github.io/2026.2-Grupo02/entrega3_metas.html)
 
 Registro de versão localizado: 1.4 \| 06/10/2026 \| Reinclusão da introdução e das referências próprias de cada artefato e das chamadas das tabelas no texto, em blocos separados do texto do…
+
+**Tabela 13 – Ficha de inspeção E3-009 – 4. Metas de usabilidade**
 
 | Item | Descrição | Avaliação | Descrição do problema | Sugestão de ação corretiva |
 | :---: | --- | :---: | --- | --- |
@@ -337,7 +358,7 @@ Registro de versão localizado: 1.4 \| 06/10/2026 \| Reinclusão da introdução
 | C1 | As metas têm medida, alvo e contexto de avaliação? [Barbosa; Silva, 2010, pp. 104–110] | Conforme | Trecho: “iados ao longo do processo de design e quais faixas de valores são inaceitáveis, aceitáveis e ideais…” | — |
 | C2 | As metas se relacionam a usuários e tarefas? [Barbosa; Silva, 2010, pp. 104–110] | Conforme | Trecho: “para cada indicador. A priorização parte das personas e tarefas da Entrega 2 e dos achados da…” | — |
 
-Fonte: artefato vinculado.
+Fonte: elaborado pelos autores (2026), com base na unidade inspecionada, vinculada acima da ficha.
 
 ### 3.10 E3-010 – 3. Características da plataforma
 
@@ -346,6 +367,8 @@ Natureza: Artefato documental \| Arquivo/recurso: entrega3_plataforma.html
 [Abrir a unidade inspecionada](https://interacao-humano-computador.github.io/2026.2-Grupo02/entrega3_plataforma.html)
 
 Registro de versão localizado: 1.4 \| 06/10/2026 \| Reinclusão da introdução e das referências próprias de cada artefato e das chamadas das tabelas no texto, em blocos separados do texto do…
+
+**Tabela 14 – Ficha de inspeção E3-010 – 3. Características da plataforma**
 
 | Item | Descrição | Avaliação | Descrição do problema | Sugestão de ação corretiva |
 | :---: | --- | :---: | --- | --- |
@@ -368,7 +391,7 @@ Registro de versão localizado: 1.4 \| 06/10/2026 \| Reinclusão da introdução
 | C1 | A plataforma registra possibilidades e limitações? [Barbosa; Silva, 2010, pp. 109–110] | Conforme | Trecho: “2026). Segundo o livro, as possibilidades e limitações da plataforma entram na definição das metas…” | — |
 | C2 | As restrições se relacionam às tarefas? [Barbosa; Silva, 2010, pp. 109–110] | Conforme | Trecho: “studante está e como voltar. Dispositivos As personas se dividem entre celular (Larissa, Bruna,…” | — |
 
-Fonte: artefato vinculado.
+Fonte: elaborado pelos autores (2026), com base na unidade inspecionada, vinculada acima da ficha.
 
 ### 3.11 E3-011 – 2. Princípios gerais de projeto
 
@@ -377,6 +400,8 @@ Natureza: Artefato documental \| Arquivo/recurso: entrega3_principios.html
 [Abrir a unidade inspecionada](https://interacao-humano-computador.github.io/2026.2-Grupo02/entrega3_principios.html)
 
 Registro de versão localizado: 1.4 \| 06/10/2026 \| Reinclusão da introdução e das referências próprias de cada artefato e das chamadas das tabelas no texto, em blocos separados do texto do…
+
+**Tabela 15 – Ficha de inspeção E3-011 – 2. Princípios gerais de projeto**
 
 | Item | Descrição | Avaliação | Descrição do problema | Sugestão de ação corretiva |
 | :---: | --- | :---: | --- | --- |
@@ -399,7 +424,7 @@ Registro de versão localizado: 1.4 \| 06/10/2026 \| Reinclusão da introdução
 | C1 | Os princípios resultam em decisões concretas? [Barbosa; Silva, 2010, pp. 264–277] | Conforme | Trecho: “os da Seção 8.2 do livro-base, traduzidos em decisões de projeto, cada uma ligada ao problema da…” | — |
 | C2 | As decisões têm origem nas necessidades? [Barbosa; Silva, 2010, pp. 264–277] | Conforme | Trecho: “s de projeto, cada uma ligada ao problema da Entrega 2 que a motivou. Ela parte dos princípios de…” | — |
 
-Fonte: artefato vinculado.
+Fonte: elaborado pelos autores (2026), com base na unidade inspecionada, vinculada acima da ficha.
 
 ### 3.12 E3-012 – 6. Questões em aberto
 
@@ -408,6 +433,8 @@ Natureza: Artefato documental \| Arquivo/recurso: entrega3_questoes.html
 [Abrir a unidade inspecionada](https://interacao-humano-computador.github.io/2026.2-Grupo02/entrega3_questoes.html)
 
 Registro de versão localizado: 1.4 \| 06/10/2026 \| Reinclusão da introdução e das referências próprias de cada artefato e das chamadas das tabelas no texto, em blocos separados do texto do…
+
+**Tabela 16 – Ficha de inspeção E3-012 – 6. Questões em aberto**
 
 | Item | Descrição | Avaliação | Descrição do problema | Sugestão de ação corretiva |
 | :---: | --- | :---: | --- | --- |
@@ -429,7 +456,7 @@ Registro de versão localizado: 1.4 \| 06/10/2026 \| Reinclusão da introdução
 | P8 | Tópicos do projeto final | Não se aplica | Ver capa da entrega e T-FINAL: critério coletivo. | — |
 | C1 | O conteúdo cumpre a finalidade específica do artefato? [Critério operacional; conferir bibliografia da técnica] | A confirmar | A ficha cobre os requisitos documentais; a adequação técnica deste conteúdo exige o critério específico do… | Complementar com critérios da técnica identificada, sem deduzir validade só pela… |
 
-Fonte: artefato vinculado.
+Fonte: elaborado pelos autores (2026), com base na unidade inspecionada, vinculada acima da ficha.
 
 ### 3.13 E3-013 – 7. Referências
 
@@ -438,6 +465,8 @@ Natureza: Artefato documental \| Arquivo/recurso: entrega3_referencias.html
 [Abrir a unidade inspecionada](https://interacao-humano-computador.github.io/2026.2-Grupo02/entrega3_referencias.html)
 
 Registro de versão localizado: 1.4 \| 06/10/2026 \| Reinclusão da introdução e das referências próprias de cada artefato e das chamadas das tabelas no texto, em blocos separados do texto do…
+
+**Tabela 17 – Ficha de inspeção E3-013 – 7. Referências**
 
 | Item | Descrição | Avaliação | Descrição do problema | Sugestão de ação corretiva |
 | :---: | --- | :---: | --- | --- |
@@ -459,7 +488,7 @@ Registro de versão localizado: 1.4 \| 06/10/2026 \| Reinclusão da introdução
 | P8 | Tópicos do projeto final | Não se aplica | Ver capa da entrega e T-FINAL: critério coletivo. | — |
 | C1 | O conteúdo cumpre a finalidade específica do artefato? [Critério operacional; conferir bibliografia da técnica] | A confirmar | A ficha cobre os requisitos documentais; a adequação técnica deste conteúdo exige o critério específico do… | Complementar com critérios da técnica identificada, sem deduzir validade só pela… |
 
-Fonte: artefato vinculado.
+Fonte: elaborado pelos autores (2026), com base na unidade inspecionada, vinculada acima da ficha.
 
 ### 3.14 E3-014 – Lista_Verificacao_Entrega3_Inspecao_Grupo2_para_Grupo3
 
@@ -468,6 +497,8 @@ Natureza: Lista/registro de inspeção \| Arquivo/recurso: frontend/docs/Lista_V
 [Abrir a unidade inspecionada](https://interacao-humano-computador.github.io/2026.2-Grupo02/docs/Lista_Verificacao_Entrega3_Inspecao_Grupo2_para_Grupo3.pdf)
 
 Extensão: 3 páginas. Leitura textual realizada; critérios dependentes de inspeção visual integral permanecem A confirmar.
+
+**Tabela 18 – Ficha de inspeção E3-014 – Lista_Verificacao_Entrega3_Inspecao_Grupo2_para_Grupo3**
 
 | Item | Descrição | Avaliação | Descrição do problema | Sugestão de ação corretiva |
 | :---: | --- | :---: | --- | --- |
@@ -490,7 +521,7 @@ Extensão: 3 páginas. Leitura textual realizada; critérios dependentes de insp
 | C1 | A lista identifica critérios e fundamentação? [Instrumento de inspeção fornecido; Fagan, 1976] | Conforme | Trecho: “uia de Estilo e Contribuições. Bibliografia: BARBOSA, Simone Diniz Junqueira; SILVA, Bruno Santana…” | — |
 | C2 | As marcações têm evidência verificável e versão? [Adaptação operacional de Fagan, 1976] | A confirmar | A presença de respostas não demonstra que correspondem à versão inspecionada do outro grupo. | Confrontar cada resposta com URL, versão/data e evidência do artefato avaliado. |
 
-Fonte: artefato vinculado.
+Fonte: elaborado pelos autores (2026), com base na unidade inspecionada, vinculada acima da ficha.
 
 ### 3.15 E3-015 – Listas de Verificação — Inspeção da Etapa 3
 
@@ -499,6 +530,8 @@ Natureza: Lista/registro de inspeção \| Arquivo/recurso: inspecao3.html
 [Abrir a unidade inspecionada](https://interacao-humano-computador.github.io/2026.2-Grupo02/inspecao3.html)
 
 Registro de versão localizado: 1.2 \| 10/10/2026 \| Título da entrega ajustado ao padrão da inspeção da Etapa 2: nome no menu lateral e título da visão geral (issue #58) \| Felipe Lopes…
+
+**Tabela 19 – Ficha de inspeção E3-015 – Listas de Verificação — Inspeção da Etapa 3**
 
 | Item | Descrição | Avaliação | Descrição do problema | Sugestão de ação corretiva |
 | :---: | --- | :---: | --- | --- |
@@ -521,7 +554,7 @@ Registro de versão localizado: 1.2 \| 10/10/2026 \| Título da entrega ajustado
 | C1 | A lista identifica critérios e fundamentação? [Instrumento de inspeção fornecido; Fagan, 1976] | Conforme | Trecho: “uia de Estilo e Contribuições. Bibliografia: BARBOSA, Simone Diniz Junqueira; SILVA, Bruno Santana…” | — |
 | C2 | As marcações têm evidência verificável e versão? [Adaptação operacional de Fagan, 1976] | A confirmar | A presença de respostas não demonstra que correspondem à versão inspecionada do outro grupo. | Confrontar cada resposta com URL, versão/data e evidência do artefato avaliado. |
 
-Fonte: artefato vinculado.
+Fonte: elaborado pelos autores (2026), com base na unidade inspecionada, vinculada acima da ficha.
 
 ### 3.16 E3-016 – 3. Guia de Estilo
 
@@ -530,6 +563,8 @@ Natureza: Lista/registro de inspeção \| Arquivo/recurso: inspecao3_guia.html
 [Abrir a unidade inspecionada](https://interacao-humano-computador.github.io/2026.2-Grupo02/inspecao3_guia.html)
 
 Registro de versão localizado: 1.2 \| 10/10/2026 \| Título da entrega ajustado ao padrão da inspeção da Etapa 2: nome no menu lateral e título da visão geral (issue #58) \| Felipe Lopes…
+
+**Tabela 20 – Ficha de inspeção E3-016 – 3. Guia de Estilo**
 
 | Item | Descrição | Avaliação | Descrição do problema | Sugestão de ação corretiva |
 | :---: | --- | :---: | --- | --- |
@@ -552,7 +587,7 @@ Registro de versão localizado: 1.2 \| 10/10/2026 \| Título da entrega ajustado
 | C1 | A lista identifica critérios e fundamentação? [Instrumento de inspeção fornecido; Fagan, 1976] | Conforme | Trecho: “o específico)? Fonte: p. 282, Cap. 8. Livro: Barbosa e Silva (2010). Observação: O guia registra o…” | — |
 | C2 | As marcações têm evidência verificável e versão? [Adaptação operacional de Fagan, 1976] | A confirmar | A presença de respostas não demonstra que correspondem à versão inspecionada do outro grupo. | Confrontar cada resposta com URL, versão/data e evidência do artefato avaliado. |
 
-Fonte: artefato vinculado.
+Fonte: elaborado pelos autores (2026), com base na unidade inspecionada, vinculada acima da ficha.
 
 ### 3.17 E3-017 – 2. Metas de Usabilidade
 
@@ -561,6 +596,8 @@ Natureza: Lista/registro de inspeção \| Arquivo/recurso: inspecao3_metas.html
 [Abrir a unidade inspecionada](https://interacao-humano-computador.github.io/2026.2-Grupo02/inspecao3_metas.html)
 
 Registro de versão localizado: 1.2 \| 10/10/2026 \| Título da entrega ajustado ao padrão da inspeção da Etapa 2: nome no menu lateral e título da visão geral (issue #58) \| Felipe Lopes…
+
+**Tabela 21 – Ficha de inspeção E3-017 – 2. Metas de Usabilidade**
 
 | Item | Descrição | Avaliação | Descrição do problema | Sugestão de ação corretiva |
 | :---: | --- | :---: | --- | --- |
@@ -583,7 +620,7 @@ Registro de versão localizado: 1.2 \| 10/10/2026 \| Título da entrega ajustado
 | C1 | A lista identifica critérios e fundamentação? [Instrumento de inspeção fornecido; Fagan, 1976] | Conforme | Trecho: “te: p. 28–31, Cap. 2; p. 105, Cap. 4. Livro: Barbosa e Silva (2010). Observação: As metas estão…” | — |
 | C2 | As marcações têm evidência verificável e versão? [Adaptação operacional de Fagan, 1976] | A confirmar | A presença de respostas não demonstra que correspondem à versão inspecionada do outro grupo. | Confrontar cada resposta com URL, versão/data e evidência do artefato avaliado. |
 
-Fonte: artefato vinculado.
+Fonte: elaborado pelos autores (2026), com base na unidade inspecionada, vinculada acima da ficha.
 
 ### 3.18 E3-018 – 4. Características da Plataforma
 
@@ -592,6 +629,8 @@ Natureza: Lista/registro de inspeção \| Arquivo/recurso: inspecao3_plataforma.
 [Abrir a unidade inspecionada](https://interacao-humano-computador.github.io/2026.2-Grupo02/inspecao3_plataforma.html)
 
 Registro de versão localizado: 1.2 \| 10/10/2026 \| Título da entrega ajustado ao padrão da inspeção da Etapa 2: nome no menu lateral e título da visão geral (issue #58) \| Felipe Lopes…
+
+**Tabela 22 – Ficha de inspeção E3-018 – 4. Características da Plataforma**
 
 | Item | Descrição | Avaliação | Descrição do problema | Sugestão de ação corretiva |
 | :---: | --- | :---: | --- | --- |
@@ -614,7 +653,7 @@ Registro de versão localizado: 1.2 \| 10/10/2026 \| Título da entrega ajustado
 | C1 | A lista identifica critérios e fundamentação? [Instrumento de inspeção fornecido; Fagan, 1976] | Conforme | Trecho: “ais de design? Fonte: p. 109, Cap. 4. Livro: Barbosa e Silva (2010). Observação: O Grupo 3 não…” | — |
 | C2 | As marcações têm evidência verificável e versão? [Adaptação operacional de Fagan, 1976] | A confirmar | A presença de respostas não demonstra que correspondem à versão inspecionada do outro grupo. | Confrontar cada resposta com URL, versão/data e evidência do artefato avaliado. |
 
-Fonte: artefato vinculado.
+Fonte: elaborado pelos autores (2026), com base na unidade inspecionada, vinculada acima da ficha.
 
 ### 3.19 E3-019 – 1. Princípios Gerais de Projeto
 
@@ -623,6 +662,8 @@ Natureza: Lista/registro de inspeção \| Arquivo/recurso: inspecao3_principios.
 [Abrir a unidade inspecionada](https://interacao-humano-computador.github.io/2026.2-Grupo02/inspecao3_principios.html)
 
 Registro de versão localizado: 1.2 \| 10/10/2026 \| Título da entrega ajustado ao padrão da inspeção da Etapa 2: nome no menu lateral e título da visão geral (issue #58) \| Felipe Lopes…
+
+**Tabela 23 – Ficha de inspeção E3-019 – 1. Princípios Gerais de Projeto**
 
 | Item | Descrição | Avaliação | Descrição do problema | Sugestão de ação corretiva |
 | :---: | --- | :---: | --- | --- |
@@ -645,7 +686,7 @@ Registro de versão localizado: 1.2 \| 10/10/2026 \| Título da entrega ajustado
 | C1 | A lista identifica critérios e fundamentação? [Instrumento de inspeção fornecido; Fagan, 1976] | Conforme | Trecho: “o produto? Fonte: p. 264–265, Cap. 8. Livro: Barbosa e Silva (2010). Observação: A página de…” | — |
 | C2 | As marcações têm evidência verificável e versão? [Adaptação operacional de Fagan, 1976] | A confirmar | A presença de respostas não demonstra que correspondem à versão inspecionada do outro grupo. | Confrontar cada resposta com URL, versão/data e evidência do artefato avaliado. |
 
-Fonte: artefato vinculado.
+Fonte: elaborado pelos autores (2026), com base na unidade inspecionada, vinculada acima da ficha.
 
 ### 3.20 E3-020 – Resumo da inspeção
 
@@ -654,6 +695,8 @@ Natureza: Lista/registro de inspeção \| Arquivo/recurso: inspecao3_resumo.html
 [Abrir a unidade inspecionada](https://interacao-humano-computador.github.io/2026.2-Grupo02/inspecao3_resumo.html)
 
 Registro de versão localizado: 1.2 \| 10/10/2026 \| Título da entrega ajustado ao padrão da inspeção da Etapa 2: nome no menu lateral e título da visão geral (issue #58) \| Felipe Lopes…
+
+**Tabela 24 – Ficha de inspeção E3-020 – Resumo da inspeção**
 
 | Item | Descrição | Avaliação | Descrição do problema | Sugestão de ação corretiva |
 | :---: | --- | :---: | --- | --- |
@@ -676,7 +719,7 @@ Registro de versão localizado: 1.2 \| 10/10/2026 \| Título da entrega ajustado
 | C1 | A lista identifica critérios e fundamentação? [Instrumento de inspeção fornecido; Fagan, 1976] | Não conforme | Não localizei o elemento no conteúdo delimitado desta unidade. | Ligar cada critério à sua fonte e página. |
 | C2 | As marcações têm evidência verificável e versão? [Adaptação operacional de Fagan, 1976] | A confirmar | A presença de respostas não demonstra que correspondem à versão inspecionada do outro grupo. | Confrontar cada resposta com URL, versão/data e evidência do artefato avaliado. |
 
-Fonte: artefato vinculado.
+Fonte: elaborado pelos autores (2026), com base na unidade inspecionada, vinculada acima da ficha.
 
 
 ## Referências
@@ -688,3 +731,5 @@ SERRANO, Milene; SERRANO, Maurício. *Requisitos*: aula 23: análise, verificaç
 ## Agradecimentos e uso de IA generativa
 
 **Uso de IA generativa nesta página.** Em 23/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi utilizado para organizar as fichas da Lista de Inspeção G02, de Alexandre Vilar, nesta página, sem alterar o conteúdo das avaliações. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 29/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir as legendas numeradas das fichas, a chamada no texto e a fonte completa, sem alterar as avaliações. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

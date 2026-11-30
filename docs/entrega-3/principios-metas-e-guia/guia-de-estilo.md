@@ -24,9 +24,10 @@ Fonte: elaborado pelos autores (2026).
 | 15/10/2026 | 1.2 | Padronização da estrutura (tabela de contribuição e histórico no início), inclusão de legendas, fontes e chamadas nas Tabelas 3 a 11, do autor do item, da referência ABNT padronizada e reunião das declarações de uso de IA em uma seção final | Henrique Schneider | João Vitor |
 | 17/10/2026 | 1.3 | Inclusão das fotos das fontes (Figuras 1 e 2), ordenação alfabética das referências e organização da página | Henrique Schneider | João Vitor |
 | 10/11/2026 | 1.4 | Substituição do revisor genérico ou vazio por Gabriel Robson no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
-
 | 22/11/2026 | 1.5 | Referências em parágrafos, sem marcadores de lista, conforme o padrão das demais páginas, a partir da inspeção de Fagan da Entrega 8 | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
 | 22/11/2026 | 1.6 | Troca do revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões; sinalização dos ex-integrantes na tabela de contribuição | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
+| 29/11/2026 | 1.7 | Correção da tabela do histórico, que estava partida por uma linha em branco | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
+
 Fonte: elaborado pelos autores (2026).
 
 ## 1. Introdução
@@ -374,3 +375,5 @@ Em 10/11/2026 e 15/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic)
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para retirar os marcadores de lista das referências e citar a NBR 6023, a partir da inspeção de Fagan da Entrega 8. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
 
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para trocar o revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões e sinalizar os ex-integrantes na tabela de contribuição; os revisores foram indicados por Henrique Schneider. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 29/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para juntar a tabela do histórico de versões, que aparecia partida em duas por uma linha em branco, sem alterar o conteúdo. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

@@ -19,9 +19,11 @@ Fonte: elaboração do autor (2026).
 | 14/11/2026 | 1.0 | Modelo de relato preparado com sessões, resultados e gravações pendentes | João Vitor | Alexandre Vilar |
 | 15/11/2026 | 1.1 | Vinculação de quatro gravações e organização inicial do relato | João Vitor | Alexandre Vilar |
 | 15/11/2026 | 1.2 | Revisão da redação, confirmação das datas, apresentação das fontes como vídeos e complemento do relato de P03 | João Vitor | Alexandre Vilar |
-
 | 22/11/2026 | 1.3 | Inclusão da introdução, a partir da inspeção de Fagan da Entrega 8 | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
 | 22/11/2026 | 1.4 | Troca do revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar e João Vitor no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
+| 29/11/2026 | 1.5 | Correção da tabela do histórico, que estava partida por uma linha em branco | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
+| 30/11/2026 | 1.6 | Inclusão dos links para os tempos dos vídeos | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
+
 Fonte: registro desta versão (2026).
 
 ## Introdução
@@ -202,6 +204,14 @@ A redação desta versão foi consolidada com os registros textuais de apoio e a
 
 Ainda preciso completar o perfil agregado, a logística detalhada, as autorizações, eventuais respostas pós-teste e a revisão humana. A apresentação específica da Entrega 7 continua sem identificação confirmada entre os vídeos vinculados.
 
+!!! tip "Tempos para a correção"
+    Cada vídeo tem uma tabela com os tempos dos principais momentos:
+
+    - [Teste-piloto do protótipo – João Vitor](../../../videos-tempos.md#v-0q2ko2j0udm) (1:37)
+    - [Teste do protótipo (P01) – João Vitor](../../../videos-tempos.md#v-uybhtutdjoy) (1:35)
+    - [Teste do protótipo (P02) – João Vitor](../../../videos-tempos.md#v-jfsensshwhq) (1:32)
+    - [Teste do protótipo (P03) – João Vitor](../../../videos-tempos.md#v-rih_gdsrm5s) (1:41)
+
 ## Referências
 
 BARBOSA, Simone Diniz Junqueira et al. **Interação Humano-Computador e Experiência do Usuário.** 1. ed. Autopublicação, 2021. Seções 7.4 (p. 126–128), 11.7 (p. 258–263), 11.8 (p. 264) e 12.2.1 (p. 288–290).
@@ -217,3 +227,7 @@ Utilizei o ChatGPT (OpenAI) como apoio à organização e à revisão do texto, 
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para incluir a introdução, que apresenta as seções já existentes, a partir da inspeção de Fagan da Entrega 8, sem alterar o conteúdo do autor. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
 
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para trocar o revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar e João Vitor no histórico de versões; os revisores foram indicados por Henrique Schneider. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 29/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para juntar a tabela do histórico de versões, que aparecia partida em duas por uma linha em branco, sem alterar o conteúdo. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir os links da tabela de tempos de cada vídeo, sem alterar o conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

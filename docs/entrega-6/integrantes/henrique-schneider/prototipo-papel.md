@@ -22,9 +22,10 @@ Fonte: elaborado pelo autor (2026).
 | 03/11/2026 | 1.3 | Registro da execução: teste-piloto e Sessão 1 (P5) em 03/11/2026, com links das gravações; Tabela 3 com as datas realizadas; papéis, recrutamento e ética ajustados ao que ocorreu; limitações; Apêndices C e D preenchidos com os problemas PC01, PC02 e PN01 a PN04 | Henrique Schneider, com apoio do Claude (IA generativa) | João Vitor Tavares de Sá Lima |
 | 05/11/2026 | 1.4 | Inclusão da seção 9, com as fotos do protótipo de papel construído (Figuras 10 a 13) | Claude (IA generativa), a pedido de Henrique Schneider Fernandes da Rosa | João Vitor |
 | 10/11/2026 | 1.5 | Inclusão do Apêndice E, que liga as telas e as peças do protótipo de papel aos quadros do protótipo de alta fidelidade no Figma (Tabelas 10 e 10), e do link do Figma na introdução | Henrique Schneider, com apoio do Claude (IA generativa) | João Vitor |
-
 | 22/11/2026 | 1.6 | Inclusão das legendas e fontes das tabelas que não as tinham, com a renumeração das tabelas seguintes, a partir da inspeção de Fagan da Entrega 8 | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
 | 22/11/2026 | 1.7 | Troca do revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
+| 29/11/2026 | 1.8 | Inclusão da fonte da Tabela 6 (folha do observador) | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
+
 Fonte: elaborado pelo autor (2026).
 
 ## 1. Introdução
@@ -309,6 +310,8 @@ Fonte: elaborado pelo autor (2026).
 </tbody>
 </table>
 
+Fonte: elaborado pelo autor (2026).
+
 **Tabela 7 – Entrevista pós-teste**
 
 | Perg. | Resposta resumida / frase literal |
@@ -422,3 +425,5 @@ A versão em PDF deste artefato está disponível para download: [Roteiro da Ses
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para incluir as legendas e as fontes das tabelas que não as tinham e renumerar as tabelas seguintes, a partir da inspeção de Fagan da Entrega 8, sem alterar o conteúdo do autor. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
 
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para trocar o revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões; os revisores foram indicados por Henrique Schneider. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 29/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir a linha de fonte nas tabelas que não a tinham, sem alterar o conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

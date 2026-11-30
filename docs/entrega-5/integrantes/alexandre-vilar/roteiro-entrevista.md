@@ -19,9 +19,11 @@ Fonte: elaborado a partir dos materiais fornecidos por Alexandre Vilar (2026).
 | 25/10/2026 | 1.0 | Adaptação das perguntas e organização das referências da fundamentação | Alexandre Vilar, com apoio do ChatGPT | João Vitor |
 | 25/10/2026 | 1.1 | Correção dos avisos dos anexos já publicados e ligação à análise da entrevista | Alexandre Vilar, com apoio do ChatGPT | João Vitor |
 | 10/11/2026 | 1.2 | Substituição do revisor genérico ou vazio por Gabriel Robson no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
-
 | 22/11/2026 | 1.3 | Inclusão da introdução, a partir da inspeção de Fagan da Entrega 8 | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
 | 22/11/2026 | 1.4 | Troca do revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
+| 29/11/2026 | 1.5 | Correção da tabela do histórico, que estava partida por uma linha em branco | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
+| 29/11/2026 | 1.6 | Identificação como fonte da linha de fundamentação abaixo das Figuras 1 a 10 | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
+
 Fonte: registro desta versão (2026).
 
 [Baixar roteiro da entrevista com fundamentação](arquivos/roteiro-entrevista-decide-vistoria.pdf)
@@ -58,7 +60,7 @@ Q1-Q3 tratam do processo atual; Q4-Q5, da validação do HTA; Q6-Q8, do storyboa
 
 ![Trecho do livro utilizado na pergunta Q01](arquivos/fonte-q01.png)
 
-**Fundamentação:** Barbosa et al. (2021), Tabela 11.1, p. 250 impressa / página 262 do PDF enviado.
+Fonte: Barbosa et al. (2021), Tabela 11.1, p. 250 impressa / página 262 do PDF enviado.
 
 ### Q02. Informações para preparar o atendimento
 
@@ -74,7 +76,7 @@ Q1-Q3 tratam do processo atual; Q4-Q5, da validação do HTA; Q6-Q8, do storyboa
 
 ![Trecho do livro utilizado na pergunta Q02](arquivos/fonte-q02.png)
 
-**Fundamentação:** Barbosa et al. (2021), Tabela 11.1 (continuação), p. 251 impressa / página 263 do PDF enviado.
+Fonte: Barbosa et al. (2021), Tabela 11.1 (continuação), p. 251 impressa / página 263 do PDF enviado.
 
 ### Q03. Dificuldades e barreiras
 
@@ -90,7 +92,7 @@ Q1-Q3 tratam do processo atual; Q4-Q5, da validação do HTA; Q6-Q8, do storyboa
 
 ![Trecho do livro utilizado na pergunta Q03](arquivos/fonte-q03.png)
 
-**Fundamentação:** Barbosa et al. (2021), Tabela 11.1 (continuação), p. 251 impressa / página 263 do PDF enviado.
+Fonte: Barbosa et al. (2021), Tabela 11.1 (continuação), p. 251 impressa / página 263 do PDF enviado.
 
 ### Q04. Critério de conclusão da tarefa
 
@@ -106,7 +108,7 @@ Q1-Q3 tratam do processo atual; Q4-Q5, da validação do HTA; Q6-Q8, do storyboa
 
 ![Trecho do livro utilizado na pergunta Q04](arquivos/fonte-q04.png)
 
-**Fundamentação:** Barbosa et al. (2021), Seção 8.4.1, passo 2 da HTA, p. 166 impressa / página 178 do PDF enviado.
+Fonte: Barbosa et al. (2021), Seção 8.4.1, passo 2 da HTA, p. 166 impressa / página 178 do PDF enviado.
 
 ### Q05. Etapas e ordem do HTA
 
@@ -122,7 +124,7 @@ Q1-Q3 tratam do processo atual; Q4-Q5, da validação do HTA; Q6-Q8, do storyboa
 
 ![Trecho do livro utilizado na pergunta Q05](arquivos/fonte-q05.png)
 
-**Fundamentação:** Barbosa et al. (2021), Seção 8.4.1, passos 4 e 5 da HTA, p. 167 impressa / página 179 do PDF enviado.
+Fonte: Barbosa et al. (2021), Seção 8.4.1, passos 4 e 5 da HTA, p. 167 impressa / página 179 do PDF enviado.
 
 ### Q06. Compreensão da sequência
 
@@ -138,7 +140,7 @@ Q1-Q3 tratam do processo atual; Q4-Q5, da validação do HTA; Q6-Q8, do storyboa
 
 ![Trecho do livro utilizado na pergunta Q06](arquivos/fonte-q06.png)
 
-**Fundamentação:** Barbosa et al. (2021), Tabela 11.1, p. 250 impressa / página 262 do PDF enviado.
+Fonte: Barbosa et al. (2021), Tabela 11.1, p. 250 impressa / página 262 do PDF enviado.
 
 ### Q07. Compreensão das escolhas
 
@@ -154,7 +156,7 @@ Q1-Q3 tratam do processo atual; Q4-Q5, da validação do HTA; Q6-Q8, do storyboa
 
 ![Trecho do livro utilizado na pergunta Q07](arquivos/fonte-q07.png)
 
-**Fundamentação:** Barbosa et al. (2021), Tabela 11.1, p. 250 impressa / página 262 do PDF enviado.
+Fonte: Barbosa et al. (2021), Tabela 11.1, p. 250 impressa / página 262 do PDF enviado.
 
 ### Q08. Necessidades atendidas e ausentes
 
@@ -170,7 +172,7 @@ Q1-Q3 tratam do processo atual; Q4-Q5, da validação do HTA; Q6-Q8, do storyboa
 
 ![Trecho do livro utilizado na pergunta Q08](arquivos/fonte-q08.png)
 
-**Fundamentação:** Barbosa et al. (2021), Tabela 11.1, p. 250 impressa / página 262 do PDF enviado.
+Fonte: Barbosa et al. (2021), Tabela 11.1, p. 250 impressa / página 262 do PDF enviado.
 
 ### Q09. Facilidade percebida
 
@@ -186,7 +188,7 @@ Q1-Q3 tratam do processo atual; Q4-Q5, da validação do HTA; Q6-Q8, do storyboa
 
 ![Trecho do livro utilizado na pergunta Q09](arquivos/fonte-q09.png)
 
-**Fundamentação:** Barbosa et al. (2021), Tabela 11.1, p. 250 impressa / página 262 do PDF enviado.
+Fonte: Barbosa et al. (2021), Tabela 11.1, p. 250 impressa / página 262 do PDF enviado.
 
 ### Q10. Preferência e justificativa
 
@@ -202,7 +204,7 @@ Q1-Q3 tratam do processo atual; Q4-Q5, da validação do HTA; Q6-Q8, do storyboa
 
 ![Trecho do livro utilizado na pergunta Q10](arquivos/fonte-q10.png)
 
-**Fundamentação:** Barbosa et al. (2021), Tabela 11.1, p. 250 impressa / página 262 do PDF enviado.
+Fonte: Barbosa et al. (2021), Tabela 11.1, p. 250 impressa / página 262 do PDF enviado.
 
 ## 4. Adequação ao storyboard
 
@@ -223,3 +225,7 @@ Em 10/11/2026 e 15/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic)
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para incluir a introdução, que apresenta as seções já existentes, a partir da inspeção de Fagan da Entrega 8, sem alterar o conteúdo do autor. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
 
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para trocar o revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões; os revisores foram indicados por Henrique Schneider. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 29/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para juntar a tabela do histórico de versões, que aparecia partida em duas por uma linha em branco, sem alterar o conteúdo. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 29/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para transformar em linha de fonte a fundamentação que acompanha as Figuras 1 a 10, sem alterar o conteúdo do autor. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

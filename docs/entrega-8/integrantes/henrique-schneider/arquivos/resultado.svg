@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="454" viewBox="0 0 900 454" font-family="DejaVu Sans, Arial, sans-serif">
+<defs><marker id="s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1F1F1F"/></marker></defs>
+<rect width="900" height="454" fill="#FFFFFF"/>
+<text x="20" y="34" font-size="19" text-anchor="start" fill="#1F1F1F" font-weight="bold">Itens por avaliação na preparação – Henrique Schneider</text>
+<text x="20" y="82" font-size="15" text-anchor="start" fill="#1F1F1F">Entrega 1</text>
+<rect x="130" y="58" width="467" height="36" fill="#2E7D32"/>
+<text x="363" y="82" font-size="14" text-anchor="middle" fill="#FFFFFF" font-weight="bold">8</text>
+<rect x="597" y="58" width="117" height="36" fill="#C00000"/>
+<text x="655" y="82" font-size="14" text-anchor="middle" fill="#FFFFFF" font-weight="bold">2</text>
+<text x="20" y="134" font-size="15" text-anchor="start" fill="#1F1F1F">Entrega 2</text>
+<rect x="130" y="110" width="467" height="36" fill="#2E7D32"/>
+<text x="363" y="134" font-size="14" text-anchor="middle" fill="#FFFFFF" font-weight="bold">8</text>
+<rect x="597" y="110" width="58" height="36" fill="#C00000"/>
+<text x="626" y="134" font-size="14" text-anchor="middle" fill="#FFFFFF" font-weight="bold">1</text>
+<text x="20" y="186" font-size="15" text-anchor="start" fill="#1F1F1F">Entrega 3</text>
+<rect x="130" y="162" width="467" height="36" fill="#2E7D32"/>
+<text x="363" y="186" font-size="14" text-anchor="middle" fill="#FFFFFF" font-weight="bold">8</text>
+<rect x="597" y="162" width="58" height="36" fill="#C00000"/>
+<text x="626" y="186" font-size="14" text-anchor="middle" fill="#FFFFFF" font-weight="bold">1</text>
+<text x="20" y="238" font-size="15" text-anchor="start" fill="#1F1F1F">Entrega 4</text>
+<rect x="130" y="214" width="350" height="36" fill="#2E7D32"/>
+<text x="305" y="238" font-size="14" text-anchor="middle" fill="#FFFFFF" font-weight="bold">6</text>
+<rect x="480" y="214" width="175" height="36" fill="#C00000"/>
+<text x="568" y="238" font-size="14" text-anchor="middle" fill="#FFFFFF" font-weight="bold">3</text>
+<rect x="655" y="214" width="58" height="36" fill="#9CA3AF"/>
+<text x="684" y="238" font-size="14" text-anchor="middle" fill="#FFFFFF" font-weight="bold">1</text>
+<text x="20" y="290" font-size="15" text-anchor="start" fill="#1F1F1F">Entrega 5</text>
+<rect x="130" y="266" width="408" height="36" fill="#2E7D32"/>
+<text x="334" y="290" font-size="14" text-anchor="middle" fill="#FFFFFF" font-weight="bold">7</text>
+<rect x="538" y="266" width="117" height="36" fill="#C00000"/>
+<text x="597" y="290" font-size="14" text-anchor="middle" fill="#FFFFFF" font-weight="bold">2</text>
+<rect x="655" y="266" width="58" height="36" fill="#C55A11"/>
+<text x="684" y="290" font-size="14" text-anchor="middle" fill="#FFFFFF" font-weight="bold">1</text>
+<text x="20" y="342" font-size="15" text-anchor="start" fill="#1F1F1F">Entrega 6</text>
+<rect x="130" y="318" width="642" height="36" fill="#2E7D32"/>
+<text x="451" y="342" font-size="14" text-anchor="middle" fill="#FFFFFF" font-weight="bold">11</text>
+<rect x="772" y="318" width="58" height="36" fill="#C55A11"/>
+<text x="801" y="342" font-size="14" text-anchor="middle" fill="#FFFFFF" font-weight="bold">1</text>
+<text x="20" y="394" font-size="15" text-anchor="start" fill="#1F1F1F">Entrega 7</text>
+<rect x="130" y="370" width="467" height="36" fill="#2E7D32"/>
+<text x="363" y="394" font-size="14" text-anchor="middle" fill="#FFFFFF" font-weight="bold">8</text>
+<rect x="597" y="370" width="175" height="36" fill="#C00000"/>
+<text x="684" y="394" font-size="14" text-anchor="middle" fill="#FFFFFF" font-weight="bold">3</text>
+<rect x="20" y="428" width="16" height="16" fill="#2E7D32"/>
+<text x="42" y="441" font-size="13" text-anchor="start" fill="#1F1F1F">Conforme</text>
+<rect x="190" y="428" width="16" height="16" fill="#C00000"/>
+<text x="212" y="441" font-size="13" text-anchor="start" fill="#1F1F1F">Não conforme</text>
+<rect x="360" y="428" width="16" height="16" fill="#9CA3AF"/>
+<text x="382" y="441" font-size="13" text-anchor="start" fill="#1F1F1F">Não se aplica</text>
+<rect x="530" y="428" width="16" height="16" fill="#C55A11"/>
+<text x="552" y="441" font-size="13" text-anchor="start" fill="#1F1F1F">A confirmar</text>
+</svg>

@@ -2,7 +2,7 @@
 
 Instruções para qualquer IA que trabalhe neste repositório. A base continua sendo [`Refatoração/CLAUDE.md`](Refatoração/CLAUDE.md) (regras da disciplina, modelo de página, ABNT, histórico de versões). Este arquivo registra o que mudou depois dela e as regras definidas por Henrique Schneider em 29/11/2026. Quando os dois divergirem, vale este arquivo.
 
-## 1. Estado do projeto (29/11/2026)
+## 1. Estado do projeto (30/11/2026)
 
 - **Integrantes atuais:** Alexandre Vilar Valadares Fonsêca (Aluno 01), Henrique Schneider Fernandes da Rosa (Aluno 02) e João Vitor Tavares de Sá Lima (Aluno 03).
 - **Ex-integrantes:** Gabriel Robson (Aluno 04, saiu em 22/11/2026), Eduardo Ribeiro (Aluno 05) e Camile Barbosa (Aluno 06). Nas tabelas de contribuição eles aparecem com “(ex-integrante)”.
@@ -21,6 +21,8 @@ Instruções para qualquer IA que trabalhe neste repositório. A base continua s
 ## 3. Regras para completar os artefatos (definidas em 29/11/2026)
 
 1. **Todo artefato individual deve existir para todos os integrantes atuais**, cada um na própria pasta `docs/entrega-N/integrantes/<integrante>/`. A aba Completude é a lista de referência.
+   - Desde 30/11/2026: **todos** os artefatos da disciplina são feitos por todos os integrantes, de forma repetida, inclusive os que o grupo já publicou como artefato único (perfil, personas, cenários, ética, HTA, CTT, princípios, metas, guia de estilo, plataforma, verificação). Cada um aparece na aba do integrante.
+   - As abas dos integrantes usam **os mesmos títulos, na mesma ordem**, em cada entrega (ver o `mkdocs.yml`). Páginas extras ficam em “Anexos”. Artefato que falta de Alexandre ou João Vitor tem uma página de pendência, sem conteúdo escrito no nome deles.
 2. **Sinalizar o que falta para cada integrante.** Para Alexandre e João Vitor, apenas sinalizar: não criar material no nome deles. O Plano de Ensino (p. 2) dá nota zero a quem apresenta como de outra pessoa o que ela não fez.
 3. **Materiais de Henrique Schneider que faltam, total ou parcialmente, podem ser criados ou completados**, seguindo o livro-texto (Barbosa e Silva, 2010; Barbosa et al., 2021; Preece, Rogers e Sharp), o Plano de Ensino e o Aprender, no modelo de página de `Refatoração/CLAUDE.md`, seção 3.
 4. **O que exige o integrante** (gravação, entrevista, sessão com participante, envio no Aprender, apresentação em vídeo) não é inventado: fica sinalizado na página e na aba Completude, com o marcador `**[AÇÃO DO INTEGRANTE: ...]**`.
@@ -42,9 +44,19 @@ Instruções para qualquer IA que trabalhe neste repositório. A base continua s
 | 29/11/2026 | Henrique, Entrega 5: Seção 7 da HTA (`hta.md` v1.4) com a HTA do processo atual (diagrama SVG, Tabelas 6 e 7) a partir de https://cnh-df.detran.df.gov.br/ (capturas em `arquivos/fonte-detran-cnh-df-*.png`) e das entrevistas. As telas do Portal de Serviços exigem login: ficou `[AÇÃO DO INTEGRANTE]`. |
 | 29/11/2026 | Henrique, Entrega 6: página nova `verificacao.md` (D1–D11 e C1–C11), incluída no `mkdocs.yml` e na Tabela 3 da visão geral. |
 | 29/11/2026 | Henrique, Entrega 7: `verificacao.md` v1.2 com a conferência item a item (D1–D11 e C1–C12). Aba Completude atualizada nas linhas 22, 35 e 44. |
+| 29/11/2026 | Planilha: aba **Progresso** (segunda aba) com o critério de “completo” de cada aba, a contagem feito/falta (86,3% no total somado, commit `1000e98`) e as pendências por responsável. Só a linha Completude se atualiza sozinha; as outras exigem nova medição depois de cada mudança no site. |
+| 30/11/2026 | Henrique, Entrega 2: perfil de usuário, três personas, cenários, aspectos éticos, HTA, CTT e GOMS individuais, com diagramas SVG e fotos das fontes; as três figuras de fonte de Perfis e Personas passaram ao formato recolhível. |
+| 30/11/2026 | Henrique, Entrega 3: princípios, metas e guia de estilo individuais; a página de características da plataforma passou para a pasta de Henrique (o redirecionamento antigo aponta para ela). |
+| 30/11/2026 | Entregas 5 a 8: HTA do processo atual de Henrique em página própria, avaliação, planejamento e vídeo do papel; separação por integrante na Entrega 8 (artefatos inspecionados, participação e verificação). |
+| 30/11/2026 | Henrique: listas de verificação das Entregas 1, 2 e 4 e exercícios de verificação e validação e do SWEBOK (perguntas 5 a 7 pendentes: dependem da versão 3 do guia). Elaborados depois do prazo, com o envio no Aprender marcado como ação do integrante. |
+| 30/11/2026 | Menu: títulos iguais por integrante; 35 páginas de pendência de Alexandre e João Vitor. Listas de Verificação separada por grupo inspecionado; lista do Projeto Final só na Entrega 8. |
+| 30/11/2026 | Novas páginas `indice.md` (aba Índice) e `videos-tempos.md` (tempos dos 33 vídeos, a partir das legendas automáticas); página inicial refeita com o mapa do site. Índice, mapa e tabela das entregas são gerados a partir do menu: ao mudar o menu, conferir essas duas páginas. |
+| 30/11/2026 | Privacidade: números de matrícula de alunos de outro grupo ocultados em três páginas da inspeção do Grupo 02 e em `entrega-8-pdfs/Relatorio_Inspecao_Grupo02.docx`. Eles continuam na `main` publicada até o próximo merge e no histórico do Git. |
+| 30/11/2026 | Planilha: Completude com 56 artefatos (11 novos) e Progresso atualizado (Completude 115/168; Documentos e Autoria 108/283, porque falta indicar o revisor das versões de 29 e 30/11/2026). Matriz e Participações aguardam o commit. |
 
 ## Histórico de versões
 
 | Data | Versão | Descrição | Autor(es) | Revisor(es) |
 | --- | --- | --- | --- | --- |
 | 29/11/2026 | 1.0 | Criação, com o estado do projeto, a planilha e as regras para completar os artefatos | Henrique Schneider | [VERIFICAR: revisor] |
+| 30/11/2026 | 1.1 | Regra de artefatos repetidos por integrante e títulos iguais nas abas; registro das mudanças de 30/11/2026 | Henrique Schneider | [VERIFICAR: revisor] |

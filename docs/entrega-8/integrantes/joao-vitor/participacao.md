@@ -1,0 +1,53 @@
+# Participação nas Inspeções – João Vitor
+
+## Tabela de contribuição
+
+**Tabela 1 – Contribuição no artefato Participação nas Inspeções – João Vitor**
+
+| Integrante | Contribuição | Atividade (link) | Gravação (link) |
+| --- | --- | --- | --- |
+| Alexandre Vilar Valadares Fonsêca | Não se aplica (atividade individual) | — | — |
+| Gabriel Robson Nunes Neiva da Silva (ex-integrante) | Não se aplica (atividade individual) | — | — |
+| Henrique Schneider Fernandes da Rosa | Organização da página a partir dos registros do site | [Participação nas Inspeções – João Vitor](participacao.md) | [Reunião de 22/11/2026](https://youtu.be/PXa3Pye4lW4) |
+| João Vitor Tavares de Sá Lima | — | — | — |
+
+Fonte: elaborado pelo autor (2026).
+
+## Histórico de versões
+
+**Tabela 2 – Histórico de versões do artefato Participação nas Inspeções – João Vitor**
+
+| Data | Versão | Descrição | Autor(es) | Revisor(es) |
+| --- | --- | --- | --- | --- |
+| 30/11/2026 | 1.0 | Criação da página com a participação nas inspeções | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
+
+Fonte: elaborado pelo autor (2026).
+
+## 1. Introdução
+
+Esta página registra o papel de João Vitor Tavares de Sá Lima em cada inspeção da Entrega 8, de acordo com as tabelas de contribuição e as gravações publicadas.
+
+## 2. Participação
+
+**Tabela 3 – Participação de João Vitor nas inspeções**
+
+| Inspeção | Papel registrado | Página | Gravação |
+| --- | --- | --- | --- |
+| Inspeção do Grupo 03 (22/11/2026) | Participação na reunião gravada, como leitor dos itens | [Página](../../inspecao-grupo-03.md) | [Vídeo](https://youtu.be/PXa3Pye4lW4) |
+| Inspeção do Grupo 02 | Sem registro | [Página](../../inspecao-grupo-02.md) | — |
+| Inspeção do Grupo 05 | Sem registro | [Página](../../inspecao-grupo-05.md) | — |
+
+Fonte: elaborado pelo autor (2026), a partir das páginas de inspeção.
+
+## 3. O que falta
+
+!!! warning "Ação de João Vitor"
+    **[AÇÃO DO INTEGRANTE: participar da reunião gravada de inspeção dos grupos 05 e 02, prevista para depois da reunião do próprio grupo, e registrar o link e o papel nesta página.]**
+
+## Referências
+
+SALES, André Barros de. *Plano de Ensino*: Interação Humano Computador (FGA0173), 02/2026, Turma 01, v1. Brasília: Universidade de Brasília, 2026.
+
+## Agradecimentos e uso de IA generativa
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para montar esta página a partir das listas de inspeção e dos registros já publicados, sem alterar avaliações. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

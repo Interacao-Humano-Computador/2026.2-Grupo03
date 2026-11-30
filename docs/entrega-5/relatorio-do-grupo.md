@@ -34,6 +34,7 @@ Fonte: elaborado pelos autores (2026), com base no histórico de versões do rel
 | 25/10/2026 | 2.0 | Complementação dos dados das sessões de Alexandre, limitações do piloto e planejamento provisório até 28/10 | Alexandre Vilar, com apoio do ChatGPT | João Vitor |
 | 10/11/2026 | 2.1 | Substituição do revisor genérico ou vazio por Gabriel Robson no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
 | 22/11/2026 | 2.2 | Troca do revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar e João Vitor no histórico de versões; sinalização dos ex-integrantes na tabela de contribuição | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
+| 29/11/2026 | 2.3 | Inclusão de legenda, chamada e fonte nas três tabelas da preparação de Alexandre Vilar (Tabelas 17, 18 e 22), renumeração das tabelas seguintes (19 a 23) e separação das referências em seção própria | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
 
 Fonte: elaborado pelos autores (2026).
 
@@ -570,6 +571,10 @@ Fonte: Elaborado pelos autores (2026).
 
 A preparação da parte de Alexandre utiliza o [HTA do redesign de vistoria](integrantes/alexandre-vilar/hta-redesign.md) e os resultados de P2. O escopo disponível permite definir os seguintes cenários e telas; a construção e as sessões ainda não estão registradas como realizadas.
 
+A Tabela 17 resume os cenários, os objetivos, os materiais e as evidências previstas.
+
+**Tabela 17 – Preparação dos cenários do protótipo de papel de Alexandre Vilar**
+
 | Cenário proposto | Objetivos do redesign | Material a preparar | Evidência que se pretende coletar |
 | --- | --- | --- | --- |
 | Precisa providenciar a vistoria para transferir o veículo e quer identificar o serviço e seus requisitos | 1 e 2 | Acesso por finalidade e orientações/dados solicitados | Se a pessoa entende a finalidade e a próxima ação sem ajuda |
@@ -584,12 +589,18 @@ O autor pretende realizar o piloto e as sessões **até 28/10/2026, possivelment
 
 **Apoio e revisão:** João Vitor dará apoio e foi indicado como revisor previsto. A distribuição de papéis proposta é Alexandre como “computador”, simulando as telas, e João Vitor como observador responsável pelas anotações; a divisão deverá ser confirmada antes das sessões. Não há revisão concluída registrada. Permanecem a definir o tempo estimado das tarefas e os recursos específicos de registro do protótipo.
 
+A Tabela 18 mostra a situação de cada atividade dessa preparação.
+
+**Tabela 18 – Atividades de Alexandre Vilar na preparação da avaliação**
+
 | Atividade de Alexandre | Base disponível | Situação |
 | --- | --- | --- |
 | Preparar as telas e partes móveis | Objetivos 1–5 do redesign e cenários acima | Escopo definido; construção não comprovada |
 | Definir participantes, papéis e logística | Meta provisória de duas pessoas habilitadas; possível retorno de P2; apoio de João Vitor | Até 28/10/2026 e casa de Alexandre são previsões provisórias; confirmar participantes, horários, local e papéis |
 | Ensaiar a avaliação | Método coletivo e roteiro a adaptar ao protótipo | Piloto futuro a planejar; não é o piloto do storyboard já realizado |
 | Realizar as sessões e registrar os achados | Cenários e critérios de compreensão/execução | Sem datas ou registros de execução disponíveis |
+
+Fonte: elaborado pelos autores (2026), a partir dos materiais de Alexandre Vilar na Entrega 5.
 
 ## 4. Planejamento do Relato dos Resultados da Avaliação do Protótipo de Papel
 
@@ -615,9 +626,9 @@ Fonte: BARBOSA; SILVA (2010, pp. 361–362).
 
 ### 4.2. Modelo da Lista de Problemas Corrigidos durante os Ciclos de Avaliação
 
-A Tabela 17 apresenta o modelo para registrar os problemas corrigidos no protótipo entre uma sessão e outra.
+A Tabela 19 apresenta o modelo para registrar os problemas corrigidos no protótipo entre uma sessão e outra.
 
-**Tabela 17 – Modelo da lista de problemas corrigidos**
+**Tabela 19 – Modelo da lista de problemas corrigidos**
 
 | ID | Local (tela e elemento) | Fatores de usabilidade prejudicados | Descrição e justificativa | Correção realizada no protótipo | Voltou a ocorrer após a correção? |
 | --- | --- | --- | --- | --- | --- |
@@ -627,9 +638,9 @@ Fonte: Elaborado pelos autores com base em Barbosa e Silva (2010, cap. 10, p. 36
 
 ### 4.3. Modelo da Lista de Problemas Não Corrigidos e Prioridade de Correção
 
-A Tabela 18 apresenta o modelo para os problemas que permanecerem ao final das sessões, com a prioridade de correção definida pela escala da Tabela 7.
+A Tabela 20 apresenta o modelo para os problemas que permanecerem ao final das sessões, com a prioridade de correção definida pela escala da Tabela 7.
 
-**Tabela 18 – Modelo da lista de problemas não corrigidos**
+**Tabela 20 – Modelo da lista de problemas não corrigidos**
 
 | ID | Local (tela e elemento) | Fatores de usabilidade prejudicados | Descrição e justificativa | Prioridade (gravidade 1–4 e frequência) | Sugestão de correção |
 | --- | --- | --- | --- | --- | --- |
@@ -639,9 +650,9 @@ Fonte: Elaborado pelos autores com base em Barbosa e Silva (2010, cap. 10, p. 36
 
 ### 4.4. Cronograma do Planejamento do Relato por Integrante
 
-Cada integrante acrescenta à Tabela 19 as tarefas e as datas do seu relato. As linhas atuais são de Henrique Schneider: o relato dele seguirá a estrutura da seção 4.1, registrará os problemas nos modelos das Tabelas 17 e 18 e identificará os participantes apenas por códigos, como prevê a seção 3.5.
+Cada integrante acrescenta à Tabela 21 as tarefas e as datas do seu relato. As linhas atuais são de Henrique Schneider: o relato dele seguirá a estrutura da seção 4.1, registrará os problemas nos modelos das Tabelas 19 e 20 e identificará os participantes apenas por códigos, como prevê a seção 3.5.
 
-**Tabela 19 – Cronograma do relato dos resultados por integrante**
+**Tabela 21 – Cronograma do relato dos resultados por integrante**
 
 | Tarefa | Integrante | Início | Fim |
 | --- | --- | --- | --- |
@@ -652,7 +663,11 @@ Cada integrante acrescenta à Tabela 19 as tarefas e as datas do seu relato. As 
 
 Fonte: Elaborado pelos autores (2026).
 
-**Parte de Alexandre Vilar:** o relato do protótipo utilizará a estrutura da seção 4.1 e os modelos das Tabelas 17 e 18, separando problemas corrigidos entre sessões dos que permanecerem. As evidências serão vinculadas às telas, às tarefas e aos códigos dos participantes. O autor prevê provisoriamente realizar as sessões até 28/10/2026; não definiu as datas da análise, da redação e da publicação do relato. João Vitor foi indicado como revisor previsto. As etapas abaixo não são apresentadas como executadas.
+**Parte de Alexandre Vilar:** o relato do protótipo utilizará a estrutura da seção 4.1 e os modelos das Tabelas 19 e 20, separando problemas corrigidos entre sessões dos que permanecerem. As evidências serão vinculadas às telas, às tarefas e aos códigos dos participantes. O autor prevê provisoriamente realizar as sessões até 28/10/2026; não definiu as datas da análise, da redação e da publicação do relato. João Vitor foi indicado como revisor previsto. As etapas abaixo não são apresentadas como executadas.
+
+A Tabela 22 traz as etapas desse relato.
+
+**Tabela 22 – Cronograma do relato da parte de Alexandre Vilar**
 
 | Tarefa | Integrante | Início | Fim |
 | --- | --- | --- | --- |
@@ -665,9 +680,9 @@ Fonte: etapas derivadas da estrutura coletiva do relato; datas dependem da defin
 
 ## 5. Cronograma Executado
 
-A Tabela 20 registra as atividades realmente executadas nesta entrega, com o responsável e as datas de início e fim, para comparação com o cronograma planejado na Entrega 1.
+A Tabela 23 registra as atividades realmente executadas nesta entrega, com o responsável e as datas de início e fim, para comparação com o cronograma planejado na Entrega 1.
 
-**Tabela 20 – Cronograma executado da Entrega 5**
+**Tabela 23 – Cronograma executado da Entrega 5**
 
 | Atividade | Responsável | Início | Fim | Situação |
 | --- | --- | --- | --- | --- |
@@ -691,7 +706,7 @@ Fonte: Elaborado pelos autores (2026).
 
 Esta entrega fecha o ciclo iniciado na Entrega 4: os storyboards e a HTA, planejados com o framework DECIDE, foram avaliados com participantes compatíveis com os perfis de usuário do projeto, e os problemas encontrados foram organizados em uma lista priorizada e em um planejamento de reprojeto. Por ser formativa, a avaliação permitiu discutir problemas de interação do portal do Detran-DF a um custo baixo, antes da construção de qualquer protótipo. O planejamento da avaliação do protótipo de papel prepara a próxima etapa, em que as correções propostas serão representadas em telas e testadas com usuários.
 
-## Agradecimentos, Uso de IA, Ferramentas e Referências Bibliográficas
+## Agradecimentos, uso de IA e ferramentas
 
 ### 1. Agradecimentos
 
@@ -706,7 +721,7 @@ A realização desta Quinta Entrega do projeto de Interação Humano-Computador 
 
 Em conformidade com o Código de Conduta da Sociedade Brasileira de Computação adotado no Plano de Ensino (SALES, 2026a, p. 3), declaramos o uso de ferramentas de Inteligência Artificial generativa nesta entrega. O conteúdo, as decisões metodológicas e a validação final dos artefatos são de responsabilidade do grupo.
 
-- **Claude (Anthropic):** utilizado na estruturação dos capítulos deste relatório, na redação das seções coletivas, na elaboração das tabelas-modelo, na conferência das citações de Barbosa e Silva (2010) e de Preece, Rogers e Sharp (2005), na formatação do documento e na elaboração de um storyboard de referência. Em 25/10/2026, a pedido de Henrique Schneider, também foi utilizado para redigir a parte dele no planejamento da avaliação do protótipo de papel (seção 3.8.1 e linhas de Henrique nas Tabelas 16 e 19) a partir da HTA e do storyboard do autor, e para recortar a página 358 de Barbosa e Silva (2010) usada na Figura 15; as datas, o número de participantes e a construção do protótipo foram definidos pelo autor. Ainda em 25/10/2026, foi utilizado para organizar os resultados da entrevista de P3 (storyboard de Henrique Schneider) a partir da transcrição automática e da gravação da sessão, preenchendo a seção 1.4.1 e as linhas de P3 e de Henrique nas Tabelas 4, 6, 8, 9, 12 e 13; a gravidade dos problemas PS02 a PS05 é uma proposta a confirmar pelo autor. Na parte de Henrique Schneider, também foi utilizado para redigir as análises do Fluxo 3 nas seções 1.6, 2.5 e 2.7, verificar a HTA do Fluxo 3 com os critérios da Tabela 10 (Tabela 12 e PH03), registrar as atividades de Henrique no cronograma executado (Tabela 20) e anonimizar a transcrição da entrevista de P3. Também organizou os resultados da segunda entrevista de Henrique (P4), atualizou as tabelas e análises correspondentes e retirou do relatório os textos de instrução que restavam (“inserir aqui”, “a preencher”).
+- **Claude (Anthropic):** utilizado na estruturação dos capítulos deste relatório, na redação das seções coletivas, na elaboração das tabelas-modelo, na conferência das citações de Barbosa e Silva (2010) e de Preece, Rogers e Sharp (2005), na formatação do documento e na elaboração de um storyboard de referência. Em 25/10/2026, a pedido de Henrique Schneider, também foi utilizado para redigir a parte dele no planejamento da avaliação do protótipo de papel (seção 3.8.1 e linhas de Henrique nas Tabelas 16 e 19) a partir da HTA e do storyboard do autor, e para recortar a página 358 de Barbosa e Silva (2010) usada na Figura 15; as datas, o número de participantes e a construção do protótipo foram definidos pelo autor. Ainda em 25/10/2026, foi utilizado para organizar os resultados da entrevista de P3 (storyboard de Henrique Schneider) a partir da transcrição automática e da gravação da sessão, preenchendo a seção 1.4.1 e as linhas de P3 e de Henrique nas Tabelas 4, 6, 8, 9, 12 e 13; a gravidade dos problemas PS02 a PS05 é uma proposta a confirmar pelo autor. Na parte de Henrique Schneider, também foi utilizado para redigir as análises do Fluxo 3 nas seções 1.6, 2.5 e 2.7, verificar a HTA do Fluxo 3 com os critérios da Tabela 10 (Tabela 12 e PH03), registrar as atividades de Henrique no cronograma executado (Tabela 23) e anonimizar a transcrição da entrevista de P3. Também organizou os resultados da segunda entrevista de Henrique (P4), atualizou as tabelas e análises correspondentes e retirou do relatório os textos de instrução que restavam (“inserir aqui”, “a preencher”).
 - **Gemini (Google):** utilizado na validação do documento e na redação dos relatórios de entrevistas
 
 - **ChatGPT (OpenAI), na parte de Alexandre Vilar:** utilizado na organização do relato individual a partir da transcrição automática e, nesta atualização, no preenchimento das Tabelas 5, 6, 8, 9 e 11–13, na conferência documental do Fluxo 5, no registro das evidências e no escopo preparatório do protótipo. A classificação PS08 é uma proposta de julgamento a revisar, não uma medição. Perfil e data da sessão foram sincronizados com a Tabela 4 já publicada; não foram inventados dados de recrutamento, local, modalidade ou datas futuras. A revisão por outro integrante ainda não está registrada para esta contribuição.
@@ -718,7 +733,7 @@ Em conformidade com o Código de Conduta da Sociedade Brasileira de Computação
 - **Microsoft Teams:** reuniões de alinhamento e gravação das sessões e apresentações.
 - Claude (Anthropic) e Microsoft Teams, no material de Henrique Schneider: o storyboard foi desenhado com o Claude e exportado em PDF, e a entrevista foi gravada e transcrita automaticamente pelo Teams; o protótipo de papel será feito com folhas, canetas e notas adesivas.
 
-### 4. Referências Bibliográficas
+## Referências
 
 ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. **NBR 6023**: informação e documentação: referências: elaboração. Rio de Janeiro: ABNT, 2018.
 
@@ -771,3 +786,5 @@ SNYDER, Carolyn. **Paper prototyping**: the fast and easy way to design and refi
 Em 10/11/2026 e 15/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para substituir, no histórico de versões, o revisor genérico ou vazio por Gabriel Robson, indicado por Henrique Schneider como revisor, sem alterar o conteúdo da página. O uso de IA generativa pelos autores no conteúdo desta página.
 
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para trocar o revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar e João Vitor no histórico de versões e sinalizar os ex-integrantes na tabela de contribuição; os revisores foram indicados por Henrique Schneider. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 29/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir legenda, chamada e fonte em três tabelas, renumerar as tabelas seguintes e separar as referências em seção própria, sem alterar o conteúdo. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
