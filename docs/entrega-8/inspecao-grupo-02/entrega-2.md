@@ -77,7 +77,7 @@ Extensão: 7 páginas. Leitura textual realizada; critérios dependentes de insp
 | G2 | Autor e revisor | A confirmar | Revisor: não localizado. | Registrar autor e revisor reais por versão; não atribuir revisão ainda não feita. |
 | G3 | Referências com página | Não se aplica | Unidade administrativa ou instrumento operacional… | — |
 | G4 | Legenda, fonte e chamada | A confirmar | PDF com 7 páginas e 1 ocorrências de imagens; a extração textual não prova legenda, fonte e chamada de cada… | Conferir visualmente todas as tabelas e figuras do PDF. |
-| G5 | Introdução | Conforme | Abertura do documento: “Felipe Lopes Pedroza · Matrícula 231026330 · Grupo 2 · IHC — UnB Gama Página 1…” | — |
+| G5 | Introdução | Conforme | Abertura do documento: “Felipe Lopes Pedroza · Matrícula [omitida] · Grupo 2 · IHC — UnB Gama Página 1…” | — |
 | G6 | Tabela de contribuição | A confirmar | Há indicação textual de contribuições no PDF. | Conferir a tabela e os responsáveis por cada parte. |
 | G7 | Declaração de IA | Não conforme | Não localizei declaração de uso ou não uso de IA nesta unidade. | Declarar ferramentas e usos reais, ou declarar que não houve uso; evitar deduzir a… |
 | G8 | Texto finalizado | A confirmar | Não detectei marcadores inequívocos; revisão semântica integral do texto pendente. | Conferir exemplos residuais e frases incompletas. |
@@ -1994,7 +1994,7 @@ Extensão: 7 páginas. Leitura textual realizada; critérios dependentes de insp
 | G2 | Autor e revisor | A confirmar | Revisor: não localizado. | Registrar autor e revisor reais por versão; não atribuir revisão ainda não feita. |
 | G3 | Referências com página | Não se aplica | Unidade administrativa ou instrumento operacional… | — |
 | G4 | Legenda, fonte e chamada | A confirmar | PDF com 7 páginas e 1 ocorrências de imagens; a extração textual não prova legenda, fonte e chamada de cada… | Conferir visualmente todas as tabelas e figuras do PDF. |
-| G5 | Introdução | Conforme | Abertura do documento: “Felipe Lopes Pedroza · Matrícula 231026330 · Grupo 2 · IHC — UnB Gama Página 1…” | — |
+| G5 | Introdução | Conforme | Abertura do documento: “Felipe Lopes Pedroza · Matrícula [omitida] · Grupo 2 · IHC — UnB Gama Página 1…” | — |
 | G6 | Tabela de contribuição | A confirmar | Há indicação textual de contribuições no PDF. | Conferir a tabela e os responsáveis por cada parte. |
 | G7 | Declaração de IA | Não conforme | Não localizei declaração de uso ou não uso de IA nesta unidade. | Declarar ferramentas e usos reais, ou declarar que não houve uso; evitar deduzir a… |
 | G8 | Texto finalizado | A confirmar | Não detectei marcadores inequívocos; revisão semântica integral do texto pendente. | Conferir exemplos residuais e frases incompletas. |

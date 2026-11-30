@@ -367,7 +367,7 @@ Registro de versão localizado: 1.0 \| 23/10/2026 \| Publicação de Anexos A a 
 | P6 | Declaração conforme SBC | Não conforme | Não há declaração local suficiente para identificar ferramentas e usos. | Declarar ferramentas e partes apoiadas por IA e manter autoria/responsabilidade… |
 | P7 | Participação da equipe | Não se aplica | Ver capa da entrega e T-FINAL: critério coletivo. | — |
 | P8 | Tópicos do projeto final | Não se aplica | Ver capa da entrega e T-FINAL: critério coletivo. | — |
-| C2 | O planejamento explicita procedimentos ou registros a produzir? [Barbosa; Silva, 2010, pp. 306–312] | Conforme | Trecho: “Anexos A a C: termo, questionário e instruções Autor: Matheus do Vale Lameira, matrícula 202070064 ·…” | — |
+| C2 | O planejamento explicita procedimentos ou registros a produzir? [Barbosa; Silva, 2010, pp. 306–312] | Conforme | Trecho: “Anexos A a C: termo, questionário e instruções Autor: Matheus do Vale Lameira, matrícula [omitida] ·…” | — |
 
 Fonte: artefato vinculado.
 
@@ -571,7 +571,7 @@ Registro de versão localizado: 1.1 \| 19/11/2026 \| Correção da coluna de tab
 | G2 | Autor e revisor | Conforme | Revisor nominal registrado: Matheus do Vale Lameira Funcionalidade: Gerenciador de Faltas. O registro não… | — |
 | G3 | Referências com página | Não conforme | Há fundamentação bibliográfica, mas não localizei página nas citações desta unidade. | Acrescentar os localizadores das passagens e conferir correspondência com a edição… |
 | G4 | Legenda, fonte e chamada | A confirmar | Os 3 objetos têm legenda e fonte próximas; as chamadas textuais exigem conferência. | Conferir a chamada e o vínculo correto de cada legenda e fonte. |
-| G5 | Introdução | Conforme | Abertura: “Este documento reúne a parte individual de Felipe Lopes Pedroza (231026330) na Etapa 5 do Projeto…” | — |
+| G5 | Introdução | Conforme | Abertura: “Este documento reúne a parte individual de Felipe Lopes Pedroza ([omitida]) na Etapa 5 do Projeto…” | — |
 | G6 | Tabela de contribuição | Não conforme | Não localizei tabela de contribuição nesta unidade. | Adicionar tabela nominal, ou remissão explícita à tabela central com a contribuição… |
 | G7 | Declaração de IA | Conforme | Registro localizado: Pedroza (2026). 3. Declaração sobre o uso de IA Generativa A ferramenta de IA Generativa… | — |
 | G8 | Texto finalizado | A confirmar | Não detectei marcadores inequívocos; revisão semântica integral do texto pendente. | Conferir exemplos residuais e frases incompletas. |
@@ -633,7 +633,7 @@ Registro de versão localizado: 0.3 \| 23/10/2026 \| Inclusão do link do vídeo
 | G2 | Autor e revisor | Não conforme | Revisor: a definir (validação pendente) Funcionalidade: Avaliação de Disciplinas. | Registrar autor e revisor reais por versão; não atribuir revisão ainda não feita. |
 | G3 | Referências com página | Não conforme | Há fundamentação bibliográfica, mas não localizei página nas citações desta unidade. | Acrescentar os localizadores das passagens e conferir correspondência com a edição… |
 | G4 | Legenda, fonte e chamada | A confirmar | Os 3 objetos têm legenda e fonte próximas; as chamadas textuais exigem conferência. | Conferir a chamada e o vínculo correto de cada legenda e fonte. |
-| G5 | Introdução | Conforme | Abertura: “Este documento reúne a parte individual de Victor Andreozzi de La Rocque Couto (221029285) na…” | — |
+| G5 | Introdução | Conforme | Abertura: “Este documento reúne a parte individual de Victor Andreozzi de La Rocque Couto ([omitida]) na…” | — |
 | G6 | Tabela de contribuição | Não conforme | Não localizei tabela de contribuição nesta unidade. | Adicionar tabela nominal, ou remissão explícita à tabela central com a contribuição… |
 | G7 | Declaração de IA | Conforme | Registro localizado: e Couto (2026). 3. Declaração sobre o uso de IA Generativa A ferramenta de IA Generativa… | — |
 | G8 | Texto finalizado | A confirmar | Não detectei marcadores inequívocos; revisão semântica integral do texto pendente. | Conferir exemplos residuais e frases incompletas. |

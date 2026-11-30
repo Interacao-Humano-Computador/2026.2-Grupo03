@@ -761,7 +761,7 @@ Registro de versão localizado: 0.2 \| 03/11/2026 \| Atualização com a versão
 | P6 | Declaração conforme SBC | Não conforme | Não há declaração local suficiente para identificar ferramentas e usos. | Declarar ferramentas e partes apoiadas por IA e manter autoria/responsabilidade… |
 | P7 | Participação da equipe | Não se aplica | Ver capa da entrega e T-FINAL: critério coletivo. | — |
 | P8 | Tópicos do projeto final | Não se aplica | Ver capa da entrega e T-FINAL: critério coletivo. | — |
-| C2 | O planejamento explicita procedimentos ou registros a produzir? [Barbosa; Silva, 2010, pp. 306–312] | Conforme | Trecho: “Anexos A a C: termos, questionário e instruções Autor: Matheus do Vale Lameira, matrícula 202070064…” | — |
+| C2 | O planejamento explicita procedimentos ou registros a produzir? [Barbosa; Silva, 2010, pp. 306–312] | Conforme | Trecho: “Anexos A a C: termos, questionário e instruções Autor: Matheus do Vale Lameira, matrícula [omitida]…” | — |
 
 Fonte: artefato vinculado.
 
