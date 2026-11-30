@@ -1,4 +1,4 @@
-# Documento de Inspeção do Grupo -1 - Grupo 1
+# Entrega 4 – Inspeção do Grupo 01
 
 **Projeto da Disciplina de Interação Humano-Computador (2026.2)**
 Campus Darcy Ribeiro / Faculdade de Ciências da Tecnologia (FCTE) — Turma 01
@@ -42,6 +42,7 @@ Fonte: Elaborado pelos autores (2026), com base na ata da Reunião 02.
 | 30/11/2026 | 1.10 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
 | 30/11/2026 | 1.11 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
 
+| 30/11/2026 | 1.12 | Retirada de “+1” e “-1” do título, para a aba Inspeção da entrega usar só o número do grupo | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
 Fonte: Elaborado pelos autores (2026).
 
 ---
@@ -284,3 +285,5 @@ Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para juntar
 Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para preencher os campos de revisor que estavam por verificar com o nome sorteado entre Alexandre Vilar e João Vitor, marcado como “revisão pendente”; nenhuma revisão foi registrada como feita. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
 
 Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para retirar “+1” e “-1” do título desta página, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

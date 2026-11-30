@@ -6,10 +6,10 @@
 
 | Integrante | Contribuição | Atividade (link) | Gravação (link) |
 | --- | --- | --- | --- |
-| Alexandre Vilar Valadares Fonsêca | Elaboração da Lista de Inspeção G02, no mesmo formato, para a inspeção do Grupo 02 | [Inspeção do Grupo 02](inspecao-grupo-02.md) | — |
+| Alexandre Vilar Valadares Fonsêca | Elaboração da Lista de Inspeção G02, no mesmo formato, para a inspeção do Grupo 02; itens F4 a F6 propostos em 30/11/2026, com autoria pendente de confirmação | [Inspeção do Grupo 02](inspecao-grupo-02.md); [Itens F4 a F6](#6-itens-do-grupo-com-autor-e-fonte) | — |
 | Gabriel Robson Nunes Neiva da Silva (ex-integrante) | — | — | — |
-| Henrique Schneider Fernandes da Rosa | Montagem da lista usada no próprio grupo (19 e 22/11/2026) e registro do processo e do embasamento (30/11/2026) | [Criação da Lista de Verificação](criacao-da-lista.md); [Material da inspeção](inspecao-fagan/index.md) | — |
-| João Vitor Tavares de Sá Lima | — | — | — |
+| Henrique Schneider Fernandes da Rosa | Montagem da lista usada no próprio grupo (19 e 22/11/2026) e registro do processo e do embasamento (30/11/2026); autoria dos itens F1 a F3 (30/11/2026) | [Criação da Lista de Verificação](criacao-da-lista.md); [Material da inspeção](inspecao-fagan/index.md); [Itens F1 a F3](#6-itens-do-grupo-com-autor-e-fonte) | — |
+| João Vitor Tavares de Sá Lima | Itens F7 a F9, propostos em 30/11/2026, com autoria pendente de confirmação | [Itens F7 a F9](#6-itens-do-grupo-com-autor-e-fonte) | — |
 
 Fonte: elaborado pelos autores (2026), a partir das páginas de inspeção.
 
@@ -22,11 +22,12 @@ Fonte: elaborado pelos autores (2026), a partir das páginas de inspeção.
 | 30/11/2026 | 1.0 | Criação da página com o embasamento teórico e o registro do processo de criação da lista de verificação | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
 | 30/11/2026 | 1.1 | Atualização do limite sobre o critério do item G4 | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
 
+| 30/11/2026 | 1.2 | Inclusão dos itens F1 a F9, com autor, fonte e foto do trecho (Seção 6), para cumprir as três regras das listas de verificação | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
 Fonte: elaborado pelo autor (2026).
 
 ## 1. Introdução
 
-Esta página explica como a lista de verificação da Entrega 8 foi criada e em que fontes cada decisão se apoia. Ela complementa o [relatório da entrega](relatorio.md) e o [material conceitual da inspeção de Fagan](inspecao-fagan/index.md). A Seção 2 traz o embasamento teórico, a Seção 3 o processo seguido, a Seção 4 a lista resultante e a Seção 5 os limites. A página foi escrita em 30/11/2026, depois da aplicação da lista, a partir dos registros publicados no site.
+Esta página explica como a lista de verificação da Entrega 8 foi criada e em que fontes cada decisão se apoia. Ela complementa o [relatório da entrega](relatorio.md) e o [material conceitual da inspeção de Fagan](inspecao-fagan/index.md). A Seção 2 traz o embasamento teórico, a Seção 3 o processo seguido, a Seção 4 a lista resultante, a Seção 5 os limites e a Seção 6 os itens do grupo com autor e fonte. A página foi escrita em 30/11/2026, depois da aplicação da lista, a partir dos registros publicados no site.
 
 ## 2. Embasamento teórico
 
@@ -172,6 +173,32 @@ Fonte: elaborado pelo autor (2026), a partir das listas publicadas.
 !!! warning "Ação do grupo"
     **[AÇÃO DO INTEGRANTE: discutir em reunião os itens V e o critério do G4 e registrar a decisão no histórico desta página.]**
 
+## 6. Itens do grupo com autor e fonte
+
+Em 30/11/2026, o grupo definiu três regras para toda lista de verificação: (1) cada integrante contribui com pelo menos 3 itens; (2) toda questão tem autor; e (3) toda questão tem fonte no formato do projeto, com obra, capítulo, seção e página e a foto do trecho em um bloco recolhível. Os itens gerais e os itens P, C, E e V da lista da Entrega 8 (Tabelas 4 e 5) vêm do Plano de Ensino, das listas das entregas e das avaliações da monitoria, e não têm autor individual; os itens V foram escritos na verificação final de 30/11/2026. Por isso foram criados 9 itens sobre a própria lista e sobre a inspeção, 3 por integrante, apoiados nas fotos já reunidas na Seção 2 (Figuras 1 a 10). Eles **ainda não foram aplicados** aos artefatos.
+
+!!! warning "Ação dos integrantes"
+    **[AÇÃO DO INTEGRANTE: Alexandre Vilar e João Vitor Tavares de Sá Lima devem ler os itens que levam a marca “(autoria pendente de confirmação)”, confirmar a autoria ou trocá-los por itens próprios e retirar a marca. Até lá, esses itens são propostas e não contam como trabalho feito por eles.]**
+
+O Quadro 1 reúne os itens: F1 a F3 de Henrique Schneider, F4 a F6 de Alexandre Vilar e F7 a F9 de João Vitor Tavares de Sá Lima.
+
+**Quadro 1 – Itens elaborados pelo Grupo 03 para a lista da Entrega 8 em 30/11/2026**
+
+| ID | Questão | Fonte | Autor do item |
+| :---: | --- | --- | --- |
+| F1 | A lista de cada artefato parte da lista sugerida no Plano de Ensino e foi melhorada pelo grupo com itens próprios do artefato? | Sales (2026, p. 8); foto na Figura 8 | Henrique Schneider Fernandes da Rosa |
+| F2 | Cada item de conteúdo criado pelo grupo traz a referência bibliográfica da fonte, a foto do texto da referência e o nome do autor do item? | Sales (2026, p. 9); foto na Figura 9 | Henrique Schneider Fernandes da Rosa |
+| F3 | A lista registra, para cada item, a avaliação (Conforme, Não conforme ou Não se aplica), a descrição do problema e a sugestão de ação corretiva, como nas colunas do modelo de lista de verificação da disciplina? | Modelo ([20--], p. 1); foto na Figura 10 | Henrique Schneider Fernandes da Rosa |
+| F4 | A lista classifica cada defeito encontrado (por exemplo, em ausência, inconsistência ou forma), como pede a característica de classificação dos defeitos da inspeção? | Univesp ([20--], aula 06, 15:26); foto na Figura 3 | Alexandre Vilar Valadares Fonsêca (autoria pendente de confirmação) |
+| F5 | A inspeção usa uma lista de verificação (revisão baseada em lista) para identificar problemas de forma sistemática em cada artefato? | Washizaki (2024, cap. 12, seç. 3.4.5, p. 12-14); foto na Figura 1 | Alexandre Vilar Valadares Fonsêca (autoria pendente de confirmação) |
+| F6 | A lista orienta o inspetor a concentrar a atenção em aspectos específicos do artefato revisado, em vez de uma leitura livre? | Washizaki (2024, cap. 1, seç. 5.1, p. 1-16); foto na Figura 2 | Alexandre Vilar Valadares Fonsêca (autoria pendente de confirmação) |
+| F7 | A verificação de cada artefato responde se há algo errado em termos de notação, processo ou procedimentos e se o artefato está de acordo com o que se espera dele? | Serrano e Serrano ([20--], slide 16); foto na Figura 4 | João Vitor Tavares de Sá Lima (autoria pendente de confirmação) |
+| F8 | A inspeção descobre defeitos em documentos, com os papéis dos membros da equipe e os resultados a produzir definidos antes da reunião? | Serrano e Serrano ([20--], slide 19); foto na Figura 5 | João Vitor Tavares de Sá Lima (autoria pendente de confirmação) |
+| F9 | A inspeção segue os seis passos de Fagan (planejamento, visão geral, preparação, inspeção, correção e acompanhamento), com o registro de em que passo cada resultado foi obtido? | Serrano e Serrano ([20--], slide 21); foto na Figura 6 | João Vitor Tavares de Sá Lima (autoria pendente de confirmação) |
+
+Fonte: elaborado pelos autores (2026), com Sales (2026), Modelo ([20--]), Washizaki (2024), Serrano e Serrano ([20--]) e Univesp ([20--]).
+
+
 ## Referências
 
 BARBOSA, Simone Diniz Junqueira; SILVA, Bruno Santana da. *Interação Humano-Computador*. Rio de Janeiro: Elsevier, 2010.
@@ -191,3 +218,5 @@ WASHIZAKI, Hironori (ed.). *Guide to the Software Engineering Body of Knowledge 
 Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para localizar nos materiais da disciplina os trechos sobre listas de verificação, recortar as fotos, desenhar o diagrama e redigir a página a partir dos registros da inspeção, a ser conferida pelo autor. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
 
 Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para atualizar o limite sobre o critério do item G4. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para propor os itens F1 a F9 a partir das fontes e das fotos já reunidas nesta página e conferir a correspondência de cada item com a figura que o fundamenta. Os itens F4 a F9 foram propostos para Alexandre Vilar e João Vitor Tavares de Sá Lima e dependem da confirmação deles; a ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

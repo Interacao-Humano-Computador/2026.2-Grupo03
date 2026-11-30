@@ -28,6 +28,7 @@ Fonte: elaborado pelos autores (2026), com base nas páginas de verificação de
 | 29/11/2026 | 2.5 | Correção da tabela do histórico, que estava partida por uma linha em branco | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
 | 30/11/2026 | 2.6 | Separação por grupo inspecionado (Tabela 3 e uma página por grupo), inclusão das listas individuais de Henrique Schneider no Quadro 2 e passagem da lista do Projeto Final para a aba da Entrega 8 | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
 | 30/11/2026 | 2.7 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 2.8 | Inclusão das regras das listas e do Quadro 5 de conferência (seção 7), remoção de “+1” e “-1” dos nomes dos grupos e referência à aba Inspeção de cada entrega | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
 
 Fonte: elaborado pelos autores (2026).
 
@@ -100,7 +101,7 @@ Fonte: elaborado pelos autores (2026), com base nas páginas de material dos int
 
 ## 4. Inspeções por grupo
 
-Cada grupo inspecionado ou a inspecionar tem a própria página, reunida na Tabela 3.
+Cada grupo inspecionado ou a inspecionar tem a própria página, reunida na Tabela 3. Em cada entrega, a aba Inspeção traz a inspeção do Grupo 03 e a do grupo inspecionado.
 
 **Tabela 3 – Grupos inspecionados pelo Grupo 03**
 
@@ -124,11 +125,11 @@ As inspeções seguem o cronograma do Plano de Ensino, que prevê a "Inspeção 
 
 | Entrega | Grupo inspecionado | Data | Gravação | Registro |
 | --- | --- | :---: | --- | --- |
-| 1 – Planejamento do Projeto | Grupo 05 (+1) | 07/09/2026 | Microsoft Teams | [Inspeção do Grupo 05](../entrega-1/verificacao/inspecao-grupo-05.md) |
-| 2 – Perfil do Usuário, Aspectos Éticos e Análise de Tarefas | Grupo 02 (-1) | 02/10/2026 | [YouTube](https://youtu.be/xNhCVgt2FE4) | [Inspeção do Grupo 02](../entrega-2/verificacao/inspecao-grupo-02.md) |
-| 3 – Princípios Gerais, Metas de Usabilidade e Guia de Estilo | Grupo 07 (+1) | 10/10/2026 | [Dupla](https://www.youtube.com/watch?v=ObXAAFdPD_I); [individual](https://youtu.be/TYv1vovnuYc) | [Inspeção do Grupo 07](../entrega-3/verificacao/inspecao-grupo-07.md) |
-| 4 – Planejamento da Avaliação do Storyboard e da Análise de Tarefas | Grupo 01 (-1) | 14/10/2026 | [YouTube](https://www.youtube.com/watch?v=uZxKqHfh_zI) | [Inspeção do Grupo 01](../entrega-4/verificacao/inspecao-grupo-01.md); [ata da Reunião 02](../atas/ata-reuniao-20261014-02.md) |
-| 5 – Avaliação do Storyboard e da Análise de Tarefas | Grupo 08 (+1) | 26/10/2026 | Gravada (ver o registro) | [Inspeção do Grupo 08](../entrega-5/verificacao/inspecao-grupo-08.md) |
+| 1 – Planejamento do Projeto | Grupo 05 | 07/09/2026 | Microsoft Teams | [Inspeção do Grupo 05](../entrega-1/verificacao/inspecao-grupo-05.md) |
+| 2 – Perfil do Usuário, Aspectos Éticos e Análise de Tarefas | Grupo 02 | 02/10/2026 | [YouTube](https://youtu.be/xNhCVgt2FE4) | [Inspeção do Grupo 02](../entrega-2/verificacao/inspecao-grupo-02.md) |
+| 3 – Princípios Gerais, Metas de Usabilidade e Guia de Estilo | Grupo 07 | 10/10/2026 | [Dupla](https://www.youtube.com/watch?v=ObXAAFdPD_I); [individual](https://youtu.be/TYv1vovnuYc) | [Inspeção do Grupo 07](../entrega-3/verificacao/inspecao-grupo-07.md) |
+| 4 – Planejamento da Avaliação do Storyboard e da Análise de Tarefas | Grupo 01 | 14/10/2026 | [YouTube](https://www.youtube.com/watch?v=uZxKqHfh_zI) | [Inspeção do Grupo 01](../entrega-4/verificacao/inspecao-grupo-01.md); [ata da Reunião 02](../atas/ata-reuniao-20261014-02.md) |
+| 5 – Avaliação do Storyboard e da Análise de Tarefas | Grupo 08 | 26/10/2026 | Gravada (ver o registro) | [Inspeção do Grupo 08](../entrega-5/verificacao/inspecao-grupo-08.md) |
 
 Fonte: elaborado pelos autores (2026), com as datas do Plano de Ensino (SALES, 2026, pp. 4–5) e dos relatórios de inspeção.
 
@@ -147,7 +148,26 @@ O Quadro 4 soma os itens de verificação que cada integrante criou para as insp
 
 Fonte: elaborado pelos autores (2026), com base nas páginas de verificação das Entregas 3 e 4.
 
-## 7. Como aplicar uma lista
+## 7. Regras das listas e conferência
+
+Em 30/11/2026, o grupo definiu três regras para toda lista de verificação: (1) cada integrante contribui com pelo menos 3 itens; (2) toda questão tem autor; e (3) toda questão tem fonte no formato do projeto, com obra, capítulo, seção e página e a foto do trecho em bloco recolhível. O Quadro 5 mostra a conferência feita pelo script `ferramentas/auditoria-listas/auditoria_listas.py`. Itens com “pend.” foram propostos para Alexandre Vilar e João Vitor Tavares de Sá Lima e dependem da confirmação deles. A Entrega 2 não cumpre as regras 2 e 3 porque o relatório entregue não registra o autor dos itens 13 a 21 nem a fonte do item 16.
+
+**Quadro 5 – Conferência das três regras das listas de verificação**
+
+| Entrega | Itens do grupo | Alexandre Vilar | Henrique Schneider | João Vitor | Regra 1 (3 itens por integrante) | Regra 2 (autor) | Regra 3 (fonte, página e foto) |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| [Entrega 1](../entrega-1/verificacao/listas.md) | 9 | 3 (3 pend.) | 3 | 3 (3 pend.) | Cumpre | Cumpre | Cumpre |
+| [Entrega 2](../entrega-2/verificacao/listas.md) | 18 | 3 (3 pend.) | 3 | 3 (3 pend.) | Cumpre | Não cumpre | Não cumpre |
+| [Entrega 3](../entrega-3/verificacao/listas.md) | 12 | 3 | 5 | 4 | Cumpre | Cumpre | Cumpre |
+| [Entrega 4](../entrega-4/verificacao/listas.md) | 11 | 3 (2 pend.) | 3 | 3 (2 pend.) | Cumpre | Cumpre | Cumpre |
+| [Entrega 5](../entrega-5/verificacao/lista-de-verificacao.md) | 36 | 3 | 26 | 4 | Cumpre | Cumpre | Cumpre |
+| [Entrega 6](../entrega-6/verificacao/lista-de-verificacao.md) | 17 | 3 (3 pend.) | 11 | 3 (3 pend.) | Cumpre | Cumpre | Cumpre |
+| [Entrega 7](../entrega-7/verificacao/lista-de-verificacao.md) | 18 | 3 (3 pend.) | 12 | 3 (3 pend.) | Cumpre | Cumpre | Cumpre |
+| [Entrega 8](../entrega-8/criacao-da-lista.md) | 9 | 3 (3 pend.) | 3 | 3 (3 pend.) | Cumpre | Cumpre | Cumpre |
+
+Fonte: elaborado pelos autores (2026), com ferramentas/auditoria-listas/auditoria_listas.py.
+
+## 8. Como aplicar uma lista
 
 1. Abra a página de listas da entrega e copie os itens que vão ser aplicados (professor, monitoria e grupo).
 2. Para cada item, registre a resposta (**Sim**, **Não** ou **Incompleto**), a evidência (link da página avaliada ou minuto do vídeo) e a versão, a data e a hora da avaliação. Registre observações quando houver erro, ausência ou necessidade de correção.
@@ -182,3 +202,5 @@ Em 29/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para juntar
 Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para criar as páginas por grupo, a Tabela 3 e as linhas das listas individuais. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
 
 Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para preencher os campos de revisor que estavam por verificar com o nome sorteado entre Alexandre Vilar e João Vitor, marcado como “revisão pendente”; nenhuma revisão foi registrada como feita. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para montar a seção 7 e o Quadro 5 a partir do resultado do script de conferência e para retirar “+1” e “-1” dos nomes dos grupos. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

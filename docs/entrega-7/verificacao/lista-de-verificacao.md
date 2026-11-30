@@ -6,12 +6,12 @@
 
 | Integrante | Contribuição | Atividade (link) | Gravação (link) |
 | --- | --- | --- | --- |
-| Alexandre Vilar Valadares Fonsêca | — | — | — |
+| Alexandre Vilar Valadares Fonsêca | Itens C13 a C15, propostos em 30/11/2026, com autoria pendente de confirmação | [Itens C13 a C15](#5-itens-do-grupo-com-autor-e-fonte) | — |
 | Gabriel Robson Nunes Neiva da Silva (ex-integrante) | — | — | — |
-| Henrique Schneider Fernandes da Rosa | Elaboração da lista: itens do desenvolvimento do projeto (Plano de Ensino), itens de conteúdo propostos para a Entrega 7 e quadros de registro das inspeções | [Lista de verificação](lista-de-verificacao.md) | — |
-| João Vitor Tavares de Sá Lima | — | — | — |
+| Henrique Schneider Fernandes da Rosa | Elaboração da lista: itens do desenvolvimento do projeto (Plano de Ensino), autoria dos itens de conteúdo C1 a C12 propostos para a Entrega 7 e quadros de registro das inspeções; inclusão das fotos das fontes (30/11/2026) | [Lista de verificação](lista-de-verificacao.md); [Itens C1 a C12](#5-itens-do-grupo-com-autor-e-fonte) | — |
+| João Vitor Tavares de Sá Lima | Itens C16 a C18, propostos em 30/11/2026, com autoria pendente de confirmação | [Itens C16 a C18](#5-itens-do-grupo-com-autor-e-fonte) | — |
 
-Fonte: elaborado pelo autor (2026).
+Fonte: elaborado pelos autores (2026).
 
 ## Histórico de versões
 
@@ -26,6 +26,7 @@ Fonte: elaborado pelo autor (2026).
 | 22/11/2026 | 1.4 | Registro de que o item D6 passou a ser atendido depois da inspeção de 15/11/2026 | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
 | 22/11/2026 | 1.5 | Troca do revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões; sinalização dos ex-integrantes na tabela de contribuição | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
 
+| 30/11/2026 | 1.6 | Indicação de Henrique Schneider como autor dos itens C1 a C12, inclusão das fotos das fontes, troca das fontes dos itens C9 e C10 por páginas do livro e inclusão dos itens C13 a C18, com autor, fonte e foto (seção 5), para cumprir as três regras das listas de verificação | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
 Fonte: elaborado pelo autor (2026).
 
 ## 1. Introdução
@@ -60,26 +61,32 @@ A autoavaliação do Quadro 1 é preliminar: o script confere apenas a presença
 
 ## 3. Itens do conteúdo da disciplina propostos para a Entrega 7
 
-Cada item é uma pergunta completa, com a fonte que a justifica. As fontes são as que o relatório e o roteiro do teste já citam; os recortes (fotos) estão no [roteiro do teste de usabilidade](../../entrega-6/integrantes/henrique-schneider/planejamento-alta-fidelidade.md) e ainda precisam ser reunidos aqui, como na lista da Entrega 5. Os itens estão no Quadro 2.
+Cada item é uma pergunta completa, com a fonte que a justifica e a foto do trecho, reunida na seção 5, como na lista da Entrega 5. Os itens C1 a C12 foram propostos em 15/11/2026, por Henrique Schneider, e os itens C13 a C18 foram acrescentados em 30/11/2026. Os itens estão no Quadro 2.
 
 **Quadro 2 – Itens de conteúdo da Entrega 7**
 
 | Código | Questão | Fonte | Autor do item |
 | :---: | --- | --- | --- |
-| C1 | O relato traz os objetivos e o escopo da avaliação? | Barbosa e Silva (2010, cap. 9, seç. 9.7.5, pp. 311–312) | — |
-| C2 | O relato descreve o método, as tarefas e as medidas usadas (grau de sucesso, erros, tempo, consultas à ajuda e satisfação)? | Barbosa e Silva (2010, cap. 10, seç. 10.2.1, pp. 342–343) | — |
-| C3 | O relato informa o número e o perfil dos participantes e dos avaliadores e diz se os participantes representam o público-alvo? | Barbosa e Silva (2010, cap. 9, seç. 9.7.2, p. 305; seç. 9.7.5, pp. 311–312) | — |
-| C4 | O sumário dos dados mostra as medições por tarefa em tabela e as compara com os valores-alvo, dizendo quando a comparação não é possível? | Barbosa e Silva (2010, cap. 10, seç. 10.2.1, p. 342) | — |
-| C5 | A lista de problemas traz, para cada um, o local, a descrição com a justificativa, os fatores de usabilidade prejudicados e a sugestão de solução? | Barbosa e Silva (2010, cap. 10, seç. 10.2.1, p. 343) | — |
-| C6 | Cada problema tem severidade e frequência, na escala de Nielsen? | Nielsen (1994 apud Barbosa; Silva, 2010, cap. 10, seç. 10.1.1, p. 320) | — |
-| C7 | A interpretação de cada problema se apoia em registros (gravação, anotações, frases do participante) e não vai além dos dados? | Barbosa e Silva (2010, cap. 9, seç. 9.7.4, pp. 310–311; cap. 10, seç. 10.2.1, p. 343) | — |
-| C8 | Os dados do teste-piloto ficam fora dos resultados da avaliação? | Barbosa e Silva (2010, cap. 9, seç. 9.7.2, p. 307) | — |
-| C9 | O relato declara as limitações do teste e as diferenças em relação ao planejamento (perfil do participante, modalidade, procedimento e tempos estimados)? | Relatório da Entrega 7 (Seção 4.9); roteiro do teste de usabilidade | — |
-| C10 | O relato verifica se as correções feitas a partir do protótipo de papel (PC01, PC02 e PN01 a PN04) resolveram os problemas, ou diz que a sessão não permite verificar? | [Apêndice E do roteiro do papel](../../entrega-6/integrantes/henrique-schneider/prototipo-papel.md#apendice-e-correspondencia-entre-o-prototipo-de-papel-e-o-figma) | — |
-| C11 | O relato traz o planejamento do reprojeto, ou diz o que será verificado nas próximas sessões? | Barbosa e Silva (2010, cap. 9, seç. 9.7.5, pp. 311–312) | — |
-| C12 | A transcrição e a gravação protegem a identidade do participante (nome trocado por código e dados identificadores removidos) e há autorização de gravação? | Barbosa e Silva (2010, cap. 5, seç. 5.4, p. 140) | — |
+| C1 | O relato traz os objetivos e o escopo da avaliação? | Barbosa e Silva (2010, cap. 9, seç. 9.7.5, pp. 311–312); foto na Figura 1 | Henrique Schneider Fernandes da Rosa |
+| C2 | O relato descreve o método, as tarefas e as medidas usadas (grau de sucesso, erros, tempo, consultas à ajuda e satisfação)? | Barbosa e Silva (2010, cap. 10, seç. 10.2.1, pp. 342–343); foto na Figura 2 | Henrique Schneider Fernandes da Rosa |
+| C3 | O relato informa o número e o perfil dos participantes e dos avaliadores e diz se os participantes representam o público-alvo? | Barbosa e Silva (2010, cap. 9, seç. 9.7.2, p. 305; seç. 9.7.5, pp. 311–312); foto na Figura 3 | Henrique Schneider Fernandes da Rosa |
+| C4 | O sumário dos dados mostra as medições por tarefa em tabela e as compara com os valores-alvo, dizendo quando a comparação não é possível? | Barbosa e Silva (2010, cap. 10, seç. 10.2.1, p. 342); foto na Figura 4 | Henrique Schneider Fernandes da Rosa |
+| C5 | A lista de problemas traz, para cada um, o local, a descrição com a justificativa, os fatores de usabilidade prejudicados e a sugestão de solução? | Barbosa e Silva (2010, cap. 10, seç. 10.2.1, p. 343); foto na Figura 5 | Henrique Schneider Fernandes da Rosa |
+| C6 | Cada problema tem severidade e frequência, na escala de Nielsen? | Nielsen (1994 apud Barbosa; Silva, 2010, cap. 10, seç. 10.1.1, p. 320); foto na Figura 6 | Henrique Schneider Fernandes da Rosa |
+| C7 | A interpretação de cada problema se apoia em registros (gravação, anotações, frases do participante) e não vai além dos dados? | Barbosa e Silva (2010, cap. 9, seç. 9.7.4, pp. 310–311; cap. 10, seç. 10.2.1, p. 343); foto na Figura 7 | Henrique Schneider Fernandes da Rosa |
+| C8 | Os dados do teste-piloto ficam fora dos resultados da avaliação? | Barbosa e Silva (2010, cap. 9, seç. 9.7.2, p. 307); foto na Figura 8 | Henrique Schneider Fernandes da Rosa |
+| C9 | O relato declara as limitações do teste e as diferenças em relação ao planejamento (perfil do participante, modalidade, procedimento e tempos estimados)? | Barbosa e Silva (2010, cap. 9, seç. 9.7.2, p. 305); relatório da Entrega 7 (Seção 4.9); roteiro do teste de usabilidade; foto na Figura 9 | Henrique Schneider Fernandes da Rosa |
+| C10 | O relato verifica se as correções feitas a partir do protótipo de papel (PC01, PC02 e PN01 a PN04) resolveram os problemas, ou diz que a sessão não permite verificar? | Barbosa e Silva (2010, cap. 10, seç. 10.2.3, pp. 361–362); [Apêndice E do roteiro do papel](../../entrega-6/integrantes/henrique-schneider/prototipo-papel.md#apendice-e-correspondencia-entre-o-prototipo-de-papel-e-o-figma); foto na Figura 10 | Henrique Schneider Fernandes da Rosa |
+| C11 | O relato traz o planejamento do reprojeto, ou diz o que será verificado nas próximas sessões? | Barbosa e Silva (2010, cap. 9, seç. 9.7.5, pp. 311–312); foto na Figura 1 | Henrique Schneider Fernandes da Rosa |
+| C12 | A transcrição e a gravação protegem a identidade do participante (nome trocado por código e dados identificadores removidos) e há autorização de gravação? | Barbosa e Silva (2010, cap. 5, seç. 5.4, p. 140); foto na Figura 11 | Henrique Schneider Fernandes da Rosa |
+| C13 | O relato apresenta os problemas como problemas reais enfrentados pelos participantes durante as sessões, e não como problemas apenas previstos pelo avaliador? | Barbosa e Silva (2010, cap. 10, seç. 10.2, p. 341); foto na Figura 12 | Alexandre Vilar Valadares Fonsêca (autoria pendente de confirmação) |
+| C14 | O relato agrupa os problemas de todos os participantes em categorias, descrevendo em que partes da interface cada categoria ocorre, o impacto imediato na usabilidade e as hipóteses sobre as causas? | Barbosa e Silva (2010, cap. 10, seç. 10.2.1, p. 343); foto na Figura 13 | Alexandre Vilar Valadares Fonsêca (autoria pendente de confirmação) |
+| C15 | O relato justifica cada dado registrado pelo objetivo da avaliação e informa se a gravação em vídeo foi realmente analisada? | Barbosa e Silva (2010, cap. 9, seç. 9.7.2, p. 307); foto na Figura 14 | Alexandre Vilar Valadares Fonsêca (autoria pendente de confirmação) |
+| C16 | O relato informa que todos os participantes receberam o mesmo material, as mesmas informações e as mesmas orientações, para assegurar a validade do estudo? | Barbosa e Silva (2010, cap. 9, seç. 9.7.2, p. 306); foto na Figura 15 | João Vitor Tavares de Sá Lima (autoria pendente de confirmação) |
+| C17 | O relato indica quais dados foram analisados por programa (por exemplo, transcrição automática) e quais por avaliador humano, e reconhece o limite da análise automática? | Barbosa e Silva (2010, cap. 9, seç. 9.7.4, p. 311); foto na Figura 16 | João Vitor Tavares de Sá Lima (autoria pendente de confirmação) |
+| C18 | O relato registra também a experiência subjetiva dos participantes (por exemplo, satisfação, frustração e cansaço), e não só o desempenho nas tarefas? | Barbosa e Silva (2010, cap. 2, seç. 2.2.1, p. 32); foto na Figura 17 | João Vitor Tavares de Sá Lima (autoria pendente de confirmação) |
 
-Fonte: elaborado pelo autor (2026), a partir das fontes citadas nas páginas da Entrega 7.
+Fonte: elaborado pelos autores (2026), a partir das fontes citadas nas páginas da Entrega 7 e em Barbosa e Silva (2010).
 
 ## 4. Registro das inspeções
 
@@ -135,6 +142,168 @@ Fonte: elaborado pelo autor (2026).
 
 A inspeção do Grupo +1 está prevista para 16/11/2026. Nenhum registro dela foi publicado neste site até esta versão.
 
+## 5. Itens do grupo com autor e fonte
+
+Em 30/11/2026, o grupo definiu três regras para toda lista de verificação: (1) cada integrante contribui com pelo menos 3 itens; (2) toda questão tem autor; e (3) toda questão tem fonte no formato do projeto, com obra, capítulo, seção e página e a foto do trecho em um bloco recolhível. Os itens C1 a C12 do Quadro 2 não traziam autor nem foto. A Tabela 1 registra que Henrique Schneider elaborou a lista, e por isso a coluna Autor do item passou a trazer o nome dele. Os itens C9 e C10 citavam o relatório da própria entrega e o apêndice do roteiro do papel; a fonte passou a ser o livro, e a página do site ficou como complemento. Alexandre Vilar e João Vitor Tavares de Sá Lima não tinham nenhum item: os itens C13 a C18 foram propostos para eles, 3 para cada um, e **ainda não foram aplicados** ao site de nenhum grupo.
+
+!!! warning "Ação dos integrantes"
+    **[AÇÃO DO INTEGRANTE: Alexandre Vilar e João Vitor Tavares de Sá Lima devem ler os itens que levam a marca “(autoria pendente de confirmação)”, confirmar a autoria ou trocá-los por itens próprios e retirar a marca. Até lá, esses itens são propostas e não contam como trabalho feito por eles.]**
+
+### 5.1 Fotos das fontes dos itens C1 a C12
+
+As Figuras 1 a 11 reproduzem os trechos que fundamentam os itens C1 a C12 do Quadro 2: a Figura 1 fundamenta os itens C1 e C11; a Figura 2, o item C2; a Figura 3, o item C3; a Figura 4, o item C4; a Figura 5, o item C5; a Figura 6, o item C6; a Figura 7, o item C7; a Figura 8, o item C8; a Figura 9, o item C9; a Figura 10, o item C10; e a Figura 11, o item C12.
+
+??? quote "Figura 1 – Lista do que o relato dos resultados consolidados costuma incluir, citada nos itens C1 e C11"
+
+    ![Lista do que o relato dos resultados consolidados costuma incluir, em Barbosa e Silva (2010)](../../assets/fontes/bs10-p312-relato-resultados-consolidados.jpg)
+
+    Fonte: Barbosa e Silva (2010, cap. 9, seç. 9.7.5, p. 312).
+
+??? quote "Figura 2 – Dados coletados em cada sessão do teste de usabilidade, citados no item C2 (p. 342)"
+
+    ![Trecho de Barbosa e Silva (2010) sobre os dados coletados em cada sessão do teste de usabilidade](../../assets/fontes/bs10-p342-teste-usabilidade-coleta.jpg)
+
+    Fonte: Barbosa e Silva (2010, cap. 10, seç. 10.2.1, p. 342).
+
+??? quote "Figura 3 – Perfil dos participantes de uma avaliação de IHC, citado no item C3"
+
+    ![Trecho de Barbosa e Silva (2010) sobre o perfil dos participantes de uma avaliação de IHC](../../assets/fontes/bs10-p305-perfil-participantes.jpg)
+
+    Fonte: Barbosa e Silva (2010, cap. 9, seç. 9.7.2, p. 305).
+
+??? quote "Figura 4 – Resultados quantitativos e metas de usabilidade, citados no item C4"
+
+    ![Trecho de Barbosa e Silva (2010) sobre resultados quantitativos e metas de usabilidade, como uma tarefa em até cinco minutos](../../assets/fontes/bs10-p342-teste-usabilidade-metas.jpg)
+
+    Fonte: Barbosa e Silva (2010, cap. 10, seç. 10.2.1, p. 342).
+
+??? quote "Figura 5 – Lista do que o relato dos resultados do teste de usabilidade deve descrever, citada no item C5"
+
+    ![Lista do que o relato dos resultados do teste de usabilidade deve descrever, em Barbosa e Silva (2010)](../../assets/fontes/bs10-p343-relato-teste-usabilidade.jpg)
+
+    Fonte: Barbosa e Silva (2010, cap. 10, seç. 10.2.1, p. 343).
+
+??? quote "Figura 6 – Fatores da severidade e escala de Nielsen, citados no item C6"
+
+    ![Trechos de Barbosa e Silva (2010) com os três fatores do julgamento da severidade e a escala de severidade de Nielsen](../../assets/fontes/bs10-p319-severidade-fatores.jpg)
+
+    ![Trechos de Barbosa e Silva (2010) com os três fatores do julgamento da severidade e a escala de severidade de Nielsen](../../assets/fontes/bs10-p320-escala-severidade.jpg)
+
+    Fonte: Barbosa e Silva (2010, cap. 10, seç. 10.1.1, pp. 319–320).
+
+??? quote "Figura 7 – Resultados qualitativos e interpretação dos dados, citados no item C7"
+
+    ![Trechos de Barbosa e Silva (2010) sobre os resultados qualitativos do teste de usabilidade e a interpretação dos dados coletados](../../assets/fontes/bs10-p343-teste-usabilidade-qualitativo.jpg)
+
+    ![Trechos de Barbosa e Silva (2010) sobre os resultados qualitativos do teste de usabilidade e a interpretação dos dados coletados](../../assets/fontes/bs10-p310-interpretacao.jpg)
+
+    Fonte: Barbosa e Silva (2010, cap. 10, seç. 10.2.1, p. 343, e cap. 9, seç. 9.7.4, p. 310).
+
+??? quote "Figura 8 – Descarte dos dados do teste-piloto, citado no item C8"
+
+    ![Trecho de Barbosa e Silva (2010) sobre o descarte dos dados do teste-piloto](../../assets/fontes/bs10-p307-piloto-dados-descartados.jpg)
+
+    Fonte: Barbosa e Silva (2010, cap. 9, seç. 9.7.2, p. 307).
+
+??? quote "Figura 9 – Amostras pequenas e resultados que não são estatisticamente significativos, citados no item C9"
+
+    ![Trecho de Barbosa e Silva (2010) sobre amostras pequenas e resultados que não são estatisticamente significativos mas servem ao reprojeto](../../assets/fontes/bs10-p305-amostra-limitacoes.jpg)
+
+    Fonte: Barbosa e Silva (2010, cap. 9, seç. 9.7.2, p. 305).
+
+??? quote "Figura 10 – Lista de problemas corrigidos e não corrigidos do relato, citada no item C10"
+
+    ![Trechos de Barbosa e Silva (2010) com a lista de problemas corrigidos e não corrigidos do relato da prototipação em papel](../../assets/fontes/bs10-p361-relato-problemas-corrigidos.jpg)
+
+    ![Trechos de Barbosa e Silva (2010) com a lista de problemas corrigidos e não corrigidos do relato da prototipação em papel](../../assets/fontes/bs10-p362-relato-problemas-nao-corrigidos.jpg)
+
+    Fonte: Barbosa e Silva (2010, cap. 10, seç. 10.2.3, pp. 361–362).
+
+??? quote "Figura 11 – Anonimato dos participantes na divulgação dos resultados, citado no item C12"
+
+    ![Trecho de Barbosa e Silva (2010) sobre garantir o anonimato dos participantes na divulgação dos resultados](../../assets/fontes/bs10-p140-anonimato-participantes.jpg)
+
+    Fonte: Barbosa e Silva (2010, cap. 5, seç. 5.4, p. 140).
+
+### 5.2 Itens novos (C13 a C18)
+
+Os itens C13 a C18 foram acrescentados ao Quadro 2, com a fonte, o autor e a foto de cada um (Figuras 12 a 17).
+
+#### Fundamentação dos itens C13 a C18
+
+#### C13 – Problemas reais observados
+
+**Autor do item:** Alexandre Vilar Valadares Fonsêca (autoria pendente de confirmação)
+
+**Fonte do item:** Barbosa e Silva (2010, cap. 10, seç. 10.2, p. 341). Os métodos de observação permitem identificar problemas reais que os participantes enfrentaram, e não apenas problemas potenciais previstos pelo avaliador, como numa avaliação por inspeção. Trecho na Figura 12.
+
+??? quote "Figura 12 – Métodos de observação e problemas reais"
+
+    ![Início da seção 10.2 de Barbosa e Silva (2010), sobre os problemas reais identificados pelos métodos de observação](../../assets/fontes/bs10-p341-observacao-problemas-reais.jpg)
+
+    Fonte: Barbosa e Silva (2010, cap. 10, seç. 10.2, p. 341).
+
+#### C14 – Categorias de problemas
+
+**Autor do item:** Alexandre Vilar Valadares Fonsêca (autoria pendente de confirmação)
+
+**Fonte do item:** Barbosa e Silva (2010, cap. 10, seç. 10.2.1, p. 343). Na consolidação, o avaliador categoriza os problemas de todos os participantes, descreve cada categoria, onde ocorre e o impacto, e explica suas hipóteses sobre as causas e as sugestões de melhoria. Trecho na Figura 13.
+
+??? quote "Figura 13 – Categorização dos problemas na consolidação do teste de usabilidade"
+
+    ![Trecho de Barbosa e Silva (2010) sobre a categorização dos problemas na consolidação dos dados do teste de usabilidade](../../assets/fontes/bs10-p343-categorias-problemas.jpg)
+
+    Fonte: Barbosa e Silva (2010, cap. 10, seç. 10.2.1, p. 343).
+
+#### C15 – Dados registrados e vídeo
+
+**Autor do item:** Alexandre Vilar Valadares Fonsêca (autoria pendente de confirmação)
+
+**Fonte do item:** Barbosa e Silva (2010, cap. 9, seç. 9.7.2, p. 307). Deve-se registrar apenas dados que contribuam com os objetivos da avaliação; registrar dados desnecessários desperdiça recursos e pode intimidar o participante, como gravar o vídeo sem analisá-lo. Trecho na Figura 14.
+
+??? quote "Figura 14 – Registrar apenas os dados necessários aos objetivos da avaliação"
+
+    ![Trecho de Barbosa e Silva (2010) sobre registrar apenas os dados necessários aos objetivos, com o exemplo do vídeo não analisado](../../assets/fontes/bs10-p307-dados-registrados.jpg)
+
+    Fonte: Barbosa e Silva (2010, cap. 9, seç. 9.7.2, p. 307).
+
+#### C16 – Mesmo material para todos os participantes
+
+**Autor do item:** João Vitor Tavares de Sá Lima (autoria pendente de confirmação)
+
+**Fonte do item:** Barbosa e Silva (2010, cap. 9, seç. 9.7.2, p. 306). Para assegurar a validade do estudo, todos os participantes devem receber o mesmo material, as mesmas informações e as mesmas orientações. Trecho na Figura 15.
+
+??? quote "Figura 15 – Mesmo material e mesmas orientações para todos os participantes"
+
+    ![Trecho de Barbosa e Silva (2010) sobre dar o mesmo material e as mesmas orientações a todos os participantes](../../assets/fontes/bs10-p306-mesmo-material.jpg)
+
+    Fonte: Barbosa e Silva (2010, cap. 9, seç. 9.7.2, p. 306).
+
+#### C17 – Análise automática e análise humana
+
+**Autor do item:** João Vitor Tavares de Sá Lima (autoria pendente de confirmação)
+
+**Fonte do item:** Barbosa e Silva (2010, cap. 9, seç. 9.7.4, p. 311). Os critérios de qualidade de uso analisáveis por programa ainda são muito limitados; a análise do avaliador humano continua fundamental, e as análises automáticas só agilizam aspectos pontuais. Trecho na Figura 16.
+
+??? quote "Figura 16 – Limites da análise automática dos dados"
+
+    ![Trecho de Barbosa e Silva (2010) sobre os limites da análise automática e a necessidade da análise humana](../../assets/fontes/bs10-p311-analise-automatica.jpg)
+
+    Fonte: Barbosa e Silva (2010, cap. 9, seç. 9.7.4, p. 311).
+
+#### C18 – Experiência subjetiva do participante
+
+**Autor do item:** João Vitor Tavares de Sá Lima (autoria pendente de confirmação)
+
+**Fonte do item:** Barbosa e Silva (2010, cap. 2, seç. 2.2.1, p. 32). A experiência de uso é subjetiva e pode ser investigada por aspectos positivos e negativos, como satisfação, prazer, interesse, desafio, cansaço, frustração e ofensa. Trecho na Figura 17.
+
+??? quote "Figura 17 – Aspectos subjetivos da experiência de uso"
+
+    ![Trecho de Barbosa e Silva (2010) com os aspectos subjetivos da experiência de uso](../../assets/fontes/bs10-p32-experiencia-subjetiva.jpg)
+
+    Fonte: Barbosa e Silva (2010, cap. 2, seç. 2.2.1, p. 32).
+
+
 ## Referências
 
 BARBOSA, Simone Diniz Junqueira; SILVA, Bruno Santana da. *Interação Humano-Computador*. Rio de Janeiro: Elsevier, 2010.
@@ -148,3 +317,5 @@ SALES, André Barros de. *Plano de Ensino: Interação Humano Computador (FGA017
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para registrar a atualização do item D6, a partir da inspeção de Fagan da Entrega 8. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
 
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para trocar o revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões e sinalizar os ex-integrantes na tabela de contribuição; os revisores foram indicados por Henrique Schneider. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para propor os itens C13 a C18, localizar no livro de Barbosa e Silva (2010) os trechos que fundamentam todos os itens, conferir página, capítulo e seção, recortar as fotos e trocar as fontes dos itens C9 e C10, que citavam o relatório e o apêndice do roteiro do papel, por páginas do livro. A autoria dos itens C1 a C12 foi indicada a partir da Tabela 1 desta página. Os itens C13 a C18 foram propostos para Alexandre Vilar e João Vitor Tavares de Sá Lima e dependem da confirmação deles; a ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
