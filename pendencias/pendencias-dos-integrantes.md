@@ -8,8 +8,8 @@ Levantamento de 30/11/2026, a partir das páginas do site e da [verificação fi
 | --- | :---: | :---: | :---: |
 | Alexandre Vilar | 1 | 7 | 16 |
 | Henrique Schneider | 25 | 10 | 0 |
-| João Vitor | 1 | 9 | 19 |
-| Grupo | 6 | 86 | 0 |
+| João Vitor | 2 | 9 | 18 |
+| Grupo | 7 | 86 | 0 |
 
 ## 1. Vídeos e gravações que faltam
 
@@ -68,9 +68,11 @@ Falta também conferir se os vídeos publicados estão como “não listados” 
 ### João Vitor
 
 - [ ] participar da reunião gravada de inspeção dos grupos 05 e 02, prevista para depois da reunião do próprio grupo, e registrar o link e o papel nesta página — [Participação nas Inspeções – João Vitor](../docs/entrega-8/integrantes/joao-vitor/participacao.md)
+- [ ] vincular a gravação e o relato da sessão definitiva em papel, se realizada, ou registrar sua ausência — [Especificação da alta fidelidade – João Vitor](../docs/entrega-6/integrantes/joao-vitor/especificacao-alta-fidelidade.md)
 
 ### Grupo
 
+- [ ] outro integrante deve revisar a especificação da biometria e registrar a revisão no histórico — [Especificação da alta fidelidade – João Vitor](../docs/entrega-6/integrantes/joao-vitor/especificacao-alta-fidelidade.md)
 - [ ] discutir em reunião os itens V e o critério do G4 e registrar a decisão no histórico desta página — [Criação da Lista de Verificação](../docs/entrega-8/criacao-da-lista.md)
 - [ ] gravar a apresentação da Entrega 8 e as reuniões de inspeção dos Grupos 05 e 02 e registrar os links — [Relatório da Entrega 8 – Verificação dos Artefatos](../docs/entrega-8/relatorio.md)
 - [ ] fazer e gravar a reunião de inspeção do Grupo 02 na Entrega 8 e registrar o link nesta página — [Grupo 02 – Inspeção](../docs/listas-verificacao/grupo-02.md)
@@ -229,7 +231,7 @@ Os itens C5, C7, E2-5 e C17 são de texto e podem ser corrigidos no site, com re
 - [ ] Entrega 7: Transcrição das sessões ([página](../docs/entrega-7/integrantes/alexandre-vilar/transcricoes.md))
 - [ ] Entrega 8: Verificação individual ([página](../docs/entrega-8/integrantes/alexandre-vilar/verificacao-individual.md))
 
-### João Vitor (19)
+### João Vitor (18)
 
 - [ ] Entrega 1: Exercício – Planejamento da avaliação ([página](../docs/entrega-1/integrantes/joao-vitor/exercicio-planejamento-avaliacao.md))
 - [ ] Entrega 1: Exercício – SWEBOK ([página](../docs/entrega-1/integrantes/joao-vitor/exercicio-swebok.md))
@@ -244,7 +246,6 @@ Os itens C5, C7, E2-5 e C17 são de texto e podem ser corrigidos no site, com re
 - [ ] Entrega 3: Metas de usabilidade ([página](../docs/entrega-3/integrantes/joao-vitor/metas-de-usabilidade.md))
 - [ ] Entrega 3: Princípios gerais ([página](../docs/entrega-3/integrantes/joao-vitor/principios-gerais.md))
 - [ ] Entrega 5: Planejamento do protótipo de papel ([página](../docs/entrega-5/integrantes/joao-vitor/prototipo-papel.md))
-- [ ] Entrega 6: Especificação da alta fidelidade ([página](../docs/entrega-6/integrantes/joao-vitor/especificacao-alta-fidelidade.md))
 - [ ] Entrega 6: Planejamento da avaliação do papel ([página](../docs/entrega-6/integrantes/joao-vitor/planejamento-papel.md))
 - [ ] Entrega 6: Lista de verificação ([página](../docs/entrega-6/integrantes/joao-vitor/verificacao.md))
 - [ ] Entrega 7: Roteiro da apresentação ([página](../docs/entrega-7/integrantes/joao-vitor/roteiro-apresentacao.md))

@@ -150,7 +150,9 @@ nav:
     - Verificação:
       - Listas de verificação: entrega-1/verificacao/listas.md
       - Avaliação da monitoria: entrega-1/verificacao/avaliacao-monitoria.md
-      - Inspeção do Grupo 05: entrega-1/verificacao/inspecao-grupo-05.md
+    - Inspeção:
+      - Grupo 03 (próprio grupo): entrega-1/verificacao/inspecao-grupo-03.md
+      - Grupo 05: entrega-1/verificacao/inspecao-grupo-05.md
     - Material dos integrantes:
       - Alexandre Vilar:
         - Visão geral: entrega-1/integrantes/alexandre-vilar/index.md
@@ -188,7 +190,9 @@ nav:
     - Verificação:
       - Listas de verificação: entrega-2/verificacao/listas.md
       - Avaliação da monitoria: entrega-2/verificacao/avaliacao-monitoria.md
-      - Inspeção do Grupo 02: entrega-2/verificacao/inspecao-grupo-02.md
+    - Inspeção:
+      - Grupo 03 (próprio grupo): entrega-2/verificacao/inspecao-grupo-03.md
+      - Grupo 02: entrega-2/verificacao/inspecao-grupo-02.md
     - Material dos integrantes:
       - Alexandre Vilar:
         - Visão geral: entrega-2/integrantes/alexandre-vilar/index.md
@@ -247,7 +251,9 @@ nav:
     - Verificação:
       - Listas de verificação: entrega-3/verificacao/listas.md
       - Avaliação da monitoria: entrega-3/verificacao/avaliacao-monitoria.md
-      - Inspeção do Grupo 07: entrega-3/verificacao/inspecao-grupo-07.md
+    - Inspeção:
+      - Grupo 03 (próprio grupo): entrega-3/verificacao/inspecao-grupo-03.md
+      - Grupo 07: entrega-3/verificacao/inspecao-grupo-07.md
     - Material dos integrantes:
       - Alexandre Vilar:
         - Visão geral: entrega-3/integrantes/alexandre-vilar/index.md
@@ -276,7 +282,9 @@ nav:
     - Contribuições: entrega-4/contribuicoes.md
     - Verificação:
       - Listas de verificação: entrega-4/verificacao/listas.md
-      - Inspeção do Grupo 01: entrega-4/verificacao/inspecao-grupo-01.md
+    - Inspeção:
+      - Grupo 03 (próprio grupo): entrega-4/verificacao/inspecao-grupo-03.md
+      - Grupo 01: entrega-4/verificacao/inspecao-grupo-01.md
     - Material dos integrantes:
       - Alexandre Vilar:
         - Visão geral: entrega-4/integrantes/alexandre-vilar/index.md
@@ -297,9 +305,12 @@ nav:
   - "Entrega 5":
     - Relatório da entrega: entrega-5/relatorio.md
     - Contribuições: entrega-5/contribuicoes.md
-    - Inspeção do Grupo 08: entrega-5/verificacao/inspecao-grupo-08.md
     - Relatório do grupo: entrega-5/relatorio-do-grupo.md
-    - Lista de verificação: entrega-5/verificacao/lista-de-verificacao.md
+    - Verificação:
+      - Lista de verificação: entrega-5/verificacao/lista-de-verificacao.md
+    - Inspeção:
+      - Grupo 03 (próprio grupo): entrega-5/verificacao/inspecao-grupo-03.md
+      - Grupo 08: entrega-5/verificacao/inspecao-grupo-08.md
     - Material dos integrantes:
       - Alexandre Vilar:
         - Visão geral: entrega-5/integrantes/alexandre-vilar/index.md
@@ -346,6 +357,9 @@ nav:
     - Contribuições: entrega-6/contribuicoes.md
     - Verificação:
       - Lista de verificação: entrega-6/verificacao/lista-de-verificacao.md
+    - Inspeção:
+      - Grupo 03 (próprio grupo): entrega-6/verificacao/inspecao-grupo-03.md
+      - Grupo 08: entrega-6/verificacao/inspecao-grupo-08.md
     - Material dos integrantes:
       - Alexandre Vilar:
         - Visão geral: entrega-6/integrantes/alexandre-vilar/index.md
@@ -381,6 +395,9 @@ nav:
     - Relatório da entrega: entrega-7/relatorio.md
     - Verificação:
       - Lista de verificação: entrega-7/verificacao/lista-de-verificacao.md
+    - Inspeção:
+      - Grupo 03 (próprio grupo): entrega-7/verificacao/inspecao-grupo-03.md
+      - Grupo a confirmar: entrega-7/verificacao/inspecao-grupo-a-confirmar.md
     - Material dos integrantes:
       - Alexandre Vilar:
         - Visão geral: entrega-7/integrantes/alexandre-vilar/index.md
@@ -426,36 +443,38 @@ nav:
       - Entrega 8: entrega-8/verificacao-final/entrega-8.md
     - Verificação dos artefatos: entrega-8/verificacao-dos-artefatos.md
     - Lista de verificação do Projeto Final: listas-verificacao/projeto-final.md
-    - Inspeção do Grupo 03 (próprio grupo): entrega-8/inspecao-grupo-03.md
-    - Inspeção do Grupo 05:
-      - Visão geral: entrega-8/inspecao-grupo-05.md
-      - Itens gerais do projeto: entrega-8/inspecao-grupo-05/projeto.md
-      - Entrega 1: entrega-8/inspecao-grupo-05/entrega-1.md
-      - Entrega 2: entrega-8/inspecao-grupo-05/entrega-2.md
-      - Entrega 3: entrega-8/inspecao-grupo-05/entrega-3.md
-      - Entregas 4 a 7: entrega-8/inspecao-grupo-05/entregas-4-a-7.md
-      - Entrega 8: entrega-8/inspecao-grupo-05/entrega-8.md
-    - Inspeção do Grupo 02:
-      - Visão geral: entrega-8/inspecao-grupo-02.md
-      - Itens gerais do projeto: entrega-8/inspecao-grupo-02/projeto.md
-      - Entrega 1: entrega-8/inspecao-grupo-02/entrega-1.md
-      - Entrega 2: entrega-8/inspecao-grupo-02/entrega-2.md
-      - Entrega 3: entrega-8/inspecao-grupo-02/entrega-3.md
-      - Entrega 4: entrega-8/inspecao-grupo-02/entrega-4.md
-      - Entrega 5: entrega-8/inspecao-grupo-02/entrega-5.md
-      - Entrega 6: entrega-8/inspecao-grupo-02/entrega-6.md
-      - Entrega 7: entrega-8/inspecao-grupo-02/entrega-7.md
-      - Entrega 8: entrega-8/inspecao-grupo-02/entrega-8.md
-    - Inspeção de Fagan:
-      - Material conceitual e planejamento: entrega-8/inspecao-fagan/index.md
-      - Itens gerais do projeto: entrega-8/inspecao-fagan/projeto.md
-      - Entrega 1: entrega-8/inspecao-fagan/entrega-1.md
-      - Entrega 2: entrega-8/inspecao-fagan/entrega-2.md
-      - Entrega 3: entrega-8/inspecao-fagan/entrega-3.md
-      - Entrega 4: entrega-8/inspecao-fagan/entrega-4.md
-      - Entrega 5: entrega-8/inspecao-fagan/entrega-5.md
-      - Entrega 6: entrega-8/inspecao-fagan/entrega-6.md
-      - Entrega 7: entrega-8/inspecao-fagan/entrega-7.md
+    - Inspeção:
+      - Grupo 03 (próprio grupo):
+        - Visão geral: entrega-8/inspecao-grupo-03.md
+        - Inspeção de Fagan:
+          - Material conceitual e planejamento: entrega-8/inspecao-fagan/index.md
+          - Itens gerais do projeto: entrega-8/inspecao-fagan/projeto.md
+          - Entrega 1: entrega-8/inspecao-fagan/entrega-1.md
+          - Entrega 2: entrega-8/inspecao-fagan/entrega-2.md
+          - Entrega 3: entrega-8/inspecao-fagan/entrega-3.md
+          - Entrega 4: entrega-8/inspecao-fagan/entrega-4.md
+          - Entrega 5: entrega-8/inspecao-fagan/entrega-5.md
+          - Entrega 6: entrega-8/inspecao-fagan/entrega-6.md
+          - Entrega 7: entrega-8/inspecao-fagan/entrega-7.md
+      - Grupo 05:
+        - Visão geral: entrega-8/inspecao-grupo-05.md
+        - Itens gerais do projeto: entrega-8/inspecao-grupo-05/projeto.md
+        - Entrega 1: entrega-8/inspecao-grupo-05/entrega-1.md
+        - Entrega 2: entrega-8/inspecao-grupo-05/entrega-2.md
+        - Entrega 3: entrega-8/inspecao-grupo-05/entrega-3.md
+        - Entregas 4 a 7: entrega-8/inspecao-grupo-05/entregas-4-a-7.md
+        - Entrega 8: entrega-8/inspecao-grupo-05/entrega-8.md
+      - Grupo 02:
+        - Visão geral: entrega-8/inspecao-grupo-02.md
+        - Itens gerais do projeto: entrega-8/inspecao-grupo-02/projeto.md
+        - Entrega 1: entrega-8/inspecao-grupo-02/entrega-1.md
+        - Entrega 2: entrega-8/inspecao-grupo-02/entrega-2.md
+        - Entrega 3: entrega-8/inspecao-grupo-02/entrega-3.md
+        - Entrega 4: entrega-8/inspecao-grupo-02/entrega-4.md
+        - Entrega 5: entrega-8/inspecao-grupo-02/entrega-5.md
+        - Entrega 6: entrega-8/inspecao-grupo-02/entrega-6.md
+        - Entrega 7: entrega-8/inspecao-grupo-02/entrega-7.md
+        - Entrega 8: entrega-8/inspecao-grupo-02/entrega-8.md
     - Material dos integrantes:
       - Alexandre Vilar:
         - Visão geral: entrega-8/integrantes/alexandre-vilar/index.md

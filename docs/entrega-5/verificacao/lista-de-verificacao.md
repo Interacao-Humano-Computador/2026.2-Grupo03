@@ -6,12 +6,12 @@
 
 | Integrante | Contribuição | Atividade (link) | Gravação (link) |
 | --- | --- | --- | --- |
-| Alexandre Vilar Valadares Fonsêca | — | — | — |
-| Gabriel Robson Nunes Neiva da Silva (ex-integrante) | — | — | — |
-| Henrique Schneider Fernandes da Rosa | Elaboração da lista: transcrição dos itens do Plano de Ensino, autoria dos itens de conteúdo C1 a C22, fundamentação com recortes das fontes e quadros de registro | [Lista de verificação](lista-de-verificacao.md) | — |
-| João Vitor Tavares de Sá Lima | — | — | — |
+| Alexandre Vilar Valadares Fonsêca | Autoria dos itens R1, R2 e N1, elaborados para a inspeção do Grupo 08 (26/10/2026) | [Itens R1, R2 e N1](#6-itens-do-grupo-com-autor-e-fonte) | — |
+| Gabriel Robson Nunes Neiva da Silva (ex-integrante) | Autoria dos itens R3, R4 e N3, elaborados para a inspeção do Grupo 08 (26/10/2026) | [Itens R3, R4 e N3](#6-itens-do-grupo-com-autor-e-fonte) | — |
+| Henrique Schneider Fernandes da Rosa | Elaboração da lista: transcrição dos itens do Plano de Ensino, autoria dos itens de conteúdo C1 a C22, fundamentação com recortes das fontes e quadros de registro; autoria dos itens R7, R8, N2 e N5 da inspeção do Grupo 08 | [Lista de verificação](lista-de-verificacao.md); [Itens R7, R8, N2 e N5](#6-itens-do-grupo-com-autor-e-fonte) | — |
+| João Vitor Tavares de Sá Lima | Autoria dos itens R5, R6, R9 e N4, elaborados para a inspeção do Grupo 08 (26/10/2026) | [Itens R5, R6, R9 e N4](#6-itens-do-grupo-com-autor-e-fonte) | — |
 
-Fonte: elaborado pelo autor (2026).
+Fonte: elaborado pelos autores (2026), com base na [inspeção do Grupo 08](inspecao-grupo-08.md).
 
 ## Histórico de versões
 
@@ -25,13 +25,14 @@ Fonte: elaborado pelo autor (2026).
 | 30/11/2026 | 1.3 | Fotos das fontes passadas para o formato recolhível (botão que abre a imagem), padrão das abas | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
 | 30/11/2026 | 1.4 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
 
+| 30/11/2026 | 1.5 | Inclusão dos itens R1 a R9 e N1 a N5 da inspeção do Grupo 08, com autor, fonte e foto (seção 6), para cumprir as três regras das listas de verificação | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
 Fonte: elaborado pelo autor (2026).
 
 ## 1. Introdução
 
 Esta lista guia duas inspeções da Entrega 5 (Relato dos resultados do storyboard e da análise de tarefas, Planejamento da avaliação do protótipo de papel e Planejamento do relato dos resultados dessa avaliação): a do próprio Grupo 03 e a do Grupo +1, prevista para 26/10/2026 no cronograma do Plano de Ensino (SALES, 2026, p. 5). O Plano traz listas sugeridas apenas até a Apresentação 4 e indica que “Essas listas devem ser melhoradas por cada grupo” (SALES, 2026, p. 8). Por isso, a seção 2 mantém os itens do desenvolvimento do projeto, e a seção 3 traz itens de conteúdo elaborados para esta entrega.
 
-Cada item é uma pergunta completa, que já traz os elementos a conferir, para que o inspetor não precise consultar o livro. Os itens de conteúdo têm a referência (capítulo, seção, página e parágrafo) e o recorte do texto de origem na seção 4.
+Cada item é uma pergunta completa, que já traz os elementos a conferir, para que o inspetor não precise consultar o livro. Os itens de conteúdo têm a referência (capítulo, seção, página e parágrafo) e o recorte do texto de origem na seção 4. A seção 6 reúne os itens que os demais integrantes elaboraram para a inspeção do Grupo 08.
 
 **Como usar.** Para cada item, responda **Sim**, **Não** ou **Incompleto** no quadro de registro do grupo inspecionado (seção 5), anote a evidência (link da página do GitHub Pages ou minuto do vídeo) e registre a versão, a data e a hora da avaliação.
 
@@ -408,6 +409,90 @@ Fonte: elaborado pelo autor (2026).
 
 Fonte: elaborado pelo autor (2026).
 
+## 6. Itens do grupo com autor e fonte
+
+Em 30/11/2026, o grupo definiu três regras para toda lista de verificação: (1) cada integrante contribui com pelo menos 3 itens; (2) toda questão tem autor; e (3) toda questão tem fonte no formato do projeto, com obra, capítulo, seção e página e a foto do trecho em um bloco recolhível. Os 22 itens do Quadro 2 são todos de Henrique Schneider. Os itens elaborados pelos demais integrantes para esta entrega estavam só na [inspeção do Grupo 08](inspecao-grupo-08.md), de 26/10/2026: Alexandre Vilar (R1, R2 e N1), Gabriel Robson, ex-integrante (R3, R4 e N3), Henrique Schneider (R7, R8, N2 e N5) e João Vitor Tavares de Sá Lima (R5, R6, R9 e N4). O Quadro 5 os transcreve nesta página, com a fonte e a foto de cada um (Figuras 24 a 31), e com isso a lista da entrega passa a cumprir a regra 1 sem itens novos: Alexandre Vilar tem 3 itens, Henrique Schneider tem 22 mais 4 e João Vitor tem 4.
+
+Os autores, as fontes e as fotos são os da inspeção; só a coluna Fonte foi completada com o capítulo e a indicação das figuras desta página.
+
+**Quadro 5 – Itens elaborados pelo Grupo 03 para a inspeção do Grupo 08 (R1 a R9 e N1 a N5)**
+
+| ID | Questão | Fonte | Autor do item |
+| :---: | --- | --- | --- |
+| R1 | O relato apresenta os objetivos e o escopo da avaliação do Storyboard e da Análise de Tarefas? | Barbosa e Silva (2010), cap. 9, seç. 9.7.5, p. 312; foto na Figura 24 | Alexandre Vilar Valadares Fonsêca |
+| R2 | O relato descreve a forma como a avaliação foi realizada (método de avaliação empregado)? | Barbosa e Silva (2010), cap. 9, seç. 9.7.5, p. 312; foto na Figura 24 | Alexandre Vilar Valadares Fonsêca |
+| R3 | O relato informa o número e o perfil de usuários e avaliadores que participaram da avaliação? | Barbosa e Silva (2010), cap. 9, seç. 9.7.5, p. 312; foto na Figura 24 | Gabriel Robson (ex-integrante) |
+| R4 | O relato traz um sumário dos dados coletados, incluindo tabelas e gráficos? | Barbosa e Silva (2010), cap. 9, seç. 9.7.5, p. 312; foto na Figura 24 | Gabriel Robson (ex-integrante) |
+| R5 | O relato apresenta a interpretação e a análise dos dados? | Barbosa e Silva (2010), cap. 9, seç. 9.7.5, p. 312; foto na Figura 24 | João Vitor Tavares de Sá Lima |
+| R6 | O relato lista os problemas encontrados? | Barbosa e Silva (2010), cap. 9, seç. 9.7.5, p. 312; foto na Figura 24 | João Vitor Tavares de Sá Lima |
+| R7 | O relato apresenta um planejamento para o reprojeto do sistema? | Barbosa e Silva (2010), cap. 9, seç. 9.7.5, p. 312; foto na Figura 24 | Henrique Schneider Fernandes da Rosa |
+| R8 | Os resultados do teste piloto ficaram fora dos resultados relatados? | Plano de Ensino (Sales, 2026, p. 13, item 12, adaptado); Barbosa e Silva (2010), cap. 9, seç. 9.7.2, p. 307; fotos nas Figuras 25 e 26 | Henrique Schneider Fernandes da Rosa |
+| R9 | Há um relato para cada Storyboard planejado na Entrega 4 (quantidade igual à de integrantes)? | Plano de Ensino (Sales, 2026, p. 13, item 10, adaptado); foto na Figura 25 | João Vitor Tavares de Sá Lima |
+| N1 | A preparação da avaliação do Protótipo de Papel cobre as quatro tarefas do método: definir as tarefas dos participantes, definir o perfil e recrutar os participantes, criar os protótipos em papel para executar as tarefas e executar um teste-piloto? | Barbosa e Silva (2010), cap. 10, seç. 10.2.3, p. 359, Tabela 10.7; foto na Figura 27 | Alexandre Vilar Valadares Fonsêca |
+| N2 | Além das telas estáticas, o protótipo traz peças de papel para as partes que mudam durante a interação (menus, dicas, itens de lista, resultados de busca, diálogos)? | Barbosa e Silva (2010), cap. 10, seç. 10.2.3, p. 358, 3º parágrafo; foto na Figura 28 | Henrique Schneider Fernandes da Rosa |
+| N3 | O planejamento prevê pelo menos dois avaliadores — um que simula o sistema (“computador”), sem dar explicações ou orientações ao usuário, e outro que observa a experiência de uso? | Barbosa e Silva (2010), cap. 10, seç. 10.2.3, p. 360, 2º parágrafo; foto na Figura 29 | Gabriel Robson (ex-integrante) |
+| N4 | O planejamento define o que o observador deve anotar: partes da interface que funcionaram bem e mal, tarefas concluídas com sucesso, erros cometidos e comentários feitos, além de uma entrevista pós-teste? | Barbosa e Silva (2010), cap. 10, seç. 10.2.3, pp. 360–361, último parágrafo da p. 360; foto na Figura 30 | João Vitor Tavares de Sá Lima |
+| N5 | O planejamento do relato separa os problemas corrigidos durante os ciclos de avaliação e reprojeto (local, fatores de usabilidade prejudicados, descrição e justificativa, correção feita, se o problema voltou a ocorrer) dos problemas ainda não corrigidos (local, fatores, descrição e justificativa, prioridade, sugestões de correção)? | Barbosa e Silva (2010), cap. 10, seç. 10.2.3, pp. 361–362; foto na Figura 31 | Henrique Schneider Fernandes da Rosa |
+
+Fonte: Grupo 03 (2026), transcrito da [inspeção do Grupo 08](inspecao-grupo-08.md), Tabelas 5 e 6.
+
+### 6.1 Fotos das fontes dos itens R1 a R9 e N1 a N5
+
+A Figura 24 fundamenta os itens R1 a R7; a Figura 25, os itens R8 e R9; a Figura 26, o item R8; a Figura 27, o item N1; a Figura 28, o item N2; a Figura 29, o item N3; a Figura 30, o item N4; e a Figura 31, o item N5.
+
+??? quote "Figura 24 – Itens que o relato dos resultados consolidados costuma incluir, citados nos itens R1 a R7"
+
+    ![Itens que o relato dos resultados consolidados costuma incluir](imagens/c01-barbosa-silva-2010-p312-relato.png)
+
+    Fonte: Barbosa e Silva (2010, cap. 9, seç. 9.7.5, p. 312).
+
+??? quote "Figura 25 – Itens 3 a 13 do conteúdo da disciplina da Apresentação 4 no Plano de Ensino (p. 13), citados nos itens R8 e R9"
+
+    ![Itens 3 a 13 do conteúdo da disciplina da Apresentação 4 no Plano de Ensino](imagens/inspecao-g08-plano-ensino-p13-itens-3-13.png)
+
+    Fonte: Sales (2026, p. 13).
+
+??? quote "Figura 26 – Definição do teste-piloto e descarte dos seus dados, citados no item R8"
+
+    ![Definição do teste-piloto e descarte dos seus dados](imagens/c06-barbosa-silva-2010-p307-piloto.png)
+
+    Fonte: Barbosa e Silva (2010, cap. 9, seç. 9.7.2, p. 307).
+
+??? quote "Figura 27 – Tabela 10.7, com as atividades do método de prototipação em papel, citada no item N1"
+
+    ![Tabela 10.7, com as atividades do método de prototipação em papel](imagens/c11-barbosa-silva-2010-p359-tabela-10-7.png)
+
+    Fonte: Barbosa e Silva (2010, cap. 10, seç. 10.2.3, p. 359).
+
+??? quote "Figura 28 – Preparação dos protótipos em papel, com telas estáticas e peças para as partes que mudam, citada no item N2"
+
+    ![Preparação dos protótipos em papel, com telas estáticas e peças para as partes que mudam](imagens/c12-barbosa-silva-2010-p358-preparacao.png)
+
+    Fonte: Barbosa e Silva (2010, cap. 10, seç. 10.2.3, p. 358).
+
+??? quote "Figura 29 – Papéis do avaliador que simula o sistema e do avaliador que observa, citados no item N3"
+
+    ![Papéis do avaliador que simula o sistema e do avaliador que observa](imagens/c13-barbosa-silva-2010-p360-avaliadores.png)
+
+    Fonte: Barbosa e Silva (2010, cap. 10, seç. 10.2.3, p. 360).
+
+??? quote "Figura 30 – Aspectos que o observador deve anotar durante a simulação e entrevista pós-teste, citados no item N4"
+
+    ![Aspectos que o observador deve anotar durante a simulação e entrevista pós-teste](imagens/inspecao-g08-barbosa-silva-2010-p360-361-observador.png)
+
+    Fonte: Barbosa e Silva (2010, cap. 10, seç. 10.2.3, pp. 360–361).
+
+??? quote "Figura 31 – Lista do que o relato da prototipação em papel deve comunicar, com os problemas corrigidos e os ainda não corrigidos, citada no item N5"
+
+    ![Lista do que o relato da prototipação em papel deve comunicar, com os problemas corrigidos e os ainda não corrigidos](imagens/c19-barbosa-silva-2010-p361-relato.png)
+
+    ![Lista do que o relato da prototipação em papel deve comunicar, com os problemas corrigidos e os ainda não corrigidos](imagens/c20-barbosa-silva-2010-p361-corrigidos.png)
+
+    ![Lista do que o relato da prototipação em papel deve comunicar, com os problemas corrigidos e os ainda não corrigidos](imagens/c21-barbosa-silva-2010-p362-nao-corrigidos.png)
+
+    Fonte: Barbosa e Silva (2010, cap. 10, seç. 10.2.3, pp. 361–362).
+
+
 ## Referências
 
 BARBOSA, Simone Diniz Junqueira; SILVA, Bruno Santana da. *Interação Humano-Computador*. Rio de Janeiro: Elsevier, 2010.
@@ -431,3 +516,5 @@ Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado pa
 Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para juntar cada foto de fonte e a sua legenda em um bloco recolhível, sem alterar o texto, as imagens ou as citações. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
 
 Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para preencher os campos de revisor que estavam por verificar com o nome sorteado entre Alexandre Vilar e João Vitor, marcado como “revisão pendente”; nenhuma revisão foi registrada como feita. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para transcrever para esta página os itens R1 a R9 e N1 a N5 da inspeção do Grupo 08, com o autor, a fonte e as fotos já publicados nela, e completar a coluna Fonte com o capítulo e a indicação das figuras. Nenhum item, resposta ou autoria foi criado. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
