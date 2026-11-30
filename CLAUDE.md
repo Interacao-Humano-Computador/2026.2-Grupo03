@@ -1,0 +1,50 @@
+# CLAUDE.md — Grupo 03 (IHC 2026.2 · Detran-DF)
+
+Instruções para qualquer IA que trabalhe neste repositório. A base continua sendo [`Refatoração/CLAUDE.md`](Refatoração/CLAUDE.md) (regras da disciplina, modelo de página, ABNT, histórico de versões). Este arquivo registra o que mudou depois dela e as regras definidas por Henrique Schneider em 29/11/2026. Quando os dois divergirem, vale este arquivo.
+
+## 1. Estado do projeto (29/11/2026)
+
+- **Integrantes atuais:** Alexandre Vilar Valadares Fonsêca (Aluno 01), Henrique Schneider Fernandes da Rosa (Aluno 02) e João Vitor Tavares de Sá Lima (Aluno 03).
+- **Ex-integrantes:** Gabriel Robson (Aluno 04, saiu em 22/11/2026), Eduardo Ribeiro (Aluno 05) e Camile Barbosa (Aluno 06). Nas tabelas de contribuição eles aparecem com “(ex-integrante)”.
+- **Branches:** o trabalho vai para a `develop`. A `main` publica o site e só recebe merge com pedido explícito. Não abrir PR sem o usuário conferir antes.
+- **Commits:** no nome do usuário que pediu, **sem** linha `Co-Authored-By`. Isto substitui a regra 7 de `Refatoração/CLAUDE.md`. O uso de IA continua declarado nas páginas (seção 3).
+- **Prazo:** o Projeto Final vence em 30/11/2026 (Plano de Ensino, pp. 4–6).
+
+## 2. Planilha de contribuições
+
+- Planilha no Google: https://docs.google.com/spreadsheets/d/1PPor7f4ewErbJuzRBGBQTuVKfk42pA3PUvflS4BXDm4/edit. Cópia local sem commit: `Planilha_Contribuicoes_Grupo03.xlsx`.
+- **Não reimportar o `.xlsx` por cima da planilha do Google.** Na Matriz do Google, os números usam `=LET(...HYPERLINK(...))` sobre a aba Participações; o arquivo local usa `COUNTIFS` com links fixos.
+- Novas participações entram na aba Participações, inseridas **antes da última linha**, para as faixas das fórmulas se estenderem.
+- Antes de atualizar, rodar `git fetch` e olhar a `main`: integrantes publicam nela direto.
+- **Aba Completude** (criada em 29/11/2026): cada artefato individual por integrante, com estado `Feito`, `Parcial` ou `Falta`, link, o que falta e se exige ação direta do integrante. O resumo (K1:O5) e o gráfico atualizam sozinhos. Ao criar ou completar um artefato, atualize a linha correspondente.
+
+## 3. Regras para completar os artefatos (definidas em 29/11/2026)
+
+1. **Todo artefato individual deve existir para todos os integrantes atuais**, cada um na própria pasta `docs/entrega-N/integrantes/<integrante>/`. A aba Completude é a lista de referência.
+2. **Sinalizar o que falta para cada integrante.** Para Alexandre e João Vitor, apenas sinalizar: não criar material no nome deles. O Plano de Ensino (p. 2) dá nota zero a quem apresenta como de outra pessoa o que ela não fez.
+3. **Materiais de Henrique Schneider que faltam, total ou parcialmente, podem ser criados ou completados**, seguindo o livro-texto (Barbosa e Silva, 2010; Barbosa et al., 2021; Preece, Rogers e Sharp), o Plano de Ensino e o Aprender, no modelo de página de `Refatoração/CLAUDE.md`, seção 3.
+4. **O que exige o integrante** (gravação, entrevista, sessão com participante, envio no Aprender, apresentação em vídeo) não é inventado: fica sinalizado na página e na aba Completude, com o marcador `**[AÇÃO DO INTEGRANTE: ...]**`.
+5. **Prefira formas visuais** quando ajudarem: HTA em diagrama, mapas mentais, fluxos, imagens.
+6. **Autoria:** nos materiais criados para um integrante, a coluna Autor(es) do histórico e a tabela de contribuição trazem só o nome do integrante, sem “com apoio do Claude”. A IA não é autora (Código de Conduta da SBC, Plano de Ensino, p. 3).
+7. **Declaração de IA obrigatória:** a seção “Agradecimentos e uso de IA generativa” continua em toda página criada ou alterada, dizendo o que foi feito com a ferramenta. O Plano de Ensino (p. 3) exige que o uso “deve ser declarado explicitamente no trabalho”. Não remover nem omitir.
+8. **Datas reais:** material criado agora leva a data em que foi criado. Uma lista do Moodle feita depois do prazo não pode ser apresentada como entregue no prazo.
+9. **Fontes:** citação com página e foto do trecho do livro, como já fazem as listas de verificação do projeto.
+10. Toda mudança relevante é registrada neste arquivo (seção 4).
+
+## 4. Registro de mudanças
+
+| Data | Mudança |
+| --- | --- |
+| 29/11/2026 | Página Apresentações: vídeos que faltavam e participantes corrigidos (commit `9a8990d` na `develop`). |
+| 29/11/2026 | Commit `ad83003` de João Vitor (persona e cenário de Carlos) trazido da `main` para a `develop` como `a6a96ca`. |
+| 29/11/2026 | Planilha: 10 participações registradas, links da Matriz refeitos por fórmula, abas Documentos e Participações atualizadas com o `ad83003`. |
+| 29/11/2026 | Planilha: aba Completude criada, com resumo e gráfico. Criação deste arquivo com as regras da seção 3. |
+| 29/11/2026 | Henrique, Entrega 5: Seção 7 da HTA (`hta.md` v1.4) com a HTA do processo atual (diagrama SVG, Tabelas 6 e 7) a partir de https://cnh-df.detran.df.gov.br/ (capturas em `arquivos/fonte-detran-cnh-df-*.png`) e das entrevistas. As telas do Portal de Serviços exigem login: ficou `[AÇÃO DO INTEGRANTE]`. |
+| 29/11/2026 | Henrique, Entrega 6: página nova `verificacao.md` (D1–D11 e C1–C11), incluída no `mkdocs.yml` e na Tabela 3 da visão geral. |
+| 29/11/2026 | Henrique, Entrega 7: `verificacao.md` v1.2 com a conferência item a item (D1–D11 e C1–C12). Aba Completude atualizada nas linhas 22, 35 e 44. |
+
+## Histórico de versões
+
+| Data | Versão | Descrição | Autor(es) | Revisor(es) |
+| --- | --- | --- | --- | --- |
+| 29/11/2026 | 1.0 | Criação, com o estado do projeto, a planilha e as regras para completar os artefatos | Henrique Schneider | [VERIFICAR: revisor] |
