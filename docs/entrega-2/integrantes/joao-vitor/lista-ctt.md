@@ -25,6 +25,7 @@ Fonte: elaborado pelos autores (2026).
 | 17/10/2026 | 1.1 | Publicação no site: transcrição, fotos das fontes, citações e referências no padrão da disciplina | Henrique Schneider | João Vitor |
 | 10/11/2026 | 1.2 | Substituição do revisor genérico ou vazio por Gabriel Robson no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
 | 22/11/2026 | 1.3 | Troca do revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar e João Vitor no histórico de versões; sinalização dos ex-integrantes na tabela de contribuição | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
+| 30/11/2026 | 1.4 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
 
 Fonte: elaborado pelos autores (2026).
 
@@ -40,7 +41,7 @@ Cada item é uma pergunta autocontida, respondida com **Conforme**, **Não confo
 
 A árvore CTT utiliza o símbolo correto de tarefa do usuário (um boneco) para toda tarefa realizada fora do sistema, sem envolver processamento ou interação com o computador?
 
-**Fonte:** Barbosa e Silva (2010), slides do cap. 6, slide 25.
+**Fonte:** Barbosa e Silva (2010), slides do cap. 6, slide 25. Trecho na Figura 1.
 
 ??? quote "Figura 1 – Trecho que fundamenta o item 1"
 
@@ -52,7 +53,7 @@ A árvore CTT utiliza o símbolo correto de tarefa do usuário (um boneco) para 
 
 A árvore CTT utiliza o símbolo correto de tarefa do sistema (uma tela) para toda tarefa em que o sistema realiza um processamento sem interagir com o usuário?
 
-**Fonte:** Barbosa e Silva (2010), slides do cap. 6, slide 25.
+**Fonte:** Barbosa e Silva (2010), slides do cap. 6, slide 25. Trecho na Figura 2.
 
 ??? quote "Figura 2 – Trecho que fundamenta o item 2"
 
@@ -64,7 +65,7 @@ A árvore CTT utiliza o símbolo correto de tarefa do sistema (uma tela) para to
 
 A árvore CTT utiliza o símbolo correto de tarefa interativa (um boneco e uma tela) para toda tarefa em que ocorre um diálogo entre usuário e sistema?
 
-**Fonte:** Barbosa e Silva (2010), slides do cap. 6, slide 25.
+**Fonte:** Barbosa e Silva (2010), slides do cap. 6, slide 25. Trecho na Figura 3.
 
 ??? quote "Figura 3 – Trecho que fundamenta o item 3"
 
@@ -76,7 +77,7 @@ A árvore CTT utiliza o símbolo correto de tarefa interativa (um boneco e uma t
 
 A árvore CTT utiliza o símbolo correto de tarefa abstrata (uma nuvem) apenas para representar uma composição/decomposição de tarefas, e não uma tarefa executável em si?
 
-**Fonte:** Barbosa e Silva (2010), slides do cap. 6, slide 25.
+**Fonte:** Barbosa e Silva (2010), slides do cap. 6, slide 25. Trecho na Figura 4.
 
 ??? quote "Figura 4 – Trecho que fundamenta o item 4"
 
@@ -88,7 +89,7 @@ A árvore CTT utiliza o símbolo correto de tarefa abstrata (uma nuvem) apenas p
 
 Nos pontos da árvore em que uma tarefa só pode começar depois que a outra termina, foi utilizada a relação de ativação (T1 >> T2)?
 
-**Fonte:** Barbosa e Silva (2010), slides do cap. 6, slide 27.
+**Fonte:** Barbosa e Silva (2010), slides do cap. 6, slide 27. Trecho na Figura 5.
 
 ??? quote "Figura 5 – Trecho que fundamenta o item 5"
 
@@ -100,7 +101,7 @@ Nos pontos da árvore em que uma tarefa só pode começar depois que a outra ter
 
 Nos pontos da árvore em que, além de uma tarefa só poder começar depois que a outra termina, a informação produzida pela primeira tarefa é necessária para a segunda, foi utilizada a relação de ativação com passagem de informação (T1 []>> T2)?
 
-**Fonte:** Barbosa e Silva (2010), slides do cap. 6, slide 27.
+**Fonte:** Barbosa e Silva (2010), slides do cap. 6, slide 27. Trecho na Figura 6.
 
 ??? quote "Figura 6 – Trecho que fundamenta o item 6"
 
@@ -112,7 +113,7 @@ Nos pontos da árvore em que, além de uma tarefa só poder começar depois que 
 
 Nos pontos da árvore em que duas tarefas estão disponíveis ao mesmo tempo, mas o início de uma desabilita a outra, foi utilizada a relação de escolha (T1 [] T2)?
 
-**Fonte:** Barbosa e Silva (2010), slides do cap. 6, slide 27.
+**Fonte:** Barbosa e Silva (2010), slides do cap. 6, slide 27. Trecho na Figura 7.
 
 ??? quote "Figura 7 – Trecho que fundamenta o item 7"
 
@@ -124,7 +125,7 @@ Nos pontos da árvore em que duas tarefas estão disponíveis ao mesmo tempo, ma
 
 Nos pontos da árvore em que as tarefas podem ser realizadas em qualquer ordem ou ao mesmo tempo, sem trocar informações entre si, foi utilizada a relação de tarefas concorrentes (T1 ||| T2)?
 
-**Fonte:** Barbosa e Silva (2010), slides do cap. 6, slide 27.
+**Fonte:** Barbosa e Silva (2010), slides do cap. 6, slide 27. Trecho na Figura 8.
 
 ??? quote "Figura 8 – Trecho que fundamenta o item 8"
 
@@ -136,7 +137,7 @@ Nos pontos da árvore em que as tarefas podem ser realizadas em qualquer ordem o
 
 Nos pontos da árvore em que as tarefas podem ser realizadas em qualquer ordem ou ao mesmo tempo E podem trocar informações entre si, foi utilizada a relação de tarefas concorrentes e comunicantes (T1 |[]| T2)?
 
-**Fonte:** Barbosa e Silva (2010), slides do cap. 6, slide 27.
+**Fonte:** Barbosa e Silva (2010), slides do cap. 6, slide 27. Trecho na Figura 9.
 
 ??? quote "Figura 9 – Trecho que fundamenta o item 9"
 
@@ -159,3 +160,5 @@ SALES, André Barros de. *Plano de Ensino*: Interação Humano Computador (FGA01
 Em 10/11/2026 e 15/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para substituir, no histórico de versões, o revisor genérico ou vazio por Gabriel Robson, indicado por Henrique Schneider como revisor, sem alterar o conteúdo da página.
 
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para trocar o revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar e João Vitor no histórico de versões e sinalizar os ex-integrantes na tabela de contribuição; os revisores foram indicados por Henrique Schneider. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

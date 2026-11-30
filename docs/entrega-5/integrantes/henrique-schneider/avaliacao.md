@@ -19,7 +19,10 @@ Fonte: elaborado pelo autor (2026).
 
 | Data | Versão | Descrição | Autor(es) | Revisor(es) |
 | --- | --- | --- | --- | --- |
-| 30/11/2026 | 1.0 | Criação da página que reúne o procedimento da avaliação a partir das páginas já publicadas | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
+| 30/11/2026 | 1.0 | Criação da página que reúne o procedimento da avaliação a partir das páginas já publicadas | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 1.1 | Fotos das fontes passadas para o formato recolhível (botão que abre a imagem), padrão das abas | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 1.2 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 1.3 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
 
 Fonte: elaborado pelo autor (2026).
 
@@ -35,11 +38,11 @@ Verificar se o storyboard representa de forma fiel e compreensível a tarefa de 
 
 Entrevista semiestruturada apoiada no storyboard, com perguntas sobre a experiência real, a leitura dos quadros e a proposta, conforme o [roteiro](roteiro-entrevista.md). Barbosa e Silva (2010, cap. 9, seç. 9.6, p. 301) indicam que materiais de apoio, como imagens e cenários, contribuem para a investigação (Figura 1).
 
-**Figura 1 – Trecho de Barbosa e Silva (2010, cap. 9, seç. 9.6, p. 301) sobre métodos de investigação**
+??? quote "Figura 1 – Trecho de Barbosa e Silva (2010, cap. 9, seç. 9.6, p. 301) sobre métodos de investigação"
 
-![Trecho de Barbosa e Silva (2010, p. 301) sobre métodos de investigação](arquivos/fonte-barbosa-silva-2010-p301.png)
+    ![Trecho de Barbosa e Silva (2010, p. 301) sobre métodos de investigação](arquivos/fonte-barbosa-silva-2010-p301.png)
 
-Fonte: Barbosa e Silva (2010, p. 301).
+    Fonte: Barbosa e Silva (2010, p. 301).
 
 ## 4. Participantes e sessões
 
@@ -54,6 +57,8 @@ Fonte: Barbosa e Silva (2010, p. 301).
 Fonte: elaborado pelo autor (2026), a partir do relato dos resultados (Tabela 3).
 
 ## 5. Materiais avaliados
+
+A Tabela 4 lista os materiais avaliados e a finalidade de cada um.
 
 **Tabela 4 – Materiais e finalidade**
 
@@ -87,3 +92,9 @@ ROSA, Henrique Schneider Fernandes da. *Relato dos resultados da avaliação do 
 ## Agradecimentos e uso de IA generativa
 
 Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para reunir nesta página o procedimento já registrado no roteiro, nos vídeos e no relato. Nenhum dado de participante foi criado. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para juntar cada foto de fonte e a sua legenda em um bloco recolhível, sem alterar o texto, as imagens ou as citações. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para preencher os campos de revisor que estavam por verificar com o nome sorteado entre Alexandre Vilar e João Vitor, marcado como “revisão pendente”; nenhuma revisão foi registrada como feita. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

@@ -25,6 +25,7 @@ Fonte: elaborado pelos autores (2026).
 | 17/10/2026 | 1.1 | Publicação no site: transcrição, fotos das fontes, citações e referências no padrão da disciplina | Henrique Schneider | Alexandre Vilar |
 | 10/11/2026 | 1.2 | Substituição do revisor genérico ou vazio por Gabriel Robson no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
 | 22/11/2026 | 1.3 | Troca do revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar e João Vitor no histórico de versões; sinalização dos ex-integrantes na tabela de contribuição | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
+| 30/11/2026 | 1.4 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
 
 Fonte: elaborado pelos autores (2026).
 
@@ -40,7 +41,7 @@ Cada item é uma pergunta autocontida, respondida com **Conforme**, **Não confo
 
 O storyboard identifica claramente as pessoas envolvidas na situação apresentada e seus papéis na realização da tarefa?
 
-**Fonte:** Klemmer ([20--], 4:07, slide “Storyboards Should Convey”).
+**Fonte:** Klemmer ([20--], 4:07, slide “Storyboards Should Convey”). Trecho na Figura 1.
 
 ??? quote "Figura 1 – Trecho que fundamenta o item 1"
 
@@ -52,7 +53,7 @@ O storyboard identifica claramente as pessoas envolvidas na situação apresenta
 
 O storyboard apresenta o ambiente em que a interação ocorre, permitindo compreender o contexto de uso do sistema?
 
-**Fonte:** Klemmer ([20--], 4:07, slide “Storyboards Should Convey”).
+**Fonte:** Klemmer ([20--], 4:07, slide “Storyboards Should Convey”). Trecho na Figura 2.
 
 ??? quote "Figura 2 – Trecho que fundamenta o item 2"
 
@@ -64,7 +65,7 @@ O storyboard apresenta o ambiente em que a interação ocorre, permitindo compre
 
 O storyboard deixa claro qual tarefa as pessoas estão realizando no contexto apresentado?
 
-**Fonte:** Klemmer ([20--], 4:07, slide “Storyboards Should Convey”).
+**Fonte:** Klemmer ([20--], 4:07, slide “Storyboards Should Convey”). Trecho na Figura 3.
 
 ??? quote "Figura 3 – Trecho que fundamenta o item 3"
 
@@ -76,7 +77,7 @@ O storyboard deixa claro qual tarefa as pessoas estão realizando no contexto ap
 
 O storyboard apresenta as etapas envolvidas na realização da tarefa em uma sequência clara e compreensível?
 
-**Fonte:** Klemmer ([20--], 4:07, slide “Storyboards Should Convey”).
+**Fonte:** Klemmer ([20--], 4:07, slide “Storyboards Should Convey”). Trecho na Figura 4.
 
 ??? quote "Figura 4 – Trecho que fundamenta o item 4"
 
@@ -88,7 +89,7 @@ O storyboard apresenta as etapas envolvidas na realização da tarefa em uma seq
 
 O storyboard apresenta a situação ou o acontecimento que leva a pessoa a utilizar o aplicativo?
 
-**Fonte:** Klemmer ([20--], 4:07, slide “Storyboards Should Convey”).
+**Fonte:** Klemmer ([20--], 4:07, slide “Storyboards Should Convey”). Trecho na Figura 5.
 
 ??? quote "Figura 5 – Trecho que fundamenta o item 5"
 
@@ -100,7 +101,7 @@ O storyboard apresenta a situação ou o acontecimento que leva a pessoa a utili
 
 A sequência de cenas do storyboard permite compreender qual tarefa está sendo ilustrada e como ela é realizada?
 
-**Fonte:** Klemmer ([20--], 4:07, slide “Storyboards Should Convey”).
+**Fonte:** Klemmer ([20--], 4:07, slide “Storyboards Should Convey”). Trecho na Figura 6.
 
 ??? quote "Figura 6 – Trecho que fundamenta o item 6"
 
@@ -112,7 +113,7 @@ A sequência de cenas do storyboard permite compreender qual tarefa está sendo 
 
 O storyboard evidencia o que motiva as pessoas a utilizar o sistema, como seus interesses, expectativas ou objetivos?
 
-**Fonte:** Klemmer ([20--], 4:07, slide “Storyboards Should Convey”).
+**Fonte:** Klemmer ([20--], 4:07, slide “Storyboards Should Convey”). Trecho na Figura 7.
 
 ??? quote "Figura 7 – Trecho que fundamenta o item 7"
 
@@ -124,7 +125,7 @@ O storyboard evidencia o que motiva as pessoas a utilizar o sistema, como seus i
 
 O storyboard demonstra o que o sistema permite que as pessoas realizem ou alcancem por meio de seu uso?
 
-**Fonte:** Klemmer ([20--], 4:07, slide “Storyboards Should Convey”).
+**Fonte:** Klemmer ([20--], 4:07, slide “Storyboards Should Convey”). Trecho na Figura 8.
 
 ??? quote "Figura 8 – Trecho que fundamenta o item 8"
 
@@ -136,7 +137,7 @@ O storyboard demonstra o que o sistema permite que as pessoas realizem ou alcanc
 
 O storyboard deixa claro qual necessidade das pessoas é atendida pelo sistema?
 
-**Fonte:** Klemmer ([20--], 4:07, slide “Storyboards Should Convey”).
+**Fonte:** Klemmer ([20--], 4:07, slide “Storyboards Should Convey”). Trecho na Figura 9.
 
 ??? quote "Figura 9 – Trecho que fundamenta o item 9"
 
@@ -148,7 +149,7 @@ O storyboard deixa claro qual necessidade das pessoas é atendida pelo sistema?
 
 O storyboard utiliza desenhos e símbolos simples, suficientes para representar os elementos e as ações da interação, sem depender de detalhes visuais de um produto acabado?
 
-**Fonte:** Preece, Rogers e Sharp (2005, p. 264).
+**Fonte:** Preece, Rogers e Sharp (2005, p. 264). Trecho na Figura 10.
 
 ??? quote "Figura 10 – Trecho que fundamenta o item 10"
 
@@ -160,7 +161,7 @@ O storyboard utiliza desenhos e símbolos simples, suficientes para representar 
 
 Quando utilizado em conjunto com um cenário escrito, o storyboard acrescenta detalhes visuais que ajudam a compreender a interação descrita nesse cenário?
 
-**Fonte:** Preece, Rogers e Sharp (2005, p. 263).
+**Fonte:** Preece, Rogers e Sharp (2005, p. 263). Trecho na Figura 11.
 
 ??? quote "Figura 11 – Trecho que fundamenta o item 11"
 
@@ -172,7 +173,7 @@ Quando utilizado em conjunto com um cenário escrito, o storyboard acrescenta de
 
 O storyboard permite que as pessoas envolvidas no projeto simulem mentalmente a interação do usuário com o produto ao observar as cenas apresentadas?
 
-**Fonte:** Preece, Rogers e Sharp (2005, p. 263).
+**Fonte:** Preece, Rogers e Sharp (2005, p. 263). Trecho na Figura 12.
 
 ??? quote "Figura 12 – Trecho que fundamenta o item 12"
 
@@ -197,3 +198,5 @@ SALES, André Barros de. *Plano de Ensino*: Interação Humano Computador (FGA01
 Em 10/11/2026 e 15/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para substituir, no histórico de versões, o revisor genérico ou vazio por Gabriel Robson, indicado por Henrique Schneider como revisor, sem alterar o conteúdo da página.
 
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para trocar o revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar e João Vitor no histórico de versões e sinalizar os ex-integrantes na tabela de contribuição; os revisores foram indicados por Henrique Schneider. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

@@ -22,8 +22,10 @@ Fonte: elaborado a partir dos materiais fornecidos por Alexandre Vilar (2026).
 | 10/11/2026 | 1.3 | Substituição do revisor genérico ou vazio por Gabriel Robson no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
 | 22/11/2026 | 1.4 | Inclusão da introdução e retirada dos parâmetros de rastreamento dos links do YouTube e inclusão das legendas e fontes das tabelas que não as tinham, com a renumeração das tabelas seguintes, a partir da inspeção de Fagan da Entrega 8 | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
 | 22/11/2026 | 1.5 | Troca do revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
-| 29/11/2026 | 1.6 | Correção da tabela do histórico, que estava partida por uma linha em branco | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
-| 30/11/2026 | 1.7 | Inclusão dos links para os tempos dos vídeos | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
+| 29/11/2026 | 1.6 | Correção da tabela do histórico, que estava partida por uma linha em branco | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.7 | Inclusão dos links para os tempos dos vídeos | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.8 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.9 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
 
 Fonte: registro desta versão (2026).
 
@@ -36,6 +38,8 @@ Esta página registra o artefato “Vídeo da Entrevista”, de Alexandre Vilar,
 [Assistir à entrevista](https://youtu.be/U1eg2EeanWg)
 
 A gravação tem **8min58s**. A abertura apresenta o TCLE, seguido da referência à navegação no portal e da avaliação do HTA e do storyboard. A autorização para gravação e divulgação está registrada pelo responsável na [página da avaliação](avaliacao.md#6-video-da-entrevista).
+
+A Tabela 3 traz os dados da gravação.
 
 **Tabela 3 – Gravação da entrevista**
 
@@ -83,3 +87,7 @@ Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado pa
 Em 29/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para juntar a tabela do histórico de versões, que aparecia partida em duas por uma linha em branco, sem alterar o conteúdo. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
 
 Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir os links da tabela de tempos de cada vídeo, sem alterar o conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para preencher os campos de revisor que estavam por verificar com o nome sorteado entre Alexandre Vilar e João Vitor, marcado como “revisão pendente”; nenhuma revisão foi registrada como feita. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

@@ -19,7 +19,9 @@ Fonte: elaborado pelo autor (2026).
 
 | Data | Versão | Descrição | Autor(es) | Revisor(es) |
 | --- | --- | --- | --- | --- |
-| 30/11/2026 | 1.0 | Elaboração das respostas às perguntas 1 a 4 e 8 a 10, depois do prazo da atividade | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
+| 30/11/2026 | 1.0 | Elaboração das respostas às perguntas 1 a 4 e 8 a 10, depois do prazo da atividade | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 1.1 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 1.2 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
 
 Fonte: elaborado pelo autor (2026).
 
@@ -55,7 +57,7 @@ Lista de exercícios individual sobre o SWEBOK. O enunciado pede que as pergunta
 
 **Resposta:** Segundo o prefácio, o guia representa o estado atual do conhecimento geralmente aceito e baseado em consenso que nasce da interação entre a teoria e a prática. Os objetivos são orientar estudantes, pesquisadores e profissionais a identificar e compartilhar esse entendimento comum, definir a fronteira entre a engenharia de software e disciplinas relacionadas e fornecer base para certificações e currículos. É publicado pela IEEE Computer Society; o prefácio da versão 4 é assinado por Steve McConnell e Hironori Washizaki.
 
-**Fonte:** Washizaki (2024, Foreword, p. xxv).
+**Fonte:** Washizaki (2024, Foreword, p. xxv). Trecho na Figura 1.
 
 ??? quote "Figura 1 – Evidência da resposta à pergunta 3"
 
@@ -70,7 +72,7 @@ Lista de exercícios individual sobre o SWEBOK. O enunciado pede que as pergunta
 
 **Resposta:** O enunciado segue a versão 3 do guia, em que *Software Design* é o capítulo 2. Na versão 4, consultada aqui, *Software Design* é o capítulo 3 e não há um tópico próprio com essa definição. O trecho mais próximo diz que o projeto de interface combina a disposição estrutural do que o usuário vê com a lógica de comportamento que encadeia as telas conforme as ações dele (tópico 4.5), e o tópico 5.5 descreve o projeto centrado no usuário.
 
-**Fonte:** Washizaki (2024, cap. 3, seç. 4.5 e 5.5, pp. 3-10 e 3-12).
+**Fonte:** Washizaki (2024, cap. 3, seç. 4.5 e 5.5, pp. 3-10 e 3-12). Trechos nas Figuras 2 e 3.
 
 ??? quote "Figura 2 – Evidência da resposta à pergunta 4"
 
@@ -118,7 +120,7 @@ Lista de exercícios individual sobre o SWEBOK. O enunciado pede que as pergunta
 
 **Resposta:** É a validação **dinâmica** de que um sistema sob teste apresenta os comportamentos **esperados** em um conjunto **finito** de casos de teste **selecionados** de um domínio de execução normalmente infinito.
 
-**Fonte:** Washizaki (2024, cap. 5, Introduction, p. 5-1).
+**Fonte:** Washizaki (2024, cap. 5, Introduction, p. 5-1). Trecho na Figura 4.
 
 ??? quote "Figura 4 – Evidência da resposta à pergunta 8"
 
@@ -133,7 +135,7 @@ Lista de exercícios individual sobre o SWEBOK. O enunciado pede que as pergunta
 
 **Resposta:** Sua tarefa principal é avaliar quão fácil é para o usuário final aprender a usar o software. Pode envolver o teste das funções que apoiam as tarefas do usuário, da documentação que o ajuda e da capacidade do sistema de se recuperar de erros cometidos por ele.
 
-**Fonte:** Washizaki (2024, cap. 5, seç. 2.2.12, p. 5-10).
+**Fonte:** Washizaki (2024, cap. 5, seç. 2.2.12, p. 5-10). Trecho na Figura 5.
 
 ??? quote "Figura 5 – Evidência da resposta à pergunta 9"
 
@@ -148,7 +150,7 @@ Lista de exercícios individual sobre o SWEBOK. O enunciado pede que as pergunta
 
 **Resposta:** São heurísticas especializadas, também chamadas de métodos de inspeção de usabilidade, aplicadas para observar sistematicamente o uso do sistema em condições controladas e verificar quão bem as pessoas conseguem usá-lo e às suas interfaces. Incluem percursos cognitivos, análise de alegações, observação em campo, pensar em voz alta e, indiretamente, questionários e entrevistas.
 
-**Fonte:** Washizaki (2024, cap. 5, seç. 3.5.2, p. 5-15).
+**Fonte:** Washizaki (2024, cap. 5, seç. 3.5.2, p. 5-15). Trecho na Figura 6.
 
 ??? quote "Figura 6 – Evidência da resposta à pergunta 10"
 
@@ -171,3 +173,7 @@ WASHIZAKI, Hironori (ed.). *Guide to the software engineering body of knowledge 
 ## Agradecimentos e uso de IA generativa
 
 Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider como a ferramenta pedida nas perguntas 1 e 2, cujas respostas são dela; para localizar os trechos do SWEBOK v4, recortar as fotos e redigir as respostas 3, 4 e 8 a 10, a serem conferidas pelo autor. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para preencher os campos de revisor que estavam por verificar com o nome sorteado entre Alexandre Vilar e João Vitor, marcado como “revisão pendente”; nenhuma revisão foi registrada como feita. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

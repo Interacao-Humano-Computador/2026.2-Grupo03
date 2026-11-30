@@ -19,7 +19,9 @@ Fonte: elaborado pelo autor (2026).
 
 | Data | Versão | Descrição | Autor(es) | Revisor(es) |
 | --- | --- | --- | --- | --- |
-| 30/11/2026 | 1.0 | Criação dos cuidados éticos e do modelo de TCLE individual | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
+| 30/11/2026 | 1.0 | Criação dos cuidados éticos e do modelo de TCLE individual | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.1 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.2 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
 
 Fonte: elaborado pelo autor (2026).
 
@@ -38,6 +40,8 @@ Na prática, explicam-se os objetivos, garantem-se confidencialidade e anonimato
     Fonte: Barbosa e Silva (2010), slides do cap. 5, slide 12.
 
 ## 3. Como cada cuidado é aplicado
+
+A Tabela 3 mostra como cada cuidado ético é aplicado.
 
 **Tabela 3 – Cuidados éticos e forma de aplicação**
 
@@ -84,3 +88,7 @@ BARBOSA, Simone Diniz Junqueira; SILVA, Bruno Santana da. *Interação Humano-Co
 ## Agradecimentos e uso de IA generativa
 
 Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para redigir os cuidados éticos e o modelo de termo e capturar a foto do slide. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para preencher os campos de revisor que estavam por verificar com o nome sorteado entre Alexandre Vilar e João Vitor, marcado como “revisão pendente”; nenhuma revisão foi registrada como feita. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

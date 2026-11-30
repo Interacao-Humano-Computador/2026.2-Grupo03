@@ -22,7 +22,9 @@ Fonte: elaborado pelo autor (2026).
 | 15/11/2026 | 1.1 | Inclusão da tabela de contribuição e do histórico de versões no formato do grupo | Henrique Schneider, com apoio do Claude (IA generativa) | Alexandre Vilar |
 | 22/11/2026 | 1.2 | Inclusão da introdução, a partir da inspeção de Fagan da Entrega 8 | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
 | 22/11/2026 | 1.3 | Troca do revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar no histórico de versões; sinalização dos ex-integrantes na tabela de contribuição | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
-| 29/11/2026 | 1.4 | Correção da tabela do histórico, que estava partida por uma linha em branco | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
+| 29/11/2026 | 1.4 | Correção da tabela do histórico, que estava partida por uma linha em branco | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 1.5 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 1.6 | Correção das legendas e fontes de tabelas e figuras | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
 
 Fonte: elaborado pelos autores (2026).
 
@@ -39,11 +41,17 @@ Esta página registra o artefato “Registro da avaliação”, de Gabriel Robso
 
 ## Sessões de avaliação
 
+A Tabela 3 é o modelo de registro das sessões, ainda a preencher.
+
+**Tabela 3 – Registro das sessões de avaliação**
+
 | Sessão | Data | Participante (código) | Tarefas realizadas | Gravação |
 | --- | --- | --- | --- | --- |
 | 1 | A definir | A definir | A preencher | A inserir |
 | 2 | A definir | A definir | A preencher | A inserir |
 | 3 | A definir | A definir | A preencher | A inserir |
+
+Fonte: elaborado pelo autor (2026).
 
 ## Resultados
 
@@ -66,3 +74,7 @@ Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado pa
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para trocar o revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar no histórico de versões e sinalizar os ex-integrantes na tabela de contribuição; os revisores foram indicados por Henrique Schneider. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
 
 Em 29/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para juntar a tabela do histórico de versões, que aparecia partida em duas por uma linha em branco, sem alterar o conteúdo. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para preencher os campos de revisor que estavam por verificar com o nome sorteado entre Alexandre Vilar e João Vitor, marcado como “revisão pendente”; nenhuma revisão foi registrada como feita. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para corrigir as legendas e fontes de tabelas e figuras, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

@@ -70,7 +70,7 @@ A Tabela 3 leva a cada entrega, ao material de cada integrante, às listas de ve
 | 5 | [Relato do Storyboard e da HTA e Planejamento do Protótipo de Papel](entrega-5/relatorio.md) | 25/10/2026 | [Alexandre](entrega-5/integrantes/alexandre-vilar/index.md) · [Henrique](entrega-5/integrantes/henrique-schneider/index.md) · [João](entrega-5/integrantes/joao-vitor/index.md) | [Listas](entrega-5/verificacao/lista-de-verificacao.md) | [Vídeos](videos-tempos.md#entrega-5) |
 | 6 | [Relato do Protótipo de Papel e Planejamento da Alta Fidelidade](entrega-6/relatorio.md) | 03/11/2026 | [Alexandre](entrega-6/integrantes/alexandre-vilar/index.md) · [Henrique](entrega-6/integrantes/henrique-schneider/index.md) · [João](entrega-6/integrantes/joao-vitor/index.md) | [Listas](entrega-6/verificacao/lista-de-verificacao.md) | [Vídeos](videos-tempos.md#entrega-6) |
 | 7 | [Relato do Protótipo de Alta Fidelidade](entrega-7/relatorio.md) | 15/11/2026 | [Alexandre](entrega-7/integrantes/alexandre-vilar/index.md) · [Henrique](entrega-7/integrantes/henrique-schneider/index.md) · [João](entrega-7/integrantes/joao-vitor/index.md) | [Listas](entrega-7/verificacao/lista-de-verificacao.md) | [Vídeos](videos-tempos.md#entrega-7) |
-| 8 | [Verificação dos Artefatos](entrega-8/verificacao-dos-artefatos.md) | 22/11/2026 | [Alexandre](entrega-8/integrantes/alexandre-vilar/index.md) · [Henrique](entrega-8/integrantes/henrique-schneider/index.md) · [João](entrega-8/integrantes/joao-vitor/index.md) | [Listas](entrega-8/inspecao-fagan/index.md) | [Vídeos](videos-tempos.md#entrega-8) |
+| 8 | [Verificação dos Artefatos](entrega-8/relatorio.md) | 22/11/2026 | [Alexandre](entrega-8/integrantes/alexandre-vilar/index.md) · [Henrique](entrega-8/integrantes/henrique-schneider/index.md) · [João](entrega-8/integrantes/joao-vitor/index.md) | [Listas](entrega-8/inspecao-fagan/index.md) | [Vídeos](videos-tempos.md#entrega-8) |
 
 Fonte: elaborado pelos autores (2026), com os prazos do Plano de Ensino (SALES, 2026, pp. 4–6).
 
@@ -170,6 +170,9 @@ Abaixo estão todas as abas do site, com as 283 páginas do menu. Os grupos de p
 <h3>Entrega 8</h3>
 <p>Verificação dos Artefatos</p>
 <ul>
+<li><a href="entrega-8/relatorio/">Relatório da entrega</a></li>
+<li><a href="entrega-8/criacao-da-lista/">Criação da lista de verificação</a></li>
+<li><details><summary>Verificação final (10)</summary><ul><li><a href="entrega-8/verificacao-final/">Resumo</a></li><li><a href="entrega-8/verificacao-final/projeto/">Itens gerais do projeto</a></li><li><a href="entrega-8/verificacao-final/entrega-1/">Entrega 1</a></li><li><a href="entrega-8/verificacao-final/entrega-2/">Entrega 2</a></li><li><a href="entrega-8/verificacao-final/entrega-3/">Entrega 3</a></li><li><a href="entrega-8/verificacao-final/entrega-4/">Entrega 4</a></li><li><a href="entrega-8/verificacao-final/entrega-5/">Entrega 5</a></li><li><a href="entrega-8/verificacao-final/entrega-6/">Entrega 6</a></li><li><a href="entrega-8/verificacao-final/entrega-7/">Entrega 7</a></li><li><a href="entrega-8/verificacao-final/entrega-8/">Entrega 8</a></li></ul></details></li>
 <li><a href="entrega-8/verificacao-dos-artefatos/">Verificação dos artefatos</a></li>
 <li><a href="listas-verificacao/projeto-final/">Lista de verificação do Projeto Final</a></li>
 <li><a href="entrega-8/inspecao-grupo-03/">Inspeção do Grupo 03 (próprio grupo)</a></li>
@@ -283,8 +286,10 @@ O ex-integrante Eduardo Ribeiro Gomes da Silva (Entregas 1 e 2) contribuiu para 
 | 17/10/2026 | 2.1 | Organização por entrega: guia de navegação com as novas abas, equipe atual e quadro dos ex-integrantes | Henrique Schneider | João Vitor |
 | 10/11/2026 | 2.2 | Substituição do revisor genérico ou vazio por Gabriel Robson no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
 | 22/11/2026 | 2.3 | Troca do revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar e João Vitor no histórico de versões; sinalização dos ex-integrantes na tabela de contribuição; retirada de Gabriel Robson da Figura 1 e inclusão dele no quadro dos ex-integrantes | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
-| 29/11/2026 | 2.4 | Título “Introdução” na seção de abertura e fonte da Figura 1 no formato das demais páginas | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
-| 30/11/2026 | 2.5 | Nova página inicial, com acessos principais, tabela das entregas, mapa de todas as abas e equipe com os links de cada integrante | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
+| 29/11/2026 | 2.4 | Título “Introdução” na seção de abertura e fonte da Figura 1 no formato das demais páginas | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 2.5 | Nova página inicial, com acessos principais, tabela das entregas, mapa de todas as abas e equipe com os links de cada integrante | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 2.6 | Inclusão do relatório e da verificação final da Entrega 8 na tabela das entregas e no mapa do site | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 2.7 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
 
 Fonte: elaborado pelos autores (2026).
 
@@ -307,3 +312,7 @@ Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado pa
 Em 29/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para dar o título “Introdução” à seção de abertura e padronizar a fonte da Figura 1, sem alterar o texto. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
 
 Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para refazer a página inicial, gerando a tabela das entregas e o mapa do site a partir do menu. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para acrescentar à página inicial os links das páginas novas da Entrega 8. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para preencher os campos de revisor que estavam por verificar com o nome sorteado entre Alexandre Vilar e João Vitor, marcado como “revisão pendente”; nenhuma revisão foi registrada como feita. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

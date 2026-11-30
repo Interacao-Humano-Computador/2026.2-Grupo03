@@ -20,6 +20,7 @@ Fonte: elaborado pelos autores (2026).
 | Data | Versão | Descrição | Autor(es) | Revisor(es) |
 | --- | --- | --- | --- | --- |
 | 23/11/2026 | 0.1 | Reestruturação da página: a inspeção passa a cobrir as 161 páginas, 26 PDFs e vídeos do site, em páginas por entrega, no mesmo formato da inspeção do Grupo 02 | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
+| 30/11/2026 | 0.2 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
 
 Fonte: elaborado pelos autores (2026).
 
@@ -32,6 +33,8 @@ Os artefatos inspecionados são todos os do projeto: as páginas do site, os PDF
 ## 2. Escopo
 
 O site do Grupo 05 é organizado por tipo de artefato, e não por entrega, e a lista de artefatos vem do mapa do site, verificado em 23/11/2026: 161 páginas HTML, 26 PDFs linkados nelas e 63 vídeos diferentes no YouTube. As páginas foram agrupadas por entrega pelo assunto: planejamento (Entrega 1), análise de requisitos (Entrega 2), princípios e guia de estilo (Entrega 3), design, avaliação e desenvolvimento (Entregas 4 a 7, que o site divide em três níveis) e verificação e entrega final (Entrega 8). Os vídeos não foram assistidos: confere-se só que o link existe. Cada página tem o seu histórico de versões e é avaliada como um artefato.
+
+A Tabela 3 lista os artefatos do Grupo 05 por entrega, com os itens não conformes.
 
 **Tabela 3 – Artefatos do Grupo 05 por entrega e itens não conformes**
 
@@ -86,3 +89,5 @@ SERRANO, Milene; SERRANO, Maurício. *Requisitos*: aula 23: análise, verificaç
 ## Agradecimentos e uso de IA generativa
 
 **Uso de IA generativa nesta página.** Em 23/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi utilizado para baixar as páginas e os PDFs do site do Grupo 05, aplicar a verificação automática dos itens e redigir esta página. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

@@ -23,6 +23,7 @@ Fonte: elaborado pelos autores (2026).
 | 17/10/2026 | 1.1 | Organização por entrega: equipe atual na tabela de contribuição do modelo e orientação para campos sem informação | Henrique Schneider | Alexandre Vilar |
 | 10/11/2026 | 1.2 | Substituição do revisor genérico ou vazio por Gabriel Robson no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
 | 22/11/2026 | 1.3 | Troca do revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar no histórico de versões; sinalização dos ex-integrantes na tabela de contribuição | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
+| 30/11/2026 | 1.4 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
 
 Fonte: elaborado pelos autores (2026).
 
@@ -85,6 +86,8 @@ Fonte: elaborado pelos autores (AAAA).
 
 ## 1. Identificação
 
+A Tabela 3 identifica a reunião.
+
 **Tabela 3 – Identificação da Reunião XX**
 
 | Campo | Registro |
@@ -107,6 +110,8 @@ Fonte: elaborado pelos autores (AAAA).
 
 ## 2. Pauta
 
+A Tabela 4 traz a pauta da reunião.
+
 **Tabela 4 – Pauta da Reunião XX**
 
 | Nº | Descrição |
@@ -117,6 +122,8 @@ Fonte: elaborado pelos autores (AAAA).
 
 ## 3. Pendências anteriores
 
+A Tabela 5 registra as pendências anteriores.
+
 **Tabela 5 – Pendências anteriores**
 
 | Nº | Pendência | Responsável | Data |
@@ -126,6 +133,8 @@ Fonte: elaborado pelos autores (AAAA).
 Fonte: elaborado pelos autores (AAAA).
 
 ## 4. Assuntos tratados
+
+A Tabela 6 resume os assuntos tratados.
 
 **Tabela 6 – Assuntos tratados na Reunião XX**
 
@@ -140,6 +149,8 @@ Fonte: elaborado pelos autores (AAAA).
 [Data, horário e pauta prevista.]
 
 ## 6. Compromissos
+
+A Tabela 7 lista os compromissos definidos.
 
 **Tabela 7 – Compromissos definidos na Reunião XX**
 
@@ -173,3 +184,5 @@ SILVA, Giovana Barbosa da. *Atividade avaliativa: IHC: Etapa 2: Grupo 3*. Brasí
 **Uso de IA generativa nesta página.** Em 15/10/2026 e 17/10/2026, o Claude (Anthropic) foi utilizado, a pedido de Henrique Schneider, para organizar este modelo a partir do modelo de ata do MCTIC, do Plano de Ensino e da lista da monitoria. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
 
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para trocar o revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar no histórico de versões e sinalizar os ex-integrantes na tabela de contribuição; os revisores foram indicados por Henrique Schneider. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

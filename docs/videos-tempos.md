@@ -19,7 +19,9 @@ Fonte: elaborado pelo autor (2026).
 
 | Data | Versão | Descrição | Autor(es) | Revisor(es) |
 | --- | --- | --- | --- | --- |
-| 30/11/2026 | 1.0 | Criação da página com os tempos dos principais momentos dos 33 vídeos do grupo | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
+| 30/11/2026 | 1.0 | Criação da página com os tempos dos principais momentos dos 33 vídeos do grupo | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 1.1 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 1.2 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
 
 Fonte: elaborado pelo autor (2026).
 
@@ -28,6 +30,8 @@ Fonte: elaborado pelo autor (2026).
 Esta página reúne os 33 vídeos do grupo, por entrega, com os tempos dos principais momentos de cada um, para facilitar a correção. Cada tempo é um link que abre o vídeo naquele ponto. Os tempos foram marcados em 30/11/2026 a partir das legendas automáticas do YouTube (no vídeo quase sem fala, a partir das imagens) e são aproximados. Os integrantes foram identificados pela apresentação falada, pelo nome na tela, pelo título ou pela descrição, nunca pela aparência; os nomes de participantes externos não são registrados.
 
 ## 2. Índice dos vídeos
+
+A Tabela 3 lista os vídeos do grupo por entrega.
 
 **Tabela 3 – Vídeos do grupo por entrega**
 
@@ -75,6 +79,8 @@ Fonte: elaborado pelo autor (2026).
 
 Integrantes: Henrique Schneider · Duração: 23:57 · [Assistir no YouTube](https://youtu.be/ecoCELlSg28)
 
+A Tabela 4 indica o tempo em que cada assunto aparece no vídeo.
+
 **Tabela 4 – Tempos do vídeo: Avaliação individual do portal (inspeção heurística) – vídeo da Entrega 1**
 
 | Tempo | O que acontece |
@@ -100,6 +106,8 @@ Fonte: elaborado pelo autor (2026), a partir das legendas automáticas e do víd
 
 Integrantes: Henrique Schneider, Alexandre Vilar, Gabriel Robson · Duração: 22:56 · [Assistir no YouTube](https://youtu.be/jhhM3LJIpgA)
 
+A Tabela 5 indica o tempo em que cada assunto aparece no vídeo.
+
 **Tabela 5 – Tempos do vídeo: Reunião 01 – apresentação e validação da Entrega 2**
 
 | Tempo | O que acontece |
@@ -122,6 +130,8 @@ Fonte: elaborado pelo autor (2026), a partir das legendas automáticas e do víd
 ### Inspeção do Grupo 02 (Entrega 2) {#v-xnhcvgt2fe4}
 
 Integrantes: Henrique Schneider, Alexandre Vilar, Gabriel Robson, João Vitor · Duração: 30:31 · [Assistir no YouTube](https://youtu.be/xNhCVgt2FE4)
+
+A Tabela 6 indica o tempo em que cada assunto aparece no vídeo.
 
 **Tabela 6 – Tempos do vídeo: Inspeção do Grupo 02 (Entrega 2)**
 
@@ -146,6 +156,8 @@ Fonte: elaborado pelo autor (2026), a partir das legendas automáticas e do víd
 
 Integrantes: João Vitor, Alexandre Vilar · Duração: 17:40 · [Assistir no YouTube](https://youtu.be/ObXAAFdPD_I)
 
+A Tabela 7 indica o tempo em que cada assunto aparece no vídeo.
+
 **Tabela 7 – Tempos do vídeo: Inspeção do Grupo 07 (dupla)**
 
 | Tempo | O que acontece |
@@ -167,6 +179,8 @@ Fonte: elaborado pelo autor (2026), a partir das legendas automáticas e do víd
 ### Inspeção do Grupo 07 (individual) {#v-tyv1vovnuyc}
 
 Integrantes: Henrique Schneider · Duração: 25:05 · [Assistir no YouTube](https://youtu.be/TYv1vovnuYc)
+
+A Tabela 8 indica o tempo em que cada assunto aparece no vídeo.
 
 **Tabela 8 – Tempos do vídeo: Inspeção do Grupo 07 (individual)**
 
@@ -190,6 +204,8 @@ Fonte: elaborado pelo autor (2026), a partir das legendas automáticas e do víd
 ### Inspeção do Grupo 01 e Reunião 02 {#v-uzxkqhfh_zi}
 
 Integrantes: Henrique Schneider, Alexandre Vilar, Gabriel Robson, João Vitor · Duração: 29:11 · [Assistir no YouTube](https://youtu.be/uZxKqHfh_zI)
+
+A Tabela 9 indica o tempo em que cada assunto aparece no vídeo.
 
 **Tabela 9 – Tempos do vídeo: Inspeção do Grupo 01 e Reunião 02**
 
@@ -218,6 +234,8 @@ Fonte: elaborado pelo autor (2026), a partir das legendas automáticas e do víd
 
 Integrantes: Henrique Schneider · Duração: 13:06 · [Assistir no YouTube](https://youtu.be/m-QXJ-4WZkI)
 
+A Tabela 10 indica o tempo em que cada assunto aparece no vídeo.
+
 **Tabela 10 – Tempos do vídeo: Apresentação da Entrega 5 – parte de Henrique**
 
 | Tempo | O que acontece |
@@ -239,6 +257,8 @@ Fonte: elaborado pelo autor (2026), a partir das legendas automáticas e do víd
 ### Apresentação da Entrega 5 – parte de João Vitor {#v-28prtzyclf0}
 
 Integrantes: João Vitor · Duração: 9:17 · [Assistir no YouTube](https://youtu.be/28PRTzyCLf0)
+
+A Tabela 11 indica o tempo em que cada assunto aparece no vídeo.
 
 **Tabela 11 – Tempos do vídeo: Apresentação da Entrega 5 – parte de João Vitor**
 
@@ -262,6 +282,8 @@ Fonte: elaborado pelo autor (2026), a partir das legendas automáticas e do víd
 ### Inspeção do Grupo 08 (Entrega 5) {#v-4tzu4b-rvis}
 
 Integrantes: Henrique Schneider · Duração: 32:10 · [Assistir no YouTube](https://youtu.be/4tzU4B-RVis)
+
+A Tabela 12 indica o tempo em que cada assunto aparece no vídeo.
 
 **Tabela 12 – Tempos do vídeo: Inspeção do Grupo 08 (Entrega 5)**
 
@@ -288,6 +310,8 @@ Fonte: elaborado pelo autor (2026), a partir das legendas automáticas e do víd
 
 Integrantes: Material de Alexandre Vilar (sem nome de integrante falado) · Duração: 8:58 · [Assistir no YouTube](https://youtu.be/U1eg2EeanWg)
 
+A Tabela 13 indica o tempo em que cada assunto aparece no vídeo.
+
 **Tabela 13 – Tempos do vídeo: Entrevista de avaliação do storyboard – Alexandre**
 
 | Tempo | O que acontece |
@@ -307,6 +331,8 @@ Fonte: elaborado pelo autor (2026), a partir das legendas automáticas e do víd
 ### Teste-piloto da entrevista – Alexandre {#v-f2klex1qfd0}
 
 Integrantes: Alexandre Vilar · Duração: 8:47 · [Assistir no YouTube](https://youtu.be/F2KLex1QFd0)
+
+A Tabela 14 indica o tempo em que cada assunto aparece no vídeo.
 
 **Tabela 14 – Tempos do vídeo: Teste-piloto da entrevista – Alexandre**
 
@@ -328,6 +354,8 @@ Fonte: elaborado pelo autor (2026), a partir das legendas automáticas e do víd
 
 Integrantes: Henrique Schneider · Duração: 25:16 · [Assistir no YouTube](https://youtu.be/TTIRe6Id010)
 
+A Tabela 15 indica o tempo em que cada assunto aparece no vídeo.
+
 **Tabela 15 – Tempos do vídeo: Entrevista com P1 – Henrique**
 
 | Tempo | O que acontece |
@@ -346,6 +374,8 @@ Fonte: elaborado pelo autor (2026), a partir das legendas automáticas e do víd
 
 Integrantes: Henrique Schneider · Duração: 17:09 · [Assistir no YouTube](https://youtu.be/4wEvZ1Okwwk)
 
+A Tabela 16 indica o tempo em que cada assunto aparece no vídeo.
+
 **Tabela 16 – Tempos do vídeo: Entrevista com P2 – Henrique**
 
 | Tempo | O que acontece |
@@ -362,6 +392,8 @@ Fonte: elaborado pelo autor (2026), a partir das legendas automáticas e do víd
 ### Entrevista sobre o agendamento de biometria – João Vitor {#v-n3jvuzsxzl4}
 
 Integrantes: João Vitor · Duração: 6:08 · [Assistir no YouTube](https://youtu.be/n3JVUZSXZl4)
+
+A Tabela 17 indica o tempo em que cada assunto aparece no vídeo.
 
 **Tabela 17 – Tempos do vídeo: Entrevista sobre o agendamento de biometria – João Vitor**
 
@@ -383,6 +415,8 @@ Fonte: elaborado pelo autor (2026), a partir das legendas automáticas e do víd
 
 Integrantes: João Vitor · Duração: 6:28 · [Assistir no YouTube](https://youtu.be/sRd1cayuclE)
 
+A Tabela 18 indica o tempo em que cada assunto aparece no vídeo.
+
 **Tabela 18 – Tempos do vídeo: Teste-piloto da entrevista – João Vitor**
 
 | Tempo | O que acontece |
@@ -403,6 +437,8 @@ Fonte: elaborado pelo autor (2026), a partir das legendas automáticas e do víd
 
 Integrantes: Material de Alexandre Vilar (sem nome de integrante falado) · Duração: 3:56 · [Assistir no YouTube](https://youtu.be/aLhUbnt0ST8)
 
+A Tabela 19 indica o tempo em que cada assunto aparece no vídeo.
+
 **Tabela 19 – Tempos do vídeo: Avaliação do protótipo de papel – Alexandre**
 
 | Tempo | O que acontece |
@@ -420,6 +456,8 @@ Fonte: elaborado pelo autor (2026), a partir das legendas automáticas e do víd
 
 Integrantes: Material de Alexandre Vilar (sem nome de integrante falado) · Duração: 2:04 · [Assistir no YouTube](https://youtu.be/6NlC4J6CDeQ)
 
+A Tabela 20 indica o tempo em que cada assunto aparece no vídeo.
+
 **Tabela 20 – Tempos do vídeo: Teste-piloto do protótipo de papel – Alexandre**
 
 | Tempo | O que acontece |
@@ -435,6 +473,8 @@ Fonte: elaborado pelo autor (2026), a partir das legendas automáticas e do víd
 ### Teste-piloto do protótipo – João Vitor {#v-sjcegbwq3nc}
 
 Integrantes: João Vitor · Duração: 3:52 · [Assistir no YouTube](https://youtu.be/sJCeGbWq3nc)
+
+A Tabela 21 indica o tempo em que cada assunto aparece no vídeo.
 
 **Tabela 21 – Tempos do vídeo: Teste-piloto do protótipo – João Vitor**
 
@@ -453,6 +493,8 @@ Fonte: elaborado pelo autor (2026), a partir das legendas automáticas e do víd
 ### Sessão 1 do protótipo de papel – Henrique {#v-s7j1gd70_is}
 
 Integrantes: Henrique Schneider · Duração: 17:37 · [Assistir no YouTube](https://youtu.be/S7j1gd70_Is)
+
+A Tabela 22 indica o tempo em que cada assunto aparece no vídeo.
 
 **Tabela 22 – Tempos do vídeo: Sessão 1 do protótipo de papel – Henrique**
 
@@ -478,6 +520,8 @@ Fonte: elaborado pelo autor (2026), a partir das legendas automáticas e do víd
 
 Integrantes: Henrique Schneider · Duração: 3:37 · [Assistir no YouTube](https://youtu.be/pOa8ROlt2jw)
 
+A Tabela 23 indica o tempo em que cada assunto aparece no vídeo.
+
 **Tabela 23 – Tempos do vídeo: Teste-piloto do protótipo de papel – Henrique**
 
 | Tempo | O que acontece |
@@ -495,6 +539,8 @@ Fonte: elaborado pelo autor (2026), a partir das legendas automáticas e do víd
 ### Apresentação da Entrega 6 – parte de Henrique {#v-si_3rqiqbcu}
 
 Integrantes: Henrique Schneider · Duração: 9:13 · [Assistir no YouTube](https://youtu.be/sI_3rqIQbCU)
+
+A Tabela 24 indica o tempo em que cada assunto aparece no vídeo.
 
 **Tabela 24 – Tempos do vídeo: Apresentação da Entrega 6 – parte de Henrique**
 
@@ -519,6 +565,8 @@ Fonte: elaborado pelo autor (2026), a partir das legendas automáticas e do víd
 
 Integrantes: Alexandre Vilar · Duração: 3:29 · [Assistir no YouTube](https://youtu.be/wnJlDlcPovM)
 
+A Tabela 25 indica o tempo em que cada assunto aparece no vídeo.
+
 **Tabela 25 – Tempos do vídeo: Teste do protótipo (1) – Alexandre**
 
 | Tempo | O que acontece |
@@ -538,6 +586,8 @@ Fonte: elaborado pelo autor (2026), a partir das legendas automáticas e do víd
 
 Integrantes: Alexandre Vilar · Duração: 2:59 · [Assistir no YouTube](https://youtu.be/ep_X7X6ZNqU)
 
+A Tabela 26 indica o tempo em que cada assunto aparece no vídeo.
+
 **Tabela 26 – Tempos do vídeo: Teste do protótipo (2) – Alexandre**
 
 | Tempo | O que acontece |
@@ -556,6 +606,8 @@ Fonte: elaborado pelo autor (2026), a partir das legendas automáticas e do víd
 
 Integrantes: Alexandre Vilar · Duração: 3:21 · [Assistir no YouTube](https://youtu.be/trLhldjqTZ0)
 
+A Tabela 27 indica o tempo em que cada assunto aparece no vídeo.
+
 **Tabela 27 – Tempos do vídeo: Teste do protótipo (3) – Alexandre**
 
 | Tempo | O que acontece |
@@ -572,6 +624,8 @@ Fonte: elaborado pelo autor (2026), a partir das legendas automáticas e do víd
 ### Teste do protótipo (3), gravação de tela – Alexandre {#v-lpn_usezsbu}
 
 Integrantes: Alexandre Vilar · Duração: 3:29 · [Assistir no YouTube](https://youtu.be/LPN_UsezSBU)
+
+A Tabela 28 indica o tempo em que cada assunto aparece no vídeo.
 
 **Tabela 28 – Tempos do vídeo: Teste do protótipo (3), gravação de tela – Alexandre**
 
@@ -590,6 +644,8 @@ Fonte: elaborado pelo autor (2026), a partir das legendas automáticas e do víd
 
 Integrantes: Material de Alexandre Vilar (sem nome de integrante falado) · Duração: 0:31 · [Assistir no YouTube](https://youtu.be/3RgfdKVybGU)
 
+A Tabela 29 indica o tempo em que cada assunto aparece no vídeo.
+
 **Tabela 29 – Tempos do vídeo: Teste-piloto do protótipo – Alexandre**
 
 | Tempo | O que acontece |
@@ -602,6 +658,8 @@ Fonte: elaborado pelo autor (2026), a partir das legendas automáticas e do víd
 ### Teste de usabilidade com P8 – Henrique {#v-oi7bcn_aipi}
 
 Integrantes: Henrique Schneider · Duração: 17:15 · [Assistir no YouTube](https://youtu.be/OI7Bcn_aIPI)
+
+A Tabela 30 indica o tempo em que cada assunto aparece no vídeo.
 
 **Tabela 30 – Tempos do vídeo: Teste de usabilidade com P8 – Henrique**
 
@@ -628,6 +686,8 @@ Fonte: elaborado pelo autor (2026), a partir das legendas automáticas e do víd
 
 Integrantes: Henrique Schneider · Duração: 2:37 · [Assistir no YouTube](https://youtu.be/iY2V5_fCw3U)
 
+A Tabela 31 indica o tempo em que cada assunto aparece no vídeo.
+
 **Tabela 31 – Tempos do vídeo: Teste-piloto do teste de usabilidade – Henrique**
 
 | Tempo | O que acontece |
@@ -644,6 +704,8 @@ Fonte: elaborado pelo autor (2026), a partir das legendas automáticas e do víd
 ### Teste-piloto do protótipo – João Vitor {#v-0q2ko2j0udm}
 
 Integrantes: João Vitor · Duração: 1:37 · [Assistir no YouTube](https://youtu.be/0q2Ko2J0udM)
+
+A Tabela 32 indica o tempo em que cada assunto aparece no vídeo.
 
 **Tabela 32 – Tempos do vídeo: Teste-piloto do protótipo – João Vitor**
 
@@ -662,6 +724,8 @@ Fonte: elaborado pelo autor (2026), a partir das legendas automáticas e do víd
 
 Integrantes: Material de João Vitor (sem nome de integrante falado) · Duração: 1:35 · [Assistir no YouTube](https://youtu.be/uybHtUtdJoY)
 
+A Tabela 33 indica o tempo em que cada assunto aparece no vídeo.
+
 **Tabela 33 – Tempos do vídeo: Teste do protótipo (P01) – João Vitor**
 
 | Tempo | O que acontece |
@@ -679,6 +743,8 @@ Fonte: elaborado pelo autor (2026), a partir das legendas automáticas e do víd
 ### Teste do protótipo (P02) – João Vitor {#v-jfsensshwhq}
 
 Integrantes: João Vitor · Duração: 1:32 · [Assistir no YouTube](https://youtu.be/jFsENSShwhQ)
+
+A Tabela 34 indica o tempo em que cada assunto aparece no vídeo.
 
 **Tabela 34 – Tempos do vídeo: Teste do protótipo (P02) – João Vitor**
 
@@ -699,6 +765,8 @@ Fonte: elaborado pelo autor (2026), a partir das legendas automáticas e do víd
 
 Integrantes: Material de João Vitor (sem nome de integrante falado) · Duração: 1:41 · [Assistir no YouTube](https://youtu.be/rIH_GDsRM5s)
 
+A Tabela 35 indica o tempo em que cada assunto aparece no vídeo.
+
 **Tabela 35 – Tempos do vídeo: Teste do protótipo (P03) – João Vitor**
 
 | Tempo | O que acontece |
@@ -715,6 +783,8 @@ Fonte: elaborado pelo autor (2026), a partir das legendas automáticas e do víd
 ### Inspeção de Fagan do próprio grupo {#v-pxa3pye4lw4}
 
 Integrantes: Henrique Schneider, Alexandre Vilar, João Vitor · Duração: 2:00:08 · [Assistir no YouTube](https://youtu.be/PXa3Pye4lW4)
+
+A Tabela 36 indica o tempo em que cada assunto aparece no vídeo.
 
 **Tabela 36 – Tempos do vídeo: Inspeção de Fagan do próprio grupo**
 
@@ -752,3 +822,7 @@ SALES, André Barros de. *Plano de Ensino*: Interação Humano Computador (FGA01
 ## Agradecimentos e uso de IA generativa
 
 Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para abrir as legendas automáticas de cada vídeo, marcar os tempos e redigir as descrições. Os tempos devem ser conferidos pelo grupo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para preencher os campos de revisor que estavam por verificar com o nome sorteado entre Alexandre Vilar e João Vitor, marcado como “revisão pendente”; nenhuma revisão foi registrada como feita. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

@@ -19,8 +19,10 @@ Fonte: elaborado pelos autores (2026).
 
 | Data | Versão | Descrição | Autor(es) | Revisor(es) |
 | --- | --- | --- | --- | --- |
-| 29/11/2026 | 1.0 | Criação do artefato, com os canais da plataforma, as capacidades e restrições observadas no Portal de Serviços e nas páginas oficiais e as consequências para o projeto | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
-| 30/11/2026 | 1.1 | Mudança do artefato para a pasta de Henrique Schneider na Entrega 3, como artefato individual; os links passaram a apontar para os artefatos individuais | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
+| 29/11/2026 | 1.0 | Criação do artefato, com os canais da plataforma, as capacidades e restrições observadas no Portal de Serviços e nas páginas oficiais e as consequências para o projeto | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.1 | Mudança do artefato para a pasta de Henrique Schneider na Entrega 3, como artefato individual; os links passaram a apontar para os artefatos individuais | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.2 | Fotos das fontes passadas para o formato recolhível (botão que abre a imagem), padrão das abas | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.3 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
 
 Fonte: elaborado pelos autores (2026).
 
@@ -36,11 +38,11 @@ A Seção 2 situa o artefato no processo de design, a Seção 3 descreve os cana
 
 O grupo adotou a Engenharia de Usabilidade de Mayhew como processo de design ([Processo de design](../../../entrega-1/planejamento/processo-de-design.md)). Na fase de análise de requisitos, as características da plataforma ficam ao lado do perfil do usuário, da análise de tarefas e dos princípios gerais de projeto, e os quatro alimentam as metas de usabilidade e o guia de estilo, como mostra a Figura 1 (MAYHEW, 1999 apud BARBOSA; SILVA, 2010, p. 110).
 
-**Figura 1 – Ciclo de vida da engenharia de usabilidade, com as características da plataforma na análise de requisitos**
+??? quote "Figura 1 – Ciclo de vida da engenharia de usabilidade, com as características da plataforma na análise de requisitos"
 
-![Diagrama do ciclo de vida da engenharia de usabilidade de Mayhew: na análise de requisitos, perfil do usuário, análise de tarefas, características da plataforma e princípios gerais de projeto levam às metas de usabilidade e ao guia de estilo](../../../assets/referencias/barbosa-silva-2010-p110.png)
+    ![Diagrama do ciclo de vida da engenharia de usabilidade de Mayhew: na análise de requisitos, perfil do usuário, análise de tarefas, características da plataforma e princípios gerais de projeto levam às metas de usabilidade e ao guia de estilo](../../../assets/referencias/barbosa-silva-2010-p110.png)
 
-Fonte: Barbosa e Silva (2010, Figura 4.7, p. 110), com base em Mayhew (1999).
+    Fonte: Barbosa e Silva (2010, Figura 4.7, p. 110), com base em Mayhew (1999).
 
 Por isso, esta página responde a duas perguntas: em que meios o usuário acessa os serviços, e o que esses meios permitem ou impedem.
 
@@ -136,3 +138,7 @@ SALES, André Barros de. *Plano de Ensino*: Interação Humano Computador (FGA01
 Em 29/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para consultar e capturar as páginas oficiais do Detran-DF e o Portal de Serviços, inspecionar a tecnologia da página, desenhar o mapa da Figura 2 e redigir as Tabelas 3 a 5. Nenhum dado de usuário foi criado. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
 
 Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para mover a página para a pasta individual e ajustar os links. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para juntar cada foto de fonte e a sua legenda em um bloco recolhível, sem alterar o texto, as imagens ou as citações. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para preencher os campos de revisor que estavam por verificar com o nome sorteado entre Alexandre Vilar e João Vitor, marcado como “revisão pendente”; nenhuma revisão foi registrada como feita. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

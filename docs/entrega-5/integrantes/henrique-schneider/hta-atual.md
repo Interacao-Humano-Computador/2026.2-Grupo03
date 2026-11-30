@@ -19,8 +19,10 @@ Fonte: elaborado pelo autor (2026).
 
 | Data | Versão | Descrição | Autor(es) | Revisor(es) |
 | --- | --- | --- | --- | --- |
-| 29/11/2026 | 1.0 | Criação como seção 7 da página da HTA do agendamento (versão 1.4), a partir da página oficial da CNH do DF e das entrevistas de 25/10/2026 | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
-| 30/11/2026 | 1.1 | Separação em página própria, com a renumeração de figuras e tabelas | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
+| 29/11/2026 | 1.0 | Criação como seção 7 da página da HTA do agendamento (versão 1.4), a partir da página oficial da CNH do DF e das entrevistas de 25/10/2026 | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.1 | Separação em página própria, com a renumeração de figuras e tabelas | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.2 | Fotos das fontes passadas para o formato recolhível (botão que abre a imagem), padrão das abas | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.3 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
 
 Fonte: elaborado pelo autor (2026).
 
@@ -28,11 +30,11 @@ Fonte: elaborado pelo autor (2026).
 
 Esta página decompõe o objetivo de agendar a prova teórica **como a candidata o cumpre hoje**, porque a análise de tarefas voltada a “modificar um sistema existente” precisa partir do que existe (Diaper, 2003 apud Barbosa; Silva, 2010, cap. 6, seç. 6.4.1, p. 195). A versão proposta está na [HTA do redesign](hta.md). A notação é a da Figura 1.
 
-**Figura 1 – Elementos de um diagrama HTA (Barbosa e Silva, 2010, Figura 6.1, p. 193)**
+??? quote "Figura 1 – Elementos de um diagrama HTA (Barbosa e Silva, 2010, Figura 6.1, p. 193)"
 
-![Elementos de um diagrama HTA (Barbosa e Silva, 2010, Figura 6.1, p. 193)](arquivos/fonte-barbosa-silva-2010-fig6-1-p193.png)
+    ![Elementos de um diagrama HTA (Barbosa e Silva, 2010, Figura 6.1, p. 193)](arquivos/fonte-barbosa-silva-2010-fig6-1-p193.png)
 
-Fonte: Barbosa e Silva (2010, p. 193).
+    Fonte: Barbosa e Silva (2010, p. 193).
 
 ## 2. Fontes e limites
 
@@ -52,23 +54,23 @@ A decomposição combina três fontes:
 
 Fonte: elaborado pelo autor (2026), com a notação de Barbosa e Silva (2010, p. 193), as etapas de Detran-DF (2026) e os problemas de Rosa (2026, Tabela 8).
 
-**Figura 3 – Etapa 6 da obtenção da CNH no DF: agendamento da coleta biométrica**
+??? quote "Figura 3 – Etapa 6 da obtenção da CNH no DF: agendamento da coleta biométrica"
 
-![Etapa 6, Atendimento no Detran-DF: agende a coleta biométrica pelo Portal de Serviços do Detran/DF ou aplicativo Detran-DF Digital](arquivos/fonte-detran-cnh-df-etapa6-biometria.png)
+    ![Etapa 6, Atendimento no Detran-DF: agende a coleta biométrica pelo Portal de Serviços do Detran/DF ou aplicativo Detran-DF Digital](arquivos/fonte-detran-cnh-df-etapa6-biometria.png)
 
-Fonte: Detran-DF (2026), seção “Como obter sua CNH do DF”, grupo “Exames”. Captura de 29/11/2026.
+    Fonte: Detran-DF (2026), seção “Como obter sua CNH do DF”, grupo “Exames”. Captura de 29/11/2026.
 
-**Figura 4 – Etapas 8 e 9: exame médico e exame teórico presencial**
+??? quote "Figura 4 – Etapas 8 e 9: exame médico e exame teórico presencial"
 
-![Etapas 8, Exame Médico com profissional credenciado, e 9, Exame Teórico, exame presencial](arquivos/fonte-detran-cnh-df-etapas8-9-exame-teorico.png)
+    ![Etapas 8, Exame Médico com profissional credenciado, e 9, Exame Teórico, exame presencial](arquivos/fonte-detran-cnh-df-etapas8-9-exame-teorico.png)
 
-Fonte: Detran-DF (2026), seção “Como obter sua CNH do DF”, grupo “Exames”. Captura de 29/11/2026.
+    Fonte: Detran-DF (2026), seção “Como obter sua CNH do DF”, grupo “Exames”. Captura de 29/11/2026.
 
-**Figura 5 – Resposta oficial sobre o exame teórico e a cobrança**
+??? quote "Figura 5 – Resposta oficial sobre o exame teórico e a cobrança"
 
-![Pergunta O exame teórico mudou? A prova tem 30 questões, uma hora para responder, mínimo de 20 acertos; na reprovação na primeira tentativa não há cobrança para o segundo exame, que volta a ser cobrado do terceiro em diante](arquivos/fonte-detran-cnh-df-faq-exame-teorico.png)
+    ![Pergunta O exame teórico mudou? A prova tem 30 questões, uma hora para responder, mínimo de 20 acertos; na reprovação na primeira tentativa não há cobrança para o segundo exame, que volta a ser cobrado do terceiro em diante](arquivos/fonte-detran-cnh-df-faq-exame-teorico.png)
 
-Fonte: Detran-DF (2026), seção “Dúvidas frequentes”. Captura de 29/11/2026.
+    Fonte: Detran-DF (2026), seção “Dúvidas frequentes”. Captura de 29/11/2026.
 
 ## 3. Tabela da HTA do processo atual
 
@@ -133,3 +135,7 @@ SALES, André Barros de. *Plano de Ensino*: Interação Humano Computador (FGA01
 Em 29/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para consultar e capturar a página oficial da CNH do DF, desenhar o diagrama e redigir as tabelas a partir dos problemas e minutagens já registrados no relato das entrevistas, e para indicar as conferências que dependem de acesso com login. Nenhum dado de participante foi criado. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
 
 Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para separar a seção em página própria e renumerar figuras e tabelas, sem alterar a análise. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para juntar cada foto de fonte e a sua legenda em um bloco recolhível, sem alterar o texto, as imagens ou as citações. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para preencher os campos de revisor que estavam por verificar com o nome sorteado entre Alexandre Vilar e João Vitor, marcado como “revisão pendente”; nenhuma revisão foi registrada como feita. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

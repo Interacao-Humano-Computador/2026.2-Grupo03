@@ -19,7 +19,9 @@ Fonte: elaborado pelo autor (2026).
 
 | Data | Versão | Descrição | Autor(es) | Revisor(es) |
 | --- | --- | --- | --- | --- |
-| 30/11/2026 | 1.0 | Criação do modelo GOMS da consulta da pontuação da CNH | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
+| 30/11/2026 | 1.0 | Criação do modelo GOMS da consulta da pontuação da CNH | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.1 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.2 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
 
 Fonte: elaborado pelo autor (2026).
 
@@ -64,6 +66,8 @@ GOAL 0: consultar a pontuação da CNH
 
 ## 4. Leitura do modelo
 
+A Tabela 3 resume os métodos e as regras de seleção do modelo.
+
 **Tabela 3 – Métodos e regras de seleção**
 
 | Objetivo | Método | Quando é escolhido | Custo |
@@ -85,3 +89,7 @@ DETRAN-DF. *Detran Digital*: Portal de Serviços do Departamento de Trânsito do
 ## Agradecimentos e uso de IA generativa
 
 Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para redigir o modelo e capturar a foto do slide. Os passos depois do login são hipóteses. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para preencher os campos de revisor que estavam por verificar com o nome sorteado entre Alexandre Vilar e João Vitor, marcado como “revisão pendente”; nenhuma revisão foi registrada como feita. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

@@ -20,6 +20,7 @@ Fonte: elaborado pelos autores (2026).
 | Data | Versão | Descrição | Autor(es) | Revisor(es) |
 | --- | --- | --- | --- | --- |
 | 23/11/2026 | 0.1 | Criação da página com a preparação da inspeção dos artefatos da Entrega 8 do Grupo 05 (18 páginas, 0 PDFs e 10 vídeos) | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
+| 30/11/2026 | 0.2 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
 
 Fonte: elaborado pelos autores (2026).
 
@@ -71,6 +72,8 @@ Fonte: elaborado pelos autores (2026).
 
 ### 3.4 Páginas do site
 
+A Tabela 8 mostra o resultado dos itens G1, G2, G4 e G8 em cada página.
+
 **Tabela 8 – Itens G1, G2, G4 e G8 em cada página da Entrega 8** (C = conforme, NC = não conforme, — = não se aplica)
 
 | Página | Título | G1 | G2 | G4 | G8 | Observações |
@@ -99,6 +102,8 @@ Fonte: elaborado pelos autores (2026).
 ### 3.7 Vídeos linkados
 
 Os vídeos foram contados pelos links nas páginas; não foi conferido se estão como “não listados” no YouTube (Plano, D9).
+
+A Tabela 11 lista os vídeos da entrega inspecionada.
 
 **Tabela 11 – Vídeos da Entrega 8**
 
@@ -133,3 +138,5 @@ SERRANO, Milene; SERRANO, Maurício. *Requisitos*: aula 23: análise, verificaç
 ## Agradecimentos e uso de IA generativa
 
 **Uso de IA generativa nesta página.** Em 23/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi utilizado para baixar as páginas e os PDFs do site do Grupo 05, aplicar a verificação automática dos itens e redigir esta página. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

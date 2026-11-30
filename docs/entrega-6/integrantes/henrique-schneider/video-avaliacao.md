@@ -19,7 +19,9 @@ Fonte: elaborado pelo autor (2026).
 
 | Data | Versão | Descrição | Autor(es) | Revisor(es) |
 | --- | --- | --- | --- | --- |
-| 30/11/2026 | 1.0 | Criação da página que reúne as gravações da avaliação do protótipo de papel | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
+| 30/11/2026 | 1.0 | Criação da página que reúne as gravações da avaliação do protótipo de papel | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.1 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.2 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
 
 Fonte: elaborado pelo autor (2026).
 
@@ -28,6 +30,8 @@ Fonte: elaborado pelo autor (2026).
 Esta página reúne as gravações da avaliação do protótipo de papel, feita em 03/11/2026. Os problemas observados estão nos Apêndices C e D do [roteiro da sessão](prototipo-papel.md).
 
 ## 2. Gravações
+
+A Tabela 3 lista as gravações da avaliação.
 
 **Tabela 3 – Gravações da avaliação do protótipo de papel**
 
@@ -39,6 +43,8 @@ Esta página reúne as gravações da avaliação do protótipo de papel, feita 
 Fonte: elaborado pelo autor (2026).
 
 ## 3. Tempos das gravações
+
+A Tabela 4 indica o tempo em que cada assunto aparece no vídeo.
 
 **Tabela 4 – Tempos do vídeo: Teste-piloto do protótipo de papel – Henrique**
 
@@ -53,6 +59,8 @@ Fonte: elaborado pelo autor (2026).
 | [3:35](https://youtu.be/pOa8ROlt2jw?t=215) | Fim |
 
 Fonte: elaborado pelo autor (2026), a partir das legendas automáticas e do vídeo.
+
+A Tabela 5 indica o tempo em que cada assunto aparece no vídeo.
 
 **Tabela 5 – Tempos do vídeo: Sessão 1 do protótipo de papel – Henrique**
 
@@ -83,3 +91,7 @@ SALES, André Barros de. *Plano de Ensino*: Interação Humano Computador (FGA01
 ## Agradecimentos e uso de IA generativa
 
 Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para reunir os links das gravações já publicadas. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para preencher os campos de revisor que estavam por verificar com o nome sorteado entre Alexandre Vilar e João Vitor, marcado como “revisão pendente”; nenhuma revisão foi registrada como feita. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

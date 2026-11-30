@@ -26,6 +26,8 @@ Fonte: elaborado pelos autores (2026).
 | 17/10/2026 | 1.3 | Organização por entrega; foto do trecho de Barbosa e Silva (2010, p. 109) e citação indireta de Mayhew (1999); identificação do autor do item | Henrique Schneider | Alexandre Vilar |
 | 10/11/2026 | 1.4 | Substituição do revisor genérico ou vazio por Gabriel Robson no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
 | 22/11/2026 | 1.5 | Troca do revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar no histórico de versões; sinalização dos ex-integrantes na tabela de contribuição | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
+| 30/11/2026 | 1.6 | Fotos das fontes passadas para o formato recolhível (botão que abre a imagem), padrão das abas | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.7 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
 
 Fonte: elaborado pelos autores (2026).
 
@@ -35,11 +37,11 @@ O processo de design define como o grupo compreenderá o problema, levantará ev
 
 Para organizar esse trabalho, o grupo adotou a Engenharia de Usabilidade de Mayhew (Mayhew, 1999 *apud* Barbosa; Silva, 2010, cap. 4, seç. 4.3.3, p. 109), que será complementada pelo framework DECIDE e pela avaliação heurística em etapas posteriores. Neste momento, o foco está apenas na escolha e na justificativa do processo. A Figura 1 reproduz o trecho em que Barbosa e Silva apresentam esse processo.
 
-**Figura 1 – Trecho de Barbosa e Silva (2010, p. 109) sobre a Engenharia de Usabilidade de Mayhew**
+??? quote "Figura 1 – Trecho de Barbosa e Silva (2010, p. 109) sobre a Engenharia de Usabilidade de Mayhew"
 
-![Trecho da seção 4.3.3 de Barbosa e Silva (2010): Deborah Mayhew propôs um ciclo de vida para a engenharia de usabilidade, com as fases de análise de requisitos, design/avaliação/desenvolvimento e instalação](imagens/processo-de-design/01.jpg)
+    ![Trecho da seção 4.3.3 de Barbosa e Silva (2010): Deborah Mayhew propôs um ciclo de vida para a engenharia de usabilidade, com as fases de análise de requisitos, design/avaliação/desenvolvimento e instalação](imagens/processo-de-design/01.jpg)
 
-Fonte: Barbosa e Silva (2010, cap. 4, seç. 4.3.3, p. 109).
+    Fonte: Barbosa e Silva (2010, cap. 4, seç. 4.3.3, p. 109).
 
 ## 2. Abordagem adotada
 
@@ -68,11 +70,11 @@ As três fases do ciclo de vida estão representadas na Figura 2.
 2. **Design e desenvolvimento:** criação e evolução das soluções de interação, considerando os requisitos levantados.
 3. **Avaliação e refinamento:** verificação das soluções e realização de ajustes com base nas evidências encontradas.
 
-**Figura 2 – Ciclo de vida para a engenharia de usabilidade (Barbosa; Silva, 2010, cap. 4, p. 110)**
+??? quote "Figura 2 – Ciclo de vida para a engenharia de usabilidade (Barbosa; Silva, 2010, cap. 4, p. 110)"
 
-![Diagrama do ciclo de vida da engenharia de usabilidade de Mayhew, com as fases de análise de requisitos, de design, avaliação e desenvolvimento em três níveis e de instalação](../../assets/referencias/barbosa-silva-2010-p110.png)
+    ![Diagrama do ciclo de vida da engenharia de usabilidade de Mayhew, com as fases de análise de requisitos, de design, avaliação e desenvolvimento em três níveis e de instalação](../../assets/referencias/barbosa-silva-2010-p110.png)
 
-Fonte: Mayhew (1999 *apud* Barbosa; Silva, 2010, cap. 4, Fig. 4.7, p. 110).
+    Fonte: Mayhew (1999 *apud* Barbosa; Silva, 2010, cap. 4, Fig. 4.7, p. 110).
 
 ## 5. Aplicação ao Portal de Serviços do Detran-DF
 
@@ -124,3 +126,7 @@ Em 15/10/2026 e 17/10/2026, o Claude (Anthropic) foi utilizado, a pedido de Henr
 Em 10/11/2026 e 15/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para substituir, no histórico de versões, o revisor genérico ou vazio por Gabriel Robson, indicado por Henrique Schneider como revisor, sem alterar o conteúdo da página.
 
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para trocar o revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar no histórico de versões e sinalizar os ex-integrantes na tabela de contribuição; os revisores foram indicados por Henrique Schneider. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para juntar cada foto de fonte e a sua legenda em um bloco recolhível, sem alterar o texto, as imagens ou as citações. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para preencher os campos de revisor que estavam por verificar com o nome sorteado entre Alexandre Vilar e João Vitor, marcado como “revisão pendente”; nenhuma revisão foi registrada como feita. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

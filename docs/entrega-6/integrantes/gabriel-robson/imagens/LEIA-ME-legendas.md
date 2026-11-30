@@ -1,6 +1,10 @@
 # Legendas das fotografias — Protótipo de papel de Gabriel Robson
 
-As fotografias originais devem ser adicionadas nesta pasta com os nomes abaixo. A ordem corresponde à sequência documentada em `../prototipo-papel.md`.
+## Introdução
+
+As fotografias originais devem ser adicionadas nesta pasta com os nomes abaixo. A ordem corresponde à sequência documentada em `../prototipo-papel.md`. A Tabela 1 relaciona cada arquivo à sua legenda.
+
+**Tabela 1 – Legendas das fotografias do protótipo de papel**
 
 | Arquivo | Legenda |
 |---|---|
@@ -12,6 +16,10 @@ As fotografias originais devem ser adicionadas nesta pasta com os nomes abaixo. 
 | `06-confirmacao-agendamento.jpg` | Figura 6 – Mensagem para conferir o dia e o horário escolhidos e confirmar ou recusar o agendamento. |
 | `07-menu-servicos.jpg` | Figura 7 – Menu com as categorias de atendimento disponíveis durante a navegação. |
 
+Fonte: elaborado pelo autor (2026).
+
 **Importante:** as imagens devem ser mantidas como fotografias originais dos desenhos feitos à mão, sem substituição por ilustrações geradas. Depois de adicionadas com esses nomes, a página do protótipo exibirá cada fotografia na sequência com sua legenda.
 
-Fonte: elaborado pelo autor (2026).
+## Agradecimentos e uso de IA generativa
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir a introdução e corrigir as legendas e fontes de tabelas e figuras, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

@@ -23,6 +23,7 @@ Fonte: elaborado pelos autores (2026).
 | 19/10/2026 | 1.1 | Inclusão das listas de verificação de Personas, Elenco de Personas e HTA de Gabriel Robson | Henrique Schneider | Alexandre Vilar |
 | 10/11/2026 | 1.2 | Substituição do revisor genérico ou vazio por Gabriel Robson no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
 | 22/11/2026 | 1.3 | Troca do revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar no histórico de versões; sinalização dos ex-integrantes na tabela de contribuição | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
+| 30/11/2026 | 1.4 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
 
 Fonte: elaborado pelos autores (2026).
 
@@ -39,6 +40,8 @@ Cada trabalho fica na pasta do integrante dentro da entrega correspondente (aba 
 
 ## 2. Quadro geral
 
+O Quadro 1 mostra o quadro geral dos trabalhos de cada integrante.
+
 **Quadro 1 – Trabalhos avaliativos publicados por integrante**
 
 | Integrante | Trabalhos publicados | Página |
@@ -51,6 +54,8 @@ Cada trabalho fica na pasta do integrante dentro da entrega correspondente (aba 
 Fonte: elaborado pelos autores (2026). Gabriel Robson entrou na equipe na Entrega 2.
 
 ## 3. Lista dos trabalhos
+
+O Quadro 2 lista os trabalhos publicados.
 
 **Quadro 2 – Trabalhos avaliativos publicados**
 
@@ -108,3 +113,5 @@ SALES, André Barros de. *Plano de Ensino*: Interação Humano Computador (FGA01
 Em 10/11/2026 e 15/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para substituir, no histórico de versões, o revisor genérico ou vazio por Gabriel Robson, indicado por Henrique Schneider como revisor, sem alterar o conteúdo da página.
 
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para trocar o revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar no histórico de versões e sinalizar os ex-integrantes na tabela de contribuição; os revisores foram indicados por Henrique Schneider. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

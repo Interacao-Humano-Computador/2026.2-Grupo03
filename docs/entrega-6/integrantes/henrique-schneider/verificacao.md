@@ -16,7 +16,8 @@ Fonte: elaborado pelo autor (2026).
 
 | Data | Versão | Descrição | Autor(es) | Revisor(es) |
 | --- | --- | --- | --- | --- |
-| 29/11/2026 | 1.0 | Criação da conferência individual das páginas da Entrega 6 com os itens D1 a D11 e C1 a C11 da lista de verificação do grupo | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
+| 29/11/2026 | 1.0 | Criação da conferência individual das páginas da Entrega 6 com os itens D1 a D11 e C1 a C11 da lista de verificação do grupo | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 1.1 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
 
 Fonte: elaborado pelo autor (2026).
 
@@ -93,3 +94,5 @@ SALES, André Barros de. *Plano de Ensino*: Interação Humano Computador (FGA01
 ## Agradecimentos e uso de IA generativa
 
 Em 29/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para levantar, nas quatro páginas da Entrega 6, a evidência de cada item da lista de verificação do grupo (seções, legendas sem fonte, históricos e registros do cronograma executado) e para redigir as Tabelas 3 e 4. As respostas Sim, Incompleto e Não partem dessas evidências, e a responsabilidade pela conferência é do autor. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para preencher os campos de revisor que estavam por verificar com o nome sorteado entre Alexandre Vilar e João Vitor, marcado como “revisão pendente”; nenhuma revisão foi registrada como feita. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

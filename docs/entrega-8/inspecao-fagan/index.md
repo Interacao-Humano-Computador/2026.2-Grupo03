@@ -25,7 +25,9 @@ Fonte: elaborado pelos autores (2026).
 | 22/11/2026 | 0.4 | Exclusão da inspeção dos itens de ex-integrantes (Camile Barbosa, Eduardo Ribeiro e Gabriel Robson) e novo cálculo do resultado | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
 | 22/11/2026 | 0.5 | Inclusão da foto da página do SWEBOK (nova Figura 2) e renumeração das figuras seguintes, conforme a exigência do Plano de Ensino de trazer a foto de cada fonte | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
 | 22/11/2026 | 0.6 | Registro da reunião gravada de inspeção do próprio grupo (passos 2, 4 e 6), com o link do vídeo, o título e a descrição; registro de que a inspeção dos grupos +1 e −1, prevista para a mesma reunião, ficou para outra reunião por causa do tamanho da lista de verificação | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
-| 29/11/2026 | 0.7 | Separação da linha de fonte, que estava colada à tabela do histórico | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
+| 29/11/2026 | 0.7 | Separação da linha de fonte, que estava colada à tabela do histórico | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 0.8 | Fotos das fontes passadas para o formato recolhível (botão que abre a imagem), padrão das abas | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 0.9 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
 
 Fonte: elaborado pelos autores (2026).
 
@@ -39,39 +41,39 @@ A Entrega 8 é a “Verificação dos artefatos” e vence em 22/11/2026, às 23
 
 Verificar é conferir se um produto de trabalho atende ao que foi especificado para ele. A inspeção é uma das formas de revisão formal: segundo a Univesp ([20--], aula 06, 13:55), os tipos formais de revisão são a revisão gerencial, a revisão técnica (que inclui o *walkthrough*), a inspeção e a auditoria. A inspeção é uma “técnica de revisão formal”, “desenvolvida na IBM por Fagan (1976)”, “originalmente para código”, mas que “pode ser usado para outros escopos/artefatos” (Univesp, [20--], aula 06, 14:15), como mostra a Figura 1. É por isso que ela serve para os artefatos de IHC deste projeto, que são documentos, e não código.
 
-**Figura 1 – Inspeção como técnica de revisão formal desenvolvida por Fagan**
+??? quote "Figura 1 – Inspeção como técnica de revisão formal desenvolvida por Fagan"
 
-![Quadro da videoaula da Univesp com o título Inspeção: técnica de revisão formal, desenvolvida na IBM por Fagan (1976), originalmente para código, mas pode ser usada para outros escopos e artefatos](../imagens/univesp-aula06-fagan.jpg)
+    ![Quadro da videoaula da Univesp com o título Inspeção: técnica de revisão formal, desenvolvida na IBM por Fagan (1976), originalmente para código, mas pode ser usada para outros escopos e artefatos](../imagens/univesp-aula06-fagan.jpg)
 
-Fonte: Univesp ([20--], aula 06, 14:15).
+    Fonte: Univesp ([20--], aula 06, 14:15).
 
 Serrano e Serrano ([20--], slide 21) resumem o objetivo das inspeções como verificar se o artefato “está de acordo com a notação do modelo e com o que se espera desse modelo”. O SWEBOK classifica esse tipo de verificação entre as revisões técnicas e registra, entre os tipos de revisão da norma ISO/IEC 20246:2017, as **revisões baseadas em lista de verificação** (*checklist-based reviews*), que identificam problemas de forma sistemática a partir de uma lista (Washizaki, 2024, cap. 12, seç. 3.4.5, p. 12-14). O mesmo trecho lembra que corrigir um defeito depois que o produto está pronto custa mais do que encontrá-lo antes. A Figura 2 mostra a página do SWEBOK citada.
 
-**Figura 2 – Revisões técnicas e revisões baseadas em lista de verificação (SWEBOK v4)**
+??? quote "Figura 2 – Revisões técnicas e revisões baseadas em lista de verificação (SWEBOK v4)"
 
-![Página 12-14 do SWEBOK Guide v4.0, seção 3.4.5, com a lista dos tipos de revisão da norma ISO/IEC 20246:2017, entre eles as revisões baseadas em lista de verificação, e a frase sobre o custo de corrigir um defeito depois do produto pronto](../imagens/swebok-v4-cap12-p12-14.png){ width="480" }
+    ![Página 12-14 do SWEBOK Guide v4.0, seção 3.4.5, com a lista dos tipos de revisão da norma ISO/IEC 20246:2017, entre eles as revisões baseadas em lista de verificação, e a frase sobre o custo de corrigir um defeito depois do produto pronto](../imagens/swebok-v4-cap12-p12-14.png){ width="480" }
 
-Fonte: Washizaki (2024, cap. 12, seç. 3.4.5, p. 12-14).
+    Fonte: Washizaki (2024, cap. 12, seç. 3.4.5, p. 12-14).
 
 ### 2.2 Por que inspecionar cedo
 
 A Figura 3, que Serrano e Serrano ([20--], slide 20) adaptam de Wheeler *et al.* (1996), compara os gastos de desenvolvimento de projetos com e sem inspeções: com inspeções, o gasto sobe no início e cai antes do início dos testes; sem inspeções, o pico vem depois e se estende por mais tempo.
 
-**Figura 3 – Gastos de desenvolvimento com e sem inspeções**
+??? quote "Figura 3 – Gastos de desenvolvimento com e sem inspeções"
 
-![Gráfico dos gastos de desenvolvimento ao longo do cronograma, em meses, com uma curva para projetos com inspeções e outra sem inspeções, e a marca do início dos testes](../imagens/serrano-slide-20-inspecoes.jpg)
+    ![Gráfico dos gastos de desenvolvimento ao longo do cronograma, em meses, com uma curva para projetos com inspeções e outra sem inspeções, e a marca do início dos testes](../imagens/serrano-slide-20-inspecoes.jpg)
 
-Fonte: Serrano e Serrano ([20--], slide 20), adaptado de Wheeler *et al.* (1996).
+    Fonte: Serrano e Serrano ([20--], slide 20), adaptado de Wheeler *et al.* (1996).
 
 ### 2.3 Os seis passos de Fagan
 
 Segundo Serrano e Serrano ([20--], slide 21), o método de inspeção de Fagan estabelece um processo com seis passos principais: **planejamento, visão geral, preparação, inspeção, correção e acompanhamento** (Figura 4). O Quadro 1 descreve cada passo como ele aparece nas respostas dos integrantes à lista de exercícios de verificação da Entrega 1, que se apoiam nessa mesma fonte e na videoaula da Univesp.
 
-**Figura 4 – Os seis passos do método de inspeção de Fagan**
+??? quote "Figura 4 – Os seis passos do método de inspeção de Fagan"
 
-![Slide de Serrano e Serrano com o objetivo das inspeções e os seis passos do método de Fagan: planejamento, visão geral, preparação, inspeção, correção e acompanhamento](../imagens/serrano-slide-21-fagan.jpg)
+    ![Slide de Serrano e Serrano com o objetivo das inspeções e os seis passos do método de Fagan: planejamento, visão geral, preparação, inspeção, correção e acompanhamento](../imagens/serrano-slide-21-fagan.jpg)
 
-Fonte: Serrano e Serrano ([20--], slide 21).
+    Fonte: Serrano e Serrano ([20--], slide 21).
 
 **Quadro 1 – Passos da inspeção de Fagan**
 
@@ -90,11 +92,11 @@ Fonte: elaborado pelos autores (2026), com base em Serrano e Serrano ([20--], sl
 
 A videoaula da Univesp ([20--], aula 06, 15:26) aponta quatro características principais da inspeção, mostradas na Figura 5: o **uso de listas de verificação** (*checklists*), a **classificação dos defeitos identificados**, a **ênfase na preparação** e a **leitura do artefato por alguém que não é o autor** (o leitor).
 
-**Figura 5 – Características principais da inspeção**
+??? quote "Figura 5 – Características principais da inspeção"
 
-![Quadro da videoaula da Univesp com as características principais da inspeção: uso de checklists, classificação dos defeitos identificados, ênfase na preparação e leitura do artefato feita por um leitor, e não pelo autor](../imagens/univesp-aula06-caracteristicas.jpg)
+    ![Quadro da videoaula da Univesp com as características principais da inspeção: uso de checklists, classificação dos defeitos identificados, ênfase na preparação e leitura do artefato feita por um leitor, e não pelo autor](../imagens/univesp-aula06-caracteristicas.jpg)
 
-Fonte: Univesp ([20--], aula 06, 15:26).
+    Fonte: Univesp ([20--], aula 06, 15:26).
 
 ## 3. Aplicação ao projeto do Grupo 03
 
@@ -188,3 +190,7 @@ Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado pa
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para redigir o título, a descrição e o registro da reunião de inspeção do próprio grupo, a partir da transcrição e do relatório de presença; o link do vídeo foi indicado por Henrique Schneider. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
 
 Em 29/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para separar da tabela do histórico de versões a linha de fonte, que estava colada a ela, sem alterar o conteúdo. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para juntar cada foto de fonte e a sua legenda em um bloco recolhível, sem alterar o texto, as imagens ou as citações. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para preencher os campos de revisor que estavam por verificar com o nome sorteado entre Alexandre Vilar e João Vitor, marcado como “revisão pendente”; nenhuma revisão foi registrada como feita. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

@@ -24,7 +24,9 @@ Fonte: elaborado pelo autor (2026).
 | 25/10/2026 | 3.1    | Inclusão do link da gravação da sessão com P2 (YouTube, não listado), no lugar do marcador provisório, para publicação no GitHub Pages                                                                                                                                        | Henrique Schneider Fernandes da Rosa, com apoio do Claude (IA generativa) | Alexandre Vilar |
 | 22/11/2026 | 3.2 | Inclusão da introdução, a partir da inspeção de Fagan da Entrega 8 | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
 | 22/11/2026 | 3.3 | Troca do revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
-| 29/11/2026 | 3.4 | Correção da tabela do histórico, que estava partida por uma linha em branco | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
+| 29/11/2026 | 3.4 | Correção da tabela do histórico, que estava partida por uma linha em branco | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 3.5 | Fotos das fontes passadas para o formato recolhível (botão que abre a imagem), padrão das abas | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 3.6 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
 
 Fonte: elaborado pelo autor (2026).
 
@@ -58,11 +60,11 @@ O escopo desta rodada são duas sessões de entrevista, realizadas em 25/10/2026
 
 Foi usada a entrevista semiestruturada apoiada pelo storyboard, como definido na etapa C do DECIDE (Grupo 03, Relatório da Entrega 4, p. 4). Barbosa e Silva (2010, cap. 9, seç. 9.6, p. 301, 2º parágrafo) explicam que os métodos de investigação permitem ao avaliador acessar concepções, opiniões e expectativas dos usuários e explorar alternativas de design em avaliação formativa, e que “o uso de um sistema ou de materiais de apoio, como imagens, cenários e outros tipos de artefatos, pode contribuir para a investigação” (Barbosa; Silva, 2010, p. 301), conforme a Figura 2.
 
-**Figura 2 – Trecho de Barbosa e Silva (2010, cap. 9, seç. 9.6, p. 301) sobre métodos de investigação**
+??? quote "Figura 2 – Trecho de Barbosa e Silva (2010, cap. 9, seç. 9.6, p. 301) sobre métodos de investigação"
 
-![Trecho de Barbosa e Silva (2010, cap. 9, seç. 9.6, p. 301) sobre métodos de investigação](arquivos/fonte-barbosa-silva-2010-p301.png)
+    ![Trecho de Barbosa e Silva (2010, cap. 9, seç. 9.6, p. 301) sobre métodos de investigação](arquivos/fonte-barbosa-silva-2010-p301.png)
 
-Fonte: Barbosa e Silva (2010, p. 301).
+    Fonte: Barbosa e Silva (2010, p. 301).
 
 A sessão seguiu o roteiro de entrevista semiestruturada do autor (v1.0): apresentação e TCLE, aquecimento, Bloco 1 sobre a experiência real (perguntas P1 a P4), leitura do storyboard, Bloco 2 sobre o storyboard (P5 a P8), Bloco 3 sobre a proposta (P9 e P10), desaquecimento e conclusão. Essa ordem segue a estrutura de sessão de Sharp et al. (2007 apud Barbosa; Silva, 2010, cap. 5, seç. 5.5.1, p. 146). O teste-piloto foi realizado em 24/10/2026, às 15:24, pelo próprio autor, sem outro participante, e seus dados foram descartados, como recomendam Barbosa e Silva (2010, cap. 9, seç. 9.7.2, p. 307, 3º parágrafo). Como os autores indicam que o participante do piloto “não deve ter se envolvido no planejamento e na preparação da avaliação” (Barbosa; Silva, 2010, cap. 9, seç. 9.7.2, p. 308, 1º parágrafo), esse piloto serviu para conferir o roteiro, o tempo e os equipamentos, mas não testou a compreensão das perguntas por outra pessoa nem o envio do material aos participantes.
 
@@ -98,11 +100,11 @@ Fonte: elaborado pelo autor (2026), a partir das gravações das entrevistas.
 
 As Tabelas 4 e 5 resumem as respostas de cada participante a cada pergunta do roteiro, com o quadro e o nó da HTA a que se referem, o problema ou a sugestão percebida e a severidade provisória. A severidade segue a escala de Nielsen (1994a apud Barbosa; Silva, 2010, cap. 10, seç. 10.1.1, p. 320), mostrada na Figura 3; “—” indica que a resposta não revelou problema. A numeração dos problemas é a da Tabela 8.
 
-**Figura 3 – Trecho de Barbosa e Silva (2010, cap. 10, seç. 10.1.1, p. 320) com a escala de severidade de Nielsen**
+??? quote "Figura 3 – Trecho de Barbosa e Silva (2010, cap. 10, seç. 10.1.1, p. 320) com a escala de severidade de Nielsen"
 
-![Trecho de Barbosa e Silva (2010, cap. 10, seç. 10.1.1, p. 320) com a escala de severidade de Nielsen](arquivos/fonte-barbosa-silva-2010-p320.png)
+    ![Trecho de Barbosa e Silva (2010, cap. 10, seç. 10.1.1, p. 320) com a escala de severidade de Nielsen](arquivos/fonte-barbosa-silva-2010-p320.png)
 
-Fonte: Barbosa e Silva (2010, p. 320).
+    Fonte: Barbosa e Silva (2010, p. 320).
 
 **Tabela 4 – Respostas da participante P1 por pergunta do roteiro**
 
@@ -212,11 +214,11 @@ Fonte: elaborado pelo autor (2026).
 
 Este relato segue os itens que, segundo Barbosa e Silva (2010, cap. 9, seç. 9.7.5, p. 312, último parágrafo), os resultados consolidados costumam incluir (Figura 4): objetivos e escopo (Seção 1), método (Seção 2), número e perfil de participantes e avaliadores (Seção 3), sumário dos dados (Seção 4), interpretação e análise (Seção 5), lista de problemas (Seção 6) e planejamento do reprojeto (Seção 7).
 
-**Figura 4 – Trecho de Barbosa e Silva (2010, cap. 9, seç. 9.7.5, p. 312) sobre o relato dos resultados**
+??? quote "Figura 4 – Trecho de Barbosa e Silva (2010, cap. 9, seç. 9.7.5, p. 312) sobre o relato dos resultados"
 
-![Trecho de Barbosa e Silva (2010, cap. 9, seç. 9.7.5, p. 312) sobre o relato dos resultados](arquivos/fonte-barbosa-silva-2010-p312.png)
+    ![Trecho de Barbosa e Silva (2010, cap. 9, seç. 9.7.5, p. 312) sobre o relato dos resultados](arquivos/fonte-barbosa-silva-2010-p312.png)
 
-Fonte: Barbosa e Silva (2010, p. 312).
+    Fonte: Barbosa e Silva (2010, p. 312).
 
 ## Documento em PDF
 
@@ -255,3 +257,7 @@ Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado pa
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para trocar o revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar no histórico de versões; os revisores foram indicados por Henrique Schneider. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
 
 Em 29/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para juntar a tabela do histórico de versões, que aparecia partida em duas por uma linha em branco, sem alterar o conteúdo. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para juntar cada foto de fonte e a sua legenda em um bloco recolhível, sem alterar o texto, as imagens ou as citações. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para preencher os campos de revisor que estavam por verificar com o nome sorteado entre Alexandre Vilar e João Vitor, marcado como “revisão pendente”; nenhuma revisão foi registrada como feita. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

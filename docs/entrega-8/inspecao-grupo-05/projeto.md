@@ -20,6 +20,7 @@ Fonte: elaborado pelos autores (2026).
 | Data | Versão | Descrição | Autor(es) | Revisor(es) |
 | --- | --- | --- | --- | --- |
 | 23/11/2026 | 0.1 | Criação da página com a preparação da inspeção dos itens gerais do site do Grupo 05 (15 páginas) | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
+| 30/11/2026 | 0.2 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
 
 Fonte: elaborado pelos autores (2026).
 
@@ -28,6 +29,8 @@ Fonte: elaborado pelos autores (2026).
 Esta página traz a inspeção dos artefatos do Grupo 05 que não pertencem a uma entrega: a página inicial, as atas de reunião, as apresentações e as contribuições. Os itens seguem a lista do Grupo 03 e o Plano de Ensino (SALES, 2026), como nas páginas de cada entrega. O resultado é o da **preparação** (passo 3 de Fagan), automático e com apoio de IA generativa, e fica sujeito à reunião de inspeção (passo 4).
 
 ## 2. Páginas do site
+
+A Tabela 3 mostra o resultado dos itens G1, G2, G4 e G8 nas páginas gerais.
 
 **Tabela 3 – Itens G1, G2, G4 e G8 nas páginas gerais do site** (C = conforme, NC = não conforme, — = não se aplica)
 
@@ -52,6 +55,8 @@ Esta página traz a inspeção dos artefatos do Grupo 05 que não pertencem a um
 Fonte: elaborado pelos autores (2026).
 
 ## 3. Itens do Plano de Ensino sobre o projeto
+
+A Tabela 4 traz os itens do Plano de Ensino sobre o projeto.
 
 **Tabela 4 – Itens do Plano de Ensino aplicados ao projeto como um todo**
 
@@ -81,3 +86,5 @@ SERRANO, Milene; SERRANO, Maurício. *Requisitos*: aula 23: análise, verificaç
 ## Agradecimentos e uso de IA generativa
 
 **Uso de IA generativa nesta página.** Em 23/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi utilizado para baixar as páginas e os PDFs do site do Grupo 05, aplicar a verificação automática dos itens e redigir esta página. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

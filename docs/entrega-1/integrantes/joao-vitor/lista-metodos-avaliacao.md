@@ -25,6 +25,7 @@ Fonte: elaborado pelos autores (2026).
 | 17/10/2026 | 1.1 | Publicação no site: transcrição, fotos das fontes, citações e referências no padrão da disciplina | Henrique Schneider | Alexandre Vilar |
 | 10/11/2026 | 1.2 | Substituição do revisor genérico ou vazio por Gabriel Robson no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
 | 22/11/2026 | 1.3 | Troca do revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar no histórico de versões; sinalização dos ex-integrantes na tabela de contribuição | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
+| 30/11/2026 | 1.4 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
 
 Fonte: elaborado pelos autores (2026).
 
@@ -42,7 +43,7 @@ As fotos do trecho são da edição de 2021 do livro de Barbosa e colaboradores 
 
 O termo de consentimento livre e esclarecido (TCLE) utilizado na avaliação informa aos participantes os objetivos da pesquisa, a duração estimada, os procedimentos de coleta de dados, o uso que será feito das informações coletadas, os direitos do participante e os riscos ou desconfortos relacionados à sua participação, sendo assinado em duas vias ?
 
-**Fonte:** Barbosa et al. (2021, cap. 7, seç. 7.4, p. 141).
+**Fonte:** Barbosa et al. (2021, cap. 7, seç. 7.4, p. 141). Trecho na Figura 1.
 
 ??? quote "Figura 1 – Trecho que fundamenta o item 1"
 
@@ -54,7 +55,7 @@ O termo de consentimento livre e esclarecido (TCLE) utilizado na avaliação inf
 
 Caso algum participante tenha menos de 18 anos, o termo de consentimento foi assinado pelo seu responsável legal?
 
-**Fonte:** Barbosa et al. (2021, cap. 7, seç. 7.4, p. 141).
+**Fonte:** Barbosa et al. (2021, cap. 7, seç. 7.4, p. 141). Trecho na Figura 2.
 
 ??? quote "Figura 2 – Trecho que fundamenta o item 2"
 
@@ -66,7 +67,7 @@ Caso algum participante tenha menos de 18 anos, o termo de consentimento foi ass
 
 Foi garantida a confidencialidade e a privacidade dos dados brutos coletados na avaliação, de modo que, mediante o consentimento dos participantes, apenas os pesquisadores/avaliadores tenham acesso a esses dados brutos?
 
-**Fonte:** Barbosa et al. (2021, cap. 7, seç. 7.4, p. 140).
+**Fonte:** Barbosa et al. (2021, cap. 7, seç. 7.4, p. 140). Trecho na Figura 3.
 
 ??? quote "Figura 3 – Trecho que fundamenta o item 3"
 
@@ -78,7 +79,7 @@ Foi garantida a confidencialidade e a privacidade dos dados brutos coletados na 
 
 Ao divulgar os resultados da avaliação, foi garantido o anonimato dos participantes — por exemplo, substituindo seus nomes reais e os de pessoas citadas por eles por nomes fictícios ou máscaras (como "[nome]"), evitando divulgar jargões ou expressões particulares, e evitando expor características (como idade, profissão ou sexo) que possam destacar e identificar um participante entre os demais?
 
-**Fonte:** Barbosa et al. (2021, cap. 7, seç. 7.4, p. 140–141).
+**Fonte:** Barbosa et al. (2021, cap. 7, seç. 7.4, p. 140–141). Trecho na Figura 4.
 
 ??? quote "Figura 4 – Trecho que fundamenta o item 4"
 
@@ -90,7 +91,7 @@ Ao divulgar os resultados da avaliação, foi garantido o anonimato dos particip
 
 Foi obtida a permissão dos participantes antes de realizar qualquer gravação de voz ou imagem, tendo sido informado previamente, ainda no recrutamento, quais tipos de gravação seriam realizados durante a avaliação?
 
-**Fonte:** Barbosa et al. (2021, cap. 7, seç. 7.4, p. 141).
+**Fonte:** Barbosa et al. (2021, cap. 7, seç. 7.4, p. 141). Trecho na Figura 5.
 
 ??? quote "Figura 5 – Trecho que fundamenta o item 5"
 
@@ -102,7 +103,7 @@ Foi obtida a permissão dos participantes antes de realizar qualquer gravação 
 
 O conforto físico e psicológico dos participantes foi considerado durante a sessão de avaliação (por exemplo, oferecendo pausas para beberem água ou irem ao banheiro, instalações confortáveis, tratamento respeitoso, evitando termos pejorativos como "cobaia", e deixando claro que é o produto — e não o participante — que está sendo avaliado)?
 
-**Fonte:** Barbosa et al. (2021, cap. 7, seç. 7.4, p. 141–142).
+**Fonte:** Barbosa et al. (2021, cap. 7, seç. 7.4, p. 141–142). Trecho na Figura 6.
 
 ??? quote "Figura 6 – Trecho que fundamenta o item 6"
 
@@ -114,7 +115,7 @@ O conforto físico e psicológico dos participantes foi considerado durante a se
 
 Foi assegurado a cada participante o direito de se recusar a participar da avaliação ou de retirar seu consentimento e abandonar o estudo em qualquer fase da pesquisa, sem ser penalizado por isso?
 
-**Fonte:** Barbosa et al. (2021, cap. 7, seç. 7.4, p. 142).
+**Fonte:** Barbosa et al. (2021, cap. 7, seç. 7.4, p. 142). Trecho na Figura 7.
 
 ??? quote "Figura 7 – Trecho que fundamenta o item 7"
 
@@ -126,7 +127,7 @@ Foi assegurado a cada participante o direito de se recusar a participar da avali
 
 Caso tenha sido oferecido algum incentivo à participação (como livros, brindes ou vale-presentes), esse incentivo respeitou a regra de que, no Brasil, pesquisas científicas envolvendo pessoas não podem pagar em dinheiro pela participação — sendo permitido apenas o ressarcimento de despesas como transporte e alimentação nos dias de participação (restrição que não se aplica a pesquisas de cunho técnico ou prático, como o reprojeto de um sistema comercial)?
 
-**Fonte:** Barbosa et al. (2021, cap. 7, seç. 7.4, p. 142).
+**Fonte:** Barbosa et al. (2021, cap. 7, seç. 7.4, p. 142). Trecho na Figura 8.
 
 ??? quote "Figura 8 – Trecho que fundamenta o item 8"
 
@@ -138,7 +139,7 @@ Caso tenha sido oferecido algum incentivo à participação (como livros, brinde
 
 Foi definida a categoria do(s) método(s) de avaliação de IHC a ser(em) utilizado(s), entre: métodos de investigação (questionário, entrevista, grupo de foco, estudo de campo — sem exigir o uso do sistema pelos usuários), métodos de inspeção (exame da interface pelo avaliador, sem a participação direta de usuários) ou métodos de observação (observação do uso do sistema pelos usuários, em contexto real ou em laboratório)?
 
-**Fonte:** Barbosa et al. (2021, cap. 11, seç. 11.6, p. 272).
+**Fonte:** Barbosa et al. (2021, cap. 11, seç. 11.6, p. 272). Trecho na Figura 9.
 
 ??? quote "Figura 9 – Trecho que fundamenta o item 9"
 
@@ -150,7 +151,7 @@ Foi definida a categoria do(s) método(s) de avaliação de IHC a ser(em) utiliz
 
 A escolha do(s) método(s) de avaliação considerou os objetivos da avaliação, o prazo, o orçamento, os equipamentos disponíveis, o número de usuários acessíveis e o grau de conhecimento/experiência dos avaliadores nos métodos selecionados?
 
-**Fonte:** Barbosa et al. (2021, cap. 11, seç. 11.6, p. 272–273).
+**Fonte:** Barbosa et al. (2021, cap. 11, seç. 11.6, p. 272–273). Trecho na Figura 10.
 
 ??? quote "Figura 10 – Trecho que fundamenta o item 10"
 
@@ -162,7 +163,7 @@ A escolha do(s) método(s) de avaliação considerou os objetivos da avaliação
 
 Foram definidos o perfil (por exemplo, idade, sexo, formação acadêmica, nível de experiência com o sistema e com o domínio) e o número de participantes da avaliação, evitando-se selecionar conhecidos, amigos, alunos ou subordinados do avaliador para não influenciar os dados coletados?
 
-**Fonte:** Barbosa et al. (2021, cap. 11, seç. 11.7.2, p. 274 e 276).
+**Fonte:** Barbosa et al. (2021, cap. 11, seç. 11.7.2, p. 274 e 276). Trecho na Figura 11.
 
 ??? quote "Figura 11 – Trecho que fundamenta o item 11"
 
@@ -174,7 +175,7 @@ Foram definidos o perfil (por exemplo, idade, sexo, formação acadêmica, níve
 
 Foi realizado um teste-piloto do planejamento da avaliação antes da sua execução definitiva (utilizando, se necessário, um colega ou conhecido que não tenha participado do planejamento), com os dados desse teste-piloto descartados da análise final?
 
-**Fonte:** Barbosa et al. (2021, cap. 11, seç. 11.7.2, p. 275–276).
+**Fonte:** Barbosa et al. (2021, cap. 11, seç. 11.7.2, p. 275–276). Trecho na Figura 12.
 
 ??? quote "Figura 12 – Trecho que fundamenta o item 12"
 
@@ -186,7 +187,7 @@ Foi realizado um teste-piloto do planejamento da avaliação antes da sua execu�
 
 Foi preparado o material de apoio necessário para a sessão de avaliação, incluindo o termo de consentimento, o questionário pré-teste (ou roteiro de entrevista estruturada), o roteiro de entrevista pós-teste, as instruções/cenários das tarefas a serem realizadas pelos participantes e o roteiro de acompanhamento da observação?
 
-**Fonte:** Barbosa et al. (2021, cap. 11, seç. 11.7.2, p. 275).
+**Fonte:** Barbosa et al. (2021, cap. 11, seç. 11.7.2, p. 275). Trecho na Figura 13.
 
 ??? quote "Figura 13 – Trecho que fundamenta o item 13"
 
@@ -198,7 +199,7 @@ Foi preparado o material de apoio necessário para a sessão de avaliação, inc
 
 O tempo estimado para a realização de cada tarefa pelos participantes não ultrapassou 20 minutos, e a duração total da sessão de avaliação ficou em torno de uma hora por participante?
 
-**Fonte:** Barbosa et al. (2021, cap. 11, seç. 11.7.2, p. 275).
+**Fonte:** Barbosa et al. (2021, cap. 11, seç. 11.7.2, p. 275). Trecho na Figura 14.
 
 ??? quote "Figura 14 – Trecho que fundamenta o item 14"
 
@@ -210,7 +211,7 @@ O tempo estimado para a realização de cada tarefa pelos participantes não ult
 
 Ao final da avaliação, foi elaborado um relato dos resultados contendo os objetivos e o escopo da avaliação, o método de avaliação empregado, o número e o perfil dos usuários e avaliadores que participaram, um sumário dos dados coletados (com tabelas e/ou gráficos), a interpretação e análise dos dados, a lista dos problemas encontrados e um planejamento para o reprojeto do sistema?
 
-**Fonte:** Barbosa et al. (2021, cap. 11, seç. 11.7.5, p. 279).
+**Fonte:** Barbosa et al. (2021, cap. 11, seç. 11.7.5, p. 279). Trecho na Figura 15.
 
 ??? quote "Figura 15 – Trecho que fundamenta o item 15"
 
@@ -233,3 +234,5 @@ SALES, André Barros de. *Plano de Ensino*: Interação Humano Computador (FGA01
 Em 10/11/2026 e 15/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para substituir, no histórico de versões, o revisor genérico ou vazio por Gabriel Robson, indicado por Henrique Schneider como revisor, sem alterar o conteúdo da página.
 
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para trocar o revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar no histórico de versões e sinalizar os ex-integrantes na tabela de contribuição; os revisores foram indicados por Henrique Schneider. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

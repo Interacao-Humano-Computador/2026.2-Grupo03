@@ -22,6 +22,8 @@ Fonte: elaborado pelo autor (2026).
 | 25/10/2026 | 1.0 | Criação da lista: itens do desenvolvimento do projeto (Plano de Ensino), 22 itens de conteúdo com fonte e recorte do texto e quadros de registro para a inspeção do próprio grupo e do Grupo +1 | Henrique Schneider, com apoio do Claude (IA generativa) | João Vitor |
 | 10/11/2026 | 1.1 | Substituição do revisor genérico ou vazio por Gabriel Robson no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
 | 22/11/2026 | 1.2 | Troca do revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões; sinalização dos ex-integrantes na tabela de contribuição | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
+| 30/11/2026 | 1.3 | Fotos das fontes passadas para o formato recolhível (botão que abre a imagem), padrão das abas | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 1.4 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
 
 Fonte: elaborado pelo autor (2026).
 
@@ -96,227 +98,227 @@ As figuras abaixo reproduzem o trecho de origem de cada item.
 
 Fonte do item: Barbosa e Silva (2010), cap. 9, seç. 9.7.5, p. 312, último parágrafo.
 
-**Figura 1 – Itens que o relato dos resultados consolidados costuma incluir**
+??? quote "Figura 1 – Itens que o relato dos resultados consolidados costuma incluir"
 
-![Itens que o relato dos resultados consolidados costuma incluir](imagens/c01-barbosa-silva-2010-p312-relato.png)
+    ![Itens que o relato dos resultados consolidados costuma incluir](imagens/c01-barbosa-silva-2010-p312-relato.png)
 
-Fonte: Barbosa e Silva (2010, p. 312).
+    Fonte: Barbosa e Silva (2010, p. 312).
 
 ### C2
 
 Fonte do item: Barbosa e Silva (2010), cap. 9, seç. 9.7.5, p. 311, último parágrafo, e p. 312, 1º parágrafo.
 
-**Figura 2 – Análise intersujeito e recorrências na consolidação dos resultados**
+??? quote "Figura 2 – Análise intersujeito e recorrências na consolidação dos resultados"
 
-![Análise intersujeito e recorrências na consolidação dos resultados](imagens/c02-barbosa-silva-2010-p311-312-intersujeito.png)
+    ![Análise intersujeito e recorrências na consolidação dos resultados](imagens/c02-barbosa-silva-2010-p311-312-intersujeito.png)
 
-Fonte: Barbosa e Silva (2010, pp. 311–312).
+    Fonte: Barbosa e Silva (2010, pp. 311–312).
 
 ### C3
 
 Fonte do item: Barbosa e Silva (2010), cap. 9, seç. 9.7.5, p. 312, 2º parágrafo.
 
-**Figura 3 – Retomada das questões que motivaram o estudo**
+??? quote "Figura 3 – Retomada das questões que motivaram o estudo"
 
-![Retomada das questões que motivaram o estudo](imagens/c03-barbosa-silva-2010-p312-questoes.png)
+    ![Retomada das questões que motivaram o estudo](imagens/c03-barbosa-silva-2010-p312-questoes.png)
 
-Fonte: Barbosa e Silva (2010, p. 312).
+    Fonte: Barbosa e Silva (2010, p. 312).
 
 ### C4
 
 Fonte do item: Barbosa e Silva (2010), cap. 9, seç. 9.7.5, p. 312, 4º parágrafo.
 
-**Figura 4 – Resultados como tendências de problemas**
+??? quote "Figura 4 – Resultados como tendências de problemas"
 
-![Resultados como tendências de problemas](imagens/c04-barbosa-silva-2010-p312-tendencias.png)
+    ![Resultados como tendências de problemas](imagens/c04-barbosa-silva-2010-p312-tendencias.png)
 
-Fonte: Barbosa e Silva (2010, p. 312).
+    Fonte: Barbosa e Silva (2010, p. 312).
 
 ### C5
 
 Fonte do item: Barbosa e Silva (2010), cap. 10, seç. 10.1.1, p. 319, último parágrafo, e p. 320, 1º parágrafo.
 
-**Figura 5 – Fatores e escala de severidade de Nielsen (1994a)**
+??? quote "Figura 5 – Fatores e escala de severidade de Nielsen (1994a)"
 
-![Fatores e escala de severidade de Nielsen (1994a)](imagens/c05-barbosa-silva-2010-p319-320-severidade.png)
+    ![Fatores e escala de severidade de Nielsen (1994a)](imagens/c05-barbosa-silva-2010-p319-320-severidade.png)
 
-Fonte: Barbosa e Silva (2010, pp. 319–320).
+    Fonte: Barbosa e Silva (2010, pp. 319–320).
 
 ### C6
 
 Fonte do item: Barbosa e Silva (2010), cap. 9, seç. 9.7.2, p. 307, 3º parágrafo.
 
-**Figura 6 – Descarte dos dados do teste-piloto**
+??? quote "Figura 6 – Descarte dos dados do teste-piloto"
 
-![Descarte dos dados do teste-piloto](imagens/c06-barbosa-silva-2010-p307-piloto.png)
+    ![Descarte dos dados do teste-piloto](imagens/c06-barbosa-silva-2010-p307-piloto.png)
 
-Fonte: Barbosa e Silva (2010, p. 307).
+    Fonte: Barbosa e Silva (2010, p. 307).
 
 ### C7
 
 Fonte do item: Barbosa e Silva (2010), cap. 5, seç. 5.4, p. 140, 3º parágrafo.
 
-**Figura 7 – Anonimato dos participantes na divulgação dos resultados (o realce amarelo é do arquivo consultado)**
+??? quote "Figura 7 – Anonimato dos participantes na divulgação dos resultados (o realce amarelo é do arquivo consultado)"
 
-![Anonimato dos participantes na divulgação dos resultados (o realce amarelo é do arquivo consultado)](imagens/c07-barbosa-silva-2010-p140-anonimato.png)
+    ![Anonimato dos participantes na divulgação dos resultados (o realce amarelo é do arquivo consultado)](imagens/c07-barbosa-silva-2010-p140-anonimato.png)
 
-Fonte: Barbosa e Silva (2010, p. 140).
+    Fonte: Barbosa e Silva (2010, p. 140).
 
 ### C8
 
 Fonte do item: Barbosa e Silva (2010), cap. 6, seç. 6.4.1, p. 193, 1º parágrafo.
 
-**Figura 8 – Objetivo da HTA: identificar os subobjetivos mais difíceis**
+??? quote "Figura 8 – Objetivo da HTA: identificar os subobjetivos mais difíceis"
 
-![Objetivo da HTA: identificar os subobjetivos mais difíceis](imagens/c08-barbosa-silva-2010-p193-hta.png)
+    ![Objetivo da HTA: identificar os subobjetivos mais difíceis](imagens/c08-barbosa-silva-2010-p193-hta.png)
 
-Fonte: Barbosa e Silva (2010, p. 193).
+    Fonte: Barbosa e Silva (2010, p. 193).
 
 ### C9
 
 Fonte do item: Barbosa e Silva (2010), cap. 6, seç. 6.4.1, p. 196, passo 5.
 
-**Figura 9 – Passo 5 da HTA: verificar a validade da decomposição**
+??? quote "Figura 9 – Passo 5 da HTA: verificar a validade da decomposição"
 
-![Passo 5 da HTA: verificar a validade da decomposição](imagens/c09-barbosa-silva-2010-p196-validade.png)
+    ![Passo 5 da HTA: verificar a validade da decomposição](imagens/c09-barbosa-silva-2010-p196-validade.png)
 
-Fonte: Barbosa e Silva (2010, p. 196).
+    Fonte: Barbosa e Silva (2010, p. 196).
 
 ### C10
 
 Fonte do item: Preece, Rogers e Sharp (2005), cap. 8, seç. 8.2.3, p. 263, 2º parágrafo.
 
-**Figura 10 – Definição de storyboard**
+??? quote "Figura 10 – Definição de storyboard"
 
-![Definição de storyboard](../imagens/relatorio/figura-05-preece-rogers-sharp-2005-p263.png)
+    ![Definição de storyboard](../imagens/relatorio/figura-05-preece-rogers-sharp-2005-p263.png)
 
-Fonte: Preece, Rogers e Sharp (2005, p. 263).
+    Fonte: Preece, Rogers e Sharp (2005, p. 263).
 
 ### C11
 
 Fonte do item: Barbosa e Silva (2010), cap. 10, seç. 10.2.3, p. 359, Tabela 10.7.
 
-**Figura 11 – Tabela 10.7 – Atividades do método de prototipação em papel**
+??? quote "Figura 11 – Tabela 10.7 – Atividades do método de prototipação em papel"
 
-![Tabela 10.7 – Atividades do método de prototipação em papel](imagens/c11-barbosa-silva-2010-p359-tabela-10-7.png)
+    ![Tabela 10.7 – Atividades do método de prototipação em papel](imagens/c11-barbosa-silva-2010-p359-tabela-10-7.png)
 
-Fonte: Barbosa e Silva (2010, p. 359).
+    Fonte: Barbosa e Silva (2010, p. 359).
 
 ### C12
 
 Fonte do item: Barbosa e Silva (2010), cap. 10, seç. 10.2.3, p. 358, último parágrafo.
 
-**Figura 12 – Preparação das telas e das partes que se modificam**
+??? quote "Figura 12 – Preparação das telas e das partes que se modificam"
 
-![Preparação das telas e das partes que se modificam](imagens/c12-barbosa-silva-2010-p358-preparacao.png)
+    ![Preparação das telas e das partes que se modificam](imagens/c12-barbosa-silva-2010-p358-preparacao.png)
 
-Fonte: Barbosa e Silva (2010, p. 358).
+    Fonte: Barbosa e Silva (2010, p. 358).
 
 ### C13
 
 Fonte do item: Barbosa e Silva (2010), cap. 10, seç. 10.2.3, p. 360, 2º parágrafo.
 
-**Figura 13 – Papéis dos avaliadores na prototipação em papel**
+??? quote "Figura 13 – Papéis dos avaliadores na prototipação em papel"
 
-![Papéis dos avaliadores na prototipação em papel](imagens/c13-barbosa-silva-2010-p360-avaliadores.png)
+    ![Papéis dos avaliadores na prototipação em papel](imagens/c13-barbosa-silva-2010-p360-avaliadores.png)
 
-Fonte: Barbosa e Silva (2010, p. 360).
+    Fonte: Barbosa e Silva (2010, p. 360).
 
 ### C14
 
 Fonte do item: Barbosa e Silva (2010), cap. 10, seç. 10.2.3, p. 360, último parágrafo.
 
-**Figura 14 – O que o observador deve anotar**
+??? quote "Figura 14 – O que o observador deve anotar"
 
-![O que o observador deve anotar](imagens/c14-barbosa-silva-2010-p360-observador.png)
+    ![O que o observador deve anotar](imagens/c14-barbosa-silva-2010-p360-observador.png)
 
-Fonte: Barbosa e Silva (2010, p. 360).
+    Fonte: Barbosa e Silva (2010, p. 360).
 
 ### C15
 
 Fonte do item: Barbosa e Silva (2010), cap. 9, seç. 9.7.2, p. 306, 2º parágrafo.
 
-**Figura 15 – Tempo máximo estimado por tarefa**
+??? quote "Figura 15 – Tempo máximo estimado por tarefa"
 
-![Tempo máximo estimado por tarefa](imagens/c15-barbosa-silva-2010-p306-20-minutos.png)
+    ![Tempo máximo estimado por tarefa](imagens/c15-barbosa-silva-2010-p306-20-minutos.png)
 
-Fonte: Barbosa e Silva (2010, p. 306).
+    Fonte: Barbosa e Silva (2010, p. 306).
 
 ### C16
 
 Fonte do item: Barbosa e Silva (2010), cap. 9, seç. 9.7.2, p. 305, 3º parágrafo.
 
-**Figura 16 – Número de participantes de uma avaliação de IHC**
+??? quote "Figura 16 – Número de participantes de uma avaliação de IHC"
 
-![Número de participantes de uma avaliação de IHC](imagens/c16-barbosa-silva-2010-p305-participantes.png)
+    ![Número de participantes de uma avaliação de IHC](imagens/c16-barbosa-silva-2010-p305-participantes.png)
 
-Fonte: Barbosa e Silva (2010, p. 305).
+    Fonte: Barbosa e Silva (2010, p. 305).
 
 ### C17
 
 Fonte do item: Barbosa e Silva (2010), cap. 10, seç. 10.2.3, p. 361, 2º parágrafo.
 
-**Figura 17 – Ciclos sucessivos de avaliação e reprojeto**
+??? quote "Figura 17 – Ciclos sucessivos de avaliação e reprojeto"
 
-![Ciclos sucessivos de avaliação e reprojeto](imagens/c17-barbosa-silva-2010-p361-ciclos.png)
+    ![Ciclos sucessivos de avaliação e reprojeto](imagens/c17-barbosa-silva-2010-p361-ciclos.png)
 
-Fonte: Barbosa e Silva (2010, p. 361).
+    Fonte: Barbosa e Silva (2010, p. 361).
 
 ### C18
 
 Fonte do item: Barbosa e Silva (2010), cap. 10, seç. 10.2.3, p. 360, 1º parágrafo.
 
-**Figura 18 – Preparação do ambiente e dos equipamentos**
+??? quote "Figura 18 – Preparação do ambiente e dos equipamentos"
 
-![Preparação do ambiente e dos equipamentos](imagens/c18-barbosa-silva-2010-p360-ambiente.png)
+    ![Preparação do ambiente e dos equipamentos](imagens/c18-barbosa-silva-2010-p360-ambiente.png)
 
-Fonte: Barbosa e Silva (2010, p. 360).
+    Fonte: Barbosa e Silva (2010, p. 360).
 
 ### C19
 
 Fonte do item: Barbosa e Silva (2010), cap. 10, seç. 10.2.3, p. 361, último parágrafo.
 
-**Figura 19 – Itens do relato dos resultados da prototipação em papel**
+??? quote "Figura 19 – Itens do relato dos resultados da prototipação em papel"
 
-![Itens do relato dos resultados da prototipação em papel](imagens/c19-barbosa-silva-2010-p361-relato.png)
+    ![Itens do relato dos resultados da prototipação em papel](imagens/c19-barbosa-silva-2010-p361-relato.png)
 
-Fonte: Barbosa e Silva (2010, p. 361).
+    Fonte: Barbosa e Silva (2010, p. 361).
 
 ### C20
 
 Fonte do item: Barbosa e Silva (2010), cap. 10, seç. 10.2.3, p. 361, último parágrafo; cap. 2, seç. 2.2.1, p. 29, 2º parágrafo.
 
-**Figura 20 – Lista de problemas corrigidos durante os ciclos**
+??? quote "Figura 20 – Lista de problemas corrigidos durante os ciclos"
 
-![Lista de problemas corrigidos durante os ciclos](imagens/c20-barbosa-silva-2010-p361-corrigidos.png)
+    ![Lista de problemas corrigidos durante os ciclos](imagens/c20-barbosa-silva-2010-p361-corrigidos.png)
 
-Fonte: Barbosa e Silva (2010, p. 361).
+    Fonte: Barbosa e Silva (2010, p. 361).
 
-**Figura 21 – Fatores de usabilidade de Nielsen (1993)**
+??? quote "Figura 21 – Fatores de usabilidade de Nielsen (1993)"
 
-![Fatores de usabilidade de Nielsen (1993)](imagens/c20b-barbosa-silva-2010-p29-fatores.png)
+    ![Fatores de usabilidade de Nielsen (1993)](imagens/c20b-barbosa-silva-2010-p29-fatores.png)
 
-Fonte: Barbosa e Silva (2010, p. 29).
+    Fonte: Barbosa e Silva (2010, p. 29).
 
 ### C21
 
 Fonte do item: Barbosa e Silva (2010), cap. 10, seç. 10.2.3, p. 362, 1º parágrafo (continuação da lista da p. 361).
 
-**Figura 22 – Lista de problemas não corrigidos**
+??? quote "Figura 22 – Lista de problemas não corrigidos"
 
-![Lista de problemas não corrigidos](imagens/c21-barbosa-silva-2010-p362-nao-corrigidos.png)
+    ![Lista de problemas não corrigidos](imagens/c21-barbosa-silva-2010-p362-nao-corrigidos.png)
 
-Fonte: Barbosa e Silva (2010, p. 362).
+    Fonte: Barbosa e Silva (2010, p. 362).
 
 ### C22
 
 Fonte do item: Barbosa e Silva (2010), cap. 10, seç. 10.2.3, p. 361, 4º parágrafo.
 
-**Figura 23 – Priorização dos problemas na consolidação**
+??? quote "Figura 23 – Priorização dos problemas na consolidação"
 
-![Priorização dos problemas na consolidação](imagens/c22-barbosa-silva-2010-p361-prioridade.png)
+    ![Priorização dos problemas na consolidação](imagens/c22-barbosa-silva-2010-p361-prioridade.png)
 
-Fonte: Barbosa e Silva (2010, p. 361).
+    Fonte: Barbosa e Silva (2010, p. 361).
 
 ## 5. Registro das inspeções
 
@@ -425,3 +427,7 @@ Agradecemos ao Prof. Dr. André Barros de Sales pela lista sugerida no Plano de 
 Em 10/11/2026 e 15/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para substituir, no histórico de versões, o revisor genérico ou vazio por Gabriel Robson, indicado por Henrique Schneider como revisor, sem alterar o conteúdo da página.
 
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para trocar o revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões e sinalizar os ex-integrantes na tabela de contribuição; os revisores foram indicados por Henrique Schneider. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para juntar cada foto de fonte e a sua legenda em um bloco recolhível, sem alterar o texto, as imagens ou as citações. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para preencher os campos de revisor que estavam por verificar com o nome sorteado entre Alexandre Vilar e João Vitor, marcado como “revisão pendente”; nenhuma revisão foi registrada como feita. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

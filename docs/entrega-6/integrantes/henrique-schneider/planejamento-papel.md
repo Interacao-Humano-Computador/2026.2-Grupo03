@@ -19,7 +19,9 @@ Fonte: elaborado pelo autor (2026).
 
 | Data | Versão | Descrição | Autor(es) | Revisor(es) |
 | --- | --- | --- | --- | --- |
-| 30/11/2026 | 1.0 | Organização, pelo framework DECIDE, do planejamento registrado no roteiro da sessão | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
+| 30/11/2026 | 1.0 | Organização, pelo framework DECIDE, do planejamento registrado no roteiro da sessão | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.1 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.2 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
 
 Fonte: elaborado pelo autor (2026).
 
@@ -28,6 +30,8 @@ Fonte: elaborado pelo autor (2026).
 Esta página apresenta o planejamento da avaliação do protótipo de papel do agendamento da prova teórica organizado pelo framework DECIDE. O conteúdo foi planejado no [roteiro da sessão](prototipo-papel.md) antes das sessões de 03/11/2026; a organização nas seis letras foi feita em 30/11/2026.
 
 ## 2. Fundamentação
+
+Ver as Figuras 1 e 2.
 
 ??? quote "Figura 1 – Origem do framework DECIDE"
 
@@ -42,6 +46,8 @@ Esta página apresenta o planejamento da avaliação do protótipo de papel do a
     Fonte: Barbosa e Silva (2010, p. 313).
 
 ## 3. DECIDE
+
+A Tabela 3 organiza o planejamento pelas etapas do DECIDE.
 
 **Tabela 3 – Planejamento pelo DECIDE**
 
@@ -67,3 +73,7 @@ BARBOSA, Simone Diniz Junqueira; SILVA, Bruno Santana da. *Interação Humano-Co
 ## Agradecimentos e uso de IA generativa
 
 Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para organizar em seis letras o planejamento que já estava no roteiro da sessão, sem alterar decisões. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para preencher os campos de revisor que estavam por verificar com o nome sorteado entre Alexandre Vilar e João Vitor, marcado como “revisão pendente”; nenhuma revisão foi registrada como feita. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

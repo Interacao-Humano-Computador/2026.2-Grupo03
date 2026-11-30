@@ -21,8 +21,11 @@ Fonte: elaborado a partir dos materiais fornecidos por Alexandre Vilar (2026).
 | 10/11/2026 | 1.2 | Substituição do revisor genérico ou vazio por Gabriel Robson no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
 | 22/11/2026 | 1.3 | Inclusão da introdução, a partir da inspeção de Fagan da Entrega 8 | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
 | 22/11/2026 | 1.4 | Troca do revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
-| 29/11/2026 | 1.5 | Correção da tabela do histórico, que estava partida por uma linha em branco | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
-| 29/11/2026 | 1.6 | Identificação como fonte da linha de fundamentação abaixo das Figuras 1 a 10 | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
+| 29/11/2026 | 1.5 | Correção da tabela do histórico, que estava partida por uma linha em branco | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 29/11/2026 | 1.6 | Identificação como fonte da linha de fundamentação abaixo das Figuras 1 a 10 | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.7 | Fotos das fontes passadas para o formato recolhível (botão que abre a imagem), padrão das abas | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.8 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.9 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
 
 Fonte: registro desta versão (2026).
 
@@ -54,13 +57,13 @@ Q1-Q3 tratam do processo atual; Q4-Q5, da validação do HTA; Q6-Q8, do storyboa
 
 **Sondagem opcional:** Peça que indique o trecho ou a etapa em que isso ocorreu.
 
-**O que investigar:** Investigar autonomia e necessidade de auxílio.
+**O que investigar:** Investigar autonomia e necessidade de auxílio. O trecho está na Figura 1.
 
-**Figura 1 – Trecho que fundamenta a pergunta Q01**
+??? quote "Figura 1 – Trecho que fundamenta a pergunta Q01"
 
-![Trecho do livro utilizado na pergunta Q01](arquivos/fonte-q01.png)
+    ![Trecho do livro utilizado na pergunta Q01](arquivos/fonte-q01.png)
 
-Fonte: Barbosa et al. (2021), Tabela 11.1, p. 250 impressa / página 262 do PDF enviado.
+    Fonte: Barbosa et al. (2021), Tabela 11.1, p. 250 impressa / página 262 do PDF enviado.
 
 ### Q02. Informações para preparar o atendimento
 
@@ -70,13 +73,13 @@ Fonte: Barbosa et al. (2021), Tabela 11.1, p. 250 impressa / página 262 do PDF 
 
 **Sondagem opcional:** Se necessário: onde procuraria as informações que faltaram?
 
-**O que investigar:** Investigar acesso às informações relevantes para a tarefa.
+**O que investigar:** Investigar acesso às informações relevantes para a tarefa. O trecho está na Figura 2.
 
-**Figura 2 – Trecho que fundamenta a pergunta Q02**
+??? quote "Figura 2 – Trecho que fundamenta a pergunta Q02"
 
-![Trecho do livro utilizado na pergunta Q02](arquivos/fonte-q02.png)
+    ![Trecho do livro utilizado na pergunta Q02](arquivos/fonte-q02.png)
 
-Fonte: Barbosa et al. (2021), Tabela 11.1 (continuação), p. 251 impressa / página 263 do PDF enviado.
+    Fonte: Barbosa et al. (2021), Tabela 11.1 (continuação), p. 251 impressa / página 263 do PDF enviado.
 
 ### Q03. Dificuldades e barreiras
 
@@ -86,13 +89,13 @@ Fonte: Barbosa et al. (2021), Tabela 11.1 (continuação), p. 251 impressa / pá
 
 **Sondagem opcional:** O que você fez ou faria para superar essa dificuldade?
 
-**O que investigar:** Identificar barreiras sem pressupor a existência de um problema.
+**O que investigar:** Identificar barreiras sem pressupor a existência de um problema. O trecho está na Figura 3.
 
-**Figura 3 – Trecho que fundamenta a pergunta Q03**
+??? quote "Figura 3 – Trecho que fundamenta a pergunta Q03"
 
-![Trecho do livro utilizado na pergunta Q03](arquivos/fonte-q03.png)
+    ![Trecho do livro utilizado na pergunta Q03](arquivos/fonte-q03.png)
 
-Fonte: Barbosa et al. (2021), Tabela 11.1 (continuação), p. 251 impressa / página 263 do PDF enviado.
+    Fonte: Barbosa et al. (2021), Tabela 11.1 (continuação), p. 251 impressa / página 263 do PDF enviado.
 
 ### Q04. Critério de conclusão da tarefa
 
@@ -102,13 +105,13 @@ Fonte: Barbosa et al. (2021), Tabela 11.1 (continuação), p. 251 impressa / pá
 
 **Sondagem opcional:** O que precisaria ter em mãos ou ter confirmado?
 
-**O que investigar:** Verificar se o critério de sucesso do HTA faz sentido para o participante.
+**O que investigar:** Verificar se o critério de sucesso do HTA faz sentido para o participante. O trecho está na Figura 4.
 
-**Figura 4 – Trecho que fundamenta a pergunta Q04**
+??? quote "Figura 4 – Trecho que fundamenta a pergunta Q04"
 
-![Trecho do livro utilizado na pergunta Q04](arquivos/fonte-q04.png)
+    ![Trecho do livro utilizado na pergunta Q04](arquivos/fonte-q04.png)
 
-Fonte: Barbosa et al. (2021), Seção 8.4.1, passo 2 da HTA, p. 166 impressa / página 178 do PDF enviado.
+    Fonte: Barbosa et al. (2021), Seção 8.4.1, passo 2 da HTA, p. 166 impressa / página 178 do PDF enviado.
 
 ### Q05. Etapas e ordem do HTA
 
@@ -118,13 +121,13 @@ Fonte: Barbosa et al. (2021), Seção 8.4.1, passo 2 da HTA, p. 166 impressa / p
 
 **Sondagem opcional:** Peça um exemplo concreto para cada mudança sugerida.
 
-**O que investigar:** Verificar completude e adequação da decomposição.
+**O que investigar:** Verificar completude e adequação da decomposição. O trecho está na Figura 5.
 
-**Figura 5 – Trecho que fundamenta a pergunta Q05**
+??? quote "Figura 5 – Trecho que fundamenta a pergunta Q05"
 
-![Trecho do livro utilizado na pergunta Q05](arquivos/fonte-q05.png)
+    ![Trecho do livro utilizado na pergunta Q05](arquivos/fonte-q05.png)
 
-Fonte: Barbosa et al. (2021), Seção 8.4.1, passos 4 e 5 da HTA, p. 167 impressa / página 179 do PDF enviado.
+    Fonte: Barbosa et al. (2021), Seção 8.4.1, passos 4 e 5 da HTA, p. 167 impressa / página 179 do PDF enviado.
 
 ### Q06. Compreensão da sequência
 
@@ -134,13 +137,13 @@ Fonte: Barbosa et al. (2021), Seção 8.4.1, passos 4 e 5 da HTA, p. 167 impress
 
 **Sondagem opcional:** Peça que a pessoa aponte o quadro correspondente.
 
-**O que investigar:** Investigar clareza da sequência proposta de agendamento.
+**O que investigar:** Investigar clareza da sequência proposta de agendamento. O trecho está na Figura 6.
 
-**Figura 6 – Trecho que fundamenta a pergunta Q06**
+??? quote "Figura 6 – Trecho que fundamenta a pergunta Q06"
 
-![Trecho do livro utilizado na pergunta Q06](arquivos/fonte-q06.png)
+    ![Trecho do livro utilizado na pergunta Q06](arquivos/fonte-q06.png)
 
-Fonte: Barbosa et al. (2021), Tabela 11.1, p. 250 impressa / página 262 do PDF enviado.
+    Fonte: Barbosa et al. (2021), Tabela 11.1, p. 250 impressa / página 262 do PDF enviado.
 
 ### Q07. Compreensão das escolhas
 
@@ -150,13 +153,13 @@ Fonte: Barbosa et al. (2021), Tabela 11.1, p. 250 impressa / página 262 do PDF 
 
 **Sondagem opcional:** Se alguma dessas escolhas não estiver representada, registre a ausência em vez de inventar uma tela.
 
-**O que investigar:** Investigar o significado atribuído aos elementos efetivamente representados.
+**O que investigar:** Investigar o significado atribuído aos elementos efetivamente representados. O trecho está na Figura 7.
 
-**Figura 7 – Trecho que fundamenta a pergunta Q07**
+??? quote "Figura 7 – Trecho que fundamenta a pergunta Q07"
 
-![Trecho do livro utilizado na pergunta Q07](arquivos/fonte-q07.png)
+    ![Trecho do livro utilizado na pergunta Q07](arquivos/fonte-q07.png)
 
-Fonte: Barbosa et al. (2021), Tabela 11.1, p. 250 impressa / página 262 do PDF enviado.
+    Fonte: Barbosa et al. (2021), Tabela 11.1, p. 250 impressa / página 262 do PDF enviado.
 
 ### Q08. Necessidades atendidas e ausentes
 
@@ -166,13 +169,13 @@ Fonte: Barbosa et al. (2021), Tabela 11.1, p. 250 impressa / página 262 do PDF 
 
 **Sondagem opcional:** Peça que relacione a resposta a uma situação concreta de uso.
 
-**O que investigar:** Identificar utilidade percebida e necessidades não contempladas.
+**O que investigar:** Identificar utilidade percebida e necessidades não contempladas. O trecho está na Figura 8.
 
-**Figura 8 – Trecho que fundamenta a pergunta Q08**
+??? quote "Figura 8 – Trecho que fundamenta a pergunta Q08"
 
-![Trecho do livro utilizado na pergunta Q08](arquivos/fonte-q08.png)
+    ![Trecho do livro utilizado na pergunta Q08](arquivos/fonte-q08.png)
 
-Fonte: Barbosa et al. (2021), Tabela 11.1, p. 250 impressa / página 262 do PDF enviado.
+    Fonte: Barbosa et al. (2021), Tabela 11.1, p. 250 impressa / página 262 do PDF enviado.
 
 ### Q09. Facilidade percebida
 
@@ -182,13 +185,13 @@ Fonte: Barbosa et al. (2021), Tabela 11.1, p. 250 impressa / página 262 do PDF 
 
 **Sondagem opcional:** Quais etapas sustentam essa comparação? Se não houver diferença clara, registre isso.
 
-**O que investigar:** Comparar facilidade percebida. Não medir eficiência real por opinião.
+**O que investigar:** Comparar facilidade percebida. Não medir eficiência real por opinião. O trecho está na Figura 9.
 
-**Figura 9 – Trecho que fundamenta a pergunta Q09**
+??? quote "Figura 9 – Trecho que fundamenta a pergunta Q09"
 
-![Trecho do livro utilizado na pergunta Q09](arquivos/fonte-q09.png)
+    ![Trecho do livro utilizado na pergunta Q09](arquivos/fonte-q09.png)
 
-Fonte: Barbosa et al. (2021), Tabela 11.1, p. 250 impressa / página 262 do PDF enviado.
+    Fonte: Barbosa et al. (2021), Tabela 11.1, p. 250 impressa / página 262 do PDF enviado.
 
 ### Q10. Preferência e justificativa
 
@@ -198,13 +201,13 @@ Fonte: Barbosa et al. (2021), Tabela 11.1, p. 250 impressa / página 262 do PDF 
 
 **Sondagem opcional:** Que mudança, se alguma, faria na alternativa escolhida?
 
-**O que investigar:** Identificar preferência, razões e sugestões sem induzir aprovação.
+**O que investigar:** Identificar preferência, razões e sugestões sem induzir aprovação. O trecho está na Figura 10.
 
-**Figura 10 – Trecho que fundamenta a pergunta Q10**
+??? quote "Figura 10 – Trecho que fundamenta a pergunta Q10"
 
-![Trecho do livro utilizado na pergunta Q10](arquivos/fonte-q10.png)
+    ![Trecho do livro utilizado na pergunta Q10](arquivos/fonte-q10.png)
 
-Fonte: Barbosa et al. (2021), Tabela 11.1, p. 250 impressa / página 262 do PDF enviado.
+    Fonte: Barbosa et al. (2021), Tabela 11.1, p. 250 impressa / página 262 do PDF enviado.
 
 ## 4. Adequação ao storyboard
 
@@ -229,3 +232,9 @@ Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado pa
 Em 29/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para juntar a tabela do histórico de versões, que aparecia partida em duas por uma linha em branco, sem alterar o conteúdo. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
 
 Em 29/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para transformar em linha de fonte a fundamentação que acompanha as Figuras 1 a 10, sem alterar o conteúdo do autor. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para juntar cada foto de fonte e a sua legenda em um bloco recolhível, sem alterar o texto, as imagens ou as citações. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para preencher os campos de revisor que estavam por verificar com o nome sorteado entre Alexandre Vilar e João Vitor, marcado como “revisão pendente”; nenhuma revisão foi registrada como feita. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

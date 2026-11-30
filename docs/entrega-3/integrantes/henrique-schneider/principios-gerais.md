@@ -19,7 +19,9 @@ Fonte: elaborado pelo autor (2026).
 
 | Data | Versão | Descrição | Autor(es) | Revisor(es) |
 | --- | --- | --- | --- | --- |
-| 30/11/2026 | 1.0 | Criação dos princípios gerais individuais, com nove princípios aplicados às tarefas e fotos das fontes | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
+| 30/11/2026 | 1.0 | Criação dos princípios gerais individuais, com nove princípios aplicados às tarefas e fotos das fontes | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 1.1 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 1.2 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
 
 Fonte: elaborado pelo autor (2026).
 
@@ -28,6 +30,8 @@ Fonte: elaborado pelo autor (2026).
 Esta página reúne os princípios gerais de projeto que Henrique Schneider aplica às suas duas tarefas: **consultar a pontuação da CNH** ([HTA](../../../entrega-2/integrantes/henrique-schneider/hta.md)) e **agendar a prova teórica** ([HTA do redesign](../../../entrega-5/integrantes/henrique-schneider/hta.md)). O artefato foi criado em 30/11/2026, depois do prazo da Entrega 3 (08/10/2026). Ele é o material individual de Henrique Schneider e não substitui o artefato do grupo.
 
 Barbosa et al. (2021, cap. 10, seç. 10.2, p. 238) organizam os princípios e diretrizes nos tópicos das seções 2 a 10. Cada seção traz o que o princípio pede, como Henrique o aplica, a evidência que motivou a decisão, uma pergunta para verificar e a foto da fonte.
+
+A Tabela 3 relaciona cada princípio às perguntas de verificação.
 
 **Tabela 3 – Princípios e perguntas de verificação**
 
@@ -55,6 +59,8 @@ Fonte: elaborado pelo autor (2026), com os tópicos de Barbosa et al. (2021, p. 
 
 **Como verificar:** Uma pessoa sem experiência acha o serviço pelo nome que usaria ao pedir informação?
 
+Ver as Figuras 1 e 2.
+
 ??? quote "Figura 1 – Barbosa et al. (2021), p. 238 – correspondência com as expectativas dos usuários"
 
     ![Barbosa et al. (2021), p. 238 – correspondência com as expectativas dos usuários](../../../assets/fontes/bar2021-p238.jpg)
@@ -79,6 +85,8 @@ Fonte: elaborado pelo autor (2026), com os tópicos de Barbosa et al. (2021, p. 
 
 **Como verificar:** A pessoa consegue saber a situação sem somar pontos nem abrir outra página?
 
+Ver a Figura 3.
+
 ??? quote "Figura 3 – Barbosa et al. (2021), p. 239 – simplicidade nas estruturas das tarefas"
 
     ![Barbosa et al. (2021), p. 239 – simplicidade nas estruturas das tarefas](../../../assets/fontes/bar2021-p239.jpg)
@@ -97,6 +105,8 @@ Fonte: elaborado pelo autor (2026), com os tópicos de Barbosa et al. (2021, p. 
 
 **Como verificar:** Há uma saída visível em cada tela, e voltar preserva o que foi preenchido?
 
+Ver a Figura 4.
+
 ??? quote "Figura 4 – Barbosa et al. (2021), p. 240 – equilíbrio entre controle e liberdade do usuário"
 
     ![Barbosa et al. (2021), p. 240 – equilíbrio entre controle e liberdade do usuário](../../../assets/fontes/bar2021-p240.jpg)
@@ -114,6 +124,8 @@ Fonte: elaborado pelo autor (2026), com os tópicos de Barbosa et al. (2021, p. 
 **Evidência que motivou a decisão:** Em 29/11/2026, o portal oferecia o menu “CNH” e o cartão “Consulta CNH” como caminhos com nomes diferentes.
 
 **Como verificar:** Há dois rótulos para a mesma ação em algum ponto do fluxo?
+
+Ver as Figuras 5 e 6.
 
 ??? quote "Figura 5 – Barbosa et al. (2021), p. 241 – consistência e padronização"
 
@@ -139,6 +151,8 @@ Fonte: elaborado pelo autor (2026), com os tópicos de Barbosa et al. (2021, p. 
 
 **Como verificar:** O que a pessoa já informou é reaproveitado depois de um erro ou de uma sessão expirada?
 
+Ver a Figura 7.
+
 ??? quote "Figura 7 – Barbosa et al. (2021), p. 242 – promoção da eficiência do usuário"
 
     ![Barbosa et al. (2021), p. 242 – promoção da eficiência do usuário](../../../assets/fontes/bar2021-p242.jpg)
@@ -156,6 +170,8 @@ Fonte: elaborado pelo autor (2026), com os tópicos de Barbosa et al. (2021, p. 
 **Evidência que motivou a decisão:** P1 e P2 disseram ter sido surpreendidos por pré-requisitos.
 
 **Como verificar:** Antes de escolher a data, a pessoa já sabe tudo o que precisa ter?
+
+Ver a Figura 8.
 
 ??? quote "Figura 8 – Barbosa et al. (2021), p. 243 – antecipação das necessidades"
 
@@ -175,6 +191,8 @@ Fonte: elaborado pelo autor (2026), com os tópicos de Barbosa et al. (2021, p. 
 
 **Como verificar:** A pessoa sabe em que etapa está e o que já escolheu sem voltar telas?
 
+Ver a Figura 9.
+
 ??? quote "Figura 9 – Barbosa et al. (2021), p. 244 – visibilidade e reconhecimento"
 
     ![Barbosa et al. (2021), p. 244 – visibilidade e reconhecimento](../../../assets/fontes/bar2021-p244.jpg)
@@ -192,6 +210,8 @@ Fonte: elaborado pelo autor (2026), com os tópicos de Barbosa et al. (2021, p. 
 **Evidência que motivou a decisão:** Em 375 px, o cartão flutuante de uma campanha cobria parte do título dos serviços mais acessados.
 
 **Como verificar:** Há texto ou elemento que dispute atenção com o que a tarefa precisa?
+
+Ver a Figura 10.
 
 ??? quote "Figura 10 – Barbosa et al. (2021), p. 246 – conteúdo relevante e expressão adequada"
 
@@ -211,6 +231,8 @@ Fonte: elaborado pelo autor (2026), com os tópicos de Barbosa et al. (2021, p. 
 
 **Como verificar:** A mensagem diz o problema, a consequência e o próximo passo?
 
+Ver a Figura 11.
+
 ??? quote "Figura 11 – Barbosa et al. (2021), p. 247 – projeto para erros"
 
     ![Barbosa et al. (2021), p. 247 – projeto para erros](../../../assets/fontes/bar2021-p247.jpg)
@@ -228,3 +250,7 @@ DETRAN-DF. *Detran Digital*: Portal de Serviços do Departamento de Trânsito do
 ## Agradecimentos e uso de IA generativa
 
 Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para redigir as aplicações e perguntas de verificação e montar as fotos do livro. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para preencher os campos de revisor que estavam por verificar com o nome sorteado entre Alexandre Vilar e João Vitor, marcado como “revisão pendente”; nenhuma revisão foi registrada como feita. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

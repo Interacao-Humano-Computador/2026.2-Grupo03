@@ -19,7 +19,9 @@ Fonte: elaborado pelo autor (2026).
 
 | Data | Versão | Descrição | Autor(es) | Revisor(es) |
 | --- | --- | --- | --- | --- |
-| 30/11/2026 | 1.0 | Criação do guia de estilo individual na estrutura de Barbosa et al. (2021), com paleta, tipos de tela e rastreabilidade | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
+| 30/11/2026 | 1.0 | Criação do guia de estilo individual na estrutura de Barbosa et al. (2021), com paleta, tipos de tela e rastreabilidade | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 1.1 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 1.2 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
 
 Fonte: elaborado pelo autor (2026).
 
@@ -63,6 +65,8 @@ Registrar cada mudança no histórico de versões, com o problema que a motivou.
 
 ### 2.1 Ambiente de trabalho do usuário
 
+A Tabela 3 relaciona o ambiente de uso à consequência de cada característica no guia.
+
 **Tabela 3 – Ambiente de uso e consequência no guia**
 
 | Persona | Ambiente | Consequência |
@@ -76,6 +80,8 @@ Fonte: elaborado pelo autor (2026). Os canais e restrições estão em [Caracter
 ## 3. Elementos de interface
 
 ### 3.1 Disposição espacial e grid
+
+A Tabela 4 define a disposição espacial das telas.
 
 **Tabela 4 – Disposição espacial**
 
@@ -95,6 +101,8 @@ Navegar na mesma janela. Diálogo apenas quando a decisão exige atenção imedi
 
 ### 3.3 Tipografia
 
+A Tabela 5 traz a escala tipográfica.
+
 **Tabela 5 – Escala tipográfica (Arial, Helvetica, sans-serif)**
 
 | Uso | Tamanho no celular | Peso |
@@ -112,6 +120,8 @@ Fonte: elaborado pelo autor (2026), a partir da especificação da alta fidelida
 Ícones sempre com rótulo; a marca do órgão aparece como texto, sem redesenho do brasão.
 
 ### 3.5 Cores
+
+A Figura 3 mostra a paleta aplicada nas duas tarefas.
 
 **Figura 3 – Paleta aplicada nas duas tarefas**
 
@@ -132,6 +142,8 @@ Datas no formato DD/MM/AAAA, valores como R$ 1.234,56 e o total de pontos em des
 ## 4. Elementos de interação
 
 ### 4.1 Estilos de interação
+
+A Tabela 6 indica o estilo de interação de cada tarefa.
 
 **Tabela 6 – Estilo por tarefa**
 
@@ -154,6 +166,8 @@ No computador, navegação completa por teclado, `Enter` ativa o botão principa
 
 ### 5.1 Preenchimento de campos
 
+A Tabela 7 define as regras de preenchimento dos campos.
+
 **Tabela 7 – Campos**
 
 | Campo | Regra |
@@ -175,6 +189,8 @@ Um botão principal por tela, com verbo e objeto (“Reservar horário”). “�
 
 ### 6.1 Terminologia
 
+A Tabela 8 fixa os termos usados na interface.
+
 **Tabela 8 – Termos**
 
 | Usar | Evitar |
@@ -188,6 +204,8 @@ Fonte: elaborado pelo autor (2026).
 
 ### 6.2 Tipos de tela
 
+A Figura 4 mostra os tipos de tela das duas tarefas.
+
 **Figura 4 – Tipos de tela das duas tarefas**
 
 ![Dois esboços de celular: a tela de resultado da consulta, com total de pontos em destaque, significado, validade e comprovante; e a tela de agendamento, com aviso de pré-requisitos, unidade, calendário, horários, resumo e botão Reservar horário](arquivos/tipos-de-tela.svg)
@@ -195,6 +213,8 @@ Fonte: elaborado pelo autor (2026).
 Fonte: elaborado pelo autor (2026).
 
 ### 6.3 Sequências de diálogos
+
+A Tabela 9 descreve as sequências de diálogos.
 
 **Tabela 9 – Diálogos**
 
@@ -226,3 +246,7 @@ BARBOSA, Simone Diniz Junqueira; SILVA, Bruno Santana da; SILVEIRA, Milene Selba
 ## Agradecimentos e uso de IA generativa
 
 Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para organizar as decisões já registradas na especificação do protótipo, desenhar a paleta e os tipos de tela e montar as fotos do livro. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para preencher os campos de revisor que estavam por verificar com o nome sorteado entre Alexandre Vilar e João Vitor, marcado como “revisão pendente”; nenhuma revisão foi registrada como feita. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

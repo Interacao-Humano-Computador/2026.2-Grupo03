@@ -28,7 +28,8 @@ Fonte: elaborado pelos autores (2026). A versão 0.1 da página foi criada pelo 
 | 22/11/2026 | 1.4 | Troca do revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões; sinalização dos ex-integrantes na tabela de contribuição | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
 | 29/11/2026 | 1.5 | Inclusão dos vídeos de apresentação de João Vitor (Entrega 5) e de Henrique Schneider (Entrega 6) na Tabela 3 e dos vídeos das inspeções do Grupo 08 e do próprio grupo na Tabela 4, com ajuste do título e do texto da Seção 3 | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
 | 29/11/2026 | 1.6 | Correção dos integrantes do vídeo da Entrega 1, na Tabela 3, e da gravação da inspeção do Grupo 02, na Tabela 4, a partir das próprias gravações, com ajuste das fontes das duas tabelas | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
-| 30/11/2026 | 1.7 | Inclusão dos links para os tempos dos vídeos | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
+| 30/11/2026 | 1.7 | Inclusão dos links para os tempos dos vídeos | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 1.8 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
 
 Fonte: elaborado pelos autores (2026).
 
@@ -120,3 +121,5 @@ Em 29/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado pa
 Ainda em 29/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para corrigir os integrantes do vídeo da Entrega 1 e da gravação da inspeção do Grupo 02, identificados pela apresentação falada nas legendas automáticas e pela descrição do primeiro vídeo e pelos nomes exibidos na tela no segundo, sem reconhecimento facial. Henrique Schneider indicou o revisor da versão. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
 
 Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir os links da tabela de tempos de cada vídeo, sem alterar o conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para preencher os campos de revisor que estavam por verificar com o nome sorteado entre Alexandre Vilar e João Vitor, marcado como “revisão pendente”; nenhuma revisão foi registrada como feita. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

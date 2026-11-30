@@ -19,7 +19,9 @@ Fonte: elaborado pelo autor (2026).
 
 | Data | Versão | Descrição | Autor(es) | Revisor(es) |
 | --- | --- | --- | --- | --- |
-| 30/11/2026 | 1.0 | Criação do modelo CTT da consulta da pontuação da CNH | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
+| 30/11/2026 | 1.0 | Criação do modelo CTT da consulta da pontuação da CNH | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.1 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.2 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
 
 Fonte: elaborado pelo autor (2026).
 
@@ -45,6 +47,8 @@ O CTT distingue tarefas do usuário, do sistema, interativas e abstratas (Figura
 
 ## 3. Modelo
 
+A Figura 3 apresenta o modelo CTT da tarefa.
+
 **Figura 3 – Modelo CTT da consulta da pontuação da CNH**
 
 ![Árvore CTT: autenticar, localizar a consulta, obter a situação e decidir o próximo passo, ligadas pelos operadores de ativação](arquivos/ctt-consulta-pontuacao.svg)
@@ -52,6 +56,8 @@ O CTT distingue tarefas do usuário, do sistema, interativas e abstratas (Figura
 Fonte: elaborado pelo autor (2026), com a notação de Barbosa e Silva (2010, slides do cap. 6, slides 25 e 26).
 
 ## 4. Leitura do modelo
+
+A Tabela 3 explica as relações usadas no modelo.
 
 **Tabela 3 – Relações usadas no modelo**
 
@@ -76,3 +82,7 @@ BARBOSA, Simone Diniz Junqueira; SILVA, Bruno Santana da. *Interação Humano-Co
 ## Agradecimentos e uso de IA generativa
 
 Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para desenhar o modelo, redigir a leitura e capturar as fotos dos slides. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para preencher os campos de revisor que estavam por verificar com o nome sorteado entre Alexandre Vilar e João Vitor, marcado como “revisão pendente”; nenhuma revisão foi registrada como feita. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

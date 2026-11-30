@@ -20,7 +20,10 @@ Fonte: elaborado pelo autor (2026).
 | 10/11/2026 | 1.1 | Inclusão dos links para o roteiro da sessão e para o protótipo de alta fidelidade no Figma, que correspondem às telas e às peças deste planejamento (nova Seção 5) | Henrique Schneider, com apoio do Claude (IA generativa) | João Vitor |
 | 22/11/2026 | 1.2 | Inclusão da introdução, a partir da inspeção de Fagan da Entrega 8 | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
 | 22/11/2026 | 1.3 | Troca do revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
-| 29/11/2026 | 1.4 | Correção da tabela do histórico, que estava partida por uma linha em branco, e da remissão ao cronograma do relatório da Entrega 5, renumerado como Tabela 21 | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
+| 29/11/2026 | 1.4 | Correção da tabela do histórico, que estava partida por uma linha em branco, e da remissão ao cronograma do relatório da Entrega 5, renumerado como Tabela 21 | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 1.5 | Fotos das fontes passadas para o formato recolhível (botão que abre a imagem), padrão das abas | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 1.6 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 1.7 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
 
 Fonte: elaborado pelo autor (2026).
 
@@ -40,11 +43,11 @@ O protótipo de papel de Henrique Schneider representa a tarefa do seu storyboar
 
 Além das telas, serão preparadas as partes da interface que mudam durante a simulação, porque, segundo Barbosa e Silva, “Além das telas estáticas, o avaliador também deve preparar outros pedaços de papel com partes da interface que se modificam durante a interação, como menus, dicas sobre elementos de interface, itens de alguma lista, resultados de busca e diálogos” (BARBOSA; SILVA, 2010, cap. 10, seção 10.2.3, p. 358, 3º parágrafo da seção), conforme a Figura 1. No protótipo do autor, essas partes são: a mensagem de data sem horário, com a sugestão da data livre mais próxima (plano 3 da HTA); o aviso de tempo restante da reserva e a mensagem de reserva expirada (plano 4); um item de pré-requisito pendente, com o caminho para resolvê-lo (objetivo 2); e a notificação de confirmação (objetivo 5).
 
-**Figura 1 – Barbosa e Silva (2010), cap. 10, seção 10.2.3, p. 358: preparação das telas e das partes móveis do protótipo de papel.**
+??? quote "Figura 1 – Barbosa e Silva (2010), cap. 10, seção 10.2.3, p. 358: preparação das telas e das partes móveis do protótipo de papel"
 
-![Barbosa e Silva (2010), cap. 10, seção 10.2.3, p. 358: preparação das telas e das partes móveis do protótipo de papel.](../../imagens/relatorio/figura-15-barbosa-silva-2010-p358-preparacao.png)
+    ![Barbosa e Silva (2010), cap. 10, seção 10.2.3, p. 358: preparação das telas e das partes móveis do protótipo de papel.](../../imagens/relatorio/figura-15-barbosa-silva-2010-p358-preparacao.png)
 
-Fonte: BARBOSA; SILVA (2010, p. 358).
+    Fonte: BARBOSA; SILVA (2010, p. 358).
 
 ## 2. Tarefas da avaliação
 
@@ -81,6 +84,8 @@ Fonte: Relatório da Entrega 5 (GRUPO 03, 2026b, Tabela 16).
 ## 4. Cronograma do relato
 
 O relato dos resultados da avaliação do protótipo de papel será apresentado na Entrega 6, seguindo a estrutura da [seção 4.1 do relatório do grupo](../../relatorio-do-grupo.md#41-estrutura-do-relato), e os participantes serão identificados apenas por códigos.
+
+A Tabela 4 mostra o cronograma do relato dos resultados.
 
 **Tabela 4 – Cronograma do relato dos resultados – Henrique Schneider**
 
@@ -120,3 +125,9 @@ Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado pa
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para trocar o revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões; os revisores foram indicados por Henrique Schneider. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
 
 Em 29/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para juntar a tabela do histórico de versões, que aparecia partida em duas por uma linha em branco, sem alterar o conteúdo. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para juntar cada foto de fonte e a sua legenda em um bloco recolhível, sem alterar o texto, as imagens ou as citações. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para preencher os campos de revisor que estavam por verificar com o nome sorteado entre Alexandre Vilar e João Vitor, marcado como “revisão pendente”; nenhuma revisão foi registrada como feita. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

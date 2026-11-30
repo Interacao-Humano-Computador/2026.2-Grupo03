@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="570" viewBox="0 0 720 570" font-family="Arial, Helvetica, sans-serif" role="img">
+<title>Processo de criação da lista de verificação, em sete passos</title>
+<rect width="720" height="570" fill="#fcfcfb"/>
+<rect x="60" y="10" width="600" height="58" rx="6" fill="#ffffff" stroke="#2a78d6" stroke-width="2"/>
+<text x="80" y="34" font-size="16" font-weight="bold" fill="#0b0b0b">1. Definir o objeto</text>
+<text x="80" y="55" font-size="14" fill="#52514e">Todos os artefatos do projeto, e não só as entregas</text>
+<line x1="360" y1="68" x2="360" y2="85" stroke="#52514e" stroke-width="2"/>
+<polygon points="353,83 367,83 360,92" fill="#52514e"/>
+<rect x="60" y="92" width="600" height="58" rx="6" fill="#ffffff" stroke="#2a78d6" stroke-width="2"/>
+<text x="80" y="116" font-size="16" font-weight="bold" fill="#0b0b0b">2. Reunir as fontes de critérios</text>
+<text x="80" y="137" font-size="14" fill="#52514e">Plano de Ensino, listas das entregas, monitoria e modelo</text>
+<line x1="360" y1="150" x2="360" y2="167" stroke="#52514e" stroke-width="2"/>
+<polygon points="353,165 367,165 360,174" fill="#52514e"/>
+<rect x="60" y="174" width="600" height="58" rx="6" fill="#ffffff" stroke="#2a78d6" stroke-width="2"/>
+<text x="80" y="198" font-size="16" font-weight="bold" fill="#0b0b0b">3. Definir o formato</text>
+<text x="80" y="219" font-size="14" fill="#52514e">Colunas do modelo e respostas possíveis</text>
+<line x1="360" y1="232" x2="360" y2="249" stroke="#52514e" stroke-width="2"/>
+<polygon points="353,247 367,247 360,256" fill="#52514e"/>
+<rect x="60" y="256" width="600" height="58" rx="6" fill="#ffffff" stroke="#2a78d6" stroke-width="2"/>
+<text x="80" y="280" font-size="16" font-weight="bold" fill="#0b0b0b">4. Escrever os itens</text>
+<text x="80" y="301" font-size="14" fill="#52514e">Perguntas com código e origem: gerais e por artefato</text>
+<line x1="360" y1="314" x2="360" y2="331" stroke="#52514e" stroke-width="2"/>
+<polygon points="353,329 367,329 360,338" fill="#52514e"/>
+<rect x="60" y="338" width="600" height="58" rx="6" fill="#ffffff" stroke="#2a78d6" stroke-width="2"/>
+<text x="80" y="362" font-size="16" font-weight="bold" fill="#0b0b0b">5. Classificar os defeitos</text>
+<text x="80" y="383" font-size="14" fill="#52514e">Ausência, inconsistência ou forma</text>
+<line x1="360" y1="396" x2="360" y2="413" stroke="#52514e" stroke-width="2"/>
+<polygon points="353,411 367,411 360,420" fill="#52514e"/>
+<rect x="60" y="420" width="600" height="58" rx="6" fill="#ffffff" stroke="#2a78d6" stroke-width="2"/>
+<text x="80" y="444" font-size="16" font-weight="bold" fill="#0b0b0b">6. Aplicar e ajustar</text>
+<text x="80" y="465" font-size="14" fill="#52514e">Preparação, correção, reunião e novas versões</text>
+<line x1="360" y1="478" x2="360" y2="495" stroke="#52514e" stroke-width="2"/>
+<polygon points="353,493 367,493 360,502" fill="#52514e"/>
+<rect x="60" y="502" width="600" height="58" rx="6" fill="#ffffff" stroke="#2a78d6" stroke-width="2"/>
+<text x="80" y="526" font-size="16" font-weight="bold" fill="#0b0b0b">7. Reaplicar</text>
+<text x="80" y="547" font-size="14" fill="#52514e">Verificação final de 30/11/2026</text>
+</svg>

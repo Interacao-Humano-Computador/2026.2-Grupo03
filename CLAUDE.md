@@ -32,6 +32,7 @@ Instruções para qualquer IA que trabalhe neste repositório. A base continua s
 8. **Datas reais:** material criado agora leva a data em que foi criado. Uma lista do Moodle feita depois do prazo não pode ser apresentada como entregue no prazo.
 9. **Fontes:** citação com página e foto do trecho do livro, como já fazem as listas de verificação do projeto.
 10. Toda mudança relevante é registrada neste arquivo (seção 4).
+11. **Itens D4 e D5:** toda página tem introdução, e toda tabela, quadro e figura, inclusive a recolhida em `??? quote`, tem legenda, fonte e chamada no texto (“A Tabela 3 …”, “Trecho na Figura 1.”). As Tabelas 1 e 2 (contribuição e histórico) dispensam a chamada. Conferir com `python ferramentas/auditoria-site/auditoria.py matriz`.
 
 ## 4. Registro de mudanças
 
@@ -53,6 +54,16 @@ Instruções para qualquer IA que trabalhe neste repositório. A base continua s
 | 30/11/2026 | Novas páginas `indice.md` (aba Índice) e `videos-tempos.md` (tempos dos 33 vídeos, a partir das legendas automáticas); página inicial refeita com o mapa do site. Índice, mapa e tabela das entregas são gerados a partir do menu: ao mudar o menu, conferir essas duas páginas. |
 | 30/11/2026 | Privacidade: números de matrícula de alunos de outro grupo ocultados em três páginas da inspeção do Grupo 02 e em `entrega-8-pdfs/Relatorio_Inspecao_Grupo02.docx`. Eles continuam na `main` publicada até o próximo merge e no histórico do Git. |
 | 30/11/2026 | Planilha: Completude com 56 artefatos (11 novos) e Progresso atualizado (Completude 115/168; Documentos e Autoria 108/283, porque falta indicar o revisor das versões de 29 e 30/11/2026). Matriz e Participações aguardam o commit. |
+| 30/11/2026 | Planilha: 40 participações de Henrique (commits `1000e98` e `9fcccf0`) lançadas em Participações e contadas na Matriz; campo novo “Análise de Tarefas - CTT”; Progresso atualizado (Matriz 293/354; total 800/1291). As 41 páginas criadas nas pastas de Alexandre e João Vitor não contam como participação. A aba Autoria e revisão ainda não tem as páginas novas. |
+| 30/11/2026 | Correção de concordância (“ao”, “à”, “às”) nas oito listas de verificação de Henrique. |
+| 30/11/2026 | Fotos das fontes das Entregas 1 a 8 no bloco recolhível (`??? quote`), em 25 páginas; só diagramas de autoria própria ficam abertos. Toda foto de fonte nova entra recolhida. Os dez recortes do roteiro de entrevista de João Vitor não informam obra nem página. |
+| 30/11/2026 | Entrega 8: `relatorio.md` (texto do relatório do Google Docs, com o que foi aplicado), `criacao-da-lista.md` (embasamento teórico e processo da lista) e `verificacao-final/` (10 páginas): 100 artefatos; 667 conformes, 14 parciais, 301 não conformes, 57 não se aplica e 35 artefatos ausentes. É preparação de um só autor, em parte automática, e não reunião de inspeção; os itens V1 a V11 foram propostos nela. Os números são um retrato de 30/11 e não se atualizam sozinhos. |
+| 30/11/2026 | `pendencias/pendencias-dos-integrantes.md`: vídeos, tarefas marcadas, correções de conteúdo e artefatos ausentes por responsável. |
+| 30/11/2026 | Planilha: aba Progresso atualizada sobre a cópia local, sem commit (Documentos e Autoria 102/295; total 788/1315). Participações, Matriz, Documentos e Autoria e revisão das páginas novas aguardam o commit. |
+| 30/11/2026 | `pendencias/revisao-por-integrante.md`: as 192 páginas sem revisor foram sorteadas entre Alexandre Vilar e João Vitor. Os campos `[VERIFICAR: revisor]` continuam; o nome só entra depois que a própria pessoa revisar e confirmar. Não preencher revisor por sorteio. |
+| 30/11/2026 | A pedido de Henrique Schneider, os 425 campos de revisor das 192 páginas passaram a mostrar o nome sorteado com “(revisão pendente)”. Isso não é revisão feita: conta como não conforme no G2 e no G8. Só retirar “(revisão pendente)” depois que a própria pessoa confirmar; não trocar por nome sem a marcação. Versões novas sem revisor seguem usando `[VERIFICAR: revisor]`. |
+| 30/11/2026 | D4 e D5 regularizados: introdução na única página sem ela; 3 legendas criadas e as legendas vazias ou erradas corrigidas; chamadas incluídas no texto para as tabelas e para as figuras recolhidas (181 páginas). A fonte dos dez recortes do roteiro de João Vitor foi completada com a seção, a tabela e a página impressas nas imagens; a obra (Barbosa et al., 2021) foi identificada pela numeração e a página do primeiro recorte, deduzida: João Vitor deve confirmar. As versões novas dessas páginas levam o revisor sorteado com “(revisão pendente)” (substitui, nelas, o `[VERIFICAR: revisor]`); a lista de revisão passou a 252 páginas. |
+| 30/11/2026 | `auditoria.py`: D4 passou a exigir a chamada no texto e a reconhecer blocos recolhíveis; D2 conta “revisão pendente” como não conforme. Matriz de `verificacao-dos-artefatos.md` refeita sobre 298 páginas: D4 e D5 298/298; D2 46/298. Verificação final: 686 conformes, 14 parciais, 282 não conformes, 57 não se aplica e 35 artefatos ausentes. Planilha, aba Progresso: Documentos e Autoria 42/295; total 668/1315, sem commit. |
 
 ## Histórico de versões
 
@@ -60,3 +71,6 @@ Instruções para qualquer IA que trabalhe neste repositório. A base continua s
 | --- | --- | --- | --- | --- |
 | 29/11/2026 | 1.0 | Criação, com o estado do projeto, a planilha e as regras para completar os artefatos | Henrique Schneider | [VERIFICAR: revisor] |
 | 30/11/2026 | 1.1 | Regra de artefatos repetidos por integrante e títulos iguais nas abas; registro das mudanças de 30/11/2026 | Henrique Schneider | [VERIFICAR: revisor] |
+| 30/11/2026 | 1.2 | Registro do lançamento das participações na planilha | Henrique Schneider | [VERIFICAR: revisor] |
+| 30/11/2026 | 1.3 | Registro das fotos recolhíveis, das páginas novas da Entrega 8 e da lista de pendências | Henrique Schneider | [VERIFICAR: revisor] |
+| 30/11/2026 | 1.4 | Regra dos itens D4 e D5 e registro das correções, do script de auditoria e da planilha | Henrique Schneider | [VERIFICAR: revisor] |

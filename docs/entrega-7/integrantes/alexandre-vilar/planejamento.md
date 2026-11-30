@@ -23,7 +23,9 @@ Fonte: minha elaboração (2026).
 | 15/11/2026 | 1.4 | Registrei a ampliação para três participantes e mantive a distinção entre plano e execução | Alexandre Vilar Valadares Fonsêca, com apoio do ChatGPT | João Vitor |
 | 22/11/2026 | 1.5 | Padronização das legendas das tabelas e figuras, a partir da inspeção de Fagan da Entrega 8 | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
 | 22/11/2026 | 1.6 | Troca do revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
-| 29/11/2026 | 1.7 | Correção da tabela do histórico, que estava partida por uma linha em branco | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
+| 29/11/2026 | 1.7 | Correção da tabela do histórico, que estava partida por uma linha em branco | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 1.8 | Fotos das fontes passadas para o formato recolhível (botão que abre a imagem), padrão das abas | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 1.9 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
 
 Fonte: registro desta versão (2026).
 
@@ -39,11 +41,11 @@ O planejamento abaixo registra o procedimento que propus. Depois das entrevistas
 
 Barbosa et al. (2021, seção 11.8, p. 264) apresentam seis atividades interligadas. Usei o trecho da Figura 1 como base para organizar meu planejamento.
 
-**Figura 1 – Framework DECIDE e suas seis atividades**
+??? quote "Figura 1 – Framework DECIDE e suas seis atividades"
 
-[![Framework DECIDE e suas seis atividades](imagens/decide-p264.jpg)](imagens/decide-p264.jpg)
+    [![Framework DECIDE e suas seis atividades](imagens/decide-p264.jpg)](imagens/decide-p264.jpg)
 
-Fonte: Barbosa et al. (2021), p. 264. Trecho do livro que usei como referência; clique para ampliar.
+    Fonte: Barbosa et al. (2021), p. 264. Trecho do livro que usei como referência; clique para ampliar.
 
 ### D - Determinar os objetivos {#objetivos}
 
@@ -73,11 +75,11 @@ Para orientar minha análise, defini estes critérios: concluir cada tarefa sem 
 
 Vou realizar um **teste de usabilidade por observação**, com uma breve entrevista antes e depois das tarefas. Vou pedir ao participante que pense em voz alta enquanto eu registro suas ações e comentários. Barbosa et al. (2021, seção 12.2.1, p. 288-290) relacionam o teste de usabilidade ao uso pelos usuários-alvo, a tarefas em ambiente controlado e a dados de desempenho e opinião, como mostra a Figura 2.
 
-**Figura 2 – Definição e atividades do teste de usabilidade**
+??? quote "Figura 2 – Definição e atividades do teste de usabilidade"
 
-[![Definição e atividades do teste de usabilidade](imagens/metodo-p288.jpg)](imagens/metodo-p288.jpg)
+    [![Definição e atividades do teste de usabilidade](imagens/metodo-p288.jpg)](imagens/metodo-p288.jpg)
 
-Fonte: Barbosa et al. (2021), p. 288. Trecho do livro que usei como referência; clique para ampliar.
+    Fonte: Barbosa et al. (2021), p. 288. Trecho do livro que usei como referência; clique para ampliar.
 
 **Autor do item de conteúdo:** Alexandre Vilar Valadares Fonsêca, com apoio do ChatGPT na adaptação. Quero observar se o participante consegue executar a tarefa no protótipo.
 
@@ -118,11 +120,11 @@ Vou guardar os arquivos brutos e os termos assinados com acesso restrito à equi
 
 A Figura 3 fundamenta os cuidados com informação, confidencialidade e anonimato (Barbosa et al., 2021, seção 7.4, p. 127-128). No [roteiro](roteiro.md#consentimento), deixei o modelo de termo que vou preparar e apresentar antes da sessão.
 
-**Figura 3 – Diretrizes de ética, informação e privacidade**
+??? quote "Figura 3 – Diretrizes de ética, informação e privacidade"
 
-[![Diretrizes de ética, informação e privacidade](imagens/etica-p127.jpg)](imagens/etica-p127.jpg)
+    [![Diretrizes de ética, informação e privacidade](imagens/etica-p127.jpg)](imagens/etica-p127.jpg)
 
-Fonte: Barbosa et al. (2021), p. 127. Trecho do livro que usei como referência; clique para ampliar.
+    Fonte: Barbosa et al. (2021), p. 127. Trecho do livro que usei como referência; clique para ampliar.
 
 ### E - Avaliar, interpretar e apresentar os dados {#analise}
 
@@ -136,11 +138,11 @@ Como pretendo avaliar com duas pessoas, vou apresentar as contagens e descrever 
 
 O teste-piloto avalia o **planejamento e o procedimento de avaliação**: clareza das instruções, tarefas, funcionamento do protótipo, equipamentos, duração e utilidade dos dados. Vou conduzi-lo como uma sessão normal, analisar brevemente os dados e corrigir o procedimento quando necessário (Barbosa et al., 2021, p. 260; Figura 4).
 
-**Figura 4 – Finalidade do teste-piloto e separação de seus dados**
+??? quote "Figura 4 – Finalidade do teste-piloto e separação de seus dados"
 
-[![Finalidade do teste-piloto e separação de seus dados](imagens/piloto-p260.jpg)](imagens/piloto-p260.jpg)
+    [![Finalidade do teste-piloto e separação de seus dados](imagens/piloto-p260.jpg)](imagens/piloto-p260.jpg)
 
-Fonte: Barbosa et al. (2021), p. 260. Trecho do livro que usei como referência; clique para ampliar.
+    Fonte: Barbosa et al. (2021), p. 260. Trecho do livro que usei como referência; clique para ampliar.
 
 **Autor do item de conteúdo:** Alexandre Vilar Valadares Fonsêca, com apoio do ChatGPT. A pessoa do piloto não pode ter participado do planejamento ou da preparação.
 
@@ -175,11 +177,11 @@ Fonte: proposta operacional desta versão; [cronograma anterior](../../../entreg
 
 Reuni os instrumentos no [roteiro de aplicação](roteiro.md). A Figura 5 reproduz a orientação de preparar TCLE, pré-teste, pós-teste, cenários e acompanhamento da observação, com tarefas de até 20 minutos (Barbosa et al., 2021, p. 259).
 
-**Figura 5 – Material de apoio, preparação e tempo das tarefas**
+??? quote "Figura 5 – Material de apoio, preparação e tempo das tarefas"
 
-[![Material de apoio, preparação e tempo das tarefas](imagens/material-p259.jpg)](imagens/material-p259.jpg)
+    [![Material de apoio, preparação e tempo das tarefas](imagens/material-p259.jpg)](imagens/material-p259.jpg)
 
-Fonte: Barbosa et al. (2021), p. 259. Trecho do livro que usei como referência; clique para ampliar.
+    Fonte: Barbosa et al. (2021), p. 259. Trecho do livro que usei como referência; clique para ampliar.
 
 ## Referências
 
@@ -196,3 +198,7 @@ Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado pa
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para trocar o revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões; os revisores foram indicados por Henrique Schneider. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
 
 Em 29/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para juntar a tabela do histórico de versões, que aparecia partida em duas por uma linha em branco, sem alterar o conteúdo. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para juntar cada foto de fonte e a sua legenda em um bloco recolhível, sem alterar o texto, as imagens ou as citações. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para preencher os campos de revisor que estavam por verificar com o nome sorteado entre Alexandre Vilar e João Vitor, marcado como “revisão pendente”; nenhuma revisão foi registrada como feita. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

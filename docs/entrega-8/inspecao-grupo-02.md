@@ -20,6 +20,7 @@ Fonte: elaborado pelos autores (2026).
 | Data | Versão | Descrição | Autor(es) | Revisor(es) |
 | --- | --- | --- | --- | --- |
 | 23/11/2026 | 0.1 | Reestruturação da página: a inspeção passa a usar as 314 fichas da Lista de Inspeção G02 (Alexandre Vilar), por entrega, no mesmo formato da inspeção do próprio grupo | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
+| 30/11/2026 | 0.2 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
 
 Fonte: elaborado pelos autores (2026).
 
@@ -32,6 +33,8 @@ As fichas vêm da Lista de Inspeção G02, elaborada por Alexandre Vilar com apo
 ## 2. Escopo
 
 A lista usa a versão do código-fonte do site consultada em 22/11/2026 e cobre 240 arquivos HTML e PDF, 36 modelos individualizados dentro de páginas (nove perfis, oito personas, oito cenários e onze análises de tarefas), 36 recursos externos vinculados (vídeos e o arquivo Figma) e duas fichas de requisitos do conjunto, num total de 314 fichas. Os vídeos e o arquivo Figma foram catalogados, mas não assistidos nem executados; os PDFs foram lidos por extração de texto. A página da [Entrega 8](inspecao-grupo-02/entrega-8.md) traz a verificação automática do artefato da própria Entrega 8.
+
+A Tabela 3 mostra as fichas do Grupo 02 e as avaliações de cada conjunto.
 
 **Tabela 3 – Fichas do Grupo 02 e avaliações por conjunto**
 
@@ -93,3 +96,5 @@ SERRANO, Milene; SERRANO, Maurício. *Requisitos*: aula 23: análise, verificaç
 ## Agradecimentos e uso de IA generativa
 
 **Uso de IA generativa nesta página.** Em 23/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi utilizado para organizar as fichas da Lista de Inspeção G02, de Alexandre Vilar, nesta página, sem alterar o conteúdo das avaliações. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

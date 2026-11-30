@@ -8,7 +8,7 @@
 | --- | --- | --- | --- |
 | Alexandre Vilar Valadares Fonsêca | Não se aplica (atividade individual) | — | — |
 | Gabriel Robson Nunes Neiva da Silva (ex-integrante) | Não se aplica (atividade individual) | — | — |
-| Henrique Schneider Fernandes da Rosa | Elaboração da lista, com a fonte e a foto de cada item, e aplicação a o modelo CTT da consulta da pontuação | [Lista de Verificação – Árvores de Tarefas Concorrentes (CTT)](lista-ctt.md) | — |
+| Henrique Schneider Fernandes da Rosa | Elaboração da lista, com a fonte e a foto de cada item, e aplicação ao modelo CTT da consulta da pontuação | [Lista de Verificação – Árvores de Tarefas Concorrentes (CTT)](lista-ctt.md) | — |
 | João Vitor Tavares de Sá Lima | Não se aplica (atividade individual) | — | — |
 
 Fonte: elaborado pelo autor (2026).
@@ -19,7 +19,10 @@ Fonte: elaborado pelo autor (2026).
 
 | Data | Versão | Descrição | Autor(es) | Revisor(es) |
 | --- | --- | --- | --- | --- |
-| 30/11/2026 | 1.0 | Elaboração da lista, depois do prazo da atividade, e aplicação ao artefato indicado | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
+| 30/11/2026 | 1.0 | Elaboração da lista, depois do prazo da atividade, e aplicação ao artefato indicado | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.1 | Correção de concordância (“ao”, “à” e “às”) na tabela de contribuição, na frase de abertura da Seção 3 e no título da Tabela 3 | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.2 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.3 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
 
 Fonte: elaborado pelo autor (2026).
 
@@ -40,7 +43,7 @@ Cada item é uma pergunta autocontida, respondida com **Conforme**, **Não confo
 
 Cada tarefa é classificada como do usuário, do sistema, interativa ou abstrata, com representação própria?
 
-**Fonte:** Barbosa e Silva (2010, cap. 6, seç. 6.4.3, p. 203).
+**Fonte:** Barbosa e Silva (2010, cap. 6, seç. 6.4.3, p. 203). Trechos nas Figuras 1 e 2.
 
 ??? quote "Figura 1 – Trecho que fundamenta o item 1"
 
@@ -59,7 +62,7 @@ Cada tarefa é classificada como do usuário, do sistema, interativa ou abstrata
 
 As tarefas abstratas são usadas apenas para representar uma composição de outras tarefas?
 
-**Fonte:** Barbosa e Silva (2010, cap. 6, seç. 6.4.3, p. 203).
+**Fonte:** Barbosa e Silva (2010, cap. 6, seç. 6.4.3, p. 203). Trecho na Figura 3.
 
 ??? quote "Figura 3 – Trecho que fundamenta o item 2"
 
@@ -72,7 +75,7 @@ As tarefas abstratas são usadas apenas para representar uma composição de out
 
 A hierarquia pode ser lida como “para a tarefa estar realizada, as filhas precisam ter sido realizadas”?
 
-**Fonte:** Barbosa e Silva (2010, cap. 6, seç. 6.4.3, p. 203).
+**Fonte:** Barbosa e Silva (2010, cap. 6, seç. 6.4.3, p. 203). Trecho na Figura 4.
 
 ??? quote "Figura 4 – Trecho que fundamenta o item 3"
 
@@ -85,7 +88,7 @@ A hierarquia pode ser lida como “para a tarefa estar realizada, as filhas prec
 
 A ativação (>>) e a ativação com passagem de informação ([]>>) são usadas conforme haja ou não informação passada adiante?
 
-**Fonte:** Barbosa e Silva (2010, cap. 6, seç. 6.4.3, p. 203).
+**Fonte:** Barbosa e Silva (2010, cap. 6, seç. 6.4.3, p. 203). Trechos nas Figuras 5 e 6.
 
 ??? quote "Figura 5 – Trecho que fundamenta o item 4"
 
@@ -104,7 +107,7 @@ A ativação (>>) e a ativação com passagem de informação ([]>>) são usadas
 
 A escolha ([]) é usada quando iniciar uma tarefa desabilita a outra?
 
-**Fonte:** Barbosa e Silva (2010, cap. 6, seç. 6.4.3, p. 203).
+**Fonte:** Barbosa e Silva (2010, cap. 6, seç. 6.4.3, p. 203). Trecho na Figura 7.
 
 ??? quote "Figura 7 – Trecho que fundamenta o item 5"
 
@@ -117,7 +120,7 @@ A escolha ([]) é usada quando iniciar uma tarefa desabilita a outra?
 
 Tarefas que podem ocorrer em qualquer ordem usam o operador de concorrência ou de independência correto?
 
-**Fonte:** Barbosa e Silva (2010, cap. 6, seç. 6.4.3, p. 203–204).
+**Fonte:** Barbosa e Silva (2010, cap. 6, seç. 6.4.3, p. 203–204). Trecho na Figura 8.
 
 ??? quote "Figura 8 – Trecho que fundamenta o item 6"
 
@@ -130,7 +133,7 @@ Tarefas que podem ocorrer em qualquer ordem usam o operador de concorrência ou 
 
 Interrupções usam desativação ([>) ou suspensão e retomada (|>) conforme a tarefa volte ou não?
 
-**Fonte:** Barbosa e Silva (2010, cap. 6, seç. 6.4.3, p. 204).
+**Fonte:** Barbosa e Silva (2010, cap. 6, seç. 6.4.3, p. 204). Trecho na Figura 9.
 
 ??? quote "Figura 9 – Trecho que fundamenta o item 7"
 
@@ -143,7 +146,7 @@ Interrupções usam desativação ([>) ou suspensão e retomada (|>) conforme a 
 
 Os riscos de erro, que o CTT não representa, estão documentados em outro artefato?
 
-**Fonte:** Barbosa e Silva (2010, cap. 6, seç. 6.4.3, p. 205).
+**Fonte:** Barbosa e Silva (2010, cap. 6, seç. 6.4.3, p. 205). Trecho na Figura 10.
 
 ??? quote "Figura 10 – Trecho que fundamenta o item 8"
 
@@ -153,9 +156,9 @@ Os riscos de erro, que o CTT não representa, estão documentados em outro artef
 
 ## 3. Aplicação da lista
 
-A Tabela 3 aplica a lista a [ao modelo CTT da consulta da pontuação](../../../entrega-2/integrantes/henrique-schneider/ctt.md). 
+A Tabela 3 aplica a lista [ao modelo CTT da consulta da pontuação](../../../entrega-2/integrantes/henrique-schneider/ctt.md). 
 
-**Tabela 3 – Aplicação da lista a o modelo CTT da consulta da pontuação**
+**Tabela 3 – Aplicação da lista ao modelo CTT da consulta da pontuação**
 
 | Item | Avaliação | Evidência ou problema |
 | :---: | :---: | --- |
@@ -179,3 +182,9 @@ BARBOSA, Simone Diniz Junqueira; SILVA, Bruno Santana da. *Interação Humano-Co
 ## Agradecimentos e uso de IA generativa
 
 Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para localizar os trechos nos materiais da disciplina, recortar as fotos, redigir os itens e preencher a aplicação, a serem conferidos pelo autor. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para localizar e corrigir esse erro de concordância, que havia surgido na redação automática da página. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para preencher os campos de revisor que estavam por verificar com o nome sorteado entre Alexandre Vilar e João Vitor, marcado como “revisão pendente”; nenhuma revisão foi registrada como feita. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

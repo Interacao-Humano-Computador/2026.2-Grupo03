@@ -19,7 +19,10 @@ Fonte: elaborado pelo autor (2026).
 
 | Data | Versão | Descrição | Autor(es) | Revisor(es) |
 | --- | --- | --- | --- | --- |
-| 30/11/2026 | 1.0 | Criação do índice, com sumário, índice por integrante e índice remissivo | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
+| 30/11/2026 | 1.0 | Criação do índice, com sumário, índice por integrante e índice remissivo | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 1.1 | Inclusão do relatório e da verificação final da Entrega 8 no sumário e nos índices | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 1.2 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 1.3 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
 
 Fonte: elaborado pelo autor (2026).
 
@@ -92,13 +95,15 @@ Este índice funciona como o índice de um livro: o [sumário](#sumario) segue a
 
 ### 9. Entrega 8 – Verificação dos Artefatos
 
-- **9.1** [Verificação dos artefatos](entrega-8/verificacao-dos-artefatos.md)
-- **9.2** [Lista de verificação do Projeto Final](listas-verificacao/projeto-final.md)
-- **9.3** [Inspeção do Grupo 03 (próprio grupo)](entrega-8/inspecao-grupo-03.md)
-- **9.4** Inspeção do Grupo 05: [Visão geral](entrega-8/inspecao-grupo-05.md) · [Itens gerais do projeto](entrega-8/inspecao-grupo-05/projeto.md) · [Entrega 1](entrega-8/inspecao-grupo-05/entrega-1.md) · [Entrega 2](entrega-8/inspecao-grupo-05/entrega-2.md) · [Entrega 3](entrega-8/inspecao-grupo-05/entrega-3.md) · [Entregas 4 a 7](entrega-8/inspecao-grupo-05/entregas-4-a-7.md) · [Entrega 8](entrega-8/inspecao-grupo-05/entrega-8.md)
-- **9.5** Inspeção do Grupo 02: [Visão geral](entrega-8/inspecao-grupo-02.md) · [Itens gerais do projeto](entrega-8/inspecao-grupo-02/projeto.md) · [Entrega 1](entrega-8/inspecao-grupo-02/entrega-1.md) · [Entrega 2](entrega-8/inspecao-grupo-02/entrega-2.md) · [Entrega 3](entrega-8/inspecao-grupo-02/entrega-3.md) · [Entrega 4](entrega-8/inspecao-grupo-02/entrega-4.md) · [Entrega 5](entrega-8/inspecao-grupo-02/entrega-5.md) · [Entrega 6](entrega-8/inspecao-grupo-02/entrega-6.md) · [Entrega 7](entrega-8/inspecao-grupo-02/entrega-7.md) · [Entrega 8](entrega-8/inspecao-grupo-02/entrega-8.md)
-- **9.6** Inspeção de Fagan: [Material conceitual e planejamento](entrega-8/inspecao-fagan/index.md) · [Itens gerais do projeto](entrega-8/inspecao-fagan/projeto.md) · [Entrega 1](entrega-8/inspecao-fagan/entrega-1.md) · [Entrega 2](entrega-8/inspecao-fagan/entrega-2.md) · [Entrega 3](entrega-8/inspecao-fagan/entrega-3.md) · [Entrega 4](entrega-8/inspecao-fagan/entrega-4.md) · [Entrega 5](entrega-8/inspecao-fagan/entrega-5.md) · [Entrega 6](entrega-8/inspecao-fagan/entrega-6.md) · [Entrega 7](entrega-8/inspecao-fagan/entrega-7.md)
-- **9.7** [Material dos integrantes](#indice-por-integrante), separado por pessoa
+- **9.1** [Relatório da entrega](entrega-8/relatorio.md) · [Criação da lista de verificação](entrega-8/criacao-da-lista.md)
+- **9.2** Verificação final (30/11/2026): [Resumo](entrega-8/verificacao-final/index.md) · [Itens gerais do projeto](entrega-8/verificacao-final/projeto.md) · [Entrega 1](entrega-8/verificacao-final/entrega-1.md) · [Entrega 2](entrega-8/verificacao-final/entrega-2.md) · [Entrega 3](entrega-8/verificacao-final/entrega-3.md) · [Entrega 4](entrega-8/verificacao-final/entrega-4.md) · [Entrega 5](entrega-8/verificacao-final/entrega-5.md) · [Entrega 6](entrega-8/verificacao-final/entrega-6.md) · [Entrega 7](entrega-8/verificacao-final/entrega-7.md) · [Entrega 8](entrega-8/verificacao-final/entrega-8.md)
+- **9.3** [Verificação dos artefatos](entrega-8/verificacao-dos-artefatos.md)
+- **9.4** [Lista de verificação do Projeto Final](listas-verificacao/projeto-final.md)
+- **9.5** [Inspeção do Grupo 03 (próprio grupo)](entrega-8/inspecao-grupo-03.md)
+- **9.6** Inspeção do Grupo 05: [Visão geral](entrega-8/inspecao-grupo-05.md) · [Itens gerais do projeto](entrega-8/inspecao-grupo-05/projeto.md) · [Entrega 1](entrega-8/inspecao-grupo-05/entrega-1.md) · [Entrega 2](entrega-8/inspecao-grupo-05/entrega-2.md) · [Entrega 3](entrega-8/inspecao-grupo-05/entrega-3.md) · [Entregas 4 a 7](entrega-8/inspecao-grupo-05/entregas-4-a-7.md) · [Entrega 8](entrega-8/inspecao-grupo-05/entrega-8.md)
+- **9.7** Inspeção do Grupo 02: [Visão geral](entrega-8/inspecao-grupo-02.md) · [Itens gerais do projeto](entrega-8/inspecao-grupo-02/projeto.md) · [Entrega 1](entrega-8/inspecao-grupo-02/entrega-1.md) · [Entrega 2](entrega-8/inspecao-grupo-02/entrega-2.md) · [Entrega 3](entrega-8/inspecao-grupo-02/entrega-3.md) · [Entrega 4](entrega-8/inspecao-grupo-02/entrega-4.md) · [Entrega 5](entrega-8/inspecao-grupo-02/entrega-5.md) · [Entrega 6](entrega-8/inspecao-grupo-02/entrega-6.md) · [Entrega 7](entrega-8/inspecao-grupo-02/entrega-7.md) · [Entrega 8](entrega-8/inspecao-grupo-02/entrega-8.md)
+- **9.8** Inspeção de Fagan: [Material conceitual e planejamento](entrega-8/inspecao-fagan/index.md) · [Itens gerais do projeto](entrega-8/inspecao-fagan/projeto.md) · [Entrega 1](entrega-8/inspecao-fagan/entrega-1.md) · [Entrega 2](entrega-8/inspecao-fagan/entrega-2.md) · [Entrega 3](entrega-8/inspecao-fagan/entrega-3.md) · [Entrega 4](entrega-8/inspecao-fagan/entrega-4.md) · [Entrega 5](entrega-8/inspecao-fagan/entrega-5.md) · [Entrega 6](entrega-8/inspecao-fagan/entrega-6.md) · [Entrega 7](entrega-8/inspecao-fagan/entrega-7.md)
+- **9.9** [Material dos integrantes](#indice-por-integrante), separado por pessoa
 
 ### 10. Trabalhos Avaliativos
 
@@ -139,6 +144,8 @@ Ir para: [Alexandre Vilar](#integrante-alexandre) · [Henrique Schneider](#integ
 
 [Perfil](integrantes/alexandre-vilar.md) · [Trabalhos avaliativos](trabalhos-avaliativos/alexandre-vilar.md)
 
+A Tabela 3 reúne, por entrega, as páginas publicadas e pendentes de Alexandre Vilar.
+
 **Tabela 3 – Páginas de Alexandre Vilar por entrega**
 
 | Entrega | Publicadas | Pendentes |
@@ -150,13 +157,15 @@ Ir para: [Alexandre Vilar](#integrante-alexandre) · [Henrique Schneider](#integ
 | [Entrega 5](entrega-5/relatorio.md) | [Visão geral](entrega-5/integrantes/alexandre-vilar/index.md) · [Storyboard](entrega-5/integrantes/alexandre-vilar/storyboard.md) · [HTA do processo atual](entrega-5/integrantes/alexandre-vilar/hta-atual.md) · [HTA do redesign](entrega-5/integrantes/alexandre-vilar/hta-redesign.md) · [Roteiro de entrevista](entrega-5/integrantes/alexandre-vilar/roteiro-entrevista.md) · [Vídeo da entrevista](entrega-5/integrantes/alexandre-vilar/video-entrevista.md) · [Relatório pós-entrevista](entrega-5/integrantes/alexandre-vilar/relatorio-pos-entrevista.md) · [Avaliação da HTA e do storyboard](entrega-5/integrantes/alexandre-vilar/avaliacao.md) · [Planejamento do protótipo de papel](entrega-5/integrantes/alexandre-vilar/prototipo-papel.md) | — |
 | [Entrega 6](entrega-6/relatorio.md) | [Visão geral](entrega-6/integrantes/alexandre-vilar/index.md) · [Planejamento da avaliação do papel](entrega-6/integrantes/alexandre-vilar/planejamento-papel.md) · [Protótipo de papel](entrega-6/integrantes/alexandre-vilar/prototipo-papel.md) · [Vídeo da avaliação](entrega-6/integrantes/alexandre-vilar/video-avaliacao.md) · [Planejamento da alta fidelidade](entrega-6/integrantes/alexandre-vilar/planejamento-alta-fidelidade.md) · [Lista de verificação](entrega-6/integrantes/alexandre-vilar/verificacao.md) | [Especificação da alta fidelidade](entrega-6/integrantes/alexandre-vilar/especificacao-alta-fidelidade.md) |
 | [Entrega 7](entrega-7/relatorio.md) | [Visão geral](entrega-7/integrantes/alexandre-vilar/index.md) · [Planejamento da avaliação](entrega-7/integrantes/alexandre-vilar/planejamento.md) · [Roteiro e instrumentos](entrega-7/integrantes/alexandre-vilar/roteiro.md) · [Protótipo de alta fidelidade](entrega-7/integrantes/alexandre-vilar/prototipo.md) · [Relato dos resultados](entrega-7/integrantes/alexandre-vilar/relato.md) · [Lista de verificação](entrega-7/integrantes/alexandre-vilar/verificacao.md) | [Transcrição das sessões](entrega-7/integrantes/alexandre-vilar/transcricoes.md) · [Roteiro da apresentação](entrega-7/integrantes/alexandre-vilar/roteiro-apresentacao.md) |
-| [Entrega 8](entrega-8/verificacao-dos-artefatos.md) | [Visão geral](entrega-8/integrantes/alexandre-vilar/index.md) · [Artefatos inspecionados](entrega-8/integrantes/alexandre-vilar/artefatos-inspecionados.md) · [Participação nas inspeções](entrega-8/integrantes/alexandre-vilar/participacao.md) | [Verificação individual](entrega-8/integrantes/alexandre-vilar/verificacao-individual.md) |
+| [Entrega 8](entrega-8/relatorio.md) | [Visão geral](entrega-8/integrantes/alexandre-vilar/index.md) · [Artefatos inspecionados](entrega-8/integrantes/alexandre-vilar/artefatos-inspecionados.md) · [Participação nas inspeções](entrega-8/integrantes/alexandre-vilar/participacao.md) | [Verificação individual](entrega-8/integrantes/alexandre-vilar/verificacao-individual.md) |
 
 Fonte: elaborado pelo autor (2026), a partir do menu do site. São 38 páginas publicadas e 16 pendentes.
 
 ### Henrique Schneider {#integrante-henrique}
 
 [Perfil](integrantes/henrique-schneider.md) · [Trabalhos avaliativos](trabalhos-avaliativos/henrique-schneider.md)
+
+A Tabela 4 reúne, por entrega, as páginas publicadas e pendentes de Henrique Schneider.
 
 **Tabela 4 – Páginas de Henrique Schneider por entrega**
 
@@ -169,13 +178,15 @@ Fonte: elaborado pelo autor (2026), a partir do menu do site. São 38 páginas p
 | [Entrega 5](entrega-5/relatorio.md) | [Visão geral](entrega-5/integrantes/henrique-schneider/index.md) · [Storyboard](entrega-5/integrantes/henrique-schneider/storyboard.md) · [HTA do processo atual](entrega-5/integrantes/henrique-schneider/hta-atual.md) · [HTA do redesign](entrega-5/integrantes/henrique-schneider/hta.md) · [Roteiro de entrevista](entrega-5/integrantes/henrique-schneider/roteiro-entrevista.md) · [Vídeo da entrevista](entrega-5/integrantes/henrique-schneider/video-entrevista.md) · [Relatório pós-entrevista](entrega-5/integrantes/henrique-schneider/relatorio-pos-entrevista.md) · [Avaliação da HTA e do storyboard](entrega-5/integrantes/henrique-schneider/avaliacao.md) · [Planejamento do protótipo de papel](entrega-5/integrantes/henrique-schneider/prototipo-papel.md) | — |
 | [Entrega 6](entrega-6/relatorio.md) | [Visão geral](entrega-6/integrantes/henrique-schneider/index.md) · [Planejamento da avaliação do papel](entrega-6/integrantes/henrique-schneider/planejamento-papel.md) · [Protótipo de papel](entrega-6/integrantes/henrique-schneider/prototipo-papel.md) · [Vídeo da avaliação](entrega-6/integrantes/henrique-schneider/video-avaliacao.md) · [Planejamento da alta fidelidade](entrega-6/integrantes/henrique-schneider/planejamento-alta-fidelidade.md) · [Especificação da alta fidelidade](entrega-6/integrantes/henrique-schneider/especificacao-alta-fidelidade.md) · [Lista de verificação](entrega-6/integrantes/henrique-schneider/verificacao.md) | — |
 | [Entrega 7](entrega-7/relatorio.md) | [Visão geral](entrega-7/integrantes/henrique-schneider/index.md) · [Planejamento da avaliação](entrega-7/integrantes/henrique-schneider/planejamento.md) · [Roteiro e instrumentos](entrega-7/integrantes/henrique-schneider/roteiro.md) · [Protótipo de alta fidelidade](entrega-7/integrantes/henrique-schneider/prototipo.md) · [Relato dos resultados](entrega-7/integrantes/henrique-schneider/relato.md) · [Transcrição das sessões](entrega-7/integrantes/henrique-schneider/transcricoes.md) · [Roteiro da apresentação](entrega-7/integrantes/henrique-schneider/roteiro-apresentacao.md) · [Lista de verificação](entrega-7/integrantes/henrique-schneider/verificacao.md) | — |
-| [Entrega 8](entrega-8/verificacao-dos-artefatos.md) | [Visão geral](entrega-8/integrantes/henrique-schneider/index.md) · [Artefatos inspecionados](entrega-8/integrantes/henrique-schneider/artefatos-inspecionados.md) · [Participação nas inspeções](entrega-8/integrantes/henrique-schneider/participacao.md) · [Verificação individual](entrega-8/integrantes/henrique-schneider/verificacao-individual.md) | — |
+| [Entrega 8](entrega-8/relatorio.md) | [Visão geral](entrega-8/integrantes/henrique-schneider/index.md) · [Artefatos inspecionados](entrega-8/integrantes/henrique-schneider/artefatos-inspecionados.md) · [Participação nas inspeções](entrega-8/integrantes/henrique-schneider/participacao.md) · [Verificação individual](entrega-8/integrantes/henrique-schneider/verificacao-individual.md) | — |
 
 Fonte: elaborado pelo autor (2026), a partir do menu do site. São 55 páginas publicadas e 0 pendentes.
 
 ### João Vitor {#integrante-joao}
 
 [Perfil](integrantes/joao-vitor.md) · [Trabalhos avaliativos](trabalhos-avaliativos/joao-vitor.md)
+
+A Tabela 5 reúne, por entrega, as páginas publicadas e pendentes de João Vitor.
 
 **Tabela 5 – Páginas de João Vitor por entrega**
 
@@ -188,13 +199,15 @@ Fonte: elaborado pelo autor (2026), a partir do menu do site. São 55 páginas p
 | [Entrega 5](entrega-5/relatorio.md) | [Visão geral](entrega-5/integrantes/joao-vitor/index.md) · [Storyboard](entrega-5/integrantes/joao-vitor/storyboard.md) · [HTA do processo atual](entrega-5/integrantes/joao-vitor/hta-atual.md) · [HTA do redesign](entrega-5/integrantes/joao-vitor/hta-redesign.md) · [Roteiro de entrevista](entrega-5/integrantes/joao-vitor/roteiro-entrevista.md) · [Vídeo da entrevista](entrega-5/integrantes/joao-vitor/video-entrevista.md) · [Relatório pós-entrevista](entrega-5/integrantes/joao-vitor/relatorio-pos-entrevista.md) · [Avaliação da HTA e do storyboard](entrega-5/integrantes/joao-vitor/avaliacao.md) | [Planejamento do protótipo de papel](entrega-5/integrantes/joao-vitor/prototipo-papel.md) |
 | [Entrega 6](entrega-6/relatorio.md) | [Visão geral](entrega-6/integrantes/joao-vitor/index.md) · [Protótipo de papel](entrega-6/integrantes/joao-vitor/prototipo-papel.md) · [Vídeo da avaliação](entrega-6/integrantes/joao-vitor/video-avaliacao.md) · [Planejamento da alta fidelidade](entrega-6/integrantes/joao-vitor/planejamento-alta-fidelidade.md) | [Planejamento da avaliação do papel](entrega-6/integrantes/joao-vitor/planejamento-papel.md) · [Especificação da alta fidelidade](entrega-6/integrantes/joao-vitor/especificacao-alta-fidelidade.md) · [Lista de verificação](entrega-6/integrantes/joao-vitor/verificacao.md) |
 | [Entrega 7](entrega-7/relatorio.md) | [Visão geral](entrega-7/integrantes/joao-vitor/index.md) · [Planejamento da avaliação](entrega-7/integrantes/joao-vitor/planejamento.md) · [Roteiro e instrumentos](entrega-7/integrantes/joao-vitor/roteiro.md) · [Protótipo de alta fidelidade](entrega-7/integrantes/joao-vitor/prototipo.md) · [Relato dos resultados](entrega-7/integrantes/joao-vitor/relato.md) · [Lista de verificação](entrega-7/integrantes/joao-vitor/verificacao.md) | [Transcrição das sessões](entrega-7/integrantes/joao-vitor/transcricoes.md) · [Roteiro da apresentação](entrega-7/integrantes/joao-vitor/roteiro-apresentacao.md) |
-| [Entrega 8](entrega-8/verificacao-dos-artefatos.md) | [Visão geral](entrega-8/integrantes/joao-vitor/index.md) · [Artefatos inspecionados](entrega-8/integrantes/joao-vitor/artefatos-inspecionados.md) · [Participação nas inspeções](entrega-8/integrantes/joao-vitor/participacao.md) | [Verificação individual](entrega-8/integrantes/joao-vitor/verificacao-individual.md) |
+| [Entrega 8](entrega-8/relatorio.md) | [Visão geral](entrega-8/integrantes/joao-vitor/index.md) · [Artefatos inspecionados](entrega-8/integrantes/joao-vitor/artefatos-inspecionados.md) · [Participação nas inspeções](entrega-8/integrantes/joao-vitor/participacao.md) | [Verificação individual](entrega-8/integrantes/joao-vitor/verificacao-individual.md) |
 
 Fonte: elaborado pelo autor (2026), a partir do menu do site. São 35 páginas publicadas e 19 pendentes.
 
 ### Gabriel Robson (ex-integrante) {#integrante-gabriel}
 
 [Perfil](integrantes/gabriel-robson.md) · [Trabalhos avaliativos](trabalhos-avaliativos/gabriel-robson.md)
+
+A Tabela 6 reúne, por entrega, as páginas publicadas e pendentes de Gabriel Robson.
 
 **Tabela 6 – Páginas de Gabriel Robson por entrega**
 
@@ -216,6 +229,8 @@ Fonte: elaborado pelo autor (2026), a partir do menu do site. São 19 páginas p
 
 ## 4. Índice remissivo {#indice-remissivo}
 
+A Tabela 7 é o índice remissivo, em ordem alfabética de assunto.
+
 **Tabela 7 – Índice remissivo dos assuntos**
 
 | Assunto | Onde está |
@@ -233,7 +248,7 @@ Fonte: elaborado pelo autor (2026), a partir do menu do site. São 19 páginas p
 | **HTA (processo atual)** | [Alexandre](entrega-5/integrantes/alexandre-vilar/hta-atual.md) · [Henrique](entrega-5/integrantes/henrique-schneider/hta-atual.md) · [João](entrega-5/integrantes/joao-vitor/hta-atual.md) |
 | **HTA (redesign)** | [Grupo, Entrega 2](entrega-2/perfil-e-tarefas/analise-de-tarefas.md) · [Alexandre](entrega-5/integrantes/alexandre-vilar/hta-redesign.md) · [Henrique](entrega-5/integrantes/henrique-schneider/hta.md) · [João](entrega-5/integrantes/joao-vitor/hta-redesign.md) |
 | **Inspeções de outros grupos** | [Por grupo](listas-verificacao/index.md) |
-| **Inspeção de Fagan** | [Método e listas](entrega-8/inspecao-fagan/index.md) · [Reunião do grupo](entrega-8/inspecao-grupo-03.md) |
+| **Inspeção de Fagan** | [Criação da lista](entrega-8/criacao-da-lista.md) · [Método e listas](entrega-8/inspecao-fagan/index.md) · [Reunião do grupo](entrega-8/inspecao-grupo-03.md) |
 | **Metas de usabilidade** | [Grupo](entrega-3/principios-metas-e-guia/metas-de-usabilidade.md) · [Alexandre (pendente)](entrega-3/integrantes/alexandre-vilar/metas-de-usabilidade.md) · [Henrique](entrega-3/integrantes/henrique-schneider/metas-de-usabilidade.md) · [João (pendente)](entrega-3/integrantes/joao-vitor/metas-de-usabilidade.md) |
 | **Perfil de usuário** | [Grupo](entrega-2/perfil-e-tarefas/perfis-e-personas.md) · [Alexandre (pendente)](entrega-2/integrantes/alexandre-vilar/perfil-usuario.md) · [Henrique](entrega-2/integrantes/henrique-schneider/perfil-usuario.md) · [João (pendente)](entrega-2/integrantes/joao-vitor/perfil-usuario.md) |
 | **Personas** | [Grupo](entrega-2/perfil-e-tarefas/perfis-e-personas.md) · [Alexandre (pendente)](entrega-2/integrantes/alexandre-vilar/personas.md) · [Henrique](entrega-2/integrantes/henrique-schneider/personas.md) · [João (pendente)](entrega-2/integrantes/joao-vitor/personas.md) |
@@ -246,7 +261,7 @@ Fonte: elaborado pelo autor (2026), a partir do menu do site. São 19 páginas p
 | **Relatórios** | [Todos](relatorios/index.md) |
 | **Storyboard** | [Entrega 4](entrega-4/relatorio.md) · [Alexandre](entrega-5/integrantes/alexandre-vilar/storyboard.md) · [Henrique](entrega-5/integrantes/henrique-schneider/storyboard.md) · [João](entrega-5/integrantes/joao-vitor/storyboard.md) |
 | **Teste de usabilidade** | [Relatório](entrega-7/relatorio.md) · [Alexandre](entrega-7/integrantes/alexandre-vilar/relato.md) · [Henrique](entrega-7/integrantes/henrique-schneider/relato.md) · [João](entrega-7/integrantes/joao-vitor/relato.md) |
-| **Verificação dos artefatos** | [Entrega 8](entrega-8/verificacao-dos-artefatos.md) · [Alexandre (pendente)](entrega-8/integrantes/alexandre-vilar/verificacao-individual.md) · [Henrique](entrega-8/integrantes/henrique-schneider/verificacao-individual.md) · [João (pendente)](entrega-8/integrantes/joao-vitor/verificacao-individual.md) |
+| **Verificação dos artefatos** | [Verificação final](entrega-8/verificacao-final/index.md) · [Matriz automática](entrega-8/verificacao-dos-artefatos.md) · [Alexandre (pendente)](entrega-8/integrantes/alexandre-vilar/verificacao-individual.md) · [Henrique](entrega-8/integrantes/henrique-schneider/verificacao-individual.md) · [João (pendente)](entrega-8/integrantes/joao-vitor/verificacao-individual.md) |
 | **Vídeos** | [Com tempos](videos-tempos.md) · [Apresentações](apresentacoes.md) |
 
 Fonte: elaborado pelo autor (2026), a partir do menu do site.
@@ -258,3 +273,9 @@ SALES, André Barros de. *Plano de Ensino*: Interação Humano Computador (FGA01
 ## Agradecimentos e uso de IA generativa
 
 Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para gerar o índice a partir do menu do site. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para acrescentar ao índice os links das páginas novas da Entrega 8. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para preencher os campos de revisor que estavam por verificar com o nome sorteado entre Alexandre Vilar e João Vitor, marcado como “revisão pendente”; nenhuma revisão foi registrada como feita. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

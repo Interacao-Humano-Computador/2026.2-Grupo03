@@ -8,7 +8,7 @@
 | --- | --- | --- | --- |
 | Alexandre Vilar Valadares Fonsêca | Não se aplica (atividade individual) | — | — |
 | Gabriel Robson Nunes Neiva da Silva (ex-integrante) | Não se aplica (atividade individual) | — | — |
-| Henrique Schneider Fernandes da Rosa | Elaboração da lista, com a fonte e a foto de cada item, e aplicação a as personas de Henrique Schneider | [Lista de Verificação – Personas](lista-personas.md) | — |
+| Henrique Schneider Fernandes da Rosa | Elaboração da lista, com a fonte e a foto de cada item, e aplicação às personas de Henrique Schneider | [Lista de Verificação – Personas](lista-personas.md) | — |
 | João Vitor Tavares de Sá Lima | Não se aplica (atividade individual) | — | — |
 
 Fonte: elaborado pelo autor (2026).
@@ -19,7 +19,10 @@ Fonte: elaborado pelo autor (2026).
 
 | Data | Versão | Descrição | Autor(es) | Revisor(es) |
 | --- | --- | --- | --- | --- |
-| 30/11/2026 | 1.0 | Elaboração da lista, depois do prazo da atividade, e aplicação ao artefato indicado | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
+| 30/11/2026 | 1.0 | Elaboração da lista, depois do prazo da atividade, e aplicação ao artefato indicado | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.1 | Correção de concordância (“ao”, “à” e “às”) na tabela de contribuição, na frase de abertura da Seção 3 e no título da Tabela 3 | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.2 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.3 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
 
 Fonte: elaborado pelo autor (2026).
 
@@ -40,7 +43,7 @@ Cada item é uma pergunta autocontida, respondida com **Conforme**, **Não confo
 
 Cada persona é um arquétipo de um grupo de usuários reais, derivado de uma investigação, e não uma impressão da equipe?
 
-**Fonte:** Barbosa e Silva (2010, cap. 6, seç. 6.2, p. 176).
+**Fonte:** Barbosa e Silva (2010, cap. 6, seç. 6.2, p. 176). Trecho na Figura 1.
 
 ??? quote "Figura 1 – Trecho que fundamenta o item 1"
 
@@ -53,7 +56,7 @@ Cada persona é um arquétipo de um grupo de usuários reais, derivado de uma in
 
 As personas são definidas principalmente por seus objetivos?
 
-**Fonte:** Barbosa e Silva (2010, cap. 6, seç. 6.2, p. 176).
+**Fonte:** Barbosa e Silva (2010, cap. 6, seç. 6.2, p. 176). Trecho na Figura 2.
 
 ??? quote "Figura 2 – Trecho que fundamenta o item 2"
 
@@ -66,7 +69,7 @@ As personas são definidas principalmente por seus objetivos?
 
 A identidade traz nome, sobrenome, idade, outros dados demográficos e uma representação visual?
 
-**Fonte:** Barbosa e Silva (2010, cap. 6, seç. 6.2, p. 177).
+**Fonte:** Barbosa e Silva (2010, cap. 6, seç. 6.2, p. 177). Trecho na Figura 3.
 
 ??? quote "Figura 3 – Trecho que fundamenta o item 3"
 
@@ -79,7 +82,7 @@ A identidade traz nome, sobrenome, idade, outros dados demográficos e uma repre
 
 O status diz se a persona é primária, secundária, outro stakeholder ou antiusuário?
 
-**Fonte:** Barbosa e Silva (2010, cap. 6, seç. 6.2, p. 177).
+**Fonte:** Barbosa e Silva (2010, cap. 6, seç. 6.2, p. 177). Trecho na Figura 4.
 
 ??? quote "Figura 4 – Trecho que fundamenta o item 4"
 
@@ -92,7 +95,7 @@ O status diz se a persona é primária, secundária, outro stakeholder ou antius
 
 Os objetivos e as habilidades não se limitam ao produto analisado?
 
-**Fonte:** Barbosa e Silva (2010, cap. 6, seç. 6.2, p. 177).
+**Fonte:** Barbosa e Silva (2010, cap. 6, seç. 6.2, p. 177). Trecho na Figura 5.
 
 ??? quote "Figura 5 – Trecho que fundamenta o item 5"
 
@@ -105,7 +108,7 @@ Os objetivos e as habilidades não se limitam ao produto analisado?
 
 As tarefas trazem frequência, importância e duração, deixando o detalhe para os cenários?
 
-**Fonte:** Barbosa e Silva (2010, cap. 6, seç. 6.2, p. 177).
+**Fonte:** Barbosa e Silva (2010, cap. 6, seç. 6.2, p. 177). Trecho na Figura 6.
 
 ??? quote "Figura 6 – Trecho que fundamenta o item 6"
 
@@ -118,7 +121,7 @@ As tarefas trazem frequência, importância e duração, deixando o detalhe para
 
 Estão descritos os relacionamentos, os requisitos (com citação) e as expectativas?
 
-**Fonte:** Barbosa e Silva (2010, cap. 6, seç. 6.2, p. 177).
+**Fonte:** Barbosa e Silva (2010, cap. 6, seç. 6.2, p. 177). Trecho na Figura 7.
 
 ??? quote "Figura 7 – Trecho que fundamenta o item 7"
 
@@ -131,7 +134,7 @@ Estão descritos os relacionamentos, os requisitos (com citação) e as expectat
 
 O documento deixa claro que apenas nomes e detalhes pessoais são inventados?
 
-**Fonte:** Barbosa e Silva (2010, cap. 6, seç. 6.2, p. 177).
+**Fonte:** Barbosa e Silva (2010, cap. 6, seç. 6.2, p. 177). Trecho na Figura 8.
 
 ??? quote "Figura 8 – Trecho que fundamenta o item 8"
 
@@ -141,9 +144,9 @@ O documento deixa claro que apenas nomes e detalhes pessoais são inventados?
 
 ## 3. Aplicação da lista
 
-A Tabela 3 aplica a lista a [às personas individuais](../../../entrega-2/integrantes/henrique-schneider/personas.md). 
+A Tabela 3 aplica a lista [às personas individuais](../../../entrega-2/integrantes/henrique-schneider/personas.md). 
 
-**Tabela 3 – Aplicação da lista a as personas de Henrique Schneider**
+**Tabela 3 – Aplicação da lista às personas de Henrique Schneider**
 
 | Item | Avaliação | Evidência ou problema |
 | :---: | :---: | --- |
@@ -165,3 +168,9 @@ BARBOSA, Simone Diniz Junqueira; SILVA, Bruno Santana da. *Interação Humano-Co
 ## Agradecimentos e uso de IA generativa
 
 Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para localizar os trechos nos materiais da disciplina, recortar as fotos, redigir os itens e preencher a aplicação, a serem conferidos pelo autor. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para localizar e corrigir esse erro de concordância, que havia surgido na redação automática da página. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para preencher os campos de revisor que estavam por verificar com o nome sorteado entre Alexandre Vilar e João Vitor, marcado como “revisão pendente”; nenhuma revisão foi registrada como feita. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

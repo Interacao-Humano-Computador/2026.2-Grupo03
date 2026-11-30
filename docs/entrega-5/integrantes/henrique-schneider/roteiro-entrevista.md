@@ -22,6 +22,9 @@ Fonte: elaborado pelo autor (2026).
 | 25/10/2026 | 1.1    | Registro da sessão realizada em 25/10/2026 (quantidade de participantes, papéis e cronograma das sessões) e preenchimento da tabela de consolidação dos problemas (Apêndice B); nenhuma pergunta do roteiro foi alterada | Henrique Schneider Fernandes da Rosa, com apoio do Claude (IA generativa) | Alexandre Vilar |
 | 25/10/2026 | 1.2    | Registro da sessão 2 (P2) no cronograma e na logística e atualização da tabela de consolidação dos problemas (Apêndice B) com os dois participantes                                                                      | Henrique Schneider Fernandes da Rosa, com apoio do Claude (IA generativa) | Alexandre Vilar |
 | 22/11/2026 | 1.3 | Troca do revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
+| 30/11/2026 | 1.4 | Fotos das fontes passadas para o formato recolhível (botão que abre a imagem), padrão das abas | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 1.5 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 1.6 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
 
 Fonte: elaborado pelo autor (2026).
 
@@ -37,29 +40,29 @@ O documento traz a fundamentação do método (Seção 2), as questões de avali
 
 Segundo Barbosa e Silva (2010, cap. 9, seç. 9.6, p. 301, 2º parágrafo), os métodos de investigação, como questionários, entrevistas e grupos de foco, permitem ao avaliador acessar e interpretar concepções, opiniões e expectativas dos usuários, e são usados também em avaliação formativa para explorar alternativas de design. Os autores destacam que, embora esses métodos não exijam o uso de um sistema, “o uso de um sistema ou de materiais de apoio, como imagens, cenários e outros tipos de artefatos, pode contribuir para a investigação” (Barbosa; Silva, 2010, cap. 9, seç. 9.6, p. 301). É esse o papel do storyboard nesta entrevista, conforme a Figura 1.
 
-**Figura 1 – Trecho de Barbosa e Silva (2010, cap. 9, seç. 9.6, p. 301) sobre métodos de investigação**
+??? quote "Figura 1 – Trecho de Barbosa e Silva (2010, cap. 9, seç. 9.6, p. 301) sobre métodos de investigação"
 
-![Trecho de Barbosa e Silva (2010, cap. 9, seç. 9.6, p. 301) sobre métodos de investigação](arquivos/fonte-barbosa-silva-2010-p301.png)
+    ![Trecho de Barbosa e Silva (2010, cap. 9, seç. 9.6, p. 301) sobre métodos de investigação](arquivos/fonte-barbosa-silva-2010-p301.png)
 
-Fonte: Barbosa e Silva (2010, p. 301).
+    Fonte: Barbosa e Silva (2010, p. 301).
 
 ### 2.2 Entrevista semiestruturada e roteiro híbrido
 
 Na entrevista semiestruturada, “o roteiro é composto dos tópicos ou perguntas (geralmente abertas) que devem ser endereçados na entrevista, em uma ordem lógica” (Barbosa; Silva, 2010, cap. 5, seç. 5.5.1, p. 146, 1º parágrafo). O entrevistador pode aprofundar respostas e mudar a ordem dos tópicos, desde que mantenha o foco nos objetivos (Figura 2). Os autores admitem ainda um roteiro híbrido, com tópicos que servem de lembrete e perguntas de exemplo para entrevistadores menos experientes (Barbosa; Silva, 2010, cap. 5, seç. 5.5.1, p. 146, 3º parágrafo). Este roteiro adota o formato híbrido: a Tabela 5 traz o tópico, uma pergunta de exemplo e as sondagens.
 
-**Figura 2 – Trecho de Barbosa e Silva (2010, cap. 5, seç. 5.5.1, p. 146) sobre entrevistas semiestruturadas**
+??? quote "Figura 2 – Trecho de Barbosa e Silva (2010, cap. 5, seç. 5.5.1, p. 146) sobre entrevistas semiestruturadas"
 
-![Trecho de Barbosa e Silva (2010, cap. 5, seç. 5.5.1, p. 146) sobre entrevistas semiestruturadas](arquivos/fonte-barbosa-silva-2010-p146a.png)
+    ![Trecho de Barbosa e Silva (2010, cap. 5, seç. 5.5.1, p. 146) sobre entrevistas semiestruturadas](arquivos/fonte-barbosa-silva-2010-p146a.png)
 
-Fonte: Barbosa e Silva (2010, p. 146).
+    Fonte: Barbosa e Silva (2010, p. 146).
 
 A sessão segue a estrutura descrita por Sharp et al. (2007 apud Barbosa; Silva, 2010, cap. 5, seç. 5.5.1, p. 146, último parágrafo): apresentação, aquecimento, parte principal, desaquecimento e conclusão (Figura 3). As etapas da Tabela 5 seguem essa ordem.
 
-**Figura 3 – Trecho de Barbosa e Silva (2010, cap. 5, seç. 5.5.1, p. 146) sobre a estrutura da sessão de entrevista**
+??? quote "Figura 3 – Trecho de Barbosa e Silva (2010, cap. 5, seç. 5.5.1, p. 146) sobre a estrutura da sessão de entrevista"
 
-![Trecho de Barbosa e Silva (2010, cap. 5, seç. 5.5.1, p. 146) sobre a estrutura da sessão de entrevista](arquivos/fonte-barbosa-silva-2010-p146b.png)
+    ![Trecho de Barbosa e Silva (2010, cap. 5, seç. 5.5.1, p. 146) sobre a estrutura da sessão de entrevista](arquivos/fonte-barbosa-silva-2010-p146b.png)
 
-Fonte: Barbosa e Silva (2010, p. 146).
+    Fonte: Barbosa e Silva (2010, p. 146).
 
 Para não induzir respostas, o entrevistador deve evitar perguntas que pressuponham a opinião do entrevistado e usar perguntas do tipo “sim ou não” apenas como filtro para decidir se aprofunda um tema (Barbosa; Silva, 2010, cap. 5, seç. 5.5.1, p. 147, 1º e 2º parágrafos). Por isso, as perguntas 4, 6, 8 e 9 do roteiro impresso no storyboard (versão 1.0, p. 2) foram reformuladas como perguntas abertas na Tabela 5. A numeração foi mantida para que as duas folhas continuem correspondentes.
 
@@ -103,19 +106,19 @@ Fonte: elaborado pelo autor (2026). O relato da Entrega 5 vence em 25/10/2026 (S
 
 Antes de começar, o entrevistador explica o objetivo do estudo, apresenta o TCLE do grupo e pede autorização para gravar. O termo atesta que o participante entende as garantias e os riscos e concorda em participar; uma via fica com o pesquisador e a outra com o participante (Barbosa; Silva, 2010, cap. 5, seç. 5.4, p. 141). O participante pode recusar ou abandonar a entrevista a qualquer momento, sem penalidade, e o entrevistador deve interromper a sessão se perceber constrangimento ou incômodo (Barbosa; Silva, 2010, cap. 5, seç. 5.4, p. 141). Ver a Figura 4. No relato, os participantes aparecem apenas como P1, P2, P3.
 
-**Figura 4 – Trecho de Barbosa e Silva (2010, cap. 5, seç. 5.4, p. 141) sobre consentimento e conforto dos participantes**
+??? quote "Figura 4 – Trecho de Barbosa e Silva (2010, cap. 5, seç. 5.4, p. 141) sobre consentimento e conforto dos participantes"
 
-![Trecho de Barbosa e Silva (2010, cap. 5, seç. 5.4, p. 141) sobre consentimento e conforto dos participantes](arquivos/fonte-barbosa-silva-2010-p141.png)
+    ![Trecho de Barbosa e Silva (2010, cap. 5, seç. 5.4, p. 141) sobre consentimento e conforto dos participantes](arquivos/fonte-barbosa-silva-2010-p141.png)
 
-Fonte: Barbosa e Silva (2010, p. 141).
+    Fonte: Barbosa e Silva (2010, p. 141).
 
 Se o participante travar ou demonstrar desconforto, o entrevistador passa para a próxima pergunta, como os autores recomendam para a intervenção do avaliador (Barbosa; Silva, 2010, cap. 9, seç. 9.7.3, p. 310, 2º parágrafo), mostrado na Figura 5.
 
-**Figura 5 – Trecho de Barbosa e Silva (2010, cap. 9, seç. 9.7.3, p. 310) sobre a intervenção do avaliador**
+??? quote "Figura 5 – Trecho de Barbosa e Silva (2010, cap. 9, seç. 9.7.3, p. 310) sobre a intervenção do avaliador"
 
-![Trecho de Barbosa e Silva (2010, cap. 9, seç. 9.7.3, p. 310) sobre a intervenção do avaliador](arquivos/fonte-barbosa-silva-2010-p310.png)
+    ![Trecho de Barbosa e Silva (2010, cap. 9, seç. 9.7.3, p. 310) sobre a intervenção do avaliador](arquivos/fonte-barbosa-silva-2010-p310.png)
 
-Fonte: Barbosa e Silva (2010, p. 310).
+    Fonte: Barbosa e Silva (2010, p. 310).
 
 ## 6. Teste-piloto
 
@@ -123,11 +126,11 @@ O teste-piloto avalia o próprio planejamento: se a linguagem do roteiro e dos m
 
 O piloto foi realizado em 24/10/2026, às 15:24, pelo próprio autor, sem outro participante. Como o participante do piloto “não deve ter se envolvido no planejamento e na preparação da avaliação” (Barbosa; Silva, 2010, cap. 9, seç. 9.7.2, p. 308, 1º parágrafo), esse piloto conferiu o roteiro, o tempo e os equipamentos, mas não a compreensão das perguntas por outra pessoa.
 
-**Figura 6 – Trecho de Barbosa e Silva (2010, cap. 9, seç. 9.7.2, p. 307) sobre o teste-piloto**
+??? quote "Figura 6 – Trecho de Barbosa e Silva (2010, cap. 9, seç. 9.7.2, p. 307) sobre o teste-piloto"
 
-![Trecho de Barbosa e Silva (2010, cap. 9, seç. 9.7.2, p. 307) sobre o teste-piloto](arquivos/fonte-barbosa-silva-2010-p307.png)
+    ![Trecho de Barbosa e Silva (2010, cap. 9, seç. 9.7.2, p. 307) sobre o teste-piloto](arquivos/fonte-barbosa-silva-2010-p307.png)
 
-Fonte: Barbosa e Silva (2010, p. 307).
+    Fonte: Barbosa e Silva (2010, p. 307).
 
 ## 7. Roteiro da entrevista
 
@@ -167,11 +170,11 @@ Fonte: elaborado pelo autor (2026), com a estrutura de sessão de Sharp et al. (
 
 Para cada pergunta, o relator registra na folha do Apêndice A: (a) a resposta resumida e, quando houver, uma frase literal curta do participante; (b) o quadro e o nó da HTA a que a resposta se refere; (c) o problema ou a sugestão percebida; (d) a severidade provisória do problema, usando a escala de Nielsen (1994 apud Barbosa; Silva, 2010, cap. 10, seç. 10.1.1, p. 320), da Figura 7; e (e) reações não verbais relevantes, como hesitação ou confusão diante de um quadro. Os problemas são depois consolidados no Apêndice B, e a correção é priorizada pela severidade. Nas sessões 1 e 2, sem relator, esses itens foram extraídos das gravações e das transcrições e estão nas Tabelas 3 e 4 do relato dos resultados (v3.0).
 
-**Figura 7 – Trecho de Barbosa e Silva (2010, cap. 10, seç. 10.1.1, p. 320) com a escala de severidade**
+??? quote "Figura 7 – Trecho de Barbosa e Silva (2010, cap. 10, seç. 10.1.1, p. 320) com a escala de severidade"
 
-![Trecho de Barbosa e Silva (2010, cap. 10, seç. 10.1.1, p. 320) com a escala de severidade](arquivos/fonte-barbosa-silva-2010-p320.png)
+    ![Trecho de Barbosa e Silva (2010, cap. 10, seç. 10.1.1, p. 320) com a escala de severidade](arquivos/fonte-barbosa-silva-2010-p320.png)
 
-Fonte: Barbosa e Silva (2010, p. 320).
+    Fonte: Barbosa e Silva (2010, p. 320).
 
 ## Apêndice A – Folha de registro do relator (uma por participante)
 
@@ -181,6 +184,8 @@ Fonte: Barbosa e Silva (2010, p. 320).
 | Modalidade: ☐ presencial ☐ remota (Teams) |                          | ☐ TCLE assinado ☐ gravação autorizada |                        |
 | Entrevistador:                            |                          | Relator:                              |                        |
 | Perfil (aquecimento):                     |                          |                                       |                        |
+
+A Tabela 6 é a folha de registro das respostas.
 
 **Tabela 6 – Registro das respostas**
 
@@ -342,3 +347,9 @@ Conforme o Código de Conduta da SBC adotado no Plano de Ensino (Sales, 2026, p.
 **Uso de IA generativa nesta página.** Em 25/10/2026, o Claude (Anthropic) foi utilizado, a pedido de Henrique Schneider, para converter o PDF deste artefato em página do site, com a tabela de contribuição e a renumeração das tabelas a partir da Tabela 2. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (Sales, 2026, p. 3).
 
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para trocar o revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar no histórico de versões; os revisores foram indicados por Henrique Schneider. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para juntar cada foto de fonte e a sua legenda em um bloco recolhível, sem alterar o texto, as imagens ou as citações. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para preencher os campos de revisor que estavam por verificar com o nome sorteado entre Alexandre Vilar e João Vitor, marcado como “revisão pendente”; nenhuma revisão foi registrada como feita. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

@@ -19,8 +19,10 @@ Fonte: elaborado pelo autor (2026).
 | 25/10/2026 | 1.0 | Publicação das gravações das sessões com P1 e P2, dos trechos aproximados das duas sessões e das transcrições anonimizadas | Henrique Schneider, com apoio do Claude (IA generativa) | João Vitor |
 | 22/11/2026 | 1.1 | Inclusão da introdução, a partir da inspeção de Fagan da Entrega 8 | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
 | 22/11/2026 | 1.2 | Troca do revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
-| 29/11/2026 | 1.3 | Correção da tabela do histórico, que estava partida por uma linha em branco | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
-| 30/11/2026 | 1.4 | Inclusão dos links para os tempos dos vídeos | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
+| 29/11/2026 | 1.3 | Correção da tabela do histórico, que estava partida por uma linha em branco | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.4 | Inclusão dos links para os tempos dos vídeos | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.5 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.6 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
 
 Fonte: elaborado pelo autor (2026).
 
@@ -33,6 +35,8 @@ Esta página registra o artefato “Vídeos da Entrevista”, de Henrique Schnei
 [Assistir à entrevista com P1](https://youtu.be/TTIRe6Id010) (YouTube, não listado)
 
 A sessão foi realizada em 25/10/2026, às 17:11, de forma remota pelo Microsoft Teams, com **25 min 16 s** de gravação. O TCLE foi entregue antes da gravação e, segundo o entrevistador, a participante autorizou o uso da imagem antes da entrevista (0:12–1:08).
+
+A Tabela 3 indica os trechos aproximados da gravação.
 
 **Tabela 3 – Trechos aproximados da sessão 1**
 
@@ -53,6 +57,8 @@ Fonte: elaborado pelo autor (2026), a partir da gravação; os horários são ap
 [Assistir à entrevista com P2](https://youtu.be/4wEvZ1Okwwk) (YouTube, não listado)
 
 A sessão foi realizada em 25/10/2026, às 20:14, de forma remota pelo Microsoft Teams, com **17 min 9 s** de gravação. O TCLE foi enviado no material da sessão, com assinatura combinada para depois da gravação (1:01–1:22), e o participante autorizou em voz alta a gravação do rosto para fins educativos (1:22–1:39).
+
+A Tabela 4 indica os trechos aproximados da gravação.
 
 **Tabela 4 – Trechos aproximados da sessão 2**
 
@@ -106,3 +112,7 @@ Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado pa
 Em 29/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para juntar a tabela do histórico de versões, que aparecia partida em duas por uma linha em branco, sem alterar o conteúdo. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
 
 Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir os links da tabela de tempos de cada vídeo, sem alterar o conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para preencher os campos de revisor que estavam por verificar com o nome sorteado entre Alexandre Vilar e João Vitor, marcado como “revisão pendente”; nenhuma revisão foi registrada como feita. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

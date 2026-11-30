@@ -25,6 +25,7 @@ Fonte: elaborado pelos autores (2026).
 | 17/10/2026 | 1.1 | Publicação no site: transcrição, fotos das fontes, citações e referências no padrão da disciplina | Henrique Schneider | João Vitor |
 | 10/11/2026 | 1.2 | Substituição do revisor genérico ou vazio por Gabriel Robson no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
 | 22/11/2026 | 1.3 | Troca do revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões; sinalização dos ex-integrantes na tabela de contribuição | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
+| 30/11/2026 | 1.4 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
 
 Fonte: elaborado pelos autores (2026).
 
@@ -44,7 +45,7 @@ As fotos do trecho são da edição de 2021 do livro de Barbosa e colaboradores 
 
 Os objetivos da avaliação de IHC foram definidos e estão relacionados a pelo menos um dos seguintes aspectos: identificar problemas na interação e na interface, verificar conformidade com padrões, avaliar a apropriação da tecnologia pelos usuários ou comparar alternativas de design?
 
-**Fonte:** Barbosa et al. (2021, cap. 11, seç. 11.2, p. 264).
+**Fonte:** Barbosa et al. (2021, cap. 11, seç. 11.2, p. 264). Trecho na Figura 1.
 
 ??? quote "Figura 1 – Trecho que fundamenta o item 1"
 
@@ -56,7 +57,7 @@ Os objetivos da avaliação de IHC foram definidos e estão relacionados a pelo 
 
 A avaliação possui um escopo claramente definido, especificando quais partes do sistema, tarefas, perfis de usuários ou aspectos da interação serão efetivamente avaliados?
 
-**Fonte:** Barbosa et al. (2021, cap. 11, seç. 11.2, p. 264, e seç. 11.7.2, p. 274).
+**Fonte:** Barbosa et al. (2021, cap. 11, seç. 11.2, p. 264, e seç. 11.7.2, p. 274). Trecho na Figura 2.
 
 ??? quote "Figura 2 – Trecho que fundamenta o item 2"
 
@@ -68,7 +69,7 @@ A avaliação possui um escopo claramente definido, especificando quais partes d
 
 O planejamento identifica o momento em que a avaliação será realizada no processo de design (formativa ou somativa/conclusiva) e considera quais representações do sistema (protótipos de baixa, média ou alta fidelidade) estarão disponíveis nesse momento?
 
-**Fonte:** Barbosa et al. (2021, cap. 11, seç. 11.3, p. 267).
+**Fonte:** Barbosa et al. (2021, cap. 11, seç. 11.3, p. 267). Trecho na Figura 3.
 
 ??? quote "Figura 3 – Trecho que fundamenta o item 3"
 
@@ -82,7 +83,7 @@ O planejamento identifica o momento em que a avaliação será realizada no proc
 
 Foram formuladas perguntas específicas de avaliação alinhadas aos objetivos declarados (seja para identificar dificuldades/problemas, verificar diretrizes/normas, averiguar necessidades dos usuários ou comparar alternativas de solução)?
 
-**Fonte:** Barbosa et al. (2021, cap. 11, seç. 11.2, p. 265–266).
+**Fonte:** Barbosa et al. (2021, cap. 11, seç. 11.2, p. 265–266). Trecho na Figura 4.
 
 ??? quote "Figura 4 – Trecho que fundamenta o item 4"
 
@@ -96,7 +97,7 @@ Foram formuladas perguntas específicas de avaliação alinhadas aos objetivos d
 
 Foi escolhido pelo menos um método de avaliação (investigação, inspeção ou observação) adequado às perguntas e aos objetivos da avaliação, considerando limitações de prazo, orçamento, equipamentos e experiência dos avaliadores?
 
-**Fonte:** Barbosa et al. (2021, cap. 12, p. 281).
+**Fonte:** Barbosa et al. (2021, cap. 12, p. 281). Trecho na Figura 5.
 
 ??? quote "Figura 5 – Trecho que fundamenta o item 5"
 
@@ -114,6 +115,8 @@ Foram identificadas e planejadas as questões práticas necessárias para a exec
 
 **Trecho de origem:** “O planejamento de uma avaliação envolve questões práticas, que incluem alocar pessoal, recursos e equipamentos e preparar o material de apoio. Uma avaliação com usuários requer também a preparação do ambiente de teste, a realização de um teste-piloto e o recrutamento dos participantes.”
 
+O trecho está na Figura 6.
+
 ??? quote "Figura 6 – Trecho que fundamenta o item 6"
 
     ![Foto do trecho da fonte do item 6](imagens/lista-decide/06.jpg)
@@ -127,6 +130,8 @@ O planejamento define quem são os usuários ou participantes da avaliação, de
 **Fonte:** Barbosa et al. (2021, cap. 11, seç. 11.7.2, p. 274).
 
 **Trecho de origem:** “A definição dos perfis de participantes pode considerar fatores como: idade, sexo, formação acadêmica, grau de conhecimento sobre o domínio, nível de experiência na realização das tarefas e nível de experiência no uso do sistema avaliado e de sistemas semelhantes, por exemplo.”
+
+O trecho está na Figura 7.
 
 ??? quote "Figura 7 – Trecho que fundamenta o item 7"
 
@@ -142,6 +147,8 @@ Quando a avaliação envolver participantes, foram preparados os materiais neces
 
 **Trecho de origem:** “Antes de começar a coletar dados, o avaliador deve preparar e imprimir o material de apoio necessário.”
 
+O trecho está na Figura 8.
+
 ??? quote "Figura 8 – Trecho que fundamenta o item 8"
 
     ![Foto do trecho da fonte do item 8](imagens/lista-decide/08.jpg)
@@ -155,6 +162,8 @@ Quando houver tarefas executadas por participantes, cada tarefa foi planejada co
 **Fonte:** Barbosa et al. (2021, cap. 11, seç. 11.7.2, p. 275).
 
 **Trecho de origem:** “Quando for elaborar os cenários de tarefa, o avaliador deve estar atento ao tempo necessário para os participantes realizarem as tarefas descritas. O tempo estimado para um participante realizar cada tarefa não deveria ultrapassar 20 minutos. Se for necessário mais tempo, o participante deve poder fazer uma pausa rápida para evitar que sua fadiga física ou mental interfira no resultado da avaliação. " D – DECIDIR COMO LIDAR COM AS QUESTÕES ÉTICAS”
+
+O trecho está na Figura 9.
 
 ??? quote "Figura 9 – Trecho que fundamenta o item 9"
 
@@ -172,6 +181,8 @@ Quando a avaliação envolver seres humanos, foram garantidos os cuidados ético
 
 **Trecho de origem:** “Depois dessa conversa inicial, o avaliador deve explicar ao participante os objetivos do estudo, o sistema de interesse, o procedimento da avaliação (por exemplo, apresentar uma visão geral das atividades que o participante é convidado a realizar) e os cuidados éticos sendo tomados (veja Seção 7.4). Se surgir alguma dúvida, ela deve ser sanada imediatamente pelo avaliador. Depois, o avaliador entrega o termo de consentimento em duas vias, já assinadas por ele próprio, e aguarda enquanto o participante lê e assina o termo, caso aceite participar da avaliação. Uma via do termo de consentimento fica com o avaliador e a outra com o participante." E – AVALIAR, INTERPRETAR E APRESENTAR OS DADOS”
 
+O trecho está na Figura 10.
+
 ??? quote "Figura 10 – Trecho que fundamenta o item 10"
 
     ![Foto do trecho da fonte do item 10](imagens/lista-decide/10.jpg)
@@ -188,6 +199,8 @@ O planejamento estabelece que os dados coletados sejam analisados considerando a
 
 **Trecho de origem:** “O avaliador precisa estar atento a alguns aspectos da avaliação realizada antes de tirar conclusões e divulgar resultados. Ele deve considerar: o grau de confiabilidade dos dados”
 
+O trecho está na Figura 11.
+
 ??? quote "Figura 11 – Trecho que fundamenta o item 11"
 
     ![Foto do trecho da fonte do item 11](imagens/lista-decide/11.jpg)
@@ -201,6 +214,8 @@ O planejamento prevê a elaboração de um relatório final que documente os obj
 **Fonte:** Barbosa et al. (2021, cap. 11, seç. 11.7.5, p. 279).
 
 **Trecho de origem:** “Finalmente, os avaliadores devem relatar os resultados consolidados, que costumam incluir:”
+
+O trecho está na Figura 12.
 
 ??? quote "Figura 12 – Trecho que fundamenta o item 12"
 
@@ -223,3 +238,5 @@ SALES, André Barros de. *Plano de Ensino*: Interação Humano Computador (FGA01
 Em 10/11/2026 e 15/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para substituir, no histórico de versões, o revisor genérico ou vazio por Gabriel Robson, indicado por Henrique Schneider como revisor, sem alterar o conteúdo da página.
 
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para trocar o revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões e sinalizar os ex-integrantes na tabela de contribuição; os revisores foram indicados por Henrique Schneider. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

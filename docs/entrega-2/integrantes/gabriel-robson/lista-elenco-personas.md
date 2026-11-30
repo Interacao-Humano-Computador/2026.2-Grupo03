@@ -25,6 +25,7 @@ Fonte: elaborado pelos autores (2026).
 | 17/10/2026 | 1.1 | Publicação no site: transcrição, fotos das fontes, citações e referências no padrão da disciplina | Henrique Schneider | João Vitor |
 | 10/11/2026 | 1.2 | Substituição do revisor genérico ou vazio por Gabriel Robson no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
 | 22/11/2026 | 1.3 | Troca do revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões; sinalização dos ex-integrantes na tabela de contribuição | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
+| 30/11/2026 | 1.4 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
 
 Fonte: elaborado pelos autores (2026).
 
@@ -46,6 +47,8 @@ O elenco de personas foi construído a partir de padrões observados em entrevis
 
 **Trecho citado pelo autor:** “personas are derived from patterns observed during interviews with and observations of users and potential users ... Gaps in this data are filled by supplemental research and data provided by SMEs, stakeholders, and available literature.”
 
+O trecho está na Figura 1.
+
 ??? quote "Figura 1 – Trecho correspondente ao item 1 na 3ª edição (Cooper, Reimann e Cronin, 2007, p. 97)"
 
     ![Trecho de Cooper, Reimann e Cronin (2007, p. 97) correspondente ao item 1](imagens/lista-elenco-personas/01.jpg)
@@ -59,6 +62,8 @@ Cada persona do elenco apresenta informações sobre objetivos, atitudes, fluxo 
 **Fonte:** Cooper, Reimann e Cronin (2007, cap. 5, seç. “Constructing Personas”, p. 97).
 
 **Trecho citado pelo autor:** “Well-developed personas incorporate information about goals, attitudes, work or activity flow, environment, skills and skill levels, and frustrations.”
+
+O trecho está na Figura 2.
 
 ??? quote "Figura 2 – Trecho correspondente ao item 2 na 3ª edição (Cooper, Reimann e Cronin, 2007, p. 97)"
 
@@ -74,6 +79,8 @@ Para cada padrão de comportamento significativo identificado, a persona sinteti
 
 **Trecho citado pelo autor:** “Describe the potential use environment, typical workday (or other relevant time period), current solutions and frustrations, and relevant relationships with others.”
 
+O trecho está na Figura 3.
+
 ??? quote "Figura 3 – Trecho correspondente ao item 3 na 3ª edição (Cooper, Reimann e Cronin, 2007, p. 100)"
 
     ![Trecho de Cooper, Reimann e Cronin (2007, p. 100) correspondente ao item 3](imagens/lista-elenco-personas/03.jpg)
@@ -87,6 +94,8 @@ Cada persona possui nome e sobrenome e, quando pertinentes ao projeto, informaç
 **Fonte:** Cooper, Reimann e Cronin (2007, cap. 5, passo 4, “Synthesize characteristics and relevant goals”, p. 100).
 
 **Trecho citado pelo autor:** “One fictional detail at this stage is important: the personas' first and last names... You can also, at this time, add in some demographic information such as age, geographic location, relative income (if appropriate), and job title.”
+
+O trecho está na Figura 4.
 
 ??? quote "Figura 4 – Trecho correspondente ao item 4 na 3ª edição (Cooper, Reimann e Cronin, 2007, p. 100)"
 
@@ -102,6 +111,8 @@ Cada persona possui objetivos explicitamente relacionados ao produto que está s
 
 **Trecho citado pelo autor:** “To be effective as design tools, goals must always directly relate, in some way, to the product being designed.”
 
+O trecho está na Figura 5.
+
 ??? quote "Figura 5 – Trecho correspondente ao item 5 na 3ª edição (Cooper, Reimann e Cronin, 2007, p. 100)"
 
     ![Trecho de Cooper, Reimann e Cronin (2007, p. 100) correspondente ao item 5](imagens/lista-elenco-personas/05.jpg)
@@ -116,6 +127,8 @@ As personas do elenco são suficientemente distintas entre si, de modo que cada 
 
 **Trecho citado pelo autor:** “Each persona must vary from all others in at least one significant behavior.”
 
+O trecho está na Figura 6.
+
 ??? quote "Figura 6 – Trecho correspondente ao item 6 na 3ª edição (Cooper, Reimann e Cronin, 2007, p. 102)"
 
     ![Trecho de Cooper, Reimann e Cronin (2007, p. 102) correspondente ao item 6](imagens/lista-elenco-personas/06.jpg)
@@ -129,6 +142,8 @@ A descrição de cada persona evita características estereotipadas e utiliza da
 **Fonte:** Cooper, Reimann e Cronin (2007, cap. 5, seç. “Archetypes versus stereotypes”, p. 82–83).
 
 **Trecho citado pelo autor:** “Stereotypes represent designer or researcher biases and assumptions, rather than factual data... Personas must be developed and treated with dignity and respect.”
+
+Os trechos estão nas Figuras 7 e 8.
 
 ??? quote "Figura 7 – Trecho correspondente ao item 7 na 3ª edição (Cooper, Reimann e Cronin, 2007, p. 82)"
 
@@ -149,6 +164,8 @@ O elenco de personas representa diferentes faixas ou padrões de comportamento r
 **Fonte:** Cooper, Reimann e Cronin (2007, cap. 5, seç. “Personas explore ranges of behavior”, p. 83).
 
 **Trecho citado pelo autor:** “Personas do not seek to establish an average user, but rather to identify exemplary types of behaviors along identified ranges.”
+
+O trecho está na Figura 9.
 
 ??? quote "Figura 9 – Trecho correspondente ao item 8 na 3ª edição (Cooper, Reimann e Cronin, 2007, p. 83)"
 
@@ -171,3 +188,5 @@ SALES, André Barros de. *Plano de Ensino*: Interação Humano Computador (FGA01
 Em 10/11/2026 e 15/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para substituir, no histórico de versões, o revisor genérico ou vazio por Gabriel Robson, indicado por Henrique Schneider como revisor, sem alterar o conteúdo da página.
 
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para trocar o revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões e sinalizar os ex-integrantes na tabela de contribuição; os revisores foram indicados por Henrique Schneider. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

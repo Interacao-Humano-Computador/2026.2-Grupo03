@@ -25,6 +25,7 @@ Fonte: elaborado pelos autores (2026).
 | 17/10/2026 | 1.1 | Publicação no site: transcrição, fotos das fontes, citações e referências no padrão da disciplina | Henrique Schneider | João Vitor |
 | 10/11/2026 | 1.2 | Substituição do revisor genérico ou vazio por Gabriel Robson no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
 | 22/11/2026 | 1.3 | Troca do revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar e João Vitor no histórico de versões; sinalização dos ex-integrantes na tabela de contribuição | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
+| 30/11/2026 | 1.4 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
 
 Fonte: elaborado pelos autores (2026).
 
@@ -42,7 +43,7 @@ Cada resposta traz a fonte (página, minuto do vídeo ou slide) e a foto do trec
 
 **Resposta:** Manuais, modelos e outros artefatos de software.
 
-**Fonte:** Univesp ([20--]a, 1:12).
+**Fonte:** Univesp ([20--]a, 1:12). Trecho na Figura 1.
 
 ??? quote "Figura 1 – Evidência da resposta à pergunta 1"
 
@@ -56,7 +57,7 @@ Cada resposta traz a fonte (página, minuto do vídeo ou slide) e a foto do trec
 
 **Resposta:** Na análise estática não executamos o software, mas a partir dessa análise determinamos propriedades válidas para qualquer execução do produto, por exemplo a revisão que é uma forma de análise estática. Já na análise dinâmica temos a execução do produto e os testes são suas formas mais comuns, mas não únicas.
 
-**Fonte:** Univesp ([20--]a, 1:20).
+**Fonte:** Univesp ([20--]a, 1:20). Trecho na Figura 2.
 
 ??? quote "Figura 2 – Evidência da resposta à pergunta 2"
 
@@ -70,7 +71,7 @@ Cada resposta traz a fonte (página, minuto do vídeo ou slide) e a foto do trec
 
 **Resposta:** É garantir que os produtos de trabalho cumpram seus requisitos especificados.
 
-**Fonte:** Univesp ([20--]a, 2:02).
+**Fonte:** Univesp ([20--]a, 2:02). Trecho na Figura 3.
 
 ??? quote "Figura 3 – Evidência da resposta à pergunta 3"
 
@@ -84,7 +85,7 @@ Cada resposta traz a fonte (página, minuto do vídeo ou slide) e a foto do trec
 
 **Resposta:** Podem ser requisitos de software, condições impostas, padrões, práticas e convenções.
 
-**Fonte:** Univesp ([20--]a, 2:05).
+**Fonte:** Univesp ([20--]a, 2:05). Trecho na Figura 4.
 
 ??? quote "Figura 4 – Evidência da resposta à pergunta 4"
 
@@ -98,7 +99,7 @@ Cada resposta traz a fonte (página, minuto do vídeo ou slide) e a foto do trec
 
 **Resposta:** Pode ser verificado praticamente qualquer artefato de software, qualquer forma de revisão ou auditoria que analisa se o produto segue os requisitos solicitados.
 
-**Fonte:** Univesp ([20--]a, 2:20).
+**Fonte:** Univesp ([20--]a, 2:20). Trecho na Figura 5.
 
 ??? quote "Figura 5 – Evidência da resposta à pergunta 5"
 
@@ -112,7 +113,7 @@ Cada resposta traz a fonte (página, minuto do vídeo ou slide) e a foto do trec
 
 **Resposta:** É demonstrar que o produto ou componente do produto cumpre o uso pretendido quando colocado em seu ambiente desejado.
 
-**Fonte:** Univesp ([20--]a, 3:45).
+**Fonte:** Univesp ([20--]a, 3:45). Trecho na Figura 6.
 
 ??? quote "Figura 6 – Evidência da resposta à pergunta 6"
 
@@ -126,7 +127,7 @@ Cada resposta traz a fonte (página, minuto do vídeo ou slide) e a foto do trec
 
 **Resposta:** É a forma que é feita para avaliar algum produto à procura de defeitos, pode ser usado tanto para a garantia da qualidade quanto para a verificação de validação.
 
-**Fonte:** Univesp ([20--]b, 0:25).
+**Fonte:** Univesp ([20--]b, 0:25). Trecho na Figura 7.
 
 ??? quote "Figura 7 – Evidência da resposta à pergunta 7"
 
@@ -140,7 +141,7 @@ Cada resposta traz a fonte (página, minuto do vídeo ou slide) e a foto do trec
 
 **Resposta:** Revisões estáticas (sem executar o código): inspeção, checklist, análise estática do código Revisões dinâmicas (com a execução do código): inspeção de usabilidade e testes no geral.
 
-**Fonte:** Univesp ([20--]b, 1:12).
+**Fonte:** Univesp ([20--]b, 1:12). Trecho na Figura 8.
 
 ??? quote "Figura 8 – Evidência da resposta à pergunta 8"
 
@@ -154,7 +155,7 @@ Cada resposta traz a fonte (página, minuto do vídeo ou slide) e a foto do trec
 
 **Resposta:** Revisões gerenciais, técnicas, inspeção, walkthrough e auditoria.
 
-**Fonte:** Univesp ([20--]b, 13:00).
+**Fonte:** Univesp ([20--]b, 13:00). Trecho na Figura 9.
 
 ??? quote "Figura 9 – Evidência da resposta à pergunta 9"
 
@@ -168,7 +169,7 @@ Cada resposta traz a fonte (página, minuto do vídeo ou slide) e a foto do trec
 
 **Resposta:** Ela é um tipo de revisão formal, originalmente usada para código, com papéis e características bem definidos.
 
-**Fonte:** Univesp ([20--]b, 14:10).
+**Fonte:** Univesp ([20--]b, 14:10). Trecho na Figura 10.
 
 ??? quote "Figura 10 – Evidência da resposta à pergunta 10"
 
@@ -182,7 +183,7 @@ Cada resposta traz a fonte (página, minuto do vídeo ou slide) e a foto do trec
 
 **Resposta:** Uso de checklist, classificação dos defeitos identificados, ênfase na preparação, a leitura do artefato não é feita pelo autor e sim pelo leitor
 
-**Fonte:** Univesp ([20--]b, 15:15).
+**Fonte:** Univesp ([20--]b, 15:15). Trecho na Figura 11.
 
 ??? quote "Figura 11 – Evidência da resposta à pergunta 11"
 
@@ -196,7 +197,7 @@ Cada resposta traz a fonte (página, minuto do vídeo ou slide) e a foto do trec
 
 **Resposta:** Planejamento, visão geral, preparação, inspeção, correção e acompanhamento.
 
-**Fonte:** Serrano e Serrano ([20--], slide 21).
+**Fonte:** Serrano e Serrano ([20--], slide 21). Trecho na Figura 12.
 
 ??? quote "Figura 12 – Evidência da resposta à pergunta 12"
 
@@ -210,7 +211,7 @@ Cada resposta traz a fonte (página, minuto do vídeo ou slide) e a foto do trec
 
 **Resposta:** Comprovação informal, prototipagem e validação baseada em ponto de vista.
 
-**Fonte:** Serrano e Serrano ([20--], slide 29).
+**Fonte:** Serrano e Serrano ([20--], slide 29). Trecho na Figura 13.
 
 ??? quote "Figura 13 – Evidência da resposta à pergunta 13"
 
@@ -224,7 +225,7 @@ Cada resposta traz a fonte (página, minuto do vídeo ou slide) e a foto do trec
 
 **Resposta:** Ainda não tenho grupo definido para o projeto de IHC, mas, se eu fosse escolher, escolheria a estratégia de Inspeção que é um método gerencial de reuniões, com papéis bem definidos entre os membros da equipe, cujo objetivo é descobrir defeitos em documentos. Segundo Fagan, o processo segue seis passos: Planejamento, Visão Geral, Preparação, Inspeção, Correção e Acompanhamento.
 
-**Fonte:** Serrano e Serrano ([20--], slides 20–22).
+**Fonte:** Serrano e Serrano ([20--], slides 20–22). Trecho na Figura 14.
 
 ??? quote "Figura 14 – Evidência da resposta à pergunta 14"
 
@@ -249,3 +250,5 @@ UNIVESP. *Gerência e qualidade de software*: aula 06: técnica de revisão. Sã
 Em 10/11/2026 e 15/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para substituir, no histórico de versões, o revisor genérico ou vazio por Gabriel Robson, indicado por Henrique Schneider como revisor, sem alterar o conteúdo da página.
 
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para trocar o revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar e João Vitor no histórico de versões e sinalizar os ex-integrantes na tabela de contribuição; os revisores foram indicados por Henrique Schneider. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

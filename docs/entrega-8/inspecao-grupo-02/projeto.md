@@ -20,7 +20,9 @@ Fonte: elaborado pelos autores (2026).
 | Data | Versão | Descrição | Autor(es) | Revisor(es) |
 | --- | --- | --- | --- | --- |
 | 23/11/2026 | 0.1 | Criação da página com as fichas de inspeção da Lista de Inspeção G02 (76 fichas e 1324 julgamentos) | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
-| 29/11/2026 | 0.2 | Inclusão de legenda numerada em cada ficha (Tabelas 5 a 80), de chamada no texto da Seção 3 e de fonte completa nas fichas | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
+| 29/11/2026 | 0.2 | Inclusão de legenda numerada em cada ficha (Tabelas 5 a 80), de chamada no texto da Seção 3 e de fonte completa nas fichas | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 0.3 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 0.4 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
 
 Fonte: elaborado pelos autores (2026).
 
@@ -29,6 +31,8 @@ Fonte: elaborado pelos autores (2026).
 Esta página traz as fichas de inspeção dos artefatos do Grupo 02 (NoFluxoUnB) que não pertencem a uma entrega: planejamento, atas, recursos externos (vídeos e Figma), repositório e participação coletiva. Cada ficha avalia uma unidade (página, PDF, modelo individualizado ou recurso externo) com os itens G1 a G8 e P1 a P8 do Plano de Ensino (Sales, 2026) e, quando cabível, itens técnicos C. As fichas vêm da Lista de Inspeção G02, de Alexandre Vilar, elaborada com apoio do ChatGPT (OpenAI) e conferida em [documento do Google Docs](https://docs.google.com/document/d/1gcXUOK05QTGt55CzKkkouvXiDb9zyD0r0_EK7fr35UY/edit); a página segue o formato das listas de inspeção do [próprio grupo](../inspecao-grupo-03.md). A coluna **Avaliação** traz Conforme, Não conforme, Não se aplica ou **A confirmar** (evidência parcial ou conferência ainda não feita). O resultado é o da **preparação** (passo 3 de Fagan): ele confere se o elemento existe, mas não se o conteúdo está certo, e fica sujeito à reunião de inspeção (passo 4).
 
 ## 2. Resumo
+
+A Tabela 3 conta as avaliações das fichas desta página.
 
 **Tabela 3 – Resumo das avaliações das fichas desta página**
 
@@ -2530,3 +2534,7 @@ SERRANO, Milene; SERRANO, Maurício. *Requisitos*: aula 23: análise, verificaç
 **Uso de IA generativa nesta página.** Em 23/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi utilizado para organizar as fichas da Lista de Inspeção G02, de Alexandre Vilar, nesta página, sem alterar o conteúdo das avaliações. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
 
 Em 29/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir as legendas numeradas das fichas, a chamada no texto e a fonte completa, sem alterar as avaliações. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para preencher os campos de revisor que estavam por verificar com o nome sorteado entre Alexandre Vilar e João Vitor, marcado como “revisão pendente”; nenhuma revisão foi registrada como feita. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

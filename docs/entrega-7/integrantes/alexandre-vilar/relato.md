@@ -22,8 +22,11 @@ Fonte: minha elaboração (2026).
 | 15/11/2026 | 1.3 | Integrei a entrevista P03 e sua captura de tela, com a sugestão de histórico de agendamentos | Alexandre Vilar Valadares Fonsêca, com apoio do ChatGPT | João Vitor |
 | 22/11/2026 | 1.4 | Inclusão da introdução e padronização das legendas, a partir da inspeção de Fagan da Entrega 8 | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
 | 22/11/2026 | 1.5 | Troca do revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
-| 29/11/2026 | 1.6 | Correção da tabela do histórico, que estava partida por uma linha em branco | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
-| 30/11/2026 | 1.7 | Inclusão dos links para os tempos dos vídeos | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
+| 29/11/2026 | 1.6 | Correção da tabela do histórico, que estava partida por uma linha em branco | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.7 | Inclusão dos links para os tempos dos vídeos | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.8 | Fotos das fontes passadas para o formato recolhível (botão que abre a imagem), padrão das abas | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.9 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.10 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
 
 Fonte: registro desta versão (2026).
 
@@ -59,11 +62,11 @@ O vídeo de apresentação específica da Entrega 7 ainda precisa ser vinculado.
 
 Organizei o relato conforme Barbosa et al. (2021, seção 11.7.5, p. 263, e seção 12.2.1, p. 288-290). Na Figura 1, apresento o trecho usado como referência para a análise e o relato do teste de usabilidade.
 
-**Figura 1 – Medições, interpretação e estrutura do relato de usabilidade**
+??? quote "Figura 1 – Medições, interpretação e estrutura do relato de usabilidade"
 
-[![Medições, interpretação e estrutura do relato de usabilidade](imagens/relato-p289.jpg)](imagens/relato-p289.jpg)
+    [![Medições, interpretação e estrutura do relato de usabilidade](imagens/relato-p289.jpg)](imagens/relato-p289.jpg)
 
-Fonte: Barbosa et al. (2021), p. 289. Trecho do livro que usei como referência.
+    Fonte: Barbosa et al. (2021), p. 289. Trecho do livro que usei como referência.
 
 Meu objetivo foi observar se as participantes encontravam o serviço, escolhiam local, data e horário, compreendiam a disponibilidade e reconheciam a confirmação. Usei o [protótipo no Figma](prototipo.md), com dados simulados, observação da interação e verbalização dos pensamentos. Conduzi as três entrevistas e pedi que as participantes comentassem o que entendiam durante a navegação.
 
@@ -134,6 +137,8 @@ Fonte: minha interpretação das entrevistas, orientada por Barbosa et al. (2021
 ## 4. Achados, limitações e prioridades {#problemas}
 
 Não identifiquei nas falas analisadas um impedimento de interface relatado como bloqueador da conclusão. Diferenciei os indícios positivos das limitações de avaliação e das recomendações que ainda precisam ser testadas. Não registrei uma recomendação minha como se tivesse sido solicitada pelas participantes.
+
+A Tabela 7 reúne os achados e os encaminhamentos.
 
 **Tabela 7 – Achados e encaminhamentos**
 
@@ -233,3 +238,9 @@ Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado pa
 Em 29/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para juntar a tabela do histórico de versões, que aparecia partida em duas por uma linha em branco, sem alterar o conteúdo. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
 
 Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir os links da tabela de tempos de cada vídeo, sem alterar o conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para juntar cada foto de fonte e a sua legenda em um bloco recolhível, sem alterar o texto, as imagens ou as citações. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para preencher os campos de revisor que estavam por verificar com o nome sorteado entre Alexandre Vilar e João Vitor, marcado como “revisão pendente”; nenhuma revisão foi registrada como feita. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

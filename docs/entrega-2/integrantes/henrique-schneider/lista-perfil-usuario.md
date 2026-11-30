@@ -8,7 +8,7 @@
 | --- | --- | --- | --- |
 | Alexandre Vilar Valadares Fonsêca | Não se aplica (atividade individual) | — | — |
 | Gabriel Robson Nunes Neiva da Silva (ex-integrante) | Não se aplica (atividade individual) | — | — |
-| Henrique Schneider Fernandes da Rosa | Elaboração da lista, com a fonte e a foto de cada item, e aplicação a o perfil de usuário de Henrique Schneider | [Lista de Verificação – Perfil de Usuário](lista-perfil-usuario.md) | — |
+| Henrique Schneider Fernandes da Rosa | Elaboração da lista, com a fonte e a foto de cada item, e aplicação ao perfil de usuário de Henrique Schneider | [Lista de Verificação – Perfil de Usuário](lista-perfil-usuario.md) | — |
 | João Vitor Tavares de Sá Lima | Não se aplica (atividade individual) | — | — |
 
 Fonte: elaborado pelo autor (2026).
@@ -19,7 +19,10 @@ Fonte: elaborado pelo autor (2026).
 
 | Data | Versão | Descrição | Autor(es) | Revisor(es) |
 | --- | --- | --- | --- | --- |
-| 30/11/2026 | 1.0 | Elaboração da lista, depois do prazo da atividade, e aplicação ao artefato indicado | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
+| 30/11/2026 | 1.0 | Elaboração da lista, depois do prazo da atividade, e aplicação ao artefato indicado | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 1.1 | Correção de concordância (“ao”, “à” e “às”) na tabela de contribuição, na frase de abertura da Seção 3 e no título da Tabela 3 | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 1.2 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 1.3 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
 
 Fonte: elaborado pelo autor (2026).
 
@@ -40,7 +43,7 @@ Cada item é uma pergunta autocontida, respondida com **Conforme**, **Não confo
 
 O perfil descreve em detalhe as características dos usuários cujos objetivos o sistema deve apoiar?
 
-**Fonte:** Barbosa e Silva (2010, cap. 6, seç. 6.1, p. 174).
+**Fonte:** Barbosa e Silva (2010, cap. 6, seç. 6.1, p. 174). Trecho na Figura 1.
 
 ??? quote "Figura 1 – Trecho que fundamenta o item 1"
 
@@ -53,7 +56,7 @@ O perfil descreve em detalhe as características dos usuários cujos objetivos o
 
 As características de interesse foram coletadas por um estudo declarado, como entrevistas ou questionários?
 
-**Fonte:** Barbosa e Silva (2010, cap. 6, seç. 6.1, p. 174).
+**Fonte:** Barbosa e Silva (2010, cap. 6, seç. 6.1, p. 174). Trecho na Figura 2.
 
 ??? quote "Figura 2 – Trecho que fundamenta o item 2"
 
@@ -66,7 +69,7 @@ As características de interesse foram coletadas por um estudo declarado, como e
 
 Os valores foram agrupados em faixas, com a proporção de usuários em cada perfil?
 
-**Fonte:** Barbosa e Silva (2010, cap. 6, seç. 6.1, p. 174).
+**Fonte:** Barbosa e Silva (2010, cap. 6, seç. 6.1, p. 174). Trechos nas Figuras 3 e 4.
 
 ??? quote "Figura 3 – Trecho que fundamenta o item 3"
 
@@ -85,7 +88,7 @@ Os valores foram agrupados em faixas, com a proporção de usuários em cada per
 
 O documento indica que o perfil é revisado à medida que chegam dados, partindo de uma ideia inicial?
 
-**Fonte:** Barbosa e Silva (2010, cap. 6, seç. 6.1, p. 175).
+**Fonte:** Barbosa e Silva (2010, cap. 6, seç. 6.1, p. 175). Trecho na Figura 5.
 
 ??? quote "Figura 5 – Trecho que fundamenta o item 4"
 
@@ -98,7 +101,7 @@ O documento indica que o perfil é revisado à medida que chegam dados, partindo
 
 O perfil reúne dados sobre o usuário, sobre a relação com a tecnologia, sobre o domínio e sobre as tarefas?
 
-**Fonte:** Barbosa e Silva (2010, cap. 6, seç. 6.1, p. 175).
+**Fonte:** Barbosa e Silva (2010, cap. 6, seç. 6.1, p. 175). Trecho na Figura 6.
 
 ??? quote "Figura 6 – Trecho que fundamenta o item 5"
 
@@ -111,7 +114,7 @@ O perfil reúne dados sobre o usuário, sobre a relação com a tecnologia, sobr
 
 Os usuários foram categorizados por semelhanças, como idade, experiência, atitude ou tarefa primária?
 
-**Fonte:** Barbosa e Silva (2010, cap. 6, seç. 6.1, p. 175).
+**Fonte:** Barbosa e Silva (2010, cap. 6, seç. 6.1, p. 175). Trecho na Figura 7.
 
 ??? quote "Figura 7 – Trecho que fundamenta o item 6"
 
@@ -124,7 +127,7 @@ Os usuários foram categorizados por semelhanças, como idade, experiência, ati
 
 Estão registrados os dados demográficos, a educação e os idiomas ou jargões dos usuários?
 
-**Fonte:** Barbosa e Silva (2010), slides do cap. 5, slide 3.
+**Fonte:** Barbosa e Silva (2010), slides do cap. 5, slide 3. Trecho na Figura 8.
 
 ??? quote "Figura 8 – Trecho que fundamenta o item 7"
 
@@ -137,7 +140,7 @@ Estão registrados os dados demográficos, a educação e os idiomas ou jargões
 
 A coleta de dados prevê anonimato, permissão de gravação, consentimento e direito de desistir?
 
-**Fonte:** Barbosa e Silva (2010), slides do cap. 5, slide 12.
+**Fonte:** Barbosa e Silva (2010), slides do cap. 5, slide 12. Trecho na Figura 9.
 
 ??? quote "Figura 9 – Trecho que fundamenta o item 8"
 
@@ -147,9 +150,9 @@ A coleta de dados prevê anonimato, permissão de gravação, consentimento e di
 
 ## 3. Aplicação da lista
 
-A Tabela 3 aplica a lista a [ao perfil de usuário individual](../../../entrega-2/integrantes/henrique-schneider/perfil-usuario.md). 
+A Tabela 3 aplica a lista [ao perfil de usuário individual](../../../entrega-2/integrantes/henrique-schneider/perfil-usuario.md). 
 
-**Tabela 3 – Aplicação da lista a o perfil de usuário de Henrique Schneider**
+**Tabela 3 – Aplicação da lista ao perfil de usuário de Henrique Schneider**
 
 | Item | Avaliação | Evidência ou problema |
 | :---: | :---: | --- |
@@ -173,3 +176,9 @@ BARBOSA, Simone Diniz Junqueira; SILVA, Bruno Santana da. *Interação Humano-Co
 ## Agradecimentos e uso de IA generativa
 
 Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para localizar os trechos nos materiais da disciplina, recortar as fotos, redigir os itens e preencher a aplicação, a serem conferidos pelo autor. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para localizar e corrigir esse erro de concordância, que havia surgido na redação automática da página. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para preencher os campos de revisor que estavam por verificar com o nome sorteado entre Alexandre Vilar e João Vitor, marcado como “revisão pendente”; nenhuma revisão foi registrada como feita. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

@@ -22,6 +22,7 @@ Fonte: elaborado pelo autor (2026).
 | 10/11/2026 | 1.0 | Criação da lista: itens do desenvolvimento do projeto com autoavaliação preliminar, 11 itens de conteúdo propostos com fonte e quadros de registro para a inspeção do próprio grupo e do Grupo +1 | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
 | 22/11/2026 | 1.1 | Atualização da situação do item D6, porque o cronograma executado passou a trazer a Entrega 6 | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
 | 22/11/2026 | 1.2 | Troca do revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões; sinalização dos ex-integrantes na tabela de contribuição | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
+| 30/11/2026 | 1.3 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
 
 Fonte: elaborado pelo autor (2026).
 
@@ -59,6 +60,8 @@ A autoavaliação do Quadro 1 é preliminar: o script confere apenas a presença
 
 Cada item é uma pergunta completa, com a fonte que a justifica. As fontes são as que as páginas da entrega já citam; as páginas e os recortes (fotos) estão nessas páginas, e o recorte de cada item ainda precisa ser reunido aqui, como na lista da Entrega 5.
 
+O Quadro 2 traz os itens de conteúdo propostos para a inspeção.
+
 **Quadro 2 – Itens de conteúdo da Entrega 6**
 
 | Código | Questão | Fonte | Autor do item |
@@ -80,6 +83,8 @@ Fonte: elaborado pelo autor (2026), a partir das fontes citadas nas páginas da 
 ## 4. Registro das inspeções
 
 ### 4.1 Inspeção do próprio grupo
+
+O Quadro 3 registra a inspeção feita pelo próprio grupo.
 
 **Quadro 3 – Registro da inspeção do próprio Grupo 03 (Entrega 6)**
 
@@ -109,3 +114,5 @@ SALES, André Barros de. *Plano de Ensino: Interação Humano Computador (FGA017
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para atualizar a situação do item D6 do Quadro 1, a partir da inspeção de Fagan da Entrega 8. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
 
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para trocar o revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões e sinalizar os ex-integrantes na tabela de contribuição; os revisores foram indicados por Henrique Schneider. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

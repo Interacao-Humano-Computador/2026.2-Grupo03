@@ -26,6 +26,7 @@ Fonte: elaborado pelos autores (2026).
 | 17/10/2026 | 1.3 | Registro das contribuições de Eduardo Ribeiro já documentadas em históricos e na ata da Reunião 01 e revisão das tabelas | Henrique Schneider | Alexandre Vilar |
 | 10/11/2026 | 1.4 | Substituição do revisor genérico ou vazio por Gabriel Robson no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
 | 22/11/2026 | 1.5 | Troca do revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar no histórico de versões; sinalização dos ex-integrantes na tabela de contribuição | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
+| 30/11/2026 | 1.6 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
 
 Fonte: elaborado pelos autores (2026).
 
@@ -91,6 +92,8 @@ SALES, André Barros de. *Plano de Ensino: Interação Humano Computador (FGA017
 
 ### Declaração de uso de inteligência artificial generativa na Entrega 2
 
+A Tabela 6 registra o uso de IA generativa nesta entrega.
+
 **Tabela 6 – Utilização de IA generativa na Entrega 2**
 
 | Ferramenta de IA Utilizada | Vantagens Identificadas | Desvantagens / Cuidados Tomados |
@@ -106,3 +109,5 @@ O Claude (Anthropic) foi utilizado, a pedido de Henrique Schneider, em 15/10/202
 Em 10/11/2026 e 15/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para substituir, no histórico de versões, o revisor genérico ou vazio por Gabriel Robson, indicado por Henrique Schneider como revisor, sem alterar o conteúdo da página.
 
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para trocar o revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar no histórico de versões e sinalizar os ex-integrantes na tabela de contribuição; os revisores foram indicados por Henrique Schneider. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

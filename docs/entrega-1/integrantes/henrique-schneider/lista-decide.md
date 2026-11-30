@@ -8,7 +8,7 @@
 | --- | --- | --- | --- |
 | Alexandre Vilar Valadares Fonsêca | Não se aplica (atividade individual) | — | — |
 | Gabriel Robson Nunes Neiva da Silva (ex-integrante) | Não se aplica (atividade individual) | — | — |
-| Henrique Schneider Fernandes da Rosa | Elaboração da lista, com a fonte e a foto de cada item, e aplicação a o planejamento da avaliação do papel | [Lista de Verificação – Planejamento com o DECIDE](lista-decide.md) | — |
+| Henrique Schneider Fernandes da Rosa | Elaboração da lista, com a fonte e a foto de cada item, e aplicação ao planejamento da avaliação do papel | [Lista de Verificação – Planejamento com o DECIDE](lista-decide.md) | — |
 | João Vitor Tavares de Sá Lima | Não se aplica (atividade individual) | — | — |
 
 Fonte: elaborado pelo autor (2026).
@@ -19,7 +19,10 @@ Fonte: elaborado pelo autor (2026).
 
 | Data | Versão | Descrição | Autor(es) | Revisor(es) |
 | --- | --- | --- | --- | --- |
-| 30/11/2026 | 1.0 | Elaboração da lista, depois do prazo da atividade, e aplicação ao artefato indicado | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
+| 30/11/2026 | 1.0 | Elaboração da lista, depois do prazo da atividade, e aplicação ao artefato indicado | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.1 | Correção de concordância (“ao”, “à” e “às”) na tabela de contribuição, na frase de abertura da Seção 3 e no título da Tabela 3 | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.2 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.3 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
 
 Fonte: elaborado pelo autor (2026).
 
@@ -40,7 +43,7 @@ Cada item é uma pergunta autocontida, respondida com **Conforme**, **Não confo
 
 Os objetivos da avaliação partem de requisições, reclamações ou comportamentos dos stakeholders registrados no próprio planejamento?
 
-**Fonte:** Barbosa et al. (2021, cap. 11, seç. 11.7.2, p. 274).
+**Fonte:** Barbosa et al. (2021, cap. 11, seç. 11.7.2, p. 274). Trecho na Figura 1.
 
 ??? quote "Figura 1 – Trecho que fundamenta o item 1"
 
@@ -53,7 +56,7 @@ Os objetivos da avaliação partem de requisições, reclamações ou comportame
 
 Cada objetivo foi detalhado em questões específicas que a avaliação deverá responder?
 
-**Fonte:** Barbosa et al. (2021, cap. 11, seç. 11.7.2, p. 274).
+**Fonte:** Barbosa et al. (2021, cap. 11, seç. 11.7.2, p. 274). Trecho na Figura 2.
 
 ??? quote "Figura 2 – Trecho que fundamenta o item 2"
 
@@ -66,7 +69,7 @@ Cada objetivo foi detalhado em questões específicas que a avaliação deverá 
 
 O planejamento delimita o escopo, indicando partes da interface, tarefas e perfis de usuário avaliados?
 
-**Fonte:** Barbosa et al. (2021, cap. 11, seç. 11.7.2, p. 274).
+**Fonte:** Barbosa et al. (2021, cap. 11, seç. 11.7.2, p. 274). Trecho na Figura 3.
 
 ??? quote "Figura 3 – Trecho que fundamenta o item 3"
 
@@ -79,7 +82,7 @@ O planejamento delimita o escopo, indicando partes da interface, tarefas e perfi
 
 A escolha do método é justificada pelos objetivos, pelos recursos e pelo acesso aos usuários?
 
-**Fonte:** Barbosa et al. (2021, cap. 11, seç. 11.7.2, p. 274).
+**Fonte:** Barbosa et al. (2021, cap. 11, seç. 11.7.2, p. 274). Trecho na Figura 4.
 
 ??? quote "Figura 4 – Trecho que fundamenta o item 4"
 
@@ -92,7 +95,7 @@ A escolha do método é justificada pelos objetivos, pelos recursos e pelo acess
 
 O perfil e o número de participantes foram definidos a partir dos perfis de usuários, dos objetivos e do escopo?
 
-**Fonte:** Barbosa et al. (2021, cap. 11, seç. 11.7.2, p. 274).
+**Fonte:** Barbosa et al. (2021, cap. 11, seç. 11.7.2, p. 274). Trecho na Figura 5.
 
 ??? quote "Figura 5 – Trecho que fundamenta o item 5"
 
@@ -105,7 +108,7 @@ O perfil e o número de participantes foram definidos a partir dos perfis de usu
 
 Pessoal, recursos e equipamentos necessários foram alocados, com treinamento quando o avaliador não conhece o método?
 
-**Fonte:** Barbosa et al. (2021, cap. 11, seç. 11.7.2, p. 275).
+**Fonte:** Barbosa et al. (2021, cap. 11, seç. 11.7.2, p. 275). Trecho na Figura 6.
 
 ??? quote "Figura 6 – Trecho que fundamenta o item 6"
 
@@ -118,7 +121,7 @@ Pessoal, recursos e equipamentos necessários foram alocados, com treinamento qu
 
 O material de apoio inclui termo de consentimento, perguntas antes e depois do teste, cenários de tarefa e folha de observação?
 
-**Fonte:** Barbosa et al. (2021, cap. 11, seç. 11.7.2, p. 275).
+**Fonte:** Barbosa et al. (2021, cap. 11, seç. 11.7.2, p. 275). Trecho na Figura 7.
 
 ??? quote "Figura 7 – Trecho que fundamenta o item 7"
 
@@ -131,7 +134,7 @@ O material de apoio inclui termo de consentimento, perguntas antes e depois do t
 
 O planejamento garante que todos os participantes recebam o mesmo material, as mesmas informações e as mesmas orientações?
 
-**Fonte:** Barbosa et al. (2021, cap. 11, seç. 11.7.2, p. 275).
+**Fonte:** Barbosa et al. (2021, cap. 11, seç. 11.7.2, p. 275). Trecho na Figura 8.
 
 ??? quote "Figura 8 – Trecho que fundamenta o item 8"
 
@@ -144,7 +147,7 @@ O planejamento garante que todos os participantes recebam o mesmo material, as m
 
 O tempo previsto para cada tarefa não passa de 20 minutos e a sessão cabe em cerca de uma hora?
 
-**Fonte:** Barbosa et al. (2021, cap. 11, seç. 11.7.2, p. 275).
+**Fonte:** Barbosa et al. (2021, cap. 11, seç. 11.7.2, p. 275). Trecho na Figura 9.
 
 ??? quote "Figura 9 – Trecho que fundamenta o item 9"
 
@@ -157,7 +160,7 @@ O tempo previsto para cada tarefa não passa de 20 minutos e a sessão cabe em c
 
 O planejamento prevê que o ambiente, o hardware e o software estejam prontos antes de receber cada participante?
 
-**Fonte:** Barbosa et al. (2021, cap. 11, seç. 11.7.2, p. 275).
+**Fonte:** Barbosa et al. (2021, cap. 11, seç. 11.7.2, p. 275). Trecho na Figura 10.
 
 ??? quote "Figura 10 – Trecho que fundamenta o item 10"
 
@@ -170,7 +173,7 @@ O planejamento prevê que o ambiente, o hardware e o software estejam prontos an
 
 O planejamento percorre as seis atividades do DECIDE: objetivos, perguntas, método, questões práticas, ética e avaliação dos dados?
 
-**Fonte:** Barbosa et al. (2021, cap. 11, seç. 11.8, p. 279–280).
+**Fonte:** Barbosa et al. (2021, cap. 11, seç. 11.8, p. 279–280). Trecho na Figura 11.
 
 ??? quote "Figura 11 – Trecho que fundamenta o item 11"
 
@@ -180,9 +183,9 @@ O planejamento percorre as seis atividades do DECIDE: objetivos, perguntas, mét
 
 ## 3. Aplicação da lista
 
-A Tabela 3 aplica a lista a [ao planejamento da avaliação do protótipo de papel](../../../entrega-6/integrantes/henrique-schneider/planejamento-papel.md). 
+A Tabela 3 aplica a lista [ao planejamento da avaliação do protótipo de papel](../../../entrega-6/integrantes/henrique-schneider/planejamento-papel.md). 
 
-**Tabela 3 – Aplicação da lista a o planejamento da avaliação do papel**
+**Tabela 3 – Aplicação da lista ao planejamento da avaliação do papel**
 
 | Item | Avaliação | Evidência ou problema |
 | :---: | :---: | --- |
@@ -207,3 +210,9 @@ BARBOSA, Simone Diniz Junqueira; SILVA, Bruno Santana da; SILVEIRA, Milene Selba
 ## Agradecimentos e uso de IA generativa
 
 Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para localizar os trechos nos materiais da disciplina, recortar as fotos, redigir os itens e preencher a aplicação, a serem conferidos pelo autor. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para localizar e corrigir esse erro de concordância, que havia surgido na redação automática da página. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para preencher os campos de revisor que estavam por verificar com o nome sorteado entre Alexandre Vilar e João Vitor, marcado como “revisão pendente”; nenhuma revisão foi registrada como feita. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

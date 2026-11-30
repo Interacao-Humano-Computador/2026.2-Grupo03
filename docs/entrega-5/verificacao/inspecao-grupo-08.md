@@ -32,7 +32,10 @@ Fonte: Elaborado pelos autores (2026).
 | 26/10/2026 | 1.0 | Criação da lista de verificação da Entrega 5 e registro dos resultados da inspeção do Grupo 08: respostas, evidências (minutos da gravação e links), versão, data e hora de cada item e fundamentação com foto das fontes. | Henrique Schneider | **Alexandre Vilar** |
 | 22/11/2026 | 1.1 | Padronização das legendas e fontes (sem HTML), do nome da introdução e da ordem das seções finais (Referências antes de Agradecimentos), a partir da inspeção de Fagan da Entrega 8 | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
 | 22/11/2026 | 1.2 | Troca do revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões; sinalização dos ex-integrantes na tabela de contribuição | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
-| 29/11/2026 | 1.3 | Correção da tabela do histórico, que estava partida por uma linha em branco | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
+| 29/11/2026 | 1.3 | Correção da tabela do histórico, que estava partida por uma linha em branco | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 1.4 | Fotos das fontes passadas para o formato recolhível (botão que abre a imagem), padrão das abas | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 1.5 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 1.6 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
 
 Fonte: Elaborado pelos autores (2026).
 
@@ -141,102 +144,113 @@ As figuras abaixo valem para as duas listas. As Figuras 1 a 5 mostram a origem d
 
 ### 2.1 Itens do Plano de Ensino e do relato (D, R e P)
 
-**Figura 1 – Itens 1 a 6 do desenvolvimento do projeto na lista de verificação do Plano de Ensino**
-{: #figura-1 }
+<a id="figura-1"></a>
 
-![Figura 1: Itens 1 a 6 do desenvolvimento do projeto na lista de verificação do Plano de Ensino](imagens/inspecao-g08-plano-ensino-p8-itens-d1-d6.png){ width="600" }
+??? quote "Figura 1 – Itens 1 a 6 do desenvolvimento do projeto na lista de verificação do Plano de Ensino"
 
-Fonte: Sales (2026), Plano de Ensino, p. 8.
+    ![Figura 1: Itens 1 a 6 do desenvolvimento do projeto na lista de verificação do Plano de Ensino](imagens/inspecao-g08-plano-ensino-p8-itens-d1-d6.png){ width="600" }
 
-**Figura 2 – Itens 7 a 11 do desenvolvimento do projeto**
-{: #figura-2 }
+    Fonte: Sales (2026), Plano de Ensino, p. 8.
 
-![Figura 2: Itens 7 a 11 do desenvolvimento do projeto](imagens/inspecao-g08-plano-ensino-p9-itens-d7-d11.png){ width="600" }
+<a id="figura-2"></a>
 
-Fonte: Sales (2026), Plano de Ensino, p. 9.
+??? quote "Figura 2 – Itens 7 a 11 do desenvolvimento do projeto"
+
+    ![Figura 2: Itens 7 a 11 do desenvolvimento do projeto](imagens/inspecao-g08-plano-ensino-p9-itens-d7-d11.png){ width="600" }
+
+    Fonte: Sales (2026), Plano de Ensino, p. 9.
 
 **R1 a R7 — Relato dos resultados consolidados.** Os avaliadores devem relatar os resultados consolidados, “que costumam incluir: os objetivos e escopo da avaliação; a forma como a avaliação foi realizada (método de avaliação empregado); o número e o perfil de usuários e avaliadores que participaram da avaliação; um sumário dos dados coletados, incluindo tabelas e gráficos; um relato da interpretação e análise dos dados; uma lista dos problemas encontrados; um planejamento para o reprojeto do sistema” (Barbosa e Silva, 2010, cap. 9, seç. 9.7.5, p. 312, último parágrafo).
 
-**Figura 3 – Itens que o relato dos resultados consolidados costuma incluir**
-{: #figura-3 }
+<a id="figura-3"></a>
 
-![Figura 3: Itens que o relato dos resultados consolidados costuma incluir](imagens/c01-barbosa-silva-2010-p312-relato.png){ width="600" }
+??? quote "Figura 3 – Itens que o relato dos resultados consolidados costuma incluir"
 
-Fonte: Barbosa e Silva (2010), cap. 9, seç. 9.7.5, p. 312.
+    ![Figura 3: Itens que o relato dos resultados consolidados costuma incluir](imagens/c01-barbosa-silva-2010-p312-relato.png){ width="600" }
 
-**Figura 4 – Início da lista de verificação da Apresentação 4, com o item 2 (Framework DECIDE)**
-{: #figura-4 }
+    Fonte: Barbosa e Silva (2010), cap. 9, seç. 9.7.5, p. 312.
 
-![Figura 4: Início da lista de verificação da Apresentação 4, com o item 2 (Framework DECIDE)](imagens/inspecao-g08-plano-ensino-p12-item-2.png){ width="600" }
+<a id="figura-4"></a>
 
-Fonte: Sales (2026), Plano de Ensino, p. 12.
+??? quote "Figura 4 – Início da lista de verificação da Apresentação 4, com o item 2 (Framework DECIDE)"
 
-**Figura 5 – Itens 3 a 13 do conteúdo da disciplina da Apresentação 4**
-{: #figura-5 }
+    ![Figura 4: Início da lista de verificação da Apresentação 4, com o item 2 (Framework DECIDE)](imagens/inspecao-g08-plano-ensino-p12-item-2.png){ width="600" }
 
-![Figura 5: Itens 3 a 13 do conteúdo da disciplina da Apresentação 4](imagens/inspecao-g08-plano-ensino-p13-itens-3-13.png){ width="600" }
+    Fonte: Sales (2026), Plano de Ensino, p. 12.
 
-Fonte: Sales (2026), Plano de Ensino, p. 13.
+<a id="figura-5"></a>
+
+??? quote "Figura 5 – Itens 3 a 13 do conteúdo da disciplina da Apresentação 4"
+
+    ![Figura 5: Itens 3 a 13 do conteúdo da disciplina da Apresentação 4](imagens/inspecao-g08-plano-ensino-p13-itens-3-13.png){ width="600" }
+
+    Fonte: Sales (2026), Plano de Ensino, p. 13.
 
 ### 2.2 Itens adicionais (N1 a N5) e teste piloto
 
 **N1 — Tarefas da preparação (autor: Alexandre Vilar Valadares Fonsêca).** A Tabela 10.7 lista, na atividade de Preparação: “definir tarefas para os participantes executarem”; “definir o perfil dos participantes e recrutá-los”; “criar protótipos em papel da interface para executar as tarefas”; “executar um teste-piloto” (Barbosa e Silva, 2010, cap. 10, seç. 10.2.3, p. 359, Tabela 10.7).
 
-**Figura 6 – Tabela 10.7, com as atividades do método de prototipação em papel**
-{: #figura-6 }
+<a id="figura-6"></a>
 
-![Figura 6: Tabela 10.7, com as atividades do método de prototipação em papel](imagens/c11-barbosa-silva-2010-p359-tabela-10-7.png){ width="600" }
+??? quote "Figura 6 – Tabela 10.7, com as atividades do método de prototipação em papel"
 
-Fonte: Barbosa e Silva (2010), cap. 10, p. 359.
+    ![Figura 6: Tabela 10.7, com as atividades do método de prototipação em papel](imagens/c11-barbosa-silva-2010-p359-tabela-10-7.png){ width="600" }
+
+    Fonte: Barbosa e Silva (2010), cap. 10, p. 359.
 
 **N2 — Partes da interface que se modificam (autor: Henrique Schneider Fernandes da Rosa).** “Além das telas estáticas, o avaliador também deve preparar outros pedaços de papel com partes da interface que se modificam durante a interação, como menus, dicas sobre elementos de interface, itens de alguma lista, resultados de busca e diálogos, por exemplo. O que for possível prever deve ser preparado antes das simulações de uso.” (Barbosa e Silva, 2010, cap. 10, seç. 10.2.3, p. 358, 3º parágrafo).
 
-**Figura 7 – Preparação dos protótipos em papel, com telas estáticas e peças para as partes que mudam**
-{: #figura-7 }
+<a id="figura-7"></a>
 
-![Figura 7: Preparação dos protótipos em papel, com telas estáticas e peças para as partes que mudam](imagens/c12-barbosa-silva-2010-p358-preparacao.png){ width="600" }
+??? quote "Figura 7 – Preparação dos protótipos em papel, com telas estáticas e peças para as partes que mudam"
 
-Fonte: Barbosa e Silva (2010), cap. 10, p. 358.
+    ![Figura 7: Preparação dos protótipos em papel, com telas estáticas e peças para as partes que mudam](imagens/c12-barbosa-silva-2010-p358-preparacao.png){ width="600" }
+
+    Fonte: Barbosa e Silva (2010), cap. 10, p. 358.
 
 **N3 — Papéis dos avaliadores (autor: Gabriel Robson).** “A coleta de dados (veja Seção 9.7.3) na prototipação em papel deve ser realizada por pelo menos dois avaliadores: um responsável por simular o comportamento do sistema e outro por observar a experiência de uso.” O responsável pela simulação modifica a interface “sem, no entanto, fornecer explicações ou orientações para o usuário. Tudo o que for necessário informar ao usuário deve estar representado na interface do sistema.” (Barbosa e Silva, 2010, cap. 10, seç. 10.2.3, p. 360, 2º parágrafo).
 
-**Figura 8 – Papéis do avaliador que simula o sistema e do avaliador que observa**
-{: #figura-8 }
+<a id="figura-8"></a>
 
-![Figura 8: Papéis do avaliador que simula o sistema e do avaliador que observa](imagens/c13-barbosa-silva-2010-p360-avaliadores.png){ width="600" }
+??? quote "Figura 8 – Papéis do avaliador que simula o sistema e do avaliador que observa"
 
-Fonte: Barbosa e Silva (2010), cap. 10, p. 360.
+    ![Figura 8: Papéis do avaliador que simula o sistema e do avaliador que observa](imagens/c13-barbosa-silva-2010-p360-avaliadores.png){ width="600" }
+
+    Fonte: Barbosa e Silva (2010), cap. 10, p. 360.
 
 **N4 — Anotações do observador (autor: João Vitor Tavares de Sá Lima).** “Durante a simulação da interação, o observador deve ficar atento a diversos aspectos: partes da interface que funcionaram bem e que funcionaram mal, quais tarefas foram concluídas com sucesso, quais erros foram cometidos, quais comentários foram feitos e quaisquer outros dados que lhe auxiliem a apreciar a qualidade da interface.” (Barbosa e Silva, 2010, cap. 10, seç. 10.2.3, p. 360, último parágrafo). Depois das tarefas, “os avaliadores podem realizar uma entrevista pós-teste para colher a opinião do participante sobre o protótipo da interface e sugestões de melhorias” (idem, p. 361, 1º parágrafo).
 
-**Figura 9 – Aspectos que o observador deve anotar durante a simulação e entrevista pós-teste**
-{: #figura-9 }
+<a id="figura-9"></a>
 
-![Figura 9: Aspectos que o observador deve anotar durante a simulação e entrevista pós-teste](imagens/inspecao-g08-barbosa-silva-2010-p360-361-observador.png){ width="600" }
+??? quote "Figura 9 – Aspectos que o observador deve anotar durante a simulação e entrevista pós-teste"
 
-Fonte: Barbosa e Silva (2010), cap. 10, pp. 360–361.
+    ![Figura 9: Aspectos que o observador deve anotar durante a simulação e entrevista pós-teste](imagens/inspecao-g08-barbosa-silva-2010-p360-361-observador.png){ width="600" }
+
+    Fonte: Barbosa e Silva (2010), cap. 10, pp. 360–361.
 
 **N5 — Relato dos resultados da prototipação em papel (autor: Henrique Schneider Fernandes da Rosa).** “No relato dos resultados, os avaliadores devem comunicar aos interessados”, entre outros itens, “uma lista de problemas de usabilidade corrigidos durante os ciclos de avaliação e reprojeto, indicando: local onde ocorreu; fatores de usabilidade prejudicados; descrição e justificativa do problema; correção realizada no protótipo em papel; indicação se o problema voltou a ocorrer depois da correção” (Barbosa e Silva, 2010, cap. 10, seç. 10.2.3, p. 361, último parágrafo) e “uma lista dos problemas de usabilidade ainda não corrigidos, indicando: local onde ocorreu; fatores de usabilidade prejudicados; descrição e justificativa do problema; prioridade para correção; sugestões de correção” (idem, p. 362).
 
-**Figura 10 – Lista do que o relato da prototipação em papel deve comunicar, com os problemas corrigidos e os ainda não corrigidos**
-{: #figura-10 }
+<a id="figura-10"></a>
 
-![Figura 10: Lista do que o relato da prototipação em papel deve comunicar, com os problemas corrigidos e os ainda não corrigidos](imagens/c19-barbosa-silva-2010-p361-relato.png){ width="600" }
+??? quote "Figura 10 – Lista do que o relato da prototipação em papel deve comunicar, com os problemas corrigidos e os ainda não corrigidos"
 
-![Figura 10: Lista do que o relato da prototipação em papel deve comunicar, com os problemas corrigidos e os ainda não corrigidos](imagens/c20-barbosa-silva-2010-p361-corrigidos.png){ width="600" }
+    ![Figura 10: Lista do que o relato da prototipação em papel deve comunicar, com os problemas corrigidos e os ainda não corrigidos](imagens/c19-barbosa-silva-2010-p361-relato.png){ width="600" }
 
-![Figura 10: Lista do que o relato da prototipação em papel deve comunicar, com os problemas corrigidos e os ainda não corrigidos](imagens/c21-barbosa-silva-2010-p362-nao-corrigidos.png){ width="600" }
+    ![Figura 10: Lista do que o relato da prototipação em papel deve comunicar, com os problemas corrigidos e os ainda não corrigidos](imagens/c20-barbosa-silva-2010-p361-corrigidos.png){ width="600" }
 
-Fonte: Barbosa e Silva (2010), cap. 10, pp. 361–362.
+    ![Figura 10: Lista do que o relato da prototipação em papel deve comunicar, com os problemas corrigidos e os ainda não corrigidos](imagens/c21-barbosa-silva-2010-p362-nao-corrigidos.png){ width="600" }
+
+    Fonte: Barbosa e Silva (2010), cap. 10, pp. 361–362.
 
 **Teste piloto (apoio aos itens P11, P12 e R8).** “Os dados do teste-piloto devem ser descartados, pois podem estar contaminados por problemas que ocorreram durante o piloto ou não serem compatíveis ou válidos considerando o planejamento revisado da avaliação.” (Barbosa e Silva, 2010, cap. 9, seç. 9.7.2, p. 307).
 
-**Figura 11 – Definição do teste-piloto e descarte dos seus dados**
-{: #figura-11 }
+<a id="figura-11"></a>
 
-![Figura 11: Definição do teste-piloto e descarte dos seus dados](imagens/c06-barbosa-silva-2010-p307-piloto.png){ width="600" }
+??? quote "Figura 11 – Definição do teste-piloto e descarte dos seus dados"
 
-Fonte: Barbosa e Silva (2010), cap. 9, p. 307.
+    ![Figura 11: Definição do teste-piloto e descarte dos seus dados](imagens/c06-barbosa-silva-2010-p307-piloto.png){ width="600" }
+
+    Fonte: Barbosa e Silva (2010), cap. 9, p. 307.
 
 ---
 
@@ -254,6 +268,8 @@ Agradecemos ao Prof. Dr. André Barros de Sales, docente da disciplina Interaç�
 
 ### Registro de ferramentas utilizadas
 
+A Tabela 7 registra as ferramentas utilizadas.
+
 **Tabela 7 – Registro de ferramentas utilizadas**
 
 | Ferramenta | Tipo | Uso no projeto |
@@ -268,6 +284,8 @@ Fonte: Elaborado pelos autores (2026).
 ### Uso de Inteligência Artificial Generativa
 
 A IA generativa foi usada exclusivamente como auxílio, conforme o Código de Conduta da SBC citado no Plano de Ensino (SALES, 2026, p. 3). As respostas (Sim, Não ou Incompleto) foram dadas pelo inspetor durante a gravação; cada autor deve revisar e aprovar o seu item.
+
+A Tabela 8 detalha o uso de IA generativa em cada etapa.
 
 **Tabela 8 – Uso de IA generativa por etapa**
 
@@ -288,3 +306,9 @@ Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado pa
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para trocar o revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões e sinalizar os ex-integrantes na tabela de contribuição; os revisores foram indicados por Henrique Schneider. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
 
 Em 29/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para juntar a tabela do histórico de versões, que aparecia partida em duas por uma linha em branco, sem alterar o conteúdo. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para juntar cada foto de fonte e a sua legenda em um bloco recolhível, sem alterar o texto, as imagens ou as citações. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para preencher os campos de revisor que estavam por verificar com o nome sorteado entre Alexandre Vilar e João Vitor, marcado como “revisão pendente”; nenhuma revisão foi registrada como feita. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

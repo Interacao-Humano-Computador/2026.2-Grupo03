@@ -20,8 +20,10 @@ Fonte: elaborado pelos autores (2026).
 | Data | Versão | Descrição | Autor(es) | Revisor(es) |
 | --- | --- | --- | --- | --- |
 | 23/11/2026 | 0.1 | Criação da página com as fichas de inspeção da Lista de Inspeção G02 (66 fichas e 1202 julgamentos) | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
-| 29/11/2026 | 0.2 | Inclusão de legenda numerada em cada ficha (Tabelas 5 a 70), de chamada no texto da Seção 3 e de fonte completa nas fichas | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
-| 30/11/2026 | 0.3 | Ocultação de números de matrícula de alunos citados em trechos transcritos, por privacidade | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
+| 29/11/2026 | 0.2 | Inclusão de legenda numerada em cada ficha (Tabelas 5 a 70), de chamada no texto da Seção 3 e de fonte completa nas fichas | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 0.3 | Ocultação de números de matrícula de alunos citados em trechos transcritos, por privacidade | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 0.4 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 0.5 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
 
 Fonte: elaborado pelos autores (2026).
 
@@ -31,6 +33,8 @@ Esta página traz as fichas de inspeção dos artefatos do Grupo 02 (NoFluxoUnB)
 
 ## 2. Resumo
 
+A Tabela 3 conta as avaliações das fichas desta página.
+
 **Tabela 3 – Resumo das avaliações das fichas desta página**
 
 | Fichas | Conforme | Não conforme | A confirmar | Não se aplica |
@@ -38,6 +42,8 @@ Esta página traz as fichas de inspeção dos artefatos do Grupo 02 (NoFluxoUnB)
 | 66 | 446 | 144 | 211 | 401 |
 
 Fonte: elaborado pelos autores (2026).
+
+A Tabela 4 detalha as avaliações por item.
 
 **Tabela 4 – Avaliações por item**
 
@@ -2347,3 +2353,7 @@ SERRANO, Milene; SERRANO, Maurício. *Requisitos*: aula 23: análise, verificaç
 Em 29/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir as legendas numeradas das fichas, a chamada no texto e a fonte completa, sem alterar as avaliações. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
 
 Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para ocultar os números de matrícula que apareciam nos trechos transcritos. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para preencher os campos de revisor que estavam por verificar com o nome sorteado entre Alexandre Vilar e João Vitor, marcado como “revisão pendente”; nenhuma revisão foi registrada como feita. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

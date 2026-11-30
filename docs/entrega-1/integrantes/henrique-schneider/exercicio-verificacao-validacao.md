@@ -19,7 +19,9 @@ Fonte: elaborado pelo autor (2026).
 
 | Data | Versão | Descrição | Autor(es) | Revisor(es) |
 | --- | --- | --- | --- | --- |
-| 30/11/2026 | 1.0 | Elaboração das respostas, depois do prazo da atividade | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
+| 30/11/2026 | 1.0 | Elaboração das respostas, depois do prazo da atividade | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 1.1 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 1.2 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
 
 Fonte: elaborado pelo autor (2026).
 
@@ -37,7 +39,7 @@ Lista de exercícios individual sobre verificação e validação, respondida co
 
 **Resposta:** Não só o código executável: também manuais, modelos criados no desenvolvimento e outros artefatos de software.
 
-**Fonte:** Univesp ([2018]a, 1:04).
+**Fonte:** Univesp ([2018]a, 1:04). Trecho na Figura 1.
 
 ??? quote "Figura 1 – Evidência da resposta à pergunta 1"
 
@@ -51,7 +53,7 @@ Lista de exercícios individual sobre verificação e validação, respondida co
 
 **Resposta:** Na análise estática o software não é executado; ela chega a propriedades que valem para qualquer execução, como numa revisão. Na dinâmica se executa o produto ou a sua especificação, e o teste é a forma mais comum.
 
-**Fonte:** Univesp ([2018]a, 1:22).
+**Fonte:** Univesp ([2018]a, 1:22). Trecho na Figura 2.
 
 ??? quote "Figura 2 – Evidência da resposta à pergunta 2"
 
@@ -65,7 +67,7 @@ Lista de exercícios individual sobre verificação e validação, respondida co
 
 **Resposta:** É o processo que busca garantir que os produtos de trabalho selecionados cumpram os requisitos especificados para eles.
 
-**Fonte:** Univesp ([2018]a, 1:54).
+**Fonte:** Univesp ([2018]a, 1:54). Trecho na Figura 3.
 
 ??? quote "Figura 3 – Evidência da resposta à pergunta 3"
 
@@ -79,7 +81,7 @@ Lista de exercícios individual sobre verificação e validação, respondida co
 
 **Resposta:** Verificação de requisitos com modelos formais (model checking, notações como Z e Event-B), avaliação de arquitetura (como o ATAM), integração contínua, programação em pares, análise estática de código, testes e revisão de documentos, como o manual.
 
-**Fonte:** Univesp ([2018]a, 2:32 a 3:31).
+**Fonte:** Univesp ([2018]a, 2:32 a 3:31). Trecho na Figura 4.
 
 ??? quote "Figura 4 – Evidência da resposta à pergunta 4"
 
@@ -93,7 +95,7 @@ Lista de exercícios individual sobre verificação e validação, respondida co
 
 **Resposta:** Praticamente qualquer artefato, desde que haja requisitos especificados para ele: requisitos de software, condições impostas a uma atividade, e padrões, práticas e convenções.
 
-**Fonte:** Univesp ([2018]a, 2:02 a 2:17).
+**Fonte:** Univesp ([2018]a, 2:02 a 2:17). Trecho na Figura 5.
 
 ??? quote "Figura 5 – Evidência da resposta à pergunta 5"
 
@@ -107,7 +109,7 @@ Lista de exercícios individual sobre verificação e validação, respondida co
 
 **Resposta:** É demonstrar que o produto, ou um componente dele, atende ao uso pretendido quando colocado no ambiente em que será usado, ou seja, se atende às necessidades, o que em geral exige a participação de quem vai usá-lo.
 
-**Fonte:** Univesp ([2018]a, 3:40 a 3:55).
+**Fonte:** Univesp ([2018]a, 3:40 a 3:55). Trecho na Figura 6.
 
 ??? quote "Figura 6 – Evidência da resposta à pergunta 6"
 
@@ -121,7 +123,7 @@ Lista de exercícios individual sobre verificação e validação, respondida co
 
 **Resposta:** É a análise de um produto ou artefato de software à procura de defeitos, usada tanto na garantia da qualidade (atendimento a padrões) quanto na verificação e validação (problemas e omissões em relação ao especificado).
 
-**Fonte:** Univesp ([2018]b, 0:22 a 0:54).
+**Fonte:** Univesp ([2018]b, 0:22 a 0:54). Trecho na Figura 7.
 
 ??? quote "Figura 7 – Evidência da resposta à pergunta 7"
 
@@ -135,7 +137,7 @@ Lista de exercícios individual sobre verificação e validação, respondida co
 
 **Resposta:** As revisões costumam ser estáticas, como a revisão de um modelo, de um código ou de um manual sem executá-los. Um exemplo de revisão dinâmica é a inspeção de usabilidade, que precisa executar o produto.
 
-**Fonte:** Univesp ([2018]b, 0:54 a 1:29).
+**Fonte:** Univesp ([2018]b, 0:54 a 1:29). Trecho na Figura 8.
 
 ??? quote "Figura 8 – Evidência da resposta à pergunta 8"
 
@@ -149,7 +151,7 @@ Lista de exercícios individual sobre verificação e validação, respondida co
 
 **Resposta:** Segundo a norma IEEE 1028 (2008): revisão gerencial, revisão técnica, inspeção, walkthrough e auditoria.
 
-**Fonte:** Univesp ([2018]b, 13:46).
+**Fonte:** Univesp ([2018]b, 13:46). Trecho na Figura 9.
 
 ??? quote "Figura 9 – Evidência da resposta à pergunta 9"
 
@@ -163,7 +165,7 @@ Lista de exercícios individual sobre verificação e validação, respondida co
 
 **Resposta:** A inspeção é um tipo específico de revisão formal, proposto por Fagan na IBM em 1976, pensado para código e aplicável a outros artefatos. Há atividades antes da reunião (planejamento e leitura atenta de cada participante com a lista de verificação), a reunião, em que um leitor que não é o autor conduz a leitura e os defeitos são registrados e classificados, e atividades depois, de correção e acompanhamento.
 
-**Fonte:** Univesp ([2018]b, 14:11 a 16:30).
+**Fonte:** Univesp ([2018]b, 14:11 a 16:30). Trecho na Figura 10.
 
 ??? quote "Figura 10 – Evidência da resposta à pergunta 10"
 
@@ -177,7 +179,7 @@ Lista de exercícios individual sobre verificação e validação, respondida co
 
 **Resposta:** Uso de listas de verificação, classificação dos defeitos encontrados, ênfase na preparação e leitura do artefato por um leitor que não é o autor.
 
-**Fonte:** Univesp ([2018]b, 15:09 a 16:30).
+**Fonte:** Univesp ([2018]b, 15:09 a 16:30). Trecho na Figura 11.
 
 ??? quote "Figura 11 – Evidência da resposta à pergunta 11"
 
@@ -191,7 +193,7 @@ Lista de exercícios individual sobre verificação e validação, respondida co
 
 **Resposta:** Planejamento, visão geral, preparação, inspeção, correção e acompanhamento.
 
-**Fonte:** Serrano e Serrano ([20--], slide 21).
+**Fonte:** Serrano e Serrano ([20--], slide 21). Trecho na Figura 12.
 
 ??? quote "Figura 12 – Evidência da resposta à pergunta 12"
 
@@ -205,7 +207,7 @@ Lista de exercícios individual sobre verificação e validação, respondida co
 
 **Resposta:** Comprovação informal, prototipagem e a estratégia baseada em ponto de vista.
 
-**Fonte:** Serrano e Serrano ([20--], slide 29).
+**Fonte:** Serrano e Serrano ([20--], slide 29). Trecho na Figura 13.
 
 ??? quote "Figura 13 – Evidência da resposta à pergunta 13"
 
@@ -219,7 +221,7 @@ Lista de exercícios individual sobre verificação e validação, respondida co
 
 **Resposta:** Escolho a **inspeção de Fagan** para verificar a [HTA da consulta da pontuação da CNH](../../../entrega-2/integrantes/henrique-schneider/hta.md). Planejamento: separar o artefato, a [lista de verificação de HTA](../../../entrega-2/integrantes/henrique-schneider/lista-hta.md) e um leitor que não seja o autor. Visão geral: explicar a tarefa e o objetivo da inspeção. Preparação: cada participante lê a HTA com a lista e anota defeitos. Inspeção: o leitor percorre o diagrama e a tabela, e os defeitos são classificados (por exemplo, ausência do critério de parada e das medidas de sucesso, itens 6 e 7). Correção: o autor ajusta a HTA. Acompanhamento: um integrante confere as correções e registra a nova versão no histórico.
 
-**Fonte:** Serrano e Serrano ([20--], slide 21).
+**Fonte:** Serrano e Serrano ([20--], slide 21). Trecho na Figura 14.
 
 ??? quote "Figura 14 – Evidência da resposta à pergunta 14"
 
@@ -245,3 +247,7 @@ UNIVESP. *Gerência e qualidade de software*: aula 06: técnica de revisão. Sã
 ## Agradecimentos e uso de IA generativa
 
 Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para ler as transcrições automáticas das videoaulas, capturar os quadros e os slides e redigir as respostas, a serem conferidas pelo autor. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para preencher os campos de revisor que estavam por verificar com o nome sorteado entre Alexandre Vilar e João Vitor, marcado como “revisão pendente”; nenhuma revisão foi registrada como feita. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

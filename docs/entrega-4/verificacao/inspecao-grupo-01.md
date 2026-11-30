@@ -37,7 +37,10 @@ Fonte: Elaborado pelos autores (2026), com base na ata da Reunião 02.
 | 10/11/2026 | 1.5 | Substituição do revisor genérico ou vazio por Gabriel Robson no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
 | 22/11/2026 | 1.6 | Padronização das legendas e fontes (sem HTML), do nome da introdução e da ordem das seções finais (Referências antes de Agradecimentos), a partir da inspeção de Fagan da Entrega 8 | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
 | 22/11/2026 | 1.7 | Troca do revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar no histórico de versões; sinalização dos ex-integrantes na tabela de contribuição | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
-| 29/11/2026 | 1.8 | Correção da tabela do histórico, que estava partida por uma linha em branco | Henrique Schneider Fernandes da Rosa | [VERIFICAR: revisor] |
+| 29/11/2026 | 1.8 | Correção da tabela do histórico, que estava partida por uma linha em branco | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 1.9 | Fotos das fontes passadas para o formato recolhível (botão que abre a imagem), padrão das abas | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 1.10 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 1.11 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
 
 Fonte: Elaborado pelos autores (2026).
 
@@ -84,6 +87,8 @@ Fonte: adaptado de Sales (2026, pp. 8–9).
 
 Avaliar: o próprio grupo e o Grupo -1 (Grupo 1). A numeração segue o Plano de Ensino, que começa no item 2 desta entrega.
 
+A Tabela 4 traz os itens do conteúdo da disciplina.
+
 **Tabela 4 – Itens do conteúdo da disciplina**
 
 | # | Questão — O GitHub Pages possui: | Resposta (Sim / Não / Incompleto) | Evidência (minuto do vídeo ou link) | Versão, data e hora da avaliação |
@@ -116,6 +121,8 @@ Os 7 itens abaixo complementam a lista oficial com critérios adicionais. Cobrem
 * Autor do item N5: João Vitor.
 * Autor dos itens N6 e N7: Gabriel Robson.
 
+A Tabela 5 traz os itens adicionais do grupo inspetor.
+
 **Tabela 5 – Itens adicionais do grupo inspetor**
 
 | # | Questão — O GitHub Pages possui: | Fonte | Resposta (Sim / Não / Incompleto) | Evidência (minuto do vídeo ou link) | Versão, data e hora da avaliação | Autor do Item |
@@ -134,71 +141,79 @@ Fonte: Elaborado por Henrique Schneider, Alexandre Vilar, João Vitor e Gabriel 
 
 **N1 — Elementos de um storyboard.** O slide "Storyboards Should Convey" (vídeo "storyboards.mp4", Scott Klemmer, hci-class.org, aprox. 4:00–5:05) lista: "Setting – People involved, Environment, Task being accomplished"; "Sequence – What steps are involved? What leads someone to use the app? What task is being illustrated?"; "Satisfaction – What motivates people to use this system? What does it enable people to accomplish? What need does the system fill?". Logo depois (aprox. 5:10), o slide "Benefits of Storyboarding" afirma que o storyboard "Helps get all the stakeholders on the same page in terms of the goal".
 
-**Figura 1 – Slide "Storyboards Should Convey", que lista o que um storyboard deve comunicar: Setting (cenário), Sequence (sequência) e Satisfaction (satisfação)**
-{: #figura-1 }
+<a id="figura-1"></a>
 
-![Figura 1: Slide “Storyboards Should Convey”, que lista o que um storyboard deve comunicar: Setting (cenário), Sequence (sequência) e Satisfaction (satisfação)](imagens/figura-1-klemmer-storyboards-should-convey.png){ width="600" }
+??? quote "Figura 1 – Slide 'Storyboards Should Convey', que lista o que um storyboard deve comunicar: Setting (cenário), Sequence (sequência) e Satisfaction (satisfação)"
 
-Fonte: Klemmer ([20--], 4:50, slide "Storyboards Should Convey").
+    ![Figura 1: Slide “Storyboards Should Convey”, que lista o que um storyboard deve comunicar: Setting (cenário), Sequence (sequência) e Satisfaction (satisfação)](imagens/figura-1-klemmer-storyboards-should-convey.png){ width="600" }
 
-**Figura 2 – Slide "Benefits of Storyboarding", com os benefícios do storyboard, entre eles alinhar todos os interessados quanto ao objetivo**
-{: #figura-2 }
+    Fonte: Klemmer ([20--], 4:50, slide "Storyboards Should Convey").
 
-![Figura 2: Slide “Benefits of Storyboarding”, com os benefícios do storyboard, entre eles alinhar todos os interessados quanto ao objetivo](imagens/figura-2-klemmer-benefits-of-storyboarding.png){ width="600" }
+<a id="figura-2"></a>
 
-Fonte: Klemmer ([20--], 5:15, slide "Benefits of Storyboarding").
+??? quote "Figura 2 – Slide 'Benefits of Storyboarding', com os benefícios do storyboard, entre eles alinhar todos os interessados quanto ao objetivo"
+
+    ![Figura 2: Slide “Benefits of Storyboarding”, com os benefícios do storyboard, entre eles alinhar todos os interessados quanto ao objetivo](imagens/figura-2-klemmer-benefits-of-storyboarding.png){ width="600" }
+
+    Fonte: Klemmer ([20--], 5:15, slide "Benefits of Storyboarding").
 
 **N2 — Avaliação formativa.** "Diversos artefatos que representam partes de uma solução de IHC podem servir de insumo para uma avaliação formativa, tais como: cenários de uso, esboços de tela, storyboards, modelagem da interação e protótipos do sistema […]" (Barbosa e Silva, 2010, cap. 9, seç. 9.3, p. 294, 2º parágrafo). "No planejamento da avaliação, o avaliador deve identificar em que momento no processo de desenvolvimento a avaliação será realizada." (idem, 4º parágrafo).
 
-**Figura 3 – Seção 9.3, que define avaliação formativa e cita storyboards como insumo dela**
-{: #figura-3 }
+<a id="figura-3"></a>
 
-![Figura 3: Seção 9.3, que define avaliação formativa e cita storyboards como insumo dela](imagens/figura-3-barbosa-silva-2010-p294.png){ width="500" }
+??? quote "Figura 3 – Seção 9.3, que define avaliação formativa e cita storyboards como insumo dela"
 
-Fonte: Barbosa e Silva (2010, cap. 9, seç. 9.3, p. 294).
+    ![Figura 3: Seção 9.3, que define avaliação formativa e cita storyboards como insumo dela](imagens/figura-3-barbosa-silva-2010-p294.png){ width="500" }
+
+    Fonte: Barbosa e Silva (2010, cap. 9, seç. 9.3, p. 294).
 
 **N3 — Perguntas por objetivo (DECIDE).** "Para cada objetivo definido, o avaliador deve elaborar perguntas específicas a serem respondidas durante [a] avaliação. Essas perguntas são responsáveis por operacionalizar a investigação e o julgamento de valor a serem realizados. Elas devem considerar o perfil dos usuários-alvo e suas atividades." (Barbosa e Silva, 2010, cap. 9, seç. 9.8, p. 313, atividade "E").
 
-**Figura 4 – Atividades do framework DECIDE, com destaque para a atividade "E – Explorar perguntas"**
-{: #figura-4 }
+<a id="figura-4"></a>
 
-![Figura 4: Atividades do framework DECIDE, com destaque para a atividade “E – Explorar perguntas”](imagens/figura-4-barbosa-silva-2010-p313.png){ width="500" }
+??? quote "Figura 4 – Atividades do framework DECIDE, com destaque para a atividade 'E – Explorar perguntas'"
 
-Fonte: Barbosa e Silva (2010, cap. 9, seç. 9.8, p. 313).
+    ![Figura 4: Atividades do framework DECIDE, com destaque para a atividade “E – Explorar perguntas”](imagens/figura-4-barbosa-silva-2010-p313.png){ width="500" }
+
+    Fonte: Barbosa e Silva (2010, cap. 9, seç. 9.8, p. 313).
 
 **N4 — Material de apoio e duração das tarefas.** O material "costuma incluir: termo de consentimento […]; questionário pré-teste (ou roteiro de entrevista estruturada) […]; roteiro de entrevista pós-teste […]; instruções e cenários para orientar os participantes sobre as tarefas a serem realizadas; roteiro de acompanhamento da observação […]" (Barbosa e Silva, 2010, cap. 9, seç. 9.7.2, p. 306, 1º parágrafo). "O tempo estimado para um participante realizar cada tarefa não deveria ultrapassar 20 minutos." (idem, 2º parágrafo).
 
-**Figura 5 – Lista do material de apoio de uma avaliação com participantes e limite de 20 minutos por tarefa**
-{: #figura-5 }
+<a id="figura-5"></a>
 
-![Figura 5: Lista do material de apoio de uma avaliação com participantes e limite de 20 minutos por tarefa](imagens/figura-5-barbosa-silva-2010-p306.png){ width="500" }
+??? quote "Figura 5 – Lista do material de apoio de uma avaliação com participantes e limite de 20 minutos por tarefa"
 
-Fonte: Barbosa e Silva (2010, cap. 9, seç. 9.7.2, p. 306).
+    ![Figura 5: Lista do material de apoio de uma avaliação com participantes e limite de 20 minutos por tarefa](imagens/figura-5-barbosa-silva-2010-p306.png){ width="500" }
+
+    Fonte: Barbosa e Silva (2010, cap. 9, seç. 9.7.2, p. 306).
 
 **N5 — Consolidação e relato.** "[…] os resultados individuais são consolidados e analisados em conjunto, em uma análise denominada de intersujeito ou interparticipante […]. Nessa atividade, os avaliadores buscam recorrências nos resultados de acordo com o método selecionado." (Barbosa e Silva, 2010, cap. 9, seç. 9.7.5, p. 311, 1º parágrafo). Os resultados consolidados "costumam incluir: […] um sumário dos dados coletados, incluindo tabelas e gráficos; um relato da interpretação e análise dos dados; uma lista dos problemas encontrados; um planejamento para o reprojeto do sistema." (idem, p. 312, último parágrafo).
 
-**Figura 6 – Início da seção 9.7.5, que descreve a análise intersujeito na consolidação dos resultados**
-{: #figura-6 }
+<a id="figura-6"></a>
 
-![Figura 6: Início da seção 9.7.5, que descreve a análise intersujeito na consolidação dos resultados](imagens/figura-6-barbosa-silva-2010-p311.png){ width="500" }
+??? quote "Figura 6 – Início da seção 9.7.5, que descreve a análise intersujeito na consolidação dos resultados"
 
-Fonte: Barbosa e Silva (2010, cap. 9, seç. 9.7.5, p. 311).
+    ![Figura 6: Início da seção 9.7.5, que descreve a análise intersujeito na consolidação dos resultados](imagens/figura-6-barbosa-silva-2010-p311.png){ width="500" }
 
-**Figura 7 – Itens que o relato dos resultados consolidados costuma incluir, terminando no planejamento para o reprojeto**
-{: #figura-7 }
+    Fonte: Barbosa e Silva (2010, cap. 9, seç. 9.7.5, p. 311).
 
-![Figura 7: Itens que o relato dos resultados consolidados costuma incluir, terminando no planejamento para o reprojeto](imagens/figura-7-barbosa-silva-2010-p312.png){ width="500" }
+<a id="figura-7"></a>
 
-Fonte: Barbosa e Silva (2010, cap. 9, seç. 9.7.5, p. 312).
+??? quote "Figura 7 – Itens que o relato dos resultados consolidados costuma incluir, terminando no planejamento para o reprojeto"
+
+    ![Figura 7: Itens que o relato dos resultados consolidados costuma incluir, terminando no planejamento para o reprojeto](imagens/figura-7-barbosa-silva-2010-p312.png){ width="500" }
+
+    Fonte: Barbosa e Silva (2010, cap. 9, seç. 9.7.5, p. 312).
 
 **N6 — Registro das dificuldades do participante.** "O formulário de acompanhamento das sessões de observação facilita a anotação de dados importantes para análise da interação, tais como: falas espontâneas do usuário durante o uso, se o usuário conseguiu ou não concluir uma tarefa, se foi necessário ajudá-lo em uma tarefa para prosseguir com a tarefa seguinte etc." (Barbosa e Silva, 2010, cap. 9, seç. 9.7.2, p. 306, 3º parágrafo).
 
-**Figura 8 – Trecho da seção 9.7.2 sobre o formulário de acompanhamento das sessões de observação, que registra se o usuário concluiu a tarefa e se precisou de ajuda**
-{: #figura-8 }
+<a id="figura-8"></a>
 
-![Figura 8: Trecho da seção 9.7.2 sobre o formulário de acompanhamento das sessões de observação](imagens/figura-8-barbosa-silva-2010-p306.jpg){ width="500" }
+??? quote "Figura 8 – Trecho da seção 9.7.2 sobre o formulário de acompanhamento das sessões de observação, que registra se o usuário concluiu a tarefa e se precisou de ajuda"
 
-Fonte: Barbosa e Silva (2010, cap. 9, seç. 9.7.2, p. 306).
+    ![Figura 8: Trecho da seção 9.7.2 sobre o formulário de acompanhamento das sessões de observação](imagens/figura-8-barbosa-silva-2010-p306.jpg){ width="500" }
+
+    Fonte: Barbosa e Silva (2010, cap. 9, seç. 9.7.2, p. 306).
 
 **N7 — Lista de problemas e planejamento do reprojeto.** Os resultados consolidados da avaliação "costumam incluir: […] uma lista dos problemas encontrados; um planejamento para o reprojeto do sistema." (Barbosa e Silva, 2010, cap. 9, seç. 9.7.5, p. 312, último parágrafo). O trecho está na Figura 7.
 
@@ -218,6 +233,8 @@ Agradecemos ao Prof. Dr. André Barros de Sales, docente da disciplina Interaç�
 
 ### Registro de ferramentas utilizadas
 
+A Tabela 6 registra as ferramentas utilizadas.
+
 **Tabela 6 – Registro de ferramentas utilizadas**
 
 | Ferramenta | Tipo | Uso no projeto |
@@ -233,6 +250,8 @@ Fonte: Elaborado pelos autores (2026).
 ### Uso de Inteligência Artificial Generativa
 
 A IA generativa foi usada exclusivamente como auxílio, conforme o Código de Conduta da SBC citado no Plano de Ensino (SALES, 2026, p. 3). Todo o conteúdo foi conferido pelo autor, que permanece responsável por ele.
+
+A Tabela 7 detalha o uso de IA generativa em cada etapa.
 
 **Tabela 7 – Uso de IA generativa por etapa**
 
@@ -259,3 +278,9 @@ Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado pa
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para trocar o revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar no histórico de versões e sinalizar os ex-integrantes na tabela de contribuição; os revisores foram indicados por Henrique Schneider. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
 
 Em 29/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para juntar a tabela do histórico de versões, que aparecia partida em duas por uma linha em branco, sem alterar o conteúdo. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para juntar cada foto de fonte e a sua legenda em um bloco recolhível, sem alterar o texto, as imagens ou as citações. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para preencher os campos de revisor que estavam por verificar com o nome sorteado entre Alexandre Vilar e João Vitor, marcado como “revisão pendente”; nenhuma revisão foi registrada como feita. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
