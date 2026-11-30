@@ -560,3 +560,30 @@ body {
 .md-typeset .entrega5-reserva--relatorio {
     min-height: 220px;
 }
+
+/* Página inicial: botões, números e mapa do site. */
+.hero-actions { margin: 0.9rem 0 0 !important; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.md-typeset a.hero-button { background: var(--project-teal-dark); border-radius: 999px; color: #fff; font-size: 0.82rem; font-weight: 700; padding: 0.4rem 0.9rem; text-decoration: none; }
+.md-typeset a.hero-button:hover { background: var(--project-coral); color: #fff; }
+.stat-row { display: grid; gap: 0.8rem; grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 1.4rem 0; }
+.md-typeset a.stat { border: 1px solid var(--project-line); border-radius: 12px; display: block; padding: 0.9rem; text-align: center; text-decoration: none; }
+.stat strong { color: var(--project-teal-dark); display: block; font-size: 2rem; line-height: 1.1; }
+.stat span { color: var(--project-muted); font-size: 0.8rem; }
+.site-map { display: grid; gap: 1rem; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 1.4rem 0; }
+.map-card { border: 1px solid var(--project-line); border-top: 4px solid var(--project-teal); border-radius: 10px; padding: 0.2rem 1rem 0.6rem; }
+.md-typeset .map-card h3 { margin: 0.8rem 0 0.2rem; }
+.md-typeset .map-card p { color: var(--project-muted); font-size: 0.78rem; line-height: 1.4; margin: 0 0 0.4rem; }
+.md-typeset .map-card ul { margin: 0; }
+.md-typeset .map-card li { font-size: 0.8rem; line-height: 1.5; }
+.md-typeset .map-card details { background: none; border: 0; box-shadow: none; font-size: inherit; margin: 0; padding: 0; }
+.md-typeset .map-card details > summary { background: none; border: 0; min-height: 0; padding: 0 1.4rem 0 0; font-weight: 600; }
+.md-typeset .map-card details > summary::before { display: none; }
+.md-typeset .map-card details > summary::after { color: var(--project-teal); top: 0; right: 0; }
+.md-typeset .map-card details[open] > summary { margin-bottom: 0.2rem; }
+.md-typeset .map-card details > ul { margin-left: 0.2rem; }
+.team-card span a { margin: 0 0.1rem; }
+[data-md-color-scheme="slate"] .stat strong { color: #8be0da; }
+[data-md-color-scheme="slate"] .stat span, [data-md-color-scheme="slate"] .map-card p { color: #c2d4d1; }
+@media screen and (max-width: 900px) { .site-map { grid-template-columns: repeat(2, minmax(0, 1fr)); } .stat-row { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media screen and (max-width: 600px) { .site-map { grid-template-columns: 1fr; } }
+

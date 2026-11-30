@@ -21,9 +21,12 @@ Fonte: minha elaboração (2026).
 | 14/11/2026 | 1.2 | Incluí o OBS Studio entre os instrumentos e detalhei a preparação da gravação | Alexandre Vilar Valadares Fonsêca, com apoio do ChatGPT | João Vitor |
 | 15/11/2026 | 1.3 | Vinculei as entrevistas e completei a conferência do registro técnico | Alexandre Vilar Valadares Fonsêca, com apoio do ChatGPT | João Vitor |
 | 15/11/2026 | 1.4 | Vinculei a captura direta de P03 e distingui instrumento previsto de gravação recebida | Alexandre Vilar Valadares Fonsêca, com apoio do ChatGPT | João Vitor |
-
 | 22/11/2026 | 1.5 | Padronização das legendas das tabelas e figuras, a partir da inspeção de Fagan da Entrega 8 | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
 | 22/11/2026 | 1.6 | Troca do revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
+| 29/11/2026 | 1.7 | Correção da tabela do histórico, que estava partida por uma linha em branco | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.8 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.9 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+
 Fonte: registro desta versão (2026).
 
 ## 1. Introdução
@@ -89,6 +92,8 @@ Vou conferir o consentimento antes de iniciar a gravação no **OBS Studio**, fe
 
 Elaborei os cenários a partir da [decomposição da tarefa](index.md#rastreabilidade). Cada tarefa tem previsão de até cinco minutos, com interrupção ou pausa se ultrapassar o limite de condução de 20 minutos. Reabrir o protótipo na tela inicial entre tarefas.
 
+A Tabela 3 apresenta os cenários, os critérios de conclusão e a forma de registro.
+
 **Tabela 3 – Cenários, critérios de conclusão e registro**
 
 | Tarefa | Enunciado ao participante | Critério de conclusão |
@@ -137,6 +142,8 @@ Vou encerrar esclarecendo dúvidas e agradecendo. No registro, vou separar a opi
 
 ## 8. Registro do piloto {#registro-piloto}
 
+A Tabela 5 registra a verificação do procedimento no piloto.
+
 **Tabela 5 – Verificação do procedimento**
 
 | Verificação | Registro após o piloto |
@@ -163,3 +170,9 @@ Utilizei o ChatGPT (OpenAI) como apoio para organizar os materiais, revisar a re
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para padronizar as legendas das tabelas e figuras (travessão, legenda em negrito antes da figura e fonte depois dela), a partir da inspeção de Fagan da Entrega 8, sem alterar o conteúdo do autor. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
 
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para trocar o revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões; os revisores foram indicados por Henrique Schneider. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 29/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para juntar a tabela do histórico de versões, que aparecia partida em duas por uma linha em branco, sem alterar o conteúdo. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para preencher os campos de revisor que estavam por verificar com o nome sorteado entre Alexandre Vilar e João Vitor, marcado como “revisão pendente”; nenhuma revisão foi registrada como feita. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

@@ -21,9 +21,15 @@ Fonte: intenções informadas por Alexandre Vilar em 25/10/2026.
 | --- | --- | --- | --- | --- |
 | 25/10/2026 | 1.0 | Organização das intenções de avaliação e revisão informadas pelo autor | Alexandre Vilar, com apoio do ChatGPT | João Vitor |
 | 10/11/2026 | 1.1 | Substituição do revisor genérico ou vazio por Gabriel Robson no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
-
 | 22/11/2026 | 1.2 | Inclusão da introdução, a partir da inspeção de Fagan da Entrega 8 | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
 | 22/11/2026 | 1.3 | Troca do revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões; sinalização dos ex-integrantes na tabela de contribuição | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
+| 29/11/2026 | 1.4 | Correção da tabela do histórico, que estava partida por uma linha em branco | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 29/11/2026 | 1.5 | Inclusão da fonte da Tabela 2 | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 1.6 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 1.7 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+
+Fonte: registro desta versão (2026).
+
 ## Introdução
 
 Esta página registra o artefato “Planejamento da Avaliação do Protótipo de Papel”, de Alexandre Vilar, na Entrega 5 (relato da avaliação do storyboard e da análise de tarefas e planejamento da avaliação do protótipo de papel). Ela faz parte do material individual de Alexandre e está ligada à [visão geral](index.md) da entrega. A Seção 1 trata de “Objetivo e escopo”, a Seção 2 trata de “Participantes, prazo e local pretendidos”, a Seção 3 trata de “Papéis dos avaliadores e revisão”, a Seção 4 trata de “Cenários e tarefas”, a Seção 5 trata de “Preparação dos materiais”, a Seção 6 trata de “Teste-piloto da nova avaliação”, a Seção 7 trata de “Coleta e análise” e a Seção 8 trata de “Planejamento do relato”.
@@ -46,6 +52,8 @@ As intenções de prazo, local e quantidade não equivalem a agendamentos confir
 
 ## 3. Papéis dos avaliadores e revisão
 
+A Tabela 3 mostra a distribuição proposta dos papéis nas sessões.
+
 **Tabela 3 – Distribuição proposta para as sessões**
 
 | Papel | Pessoa proposta | Atividade |
@@ -58,6 +66,8 @@ Fonte: proposta de organização a partir do apoio informado pelo autor. A distr
 **Revisor previsto:** João Vitor. A conferência dos materiais deverá ser registrada no histórico somente quando efetivamente realizada.
 
 ## 4. Cenários e tarefas
+
+A Tabela 4 lista os cenários e as tarefas propostos para a simulação.
 
 **Tabela 4 – Cenários propostos para a simulação**
 
@@ -93,6 +103,8 @@ Após cada sessão, reunir os avaliadores, listar os problemas e corrigir no pap
 
 O relato deverá registrar objetivo, método, perfil dos participantes e avaliadores, tarefas executadas, problemas corrigidos entre sessões, problemas ainda não corrigidos e recomendações. Utilizar os modelos coletivos de listas de problemas das seções 4.2 e 4.3 do [relatório do grupo](../../relatorio-do-grupo.md).
 
+A Tabela 5 resume as etapas do planejamento e a situação de cada uma.
+
 **Tabela 5 – Etapas e situação do planejamento**
 
 | Etapa | Responsável previsto | Marco |
@@ -121,3 +133,11 @@ Em 10/11/2026 e 15/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic)
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para incluir a introdução, que apresenta as seções já existentes, a partir da inspeção de Fagan da Entrega 8, sem alterar o conteúdo do autor. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
 
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para trocar o revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões e sinalizar os ex-integrantes na tabela de contribuição; os revisores foram indicados por Henrique Schneider. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 29/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para juntar a tabela do histórico de versões, que aparecia partida em duas por uma linha em branco, sem alterar o conteúdo. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 29/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir a fonte da Tabela 2, sem alterar o conteúdo do autor. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para preencher os campos de revisor que estavam por verificar com o nome sorteado entre Alexandre Vilar e João Vitor, marcado como “revisão pendente”; nenhuma revisão foi registrada como feita. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

@@ -19,6 +19,7 @@ Fonte: elaborado pelo autor (2026).
 | 15/11/2026 | 1.0 | Criação do resumo dos resultados da sessão na estrutura das páginas da Entrega 7, a partir da página da sessão e do relatório | Henrique Schneider, com apoio do Claude (IA generativa) | Alexandre Vilar |
 | 15/11/2026 | 1.1 | Inclusão do link da gravação da sessão no YouTube | Henrique Schneider, com apoio do Claude (IA generativa) | Alexandre Vilar |
 | 22/11/2026 | 1.2 | Troca do revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
+| 30/11/2026 | 1.3 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
 
 Fonte: elaborado pelo autor (2026).
 
@@ -31,6 +32,8 @@ Esta página resume os resultados da sessão do teste de usabilidade com o parti
 Foi realizada uma sessão, em 15/11/2026, com 17 min 14 s de gravação, pelo Microsoft Teams. Os registros vêm da transcrição automática do Teams, que tem erros, e os tempos são aproximados. Com um único participante, que já tinha concluído a primeira habilitação e portanto está fora do perfil previsto, os resultados são indícios, e não resultados estatisticamente significativos (Barbosa; Silva, 2010, cap. 9, seç. 9.7.2, p. 305).
 
 ## 3. Resumo dos resultados
+
+A Tabela 3 resume a sessão, tarefa por tarefa.
 
 **Tabela 3 – Resumo da sessão com o participante P8 por tarefa**
 
@@ -71,3 +74,5 @@ SALES, André Barros de. *Plano de Ensino: Interação Humano Computador (FGA017
 **Uso de IA generativa nesta página.** Em 15/11/2026, o Claude (Anthropic) foi utilizado, a pedido de Henrique Schneider, para resumir os resultados da sessão a partir da transcrição automática do Teams e da página da sessão. O vídeo não foi assistido pela ferramenta, e os tempos e as classificações dependem da conferência do autor. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (Sales, 2026, p. 3). Em 15/11/2026, também foi usado para incluir o link da gravação da sessão com o participante P8.
 
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para trocar o revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar no histórico de versões; os revisores foram indicados por Henrique Schneider. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

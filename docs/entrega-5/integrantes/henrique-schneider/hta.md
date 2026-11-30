@@ -8,7 +8,7 @@ Tarefa: agendar a prova teórica com reserva de horário · Portal do Detran-DF 
 
 | Integrante | Contribuição | Atividade (link) | Gravação (link) |
 | --- | --- | --- | --- |
-| Henrique Schneider Fernandes da Rosa | Elaboração da HTA (diagrama, tabela, planos e correspondência com o storyboard) e registro do resultado das entrevistas | [Visão geral](index.md) | [Vídeos das entrevistas](video-entrevista.md) |
+| Henrique Schneider Fernandes da Rosa | Elaboração da HTA (diagrama, tabela, planos e correspondência com o storyboard) e registro do resultado das entrevistas; HTA do processo atual e comparação com a versão proposta (página própria) | [Visão geral](index.md); [HTA do processo atual](hta-atual.md) | [Vídeos das entrevistas](video-entrevista.md) |
 
 Fonte: elaborado pelo autor (2026).
 
@@ -22,12 +22,16 @@ Fonte: elaborado pelo autor (2026).
 | 25/10/2026 | 1.1    | Registro do resultado da entrevista de 25/10/2026 na Tabela 5 e no plano 4 (prazo de reserva sugerido de 24 horas), situação da inspeção técnica e da observação do objetivo 6                                                                                 | Henrique Schneider Fernandes da Rosa, com apoio do Claude (IA generativa) | João Vitor |
 | 25/10/2026 | 1.2    | Inclusão do resultado da segunda entrevista (P2) na Tabela 5; registro da entrada, da ação e do feedback das operações 1.1, 1.2, 3.1 a 3.3 e 4.1 (problema PH03 do relatório do grupo); novo problema na operação 1.2 (serviço difícil de encontrar no gov.br) | Henrique Schneider Fernandes da Rosa, com apoio do Claude (IA generativa) | João Vitor |
 | 22/11/2026 | 1.3 | Troca do revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
+| 29/11/2026 | 1.4 | Inclusão da Seção 7, com a HTA do processo atual (diagrama, tabela e comparação com a versão proposta), a partir da página oficial da CNH do DF e das entrevistas de 25/10/2026 | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.5 | A HTA do processo atual passou para página própria; a seção 7 ficou com o link | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.6 | Fotos das fontes passadas para o formato recolhível (botão que abre a imagem), padrão das abas | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.7 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
 
 Fonte: elaborado pelo autor (2026).
 
 ## 1. Introdução
 
-Esta HTA decompõe a tarefa que o storyboard do autor ilustra: a candidata à primeira habilitação agenda a prova teórica no portal do Detran-DF. A decomposição descreve a versão proposta no reprojeto, em que o horário é reservado antes do pagamento e a prova é confirmada automaticamente depois que o PIX compensa. Os problemas da versão atual que motivaram a proposta aparecem na Tabela 3 como hipóteses, e o resultado da entrevista de avaliação do storyboard para cada uma está na Tabela 5.
+Esta HTA decompõe a tarefa que o storyboard do autor ilustra: a candidata à primeira habilitação agenda a prova teórica no portal do Detran-DF. A decomposição descreve a versão proposta no reprojeto, em que o horário é reservado antes do pagamento e a prova é confirmada automaticamente depois que o PIX compensa. Os problemas da versão atual que motivaram a proposta aparecem na Tabela 3 como hipóteses, e o resultado da entrevista de avaliação do storyboard para cada uma está na Tabela 5. A [HTA do processo atual](hta-atual.md) permite comparar o que a candidata faz hoje com a proposta.
 
 O objetivo da análise, no sentido do primeiro passo de Diaper (2003 apud Barbosa; Silva, 2010, cap. 6, seç. 6.4.1, p. 195), é modificar um sistema existente: identificar em que ponto do agendamento a candidata corre o risco de não atingir o objetivo e sustentar a recomendação de reprojeto.
 
@@ -35,25 +39,25 @@ O objetivo da análise, no sentido do primeiro passo de Diaper (2003 apud Barbos
 
 A HTA “ajuda a relacionar o que as pessoas fazem (ou se recomenda que façam), por que o fazem, e quais as consequências caso não o façam corretamente” (Barbosa; Silva, 2010, cap. 6, seç. 6.4.1, p. 192, 1º parágrafo da seção). A análise começa pelos objetivos das pessoas, e não por uma lista de ações (Barbosa; Silva, 2010, cap. 6, seç. 6.4.1, p. 192, 3º parágrafo da seção), conforme a Figura 1.
 
-**Figura 1 – Trecho de Barbosa e Silva (2010, cap. 6, seç. 6.4.1, p. 192) sobre a HTA**
+??? quote "Figura 1 – Trecho de Barbosa e Silva (2010, cap. 6, seç. 6.4.1, p. 192) sobre a HTA"
 
-![Trecho de Barbosa e Silva (2010, cap. 6, seç. 6.4.1, p. 192) sobre a HTA](arquivos/fonte-barbosa-silva-2010-p192.png)
+    ![Trecho de Barbosa e Silva (2010, cap. 6, seç. 6.4.1, p. 192) sobre a HTA](arquivos/fonte-barbosa-silva-2010-p192.png)
 
-Fonte: Barbosa e Silva (2010, p. 192).
+    Fonte: Barbosa e Silva (2010, p. 192).
 
 Os objetivos são decompostos em subobjetivos, e as relações entre eles formam o plano, que pode ser de sequência fixa, de seleção ou paralelo. No nível mais baixo, cada subobjetivo é alcançado por uma operação (Barbosa; Silva, 2010, cap. 6, seç. 6.4.1, p. 193, 1º a 3º parágrafos), como mostra a Figura 2. A notação usada no diagrama segue a Figura 6.1 do livro (Figura 3): 1\>2 indica sequência, 1/2 seleção e 1+2 paralelo; a operação é desenhada com linha dupla na base.
 
-**Figura 2 – Trecho de Barbosa e Silva (2010, cap. 6, seç. 6.4.1, p. 193) sobre planos e operações**
+??? quote "Figura 2 – Trecho de Barbosa e Silva (2010, cap. 6, seç. 6.4.1, p. 193) sobre planos e operações"
 
-![Trecho de Barbosa e Silva (2010, cap. 6, seç. 6.4.1, p. 193) sobre planos e operações](arquivos/fonte-barbosa-silva-2010-p193.png)
+    ![Trecho de Barbosa e Silva (2010, cap. 6, seç. 6.4.1, p. 193) sobre planos e operações](arquivos/fonte-barbosa-silva-2010-p193.png)
 
-Fonte: Barbosa e Silva (2010, p. 193).
+    Fonte: Barbosa e Silva (2010, p. 193).
 
-**Figura 3 – Elementos de um diagrama HTA (Barbosa e Silva, 2010, Figura 6.1, p. 193)**
+??? quote "Figura 3 – Elementos de um diagrama HTA (Barbosa e Silva, 2010, Figura 6.1, p. 193)"
 
-![Elementos de um diagrama HTA (Barbosa e Silva, 2010, Figura 6.1, p. 193)](arquivos/fonte-barbosa-silva-2010-fig6-1-p193.png)
+    ![Elementos de um diagrama HTA (Barbosa e Silva, 2010, Figura 6.1, p. 193)](arquivos/fonte-barbosa-silva-2010-fig6-1-p193.png)
 
-Fonte: Barbosa e Silva (2010, p. 193).
+    Fonte: Barbosa e Silva (2010, p. 193).
 
 Cada operação é especificada pelo *input* que a dispara, pelas ações e pelo *feedback* que indica que o objetivo foi atingido, e a tabela da HTA registra esses elementos junto com problemas e recomendações (Barbosa; Silva, 2010, cap. 6, seç. 6.4.1, pp. 193–194, Tabela 6.3). A Tabela 3 segue esse formato.
 
@@ -129,9 +133,13 @@ Barbosa e Silva (2010, cap. 6, seç. 6.4.1, p. 196, passo 5) recomendam verifica
 
 Fonte: elaborado pelo autor (2026). As perguntas estão no roteiro de entrevista semiestruturada do autor (v1.2, Tabela 4); as minutagens são as das gravações.
 
+## 7. HTA do processo atual
+
+A decomposição do processo atual, com diagrama, tabela e comparação com a versão desta página, está em [HTA do processo atual](hta-atual.md).
+
 ## Documento em PDF
 
-A versão em PDF deste artefato está disponível para download: [HTA – Agendamento da prova teórica (v1.2)](arquivos/hta-agendamento-prova-teorica.pdf).
+A versão em PDF deste artefato está disponível para download: [HTA – Agendamento da prova teórica (v1.2)](arquivos/hta-agendamento-prova-teorica.pdf). O PDF não contém a HTA do processo atual, publicada em página própria.
 
 ## Referências
 
@@ -152,3 +160,11 @@ Conforme o Código de Conduta da SBC adotado no Plano de Ensino (Sales, 2026, p.
 **Uso de IA generativa nesta página.** Em 25/10/2026, o Claude (Anthropic) foi utilizado, a pedido de Henrique Schneider, para converter o PDF deste artefato em página do site, com a tabela de contribuição e a renumeração das tabelas a partir da Tabela 2. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (Sales, 2026, p. 3).
 
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para trocar o revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões; os revisores foram indicados por Henrique Schneider. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 29/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider na Seção 7: consulta e captura da página oficial da CNH do DF, desenho do diagrama da Figura 5, redação das Tabelas 6 e 7 a partir dos problemas e minutagens já registrados no relato das entrevistas e indicação das conferências que dependem de acesso com login. Nenhum dado de participante foi criado. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para mover a HTA do processo atual para página própria e ajustar os links. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para juntar cada foto de fonte e a sua legenda em um bloco recolhível, sem alterar o texto, as imagens ou as citações. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para preencher os campos de revisor que estavam por verificar com o nome sorteado entre Alexandre Vilar e João Vitor, marcado como “revisão pendente”; nenhuma revisão foi registrada como feita. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

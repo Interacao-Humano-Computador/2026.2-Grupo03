@@ -21,6 +21,7 @@ Fonte: elaborado pelo autor (2026).
 | 03/11/2026 | 1.0 | Criação da visão geral e estrutura inicial dos materiais individuais para a proposta de renovação da CNH | Gabriel Robson, com apoio do ChatGPT (IA generativa) | Alexandre Vilar |
 | 04/11/2026 | 1.1 | Organização das legendas e da sequência das sete fotografias; publicação das imagens originais ainda pendente | Gabriel Robson, com apoio do ChatGPT (IA generativa) | Alexandre Vilar |
 | 22/11/2026 | 1.2 | Troca do revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar no histórico de versões; sinalização dos ex-integrantes na tabela de contribuição | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
+| 30/11/2026 | 1.3 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
 
 Fonte: elaborado pelo autor (2026).
 
@@ -31,6 +32,8 @@ Esta página reúne os materiais individuais de Gabriel Robson para a Entrega 6.
 A proposta busca ajudar o cidadão a entender as etapas, identificar quais informações precisa consultar, localizar o canal oficial adequado e organizar uma possível etapa presencial quando ela for exigida. O protótipo acadêmico não substitui o serviço oficial, não verifica requisitos individuais, não consulta vagas reais e não efetua agendamentos.
 
 ## 2. Trabalhos individuais
+
+A Tabela 3 lista os materiais individuais desta entrega, com os links.
 
 **Tabela 3 – Materiais de Gabriel Robson na Entrega 6**
 
@@ -62,3 +65,5 @@ Vídeo da apresentação: a definir após a gravação.
 O ChatGPT (OpenAI) foi utilizado como apoio à organização e redação inicial desta documentação, a pedido do autor. O autor deve revisar, complementar e validar o conteúdo. Não foram inventados participantes, sessões, resultados, gravações ou problemas observados.
 
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para trocar o revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar no histórico de versões e sinalizar os ex-integrantes na tabela de contribuição; os revisores foram indicados por Henrique Schneider. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

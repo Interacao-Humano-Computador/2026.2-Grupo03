@@ -20,6 +20,8 @@ Fonte: elaboração do autor (2026).
 | 15/11/2026 | 1.1 | Vinculação das gravações e atualização da situação da análise preliminar | João Vitor | Alexandre Vilar |
 | 15/11/2026 | 1.2 | Atualização das datas de aplicação e da situação do relato com o complemento de P03 | João Vitor | Alexandre Vilar |
 | 22/11/2026 | 1.3 | Troca do revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
+| 30/11/2026 | 1.4 | Fotos das fontes passadas para o formato recolhível (botão que abre a imagem), padrão das abas | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.5 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
 
 Fonte: registro desta versão (2026).
 
@@ -34,11 +36,11 @@ Adaptei o [planejamento da minha Entrega 6](../../../entrega-6/integrantes/joao-
 
 Organizei as seis atividades do DECIDE de Barbosa et al. (2021, seção 11.8, p. 264). A Figura 1 apresenta a referência bibliográfica utilizada.
 
-**Figura 1 – As seis atividades do Framework DECIDE**
+??? quote "Figura 1 – As seis atividades do Framework DECIDE"
 
-[![As seis atividades do Framework DECIDE](../alexandre-vilar/imagens/decide-p264.jpg)](../alexandre-vilar/imagens/decide-p264.jpg)
+    [![As seis atividades do Framework DECIDE](../alexandre-vilar/imagens/decide-p264.jpg)](../alexandre-vilar/imagens/decide-p264.jpg)
 
-Fonte: Barbosa et al. (2021), p. 264. Trecho bibliográfico já disponibilizado na área de Alexandre Vilar, reutilizado como fundamentação teórica; não é evidência de execução da minha avaliação.
+    Fonte: Barbosa et al. (2021), p. 264. Trecho bibliográfico já disponibilizado na área de Alexandre Vilar, reutilizado como fundamentação teórica; não é evidência de execução da minha avaliação.
 
 ### D – Determinar os objetivos {#objetivos}
 
@@ -70,11 +72,11 @@ Vou considerar conclusão independente, conclusão com ajuda, não conclusão e 
 
 Vou realizar **teste de usabilidade por observação**, com pensar em voz alta e entrevista breve antes/depois das tarefas. Vou registrar desempenho e opinião sem ensinar o caminho. A Figura 2 reproduz a definição e as atividades do método, conforme Barbosa et al. (2021, seção 12.2.1, p. 288–290).
 
-**Figura 2 – Definição e atividades do teste de usabilidade**
+??? quote "Figura 2 – Definição e atividades do teste de usabilidade"
 
-[![Definição e atividades do teste de usabilidade](../alexandre-vilar/imagens/metodo-p288.jpg)](../alexandre-vilar/imagens/metodo-p288.jpg)
+    [![Definição e atividades do teste de usabilidade](../alexandre-vilar/imagens/metodo-p288.jpg)](../alexandre-vilar/imagens/metodo-p288.jpg)
 
-Fonte: Barbosa et al. (2021), p. 288. Trecho bibliográfico já disponibilizado na área de Alexandre Vilar, reutilizado como fundamentação teórica; não é evidência de execução da minha avaliação.
+    Fonte: Barbosa et al. (2021), p. 288. Trecho bibliográfico já disponibilizado na área de Alexandre Vilar, reutilizado como fundamentação teórica; não é evidência de execução da minha avaliação.
 
 **Autor do item de conteúdo:** João Vitor. Adaptei o método ao uso contínuo do portal e do WhatsApp simulado. Não classificarei os testes automatizados de funcionamento como avaliação com usuários.
 
@@ -114,11 +116,11 @@ Usarei códigos PP01 para o piloto e P01/P02 para sessões definitivas. O contat
 
 Os termos assinados e arquivos brutos terão acesso restrito à equipe. Sínteses no Pages serão anonimizadas. A divulgação de gravação identificável exigirá autorização específica e conferência de notificações, nomes e outras informações pessoais. O prazo de armazenamento/descarte e o contato do responsável deverão ser preenchidos no TCLE antes da assinatura. A Figura 3 fundamenta esses cuidados.
 
-**Figura 3 – Diretrizes de informação, confidencialidade e privacidade**
+??? quote "Figura 3 – Diretrizes de informação, confidencialidade e privacidade"
 
-[![Diretrizes de informação, confidencialidade e privacidade](../alexandre-vilar/imagens/etica-p127.jpg)](../alexandre-vilar/imagens/etica-p127.jpg)
+    [![Diretrizes de informação, confidencialidade e privacidade](../alexandre-vilar/imagens/etica-p127.jpg)](../alexandre-vilar/imagens/etica-p127.jpg)
 
-Fonte: Barbosa et al. (2021), p. 127. Trecho bibliográfico já disponibilizado na área de Alexandre Vilar, reutilizado como fundamentação teórica; não é evidência de execução da minha avaliação.
+    Fonte: Barbosa et al. (2021), p. 127. Trecho bibliográfico já disponibilizado na área de Alexandre Vilar, reutilizado como fundamentação teórica; não é evidência de execução da minha avaliação.
 
 ### E – Avaliar, interpretar e apresentar os dados {#analise}
 
@@ -130,11 +132,11 @@ Vou apresentar contagens e descrições dos casos, sem inferência estatística 
 
 O piloto verificará o **procedimento da avaliação**, a clareza dos cenários, os instrumentos, as interações, a gravação, o conforto e a duração. Não é a sessão definitiva nem se confunde com uma checagem técnica de botões. Vou conduzi-lo com uma pessoa que não participou da preparação, analisar os registros e ajustar o procedimento antes das sessões. A Figura 4 apresenta a referência.
 
-**Figura 4 – Finalidade do teste-piloto e tratamento separado de seus dados**
+??? quote "Figura 4 – Finalidade do teste-piloto e tratamento separado de seus dados"
 
-[![Finalidade do teste-piloto e tratamento separado de seus dados](../alexandre-vilar/imagens/piloto-p260.jpg)](../alexandre-vilar/imagens/piloto-p260.jpg)
+    [![Finalidade do teste-piloto e tratamento separado de seus dados](../alexandre-vilar/imagens/piloto-p260.jpg)](../alexandre-vilar/imagens/piloto-p260.jpg)
 
-Fonte: Barbosa et al. (2021), p. 260. Trecho bibliográfico já disponibilizado na área de Alexandre Vilar, reutilizado como fundamentação teórica; não é evidência de execução da minha avaliação.
+    Fonte: Barbosa et al. (2021), p. 260. Trecho bibliográfico já disponibilizado na área de Alexandre Vilar, reutilizado como fundamentação teórica; não é evidência de execução da minha avaliação.
 
 **Autor do item de conteúdo:** João Vitor. O vídeo apresentado como piloto foi vinculado; sua aplicação foi confirmada como 14/11/2026; a participação de pessoa externa à preparação ainda precisa de identificação, conforme o [registro analisado](relato.md#piloto). O vídeo da Entrega 6 pertence ao papel e não será apresentado como piloto desta versão.
 
@@ -164,11 +166,11 @@ A aplicação em 14/11/2026 foi confirmada; horários de início/fim, local e pe
 
 Preparei TCLE, triagem, instruções, cenários T1–T4, folha do observador e pós-teste no [roteiro](roteiro.md). A Figura 5 mostra a orientação bibliográfica sobre a preparação do material e os limites de condução.
 
-**Figura 5 – Preparação dos instrumentos e condução das tarefas**
+??? quote "Figura 5 – Preparação dos instrumentos e condução das tarefas"
 
-[![Preparação dos instrumentos e condução das tarefas](../alexandre-vilar/imagens/material-p259.jpg)](../alexandre-vilar/imagens/material-p259.jpg)
+    [![Preparação dos instrumentos e condução das tarefas](../alexandre-vilar/imagens/material-p259.jpg)](../alexandre-vilar/imagens/material-p259.jpg)
 
-Fonte: Barbosa et al. (2021), p. 259. Trecho bibliográfico já disponibilizado na área de Alexandre Vilar, reutilizado como fundamentação teórica; não é evidência de execução da minha avaliação.
+    Fonte: Barbosa et al. (2021), p. 259. Trecho bibliográfico já disponibilizado na área de Alexandre Vilar, reutilizado como fundamentação teórica; não é evidência de execução da minha avaliação.
 
 ## Referências
 
@@ -185,3 +187,7 @@ Utilizei o ChatGPT (OpenAI) como apoio à implementação do protótipo em HTML,
 Em 15/11/2026, o ChatGPT apoiou a revisão da redação e das tabelas. Confirmei as aplicações em 14/11/2026 e complementei o relato de P03 com a mudança de data e o reagendamento. A responsabilidade pela conferência do material é minha.
 
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para trocar o revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar no histórico de versões; os revisores foram indicados por Henrique Schneider. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para juntar cada foto de fonte e a sua legenda em um bloco recolhível, sem alterar o texto, as imagens ou as citações. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para preencher os campos de revisor que estavam por verificar com o nome sorteado entre Alexandre Vilar e João Vitor, marcado como “revisão pendente”; nenhuma revisão foi registrada como feita. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

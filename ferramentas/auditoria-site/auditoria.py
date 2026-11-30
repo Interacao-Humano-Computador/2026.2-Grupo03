@@ -6,8 +6,8 @@ Uso (na raiz do repositório):
     python ferramentas/auditoria-site/auditoria.py json  saida.json
     python ferramentas/auditoria-site/auditoria.py matriz            # imprime a matriz em Markdown
 
-O script só confere a PRESENÇA de seções, legendas e marcadores. Ele não avalia o conteúdo:
-a verificação humana continua necessária (Entrega 8).
+O script só confere a PRESENÇA de seções, legendas, fontes, chamadas e marcadores. Ele não avalia
+o conteúdo: a verificação humana continua necessária (Entrega 8).
 """
 import json
 import re
@@ -38,26 +38,75 @@ def revisor_nominal(texto):
         return None
     autor, revisor = ultimo
     r = re.sub(r'[*_]', '', revisor).strip().lower()
-    if r in GENERICOS or 'verificar' in r:
+    if r in GENERICOS or 'verificar' in r or 'pendente' in r:
         return False
     return r not in autor.lower()
 
 
+# Legenda em negrito ou no título de um bloco recolhível (??? quote "Figura 1 – ..."), com ou sem recuo
+LEGENDA = re.compile(r'^[ \t]*(?:\*\*|\?\?\?\+?[ \t]+\w+[ \t]+")(Tabela|Quadro|Figura)[ \t]+(\d+) – ')
+FONTE = re.compile(r'^[ \t]*(?:\*?Fonte[s]?:|<p[^>]*>Fonte)')
+
+
+def chamada(texto, tipo, n):
+    """O texto cita a tabela, o quadro ou a figura? Aceita listas e faixas ("Figuras 3 a 6")."""
+    for m in re.finditer(rf'\b{tipo}s?\s+(\d+(?:\s*(?:,|\be\b|\ba\b|–|-)\s*\d+)*)', texto, re.I):
+        trecho = m.group(1)
+        if int(n) in [int(x) for x in re.findall(r'\d+', trecho)]:
+            return True
+        if any(int(a) <= int(n) <= int(b) for a, b in re.findall(r'(\d+)\s*(?:\ba\b|–|-)\s*(\d+)', trecho)):
+            return True
+    return False
+
+
+def sem_fonte_ou_chamada(t):
+    """Legendas sem linha de fonte antes da legenda seguinte e legendas não citadas no texto.
+
+    As Tabelas 1 e 2 (contribuição e histórico de versões) não precisam de chamada.
+    """
+    linhas = t.split('\n')
+    legendas = [(i, m.group(1), m.group(2)) for i, m in ((i, LEGENDA.match(x)) for i, x in enumerate(linhas)) if m]
+    corpo = re.sub(r'(?ms)^## Hist[oó]rico de vers.*?(?=^## |\Z)', '', t)
+    corpo = re.sub(r'(?m)^(\*\*Uso de IA generativa nesta página|Em \d{2}/\d{2}/\d{4}[^\n]*(Claude|ChatGPT|Gemini|IA generativa)).*$', '', corpo)
+    corpo = '\n'.join(x for x in corpo.split('\n') if not re.match(r'^\s*(\*\*(Tabela|Quadro|Figura)\s|\?\?\?)', x))
+    sem_fonte, sem_chamada = [], []
+    for k, (i, tipo, n) in enumerate(legendas):
+        fim = legendas[k + 1][0] if k + 1 < len(legendas) else len(linhas)
+        if not any(FONTE.match(x) for x in linhas[i + 1:fim]):
+            sem_fonte.append(f'{tipo} {n}')
+        if not (tipo == 'Tabela' and n in ('1', '2')) and not chamada(corpo, tipo, n):
+            sem_chamada.append(f'{tipo} {n}')
+    return legendas, sem_fonte, sem_chamada
+
+
+def imagem_sem_legenda(t, legendas):
+    """Há imagem sem nenhuma legenda antes dela na mesma seção? Uma legenda pode reunir várias imagens."""
+    inicio = -1
+    for i, linha in enumerate(t.splitlines()):
+        if linha.startswith('## '):
+            inicio = i
+        if '![' in linha and not any(inicio < c[0] < i for c in legendas):
+            return True
+    return False
+
+
 def auditar(p):
     t = (DOCS / p).read_text(encoding='utf-8')
-    tabelas = len(re.findall(r'^\|[\s:|-]*-{3,}[\s:|-]*\|\s*$', t, re.M))
-    legendas = len(re.findall(r'^\*\*(Tabela|Quadro) \d+ – ', t, re.M))
-    figuras = len(re.findall(r'^\*\*Figura \d+ – ', t, re.M))
+    tabelas = len(re.findall(r'^[ \t]*\|[ :|-]*-{3,}[ :|-]*\|[ \t]*$', t, re.M))
+    todas, sem_fonte, sem_chamada = sem_fonte_ou_chamada(t)
+    legendas = sum(1 for x in todas if x[1] != 'Figura')
+    figuras = sum(1 for x in todas if x[1] == 'Figura')
     imagens = len(re.findall(r'!\[[^\]]*\]\([^)]+\)', t))
-    fontes = len(re.findall(r'^Fonte[s]?: ', t, re.M))
+    fontes = sum(1 for x in t.split('\n') if FONTE.match(x))
     return dict(
         pagina=p,
         palavras=len(t.split()),
         historico=bool(re.search(r'^##\s+Hist[óo]rico de vers', t, re.M | re.I)),
         revisor_nominal=revisor_nominal(t),
         referencias=bool(re.search(r'^##\s+Refer[êe]ncias', t, re.M | re.I)),
-        legendas_ok=(legendas >= tabelas and figuras >= imagens and fontes >= max(legendas + figuras, 0) - 0),
+        legendas_ok=(legendas >= tabelas and not imagem_sem_legenda(t, todas) and not sem_fonte and not sem_chamada),
         tabelas=tabelas, legendas=legendas, figuras=figuras, imagens=imagens, fontes=fontes,
+        sem_fonte=sem_fonte, sem_chamada=sem_chamada,
         introducao=bool(re.search(r'^##\s+(\d+\.\s*)?Introdu[çc][ãa]o', t, re.M | re.I)),
         contribuicao=bool(re.search(r'^##\s+(Tabela|Quadro) de contribui', t, re.M | re.I)),
         ia=bool(re.search(r'^##\s+Agradecimentos e uso de IA', t, re.M | re.I)),
@@ -86,7 +135,7 @@ def matriz(inicio=2):
         titulo = 'Páginas gerais' if g == 'Geral' else 'Entrega ' + g.split('-')[1]
         linhas += ['', f'### {titulo}', '',
                    f'**Quadro {n_quadro} – Matriz de conformidade das páginas ({titulo}; C = Conforme, NC = Não conforme, NA = Não se aplica)**', '',
-                   '| Página | D1 Histórico | D2 Revisor nominal | D3 Referências | D4 Legendas e fonte | D5 Introdução | D10 Contribuição | D11 IA |',
+                   '| Página | D1 Histórico | D2 Revisor nominal | D3 Referências | D4 Legenda, fonte e chamada | D5 Introdução | D10 Contribuição | D11 IA |',
                    '| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |']
         for p in grupos[g]:
             a = auditar(p)
@@ -106,7 +155,7 @@ def matriz(inicio=2):
         linhas += ['', 'Fonte: elaborado pelos autores (2026), com ferramentas/auditoria-site/auditoria.py.']
         n_quadro += 1
     resumo = ['| Item | Conforme | Total avaliado |', '| --- | ---: | ---: |']
-    nomes = {'D1': 'D1 Histórico de versão', 'D2': 'D2 Autor e revisor nominal', 'D3': 'D3 Referências', 'D4': 'D4 Legenda e fonte das tabelas e imagens',
+    nomes = {'D1': 'D1 Histórico de versão', 'D2': 'D2 Autor e revisor nominal', 'D3': 'D3 Referências', 'D4': 'D4 Legenda, fonte e chamada das tabelas e imagens',
              'D5': 'D5 Introdução', 'D10': 'D10 Tabela de contribuição', 'D11': 'D11 Uso de IA generativa'}
     for k in total:
         resumo.append(f'| {nomes[k]} | {total[k][0]} | {total[k][1]} |')

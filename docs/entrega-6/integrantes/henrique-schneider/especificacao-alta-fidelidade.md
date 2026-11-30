@@ -2,6 +2,8 @@
 
 ## Quadro de contribuição
 
+O Quadro 1 registra a contribuição de cada integrante.
+
 **Quadro 1 – Contribuição no artefato Especificação do Protótipo de Alta Fidelidade – Henrique Schneider**
 
 | Integrante | Contribuição | Atividade (link) | Gravação (link) |
@@ -22,6 +24,9 @@ Fonte: elaborado pelo autor (2026).
 | 10/11/2026 | 1.3 | Protótipo construído no Figma: ferramenta, inclusão da Tela 0 e forma dos atalhos do avaliador definidas; nova Seção 10 com o link, as telas construídas e as diferenças em relação a esta especificação; situação do checklist da Seção 9 | Henrique Schneider, com apoio do Claude (IA generativa) | Alexandre Vilar |
 | 10/11/2026 | 1.4 | Inclusão do link para o Apêndice E do roteiro do protótipo de papel, que liga as telas e as peças do papel aos quadros do Figma | Henrique Schneider, com apoio do Claude (IA generativa) | Alexandre Vilar |
 | 22/11/2026 | 1.5 | Troca do revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
+| 30/11/2026 | 1.6 | Fotos das fontes passadas para o formato recolhível (botão que abre a imagem), padrão das abas | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.7 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.8 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
 
 Fonte: elaborado pelo autor (2026).
 
@@ -35,19 +40,19 @@ As alterações vindas da avaliação do protótipo de papel (Sessão 1, de 03/1
 
 Segundo Preece, Rogers e Sharp, “A prototipagem de alta-fidelidade utiliza materiais que você espera que estejam no produto final e realiza um protótipo que se parece muito mais com algo acabado” (Preece; Rogers; Sharp, 2005, cap. 8, seç. 8.2.4, p. 265, 1º parágrafo da seção), conforme a Figura 1. Os autores alertam que esse tipo de protótipo leva mais tempo para ser construído, que os avaliadores tendem a comentar aspectos superficiais e que um protótipo em software pode elevar demais as expectativas (Preece; Rogers; Sharp, 2005, seç. 8.2.4, pp. 265–266). Por isso, esta especificação limita o protótipo ao que as tarefas do teste exigem.
 
-**Figura 1 – Trecho de Preece, Rogers e Sharp (2005, cap. 8, seç. 8.2.4, pp. 265–266) sobre a prototipação de alta fidelidade**
+??? quote "Figura 1 – Trecho de Preece, Rogers e Sharp (2005, cap. 8, seç. 8.2.4, pp. 265–266) sobre a prototipação de alta fidelidade"
 
-![Figura 1 – Trecho de Preece, Rogers e Sharp (2005, cap. 8, seç. 8.2.4, pp. 265–266) sobre a prototipação de alta fidelidade](arquivos/fonte-preece-2005-pp265-266-alta-fidelidade.png)
+    ![Figura 1 – Trecho de Preece, Rogers e Sharp (2005, cap. 8, seç. 8.2.4, pp. 265–266) sobre a prototipação de alta fidelidade](arquivos/fonte-preece-2005-pp265-266-alta-fidelidade.png)
 
-Fonte: Preece, Rogers e Sharp (2005, pp. 265–266).
+    Fonte: Preece, Rogers e Sharp (2005, pp. 265–266).
 
 Os mesmos autores afirmam que todo protótipo envolve concessões, que ele “deve ser projetado e construído tendo as questões principais em mente” e distinguem a prototipação horizontal, que “fornece uma ampla gama de funções, mas com poucos detalhes”, da prototipação vertical, que “fornece bastante detalhes para poucas funções” (Preece; Rogers; Sharp, 2005, cap. 8, seç. 8.2.5, p. 266, 1º e 2º parágrafos da seção), conforme a Figura 2. Este protótipo é **vertical**: cobre em detalhe uma única tarefa, o agendamento da prova teórica (HTA, objetivos 1 a 5), e não o restante do portal. As “questões principais” são as do planejamento da avaliação (relatório da Entrega 6, Tabela 7).
 
-**Figura 2 – Trecho de Preece, Rogers e Sharp (2005, cap. 8, seç. 8.2.5, p. 266) sobre concessões e prototipação vertical**
+??? quote "Figura 2 – Trecho de Preece, Rogers e Sharp (2005, cap. 8, seç. 8.2.5, p. 266) sobre concessões e prototipação vertical"
 
-![Figura 2 – Trecho de Preece, Rogers e Sharp (2005, cap. 8, seç. 8.2.5, p. 266) sobre concessões e prototipação vertical](arquivos/fonte-preece-2005-p266-prototipacao-vertical.png)
+    ![Figura 2 – Trecho de Preece, Rogers e Sharp (2005, cap. 8, seç. 8.2.5, p. 266) sobre concessões e prototipação vertical](arquivos/fonte-preece-2005-p266-prototipacao-vertical.png)
 
-Fonte: Preece, Rogers e Sharp (2005, p. 266).
+    Fonte: Preece, Rogers e Sharp (2005, p. 266).
 
 **Autor do item de conteúdo (Figura 2):** Henrique Schneider Fernandes da Rosa.
 
@@ -230,6 +235,8 @@ Fonte: elaborado pelo autor (2026), a partir das tarefas do Relatório da Entreg
 
 Preenchida com os problemas dos Apêndices C e D do roteiro da sessão (e das Tabelas 3, 5 e 6 do relatório da Entrega 6), todos da Sessão 1 (P5). Cada linha diz o que muda nesta especificação e em qual tabela.
 
+A Tabela 12 registra as alterações na especificação que vieram da avaliação.
+
 **Tabela 12 – Alterações na especificação decorrentes da avaliação do protótipo de papel**
 
 | Problema (ID) | Tela / tabela | Alteração | Questão a verificar no teste |
@@ -293,6 +300,8 @@ Além dos botões da página do avaliador, a Tela 4 (M4A, M4C, D4A e D4C) tem tr
 
 ### 10.4 Diferenças em relação a esta especificação
 
+A Tabela 14 registra as diferenças entre o protótipo construído e a especificação.
+
 **Tabela 14 – Diferenças entre o protótipo construído e a especificação**
 
 | Item | Especificação | Protótipo construído | Motivo |
@@ -337,3 +346,9 @@ Em 10/11/2026, também a pedido do autor, o Claude foi usado para construir o pr
 A versão em PDF deste artefato está disponível para download: [Especificação do Protótipo de Alta Fidelidade (PDF)](arquivos/especificacao-prototipo-alta-fidelidade.pdf).
 
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para trocar o revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar no histórico de versões; os revisores foram indicados por Henrique Schneider. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para juntar cada foto de fonte e a sua legenda em um bloco recolhível, sem alterar o texto, as imagens ou as citações. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para preencher os campos de revisor que estavam por verificar com o nome sorteado entre Alexandre Vilar e João Vitor, marcado como “revisão pendente”; nenhuma revisão foi registrada como feita. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

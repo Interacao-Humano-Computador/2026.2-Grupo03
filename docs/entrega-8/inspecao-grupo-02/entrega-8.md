@@ -20,6 +20,7 @@ Fonte: elaborado pelos autores (2026).
 | Data | Versão | Descrição | Autor(es) | Revisor(es) |
 | --- | --- | --- | --- | --- |
 | 23/11/2026 | 0.1 | Criação da página com a preparação da inspeção dos artefatos da Entrega 8 do Grupo 02 (1 página, 3 PDFs e 4 vídeos) | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
+| 30/11/2026 | 0.2 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
 
 Fonte: elaborado pelos autores (2026).
 
@@ -29,6 +30,8 @@ Esta página traz a inspeção dos artefatos da Entrega 8 do Grupo 02: a verific
 
 ## 2. Artefatos
 
+A Tabela 3 identifica a página da entrega inspecionada.
+
 **Tabela 3 – Página da Entrega 8** (C = conforme, NC = não conforme, — = não se aplica)
 
 | Página | Título | G1 | G2 | G4 | G8 | Observações |
@@ -36,6 +39,8 @@ Esta página traz a inspeção dos artefatos da Entrega 8 do Grupo 02: a verific
 | [`inspecao8.html`](https://interacao-humano-computador.github.io/2026.2-Grupo02/inspecao8.html) | Visão geral | C | NC | C | C | Revisor “A definir” nas versões 1.0 |
 
 Fonte: elaborado pelos autores (2026).
+
+A Tabela 4 lista os PDFs da entrega inspecionada.
 
 **Tabela 4 – PDFs da Entrega 8**
 
@@ -46,6 +51,8 @@ Fonte: elaborado pelos autores (2026).
 | [Grupo2InspecaoArtefatosVictorPorFelipe.pdf](https://interacao-humano-computador.github.io/2026.2-Grupo02/docs/Grupo2InspecaoArtefatosVictorPorFelipe.pdf) | Inspeção | 8 | Sim | Sim | Sim | Não | Sim | Não |
 
 Fonte: elaborado pelos autores (2026).
+
+A Tabela 5 lista os vídeos da entrega inspecionada.
 
 **Tabela 5 – Vídeos da Entrega 8**
 
@@ -59,6 +66,8 @@ Fonte: elaborado pelos autores (2026).
 Fonte: elaborado pelos autores (2026).
 
 ## 3. Itens do Plano de Ensino
+
+A Tabela 6 traz os itens aplicados à entrega.
 
 **Tabela 6 – Itens aplicados à Entrega 8**
 
@@ -86,3 +95,5 @@ SERRANO, Milene; SERRANO, Maurício. *Requisitos*: aula 23: análise, verificaç
 ## Agradecimentos e uso de IA generativa
 
 **Uso de IA generativa nesta página.** Em 23/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi utilizado para baixar as páginas e os PDFs do site do Grupo 02, aplicar a verificação automática dos itens e redigir esta página. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

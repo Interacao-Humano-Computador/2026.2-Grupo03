@@ -20,6 +20,7 @@ Fonte: elaborado pelos autores (2026).
 | Data | Versão | Descrição | Autor(es) | Revisor(es) |
 | --- | --- | --- | --- | --- |
 | 23/11/2026 | 0.1 | Criação da página com a preparação da inspeção dos artefatos da Entrega 3 do Grupo 05 (16 páginas, 1 PDFs e 0 vídeos) | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
+| 30/11/2026 | 0.2 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
 
 Fonte: elaborado pelos autores (2026).
 
@@ -85,6 +86,8 @@ Fonte: elaborado pelos autores (2026).
 
 ### 3.4 Páginas do site
 
+A Tabela 8 mostra o resultado dos itens G1, G2, G4 e G8 em cada página.
+
 **Tabela 8 – Itens G1, G2, G4 e G8 em cada página da Entrega 3** (C = conforme, NC = não conforme, — = não se aplica)
 
 | Página | Título | G1 | G2 | G4 | G8 | Observações |
@@ -109,6 +112,8 @@ Fonte: elaborado pelos autores (2026).
 Fonte: elaborado pelos autores (2026).
 
 ### 3.5 PDFs
+
+A Tabela 9 lista os PDFs ligados às páginas.
 
 **Tabela 9 – PDFs linkados da Entrega 3** (a busca é textual: “Sim” indica que o termo aparece no texto do PDF)
 
@@ -137,3 +142,5 @@ SERRANO, Milene; SERRANO, Maurício. *Requisitos*: aula 23: análise, verificaç
 ## Agradecimentos e uso de IA generativa
 
 **Uso de IA generativa nesta página.** Em 23/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi utilizado para baixar as páginas e os PDFs do site do Grupo 05, aplicar a verificação automática dos itens e redigir esta página. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

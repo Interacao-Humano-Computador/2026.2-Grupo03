@@ -25,6 +25,7 @@ Fonte: elaborado pelos autores (2026).
 | 17/10/2026 | 1.1 | Publicação no site: transcrição, fotos das fontes, citações e referências no padrão da disciplina | Henrique Schneider | Alexandre Vilar |
 | 10/11/2026 | 1.2 | Substituição do revisor genérico ou vazio por Gabriel Robson no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
 | 22/11/2026 | 1.3 | Troca do revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar e João Vitor no histórico de versões; sinalização dos ex-integrantes na tabela de contribuição | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
+| 30/11/2026 | 1.4 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
 
 Fonte: elaborado pelos autores (2026).
 
@@ -40,7 +41,7 @@ Cada item é uma pergunta autocontida, respondida com **Conforme**, **Não confo
 
 Cada persona do elenco apresenta todas as oito características de uma persona: identidade (nome, sobrenome, idade, foto); status (primária, secundária ou outro stakeholder); objetivos; habilidades (educação, treinamento e competências específicas); tarefas (básicas ou críticas, com frequência, importância e duração); relacionamentos (com quem a persona se relaciona); requisitos (de que a persona precisa); e expectativas (como ela acredita que o produto funciona e como organiza as informações do seu domínio)?
 
-**Fonte:** Barbosa e Silva (2010), slides do cap. 6, slide 7 “Características das Personas”.
+**Fonte:** Barbosa e Silva (2010), slides do cap. 6, slide 7 “Características das Personas”. Trecho na Figura 1.
 
 ??? quote "Figura 1 – Trecho que fundamenta o item 1"
 
@@ -52,7 +53,7 @@ Cada persona do elenco apresenta todas as oito características de uma persona: 
 
 Cada persona do elenco tem o seu tipo explicitamente designado entre os seis tipos possíveis: primária (alvo principal do design da interface); secundária (satisfeita pela interface da primária, mas com necessidades adicionais); suplementar (necessidades já cobertas pelas primárias e secundárias); cliente (quem compra ou contrata, mas não necessariamente usa); servida (não usa o produto, mas é afetada pelo seu uso); ou negativa (tipo de usuário para quem o produto não está sendo projetado)?
 
-**Fonte:** Cooper, Reimann e Cronin (2007), cap. 5, p. 104–106 (Step 7: Designate persona types).
+**Fonte:** Cooper, Reimann e Cronin (2007), cap. 5, p. 104–106 (Step 7: Designate persona types). Trecho na Figura 2.
 
 ??? quote "Figura 2 – Trecho que fundamenta o item 2"
 
@@ -64,7 +65,7 @@ Cada persona do elenco tem o seu tipo explicitamente designado entre os seis tip
 
 Existe exatamente uma persona primária para cada interface do produto (se o produto tiver interfaces distintas, por exemplo uma clínica e uma financeira, cada uma deve ter a sua própria e única persona primária)?
 
-**Fonte:** Cooper, Reimann e Cronin (2007), cap. 5, p. 104–105 (Primary personas).
+**Fonte:** Cooper, Reimann e Cronin (2007), cap. 5, p. 104–105 (Primary personas). Trecho na Figura 3.
 
 ??? quote "Figura 3 – Trecho que fundamenta o item 3"
 
@@ -76,7 +77,7 @@ Existe exatamente uma persona primária para cada interface do produto (se o pro
 
 O elenco tem no máximo três ou quatro personas secundárias (ter zero secundárias é aceitável; mais do que quatro indica escopo do produto amplo e sem foco)?
 
-**Fonte:** Cooper, Reimann e Cronin (2007), cap. 5, p. 105 (Secondary personas).
+**Fonte:** Cooper, Reimann e Cronin (2007), cap. 5, p. 105 (Secondary personas). Trecho na Figura 4.
 
 ??? quote "Figura 4 – Trecho que fundamenta o item 4"
 
@@ -88,7 +89,7 @@ O elenco tem no máximo três ou quatro personas secundárias (ter zero secundá
 
 Cada persona difere de todas as demais em pelo menos um comportamento significativo, ou seja, não existem duas personas que variam apenas em dados demográficos (como idade, gênero, renda ou localização)?
 
-**Fonte:** Cooper, Reimann e Cronin (2007), cap. 5, p. 102 (Step 5: Check for completeness and redundancy).
+**Fonte:** Cooper, Reimann e Cronin (2007), cap. 5, p. 102 (Step 5: Check for completeness and redundancy). Trecho na Figura 5.
 
 ??? quote "Figura 5 – Trecho que fundamenta o item 5"
 
@@ -100,7 +101,7 @@ Cada persona difere de todas as demais em pelo menos um comportamento significat
 
 As diferenças entre as personas estão descritas em termos de variáveis comportamentais, isto é, cada persona informa seu posicionamento em pelo menos alguns destes tipos de variável: atividades (o que faz, com que frequência e volume), atitudes (o que pensa sobre o domínio e a tecnologia), aptidões (educação, treinamento, capacidade de aprender), motivações (por que se envolve com o domínio) e habilidades (capacidades relacionadas ao domínio e à tecnologia)?
 
-**Fonte:** Cooper, Reimann e Cronin (2007), cap. 5, p. 98 (Step 1: Identify behavioral variables).
+**Fonte:** Cooper, Reimann e Cronin (2007), cap. 5, p. 98 (Step 1: Identify behavioral variables). Trecho na Figura 6.
 
 ??? quote "Figura 6 – Trecho que fundamenta o item 6"
 
@@ -112,7 +113,7 @@ As diferenças entre as personas estão descritas em termos de variáveis compor
 
 Cada persona tem metas nas quantidades recomendadas para cada tipo: de 3 a 5 metas finais (end goals: o que a persona quer fazer com o produto), de 0 a 1 meta de vida (life goal: quem a persona quer ser) e de 0 a 2 metas de experiência (experience goals: como a persona quer se sentir ao usar o produto)?
 
-**Fonte:** Cooper, Reimann e Cronin (2007), cap. 5, p. 94 e p. 100–101 (Synthesizing goals).
+**Fonte:** Cooper, Reimann e Cronin (2007), cap. 5, p. 94 e p. 100–101 (Synthesizing goals). Trecho na Figura 7.
 
 ??? quote "Figura 7 – Trecho que fundamenta o item 7"
 
@@ -124,7 +125,7 @@ Cada persona tem metas nas quantidades recomendadas para cada tipo: de 3 a 5 met
 
 Cada meta das personas está escrita como uma frase simples (ex.: "Ficar ciente de problemas antes que se tornem críticos"), e não como um parágrafo, uma lista de funcionalidades do sistema ou uma tarefa detalhada?
 
-**Fonte:** Cooper, Reimann e Cronin (2007), cap. 5, p. 88–89 (Goals should be inferred from qualitative data).
+**Fonte:** Cooper, Reimann e Cronin (2007), cap. 5, p. 88–89 (Goals should be inferred from qualitative data). Trecho na Figura 8.
 
 ??? quote "Figura 8 – Trecho que fundamenta o item 8"
 
@@ -149,3 +150,5 @@ SALES, André Barros de. *Plano de Ensino*: Interação Humano Computador (FGA01
 Em 10/11/2026 e 15/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para substituir, no histórico de versões, o revisor genérico ou vazio por Gabriel Robson, indicado por Henrique Schneider como revisor, sem alterar o conteúdo da página.
 
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para trocar o revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar e João Vitor no histórico de versões e sinalizar os ex-integrantes na tabela de contribuição; os revisores foram indicados por Henrique Schneider. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" font-family="DejaVu Sans, Arial, sans-serif">
+<defs><marker id="s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1F1F1F"/></marker></defs>
+<rect width="1200" height="520" fill="#FFFFFF"/>
+<line x1="600" y1="260" x2="220" y2="90" stroke="#2E7D32" stroke-width="4"/>
+<rect x="40" y="30" width="360" height="130" rx="16" fill="#FFFFFF" stroke="#2E7D32" stroke-width="3"/>
+<text x="220" y="60" font-size="18" text-anchor="middle" fill="#2E7D32" font-weight="bold">Candidato à habilitação</text>
+<text x="64" y="90" font-size="15" text-anchor="start" fill="#1F1F1F">• 18 a 25 anos</text>
+<text x="64" y="116" font-size="15" text-anchor="start" fill="#1F1F1F">• usa mais o celular</text>
+<text x="64" y="142" font-size="15" text-anchor="start" fill="#1F1F1F">• agenda prova e biometria</text>
+<line x1="600" y1="260" x2="980" y2="90" stroke="#C55A11" stroke-width="4"/>
+<rect x="800" y="30" width="360" height="130" rx="16" fill="#FFFFFF" stroke="#C55A11" stroke-width="3"/>
+<text x="980" y="60" font-size="18" text-anchor="middle" fill="#C55A11" font-weight="bold">Condutor que trabalha dirigindo</text>
+<text x="824" y="90" font-size="15" text-anchor="start" fill="#1F1F1F">• 26 a 60 anos</text>
+<text x="824" y="116" font-size="15" text-anchor="start" fill="#1F1F1F">• consulta pontos e validade</text>
+<text x="824" y="142" font-size="15" text-anchor="start" fill="#1F1F1F">• pouco tempo disponível</text>
+<line x1="600" y1="260" x2="600" y2="430" stroke="#7B4FA6" stroke-width="4"/>
+<rect x="420" y="370" width="360" height="130" rx="16" fill="#FFFFFF" stroke="#7B4FA6" stroke-width="3"/>
+<text x="600" y="400" font-size="18" text-anchor="middle" fill="#7B4FA6" font-weight="bold">Familiar que opera o portal</text>
+<text x="444" y="430" font-size="15" text-anchor="start" fill="#1F1F1F">• 35 a 65 anos</text>
+<text x="444" y="456" font-size="15" text-anchor="start" fill="#1F1F1F">• age por outra pessoa</text>
+<text x="444" y="482" font-size="15" text-anchor="start" fill="#1F1F1F">• depende de conta gov.br alheia</text>
+<ellipse cx="600" cy="260" rx="150" ry="55" fill="#1F4E78"/>
+<text x="600" y="254" font-size="20" text-anchor="middle" fill="#FFFFFF" font-weight="bold">Perfis de usuário</text>
+<text x="600" y="280" font-size="15" text-anchor="middle" fill="#FFFFFF">Portal do Detran-DF</text>
+</svg>

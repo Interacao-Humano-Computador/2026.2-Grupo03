@@ -34,6 +34,9 @@ Fonte: elaborado pelos autores (2026), com base no histórico de versões do rel
 | 25/10/2026 | 2.0 | Complementação dos dados das sessões de Alexandre, limitações do piloto e planejamento provisório até 28/10 | Alexandre Vilar, com apoio do ChatGPT | João Vitor |
 | 10/11/2026 | 2.1 | Substituição do revisor genérico ou vazio por Gabriel Robson no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
 | 22/11/2026 | 2.2 | Troca do revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar e João Vitor no histórico de versões; sinalização dos ex-integrantes na tabela de contribuição | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
+| 29/11/2026 | 2.3 | Inclusão de legenda, chamada e fonte nas três tabelas da preparação de Alexandre Vilar (Tabelas 17, 18 e 22), renumeração das tabelas seguintes (19 a 23) e separação das referências em seção própria | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 2.4 | Fotos das fontes passadas para o formato recolhível (botão que abre a imagem), padrão das abas | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 2.5 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
 
 Fonte: elaborado pelos autores (2026).
 
@@ -57,11 +60,11 @@ Este capítulo relata os resultados da avaliação dos storyboards elaborados pe
 
 A avaliação dos storyboards é uma avaliação formativa. Segundo Barbosa e Silva, “A avaliação de IHC realizada durante a elaboração da solução, ou seja, antes de termos uma solução pronta, é chamada de avaliação formativa ou construtiva” (BARBOSA; SILVA, 2010, cap. 9, p. 294, 1º parágrafo). Os mesmos autores citam os storyboards entre os artefatos que podem servir de insumo para esse tipo de avaliação (BARBOSA; SILVA, 2010, cap. 9, p. 294, 2º parágrafo), conforme a Figura 1.
 
-**Figura 1 – Barbosa e Silva (2010), cap. 9, p. 294: definição de avaliação formativa.**
+??? quote "Figura 1 – Barbosa e Silva (2010), cap. 9, p. 294: definição de avaliação formativa"
 
-![Barbosa e Silva (2010), cap. 9, p. 294: definição de avaliação formativa.](imagens/relatorio/figura-01-barbosa-silva-2010-p294.png)
+    ![Barbosa e Silva (2010), cap. 9, p. 294: definição de avaliação formativa.](imagens/relatorio/figura-01-barbosa-silva-2010-p294.png)
 
-Fonte: BARBOSA; SILVA (2010, p. 294).
+    Fonte: BARBOSA; SILVA (2010, p. 294).
 
 Conforme o planejamento da Entrega 4, a avaliação teve quatro objetivos: representar a interação e o contexto de uso do portal; realizar uma avaliação formativa precoce; identificar problemas de interação antes da prototipação; e apoiar a comunicação da equipe (GRUPO 03, 2026b, p. 4). Para operacionalizar esses objetivos, foram usadas as quatro questões de avaliação apresentadas na Tabela 3.
 
@@ -82,11 +85,11 @@ O escopo da avaliação compreende quatro storyboards, um por integrante, como e
 
 Foi empregado um método de investigação, a entrevista semiestruturada, com o storyboard como material de apoio. Barbosa e Silva explicam que, embora esses métodos não exijam o uso do sistema, “o uso de um sistema ou de materiais de apoio, como imagens, cenários e outros tipos de artefatos, pode contribuir para a investigação” (BARBOSA; SILVA, 2010, cap. 9, seção 9.6, p. 301, 2º parágrafo), conforme a Figura 2.
 
-**Figura 2 – Barbosa e Silva (2010), cap. 9, seção 9.6, p. 301: métodos de investigação e materiais de apoio.**
+??? quote "Figura 2 – Barbosa e Silva (2010), cap. 9, seção 9.6, p. 301: métodos de investigação e materiais de apoio"
 
-![Barbosa e Silva (2010), cap. 9, seção 9.6, p. 301: métodos de investigação e materiais de apoio.](imagens/relatorio/figura-02-barbosa-silva-2010-p301.png)
+    ![Barbosa e Silva (2010), cap. 9, seção 9.6, p. 301: métodos de investigação e materiais de apoio.](imagens/relatorio/figura-02-barbosa-silva-2010-p301.png)
 
-Fonte: BARBOSA; SILVA (2010, p. 301).
+    Fonte: BARBOSA; SILVA (2010, p. 301).
 
 Cada sessão seguiu os passos abaixo:
 
@@ -97,19 +100,19 @@ Cada sessão seguiu os passos abaixo:
 
 Cada sessão contou com dois papéis: o entrevistador, que conduziu a conversa e apresentou o storyboard, e o relator, que registrou respostas, reações e dúvidas (GRUPO 03, 2026b, p. 5). Quando o participante não soube responder ou demonstrou desconforto, o entrevistador passou para a pergunta seguinte, sem explicar o storyboard. Barbosa e Silva orientam que, nessas situações, os avaliadores podem sugerir “ao participante que passe para a próxima tarefa solicitada, ou até mesmo abandone as tarefas restantes” (BARBOSA; SILVA, 2010, cap. 9, seção 9.7.3, p. 310, 2º parágrafo), conforme a Figura 3.
 
-**Figura 3 – Barbosa e Silva (2010), cap. 9, seção 9.7.3, p. 310: intervenção do avaliador durante a sessão.**
+??? quote "Figura 3 – Barbosa e Silva (2010), cap. 9, seção 9.7.3, p. 310: intervenção do avaliador durante a sessão"
 
-![Barbosa e Silva (2010), cap. 9, seção 9.7.3, p. 310: intervenção do avaliador durante a sessão.](imagens/relatorio/figura-03-barbosa-silva-2010-p310.png)
+    ![Barbosa e Silva (2010), cap. 9, seção 9.7.3, p. 310: intervenção do avaliador durante a sessão.](imagens/relatorio/figura-03-barbosa-silva-2010-p310.png)
 
-Fonte: BARBOSA; SILVA (2010, p. 310).
+    Fonte: BARBOSA; SILVA (2010, p. 310).
 
 Antes das sessões, foi realizado um teste piloto com um integrante do grupo. Seus dados não fazem parte deste relato, porque “Os dados do teste-piloto devem ser descartados, pois podem estar contaminados por problemas que ocorreram durante o piloto” (BARBOSA; SILVA, 2010, cap. 9, seção 9.7.2, p. 307, 3º parágrafo), conforme a Figura 4. O piloto serviu apenas para ajustar o roteiro e o tempo da sessão.
 
-**Figura 4 – Barbosa e Silva (2010), cap. 9, seção 9.7.2, p. 307: teste piloto.**
+??? quote "Figura 4 – Barbosa e Silva (2010), cap. 9, seção 9.7.2, p. 307: teste piloto"
 
-![Barbosa e Silva (2010), cap. 9, seção 9.7.2, p. 307: teste piloto.](imagens/relatorio/figura-04-barbosa-silva-2010-p307.png)
+    ![Barbosa e Silva (2010), cap. 9, seção 9.7.2, p. 307: teste piloto.](imagens/relatorio/figura-04-barbosa-silva-2010-p307.png)
 
-Fonte: BARBOSA; SILVA (2010, p. 307).
+    Fonte: BARBOSA; SILVA (2010, p. 307).
 
 ### 1.3. Número e Perfil dos Participantes e Avaliadores
 
@@ -132,11 +135,11 @@ Fonte: Elaborado pelos autores (2026).
 
 Um storyboard é, segundo Preece, Rogers e Sharp, uma série de desenhos que mostra como um usuário pode progredir em uma tarefa utilizando o produto em desenvolvimento, geralmente utilizado em conjunto com cenários (PREECE; ROGERS; SHARP, 2005, cap. 8, seção 8.2.3, p. 263, 2º parágrafo), conforme a Figura 5. Cada storyboard desta entrega traz uma parte textual com as pessoas envolvidas, o ambiente, a tarefa, os passos, a motivação para usar o sistema e o resultado obtido, como pede a Lista de Exercícios de Storyboard (SALES, 2026b, questão 12). A Tabela 5 relaciona cada storyboard ao fluxo da HTA e à persona correspondentes.
 
-**Figura 5 – Preece, Rogers e Sharp (2005), cap. 8, p. 263: definição de storyboard.**
+??? quote "Figura 5 – Preece, Rogers e Sharp (2005), cap. 8, p. 263: definição de storyboard"
 
-![Preece, Rogers e Sharp (2005), cap. 8, p. 263: definição de storyboard.](imagens/relatorio/figura-05-preece-rogers-sharp-2005-p263.png)
+    ![Preece, Rogers e Sharp (2005), cap. 8, p. 263: definição de storyboard.](imagens/relatorio/figura-05-preece-rogers-sharp-2005-p263.png)
 
-Fonte: PREECE; ROGERS; SHARP (2005, p. 263).
+    Fonte: PREECE; ROGERS; SHARP (2005, p. 263).
 
 **Tabela 5 – Relação entre storyboards, fluxos da HTA e personas**
 
@@ -210,13 +213,13 @@ Fonte: Elaborado pelos autores (2026).
 
 A análise ocorreu em duas etapas. Primeiro, cada integrante interpretou os dados das suas próprias sessões, buscando respostas às questões da Tabela 3 (análise intrassujeito). Em seguida, o grupo comparou os resultados de todos os participantes. Barbosa e Silva descrevem essa etapa como uma análise “intersujeito ou interparticipante”, na qual “os avaliadores buscam recorrências nos resultados” (BARBOSA; SILVA, 2010, cap. 9, seção 9.7.5, p. 311, último parágrafo), conforme a Figura 6. As recorrências permitem distinguir características do grupo de usuários das particularidades de um único participante (BARBOSA; SILVA, 2010, cap. 9, p. 312, 1º parágrafo).
 
-**Figura 6 – Barbosa e Silva (2010), cap. 9, seção 9.7.5, pp. 311–312: consolidação e relato dos resultados.**
+??? quote "Figura 6 – Barbosa e Silva (2010), cap. 9, seção 9.7.5, pp. 311–312: consolidação e relato dos resultados"
 
-![Barbosa e Silva (2010), cap. 9, seção 9.7.5, pp. 311–312: consolidação e relato dos resultados.](imagens/relatorio/figura-06a-barbosa-silva-2010-p311.png)
+    ![Barbosa e Silva (2010), cap. 9, seção 9.7.5, pp. 311–312: consolidação e relato dos resultados.](imagens/relatorio/figura-06a-barbosa-silva-2010-p311.png)
 
-![Barbosa e Silva (2010), cap. 9, seção 9.7.5, pp. 311–312: consolidação e relato dos resultados.](imagens/relatorio/figura-06b-barbosa-silva-2010-p312.png)
+    ![Barbosa e Silva (2010), cap. 9, seção 9.7.5, pp. 311–312: consolidação e relato dos resultados.](imagens/relatorio/figura-06b-barbosa-silva-2010-p312.png)
 
-Fonte: BARBOSA; SILVA (2010, pp. 311–312).
+    Fonte: BARBOSA; SILVA (2010, pp. 311–312).
 
 **Storyboard de Henrique Schneider (P3 e P4):** os dois reconheceram a sequência dos quadros como fiel e entenderam que Camila conseguiu agendar a prova. As sessões convergem em dois pontos: o serviço de Habilitação é difícil de encontrar no gov.br (PS05) e um prazo de reserva de 3 a 5 horas é curto, devendo chegar a 24 horas (PS04). A espera, a falta de datas, os pré-requisitos desconhecidos (PS02 e PS03) e o medo de perder a vaga apareceram só com P3, que tirou a habilitação neste ano; P4, habilitado há 39 anos e fora do perfil da persona, agendou sem dificuldade, mas se lembra pouco do processo. P4 também apontou que o quadro 2 simplifica o acesso ao serviço (PS06) e que os quadros mostram só o celular (PS07). Com dois participantes de perfis diferentes, os resultados indicam tendências; as limitações das sessões estão na seção 1.9.
 
@@ -228,11 +231,11 @@ Fonte: BARBOSA; SILVA (2010, pp. 311–312).
 
 Cada problema foi classificado pelo fator de usabilidade prejudicado e pela gravidade. Os fatores de usabilidade considerados são facilidade de aprendizado, facilidade de recordação, eficiência, segurança no uso e satisfação do usuário (BARBOSA; SILVA, 2010, cap. 2, p. 29, apud NIELSEN, 1993), conforme a Figura 7. A gravidade segue a escala de severidade de Nielsen apresentada por Barbosa e Silva, reproduzida na Tabela 7 (BARBOSA; SILVA, 2010, cap. 10, pp. 319–320), conforme a Figura 8.
 
-**Figura 7 – Barbosa e Silva (2010), cap. 2, p. 29: fatores de usabilidade.**
+??? quote "Figura 7 – Barbosa e Silva (2010), cap. 2, p. 29: fatores de usabilidade"
 
-![Barbosa e Silva (2010), cap. 2, p. 29: fatores de usabilidade.](imagens/relatorio/figura-07-barbosa-silva-2010-p29.png)
+    ![Barbosa e Silva (2010), cap. 2, p. 29: fatores de usabilidade.](imagens/relatorio/figura-07-barbosa-silva-2010-p29.png)
 
-Fonte: BARBOSA; SILVA (2010, p. 29).
+    Fonte: BARBOSA; SILVA (2010, p. 29).
 
 **Tabela 7 – Escala de severidade dos problemas**
 
@@ -245,13 +248,13 @@ Fonte: BARBOSA; SILVA (2010, p. 29).
 
 Fonte: Adaptado de Barbosa e Silva (2010, cap. 10, p. 320), com base em Nielsen (1994).
 
-**Figura 8 – Barbosa e Silva (2010), cap. 10, pp. 319–320: escala de severidade de Nielsen.**
+??? quote "Figura 8 – Barbosa e Silva (2010), cap. 10, pp. 319–320: escala de severidade de Nielsen"
 
-![Barbosa e Silva (2010), cap. 10, pp. 319–320: escala de severidade de Nielsen.](imagens/relatorio/figura-08a-barbosa-silva-2010-p319.png)
+    ![Barbosa e Silva (2010), cap. 10, pp. 319–320: escala de severidade de Nielsen.](imagens/relatorio/figura-08a-barbosa-silva-2010-p319.png)
 
-![Barbosa e Silva (2010), cap. 10, pp. 319–320: escala de severidade de Nielsen.](imagens/relatorio/figura-08b-barbosa-silva-2010-p320.png)
+    ![Barbosa e Silva (2010), cap. 10, pp. 319–320: escala de severidade de Nielsen.](imagens/relatorio/figura-08b-barbosa-silva-2010-p320.png)
 
-Fonte: BARBOSA; SILVA (2010, pp. 319–320).
+    Fonte: BARBOSA; SILVA (2010, pp. 319–320).
 
 A Tabela 8 apresenta a lista consolidada de problemas, ordenada por gravidade e frequência.
 
@@ -315,13 +318,13 @@ A avaliação da HTA teve dois objetivos: verificar se as tabelas e diagramas HT
 
 Foram usados dois procedimentos complementares. O primeiro é a inspeção das tabelas e diagramas HTA pelos integrantes, com os critérios da Tabela 10, derivados da descrição da técnica por Barbosa e Silva. Nessa descrição, os objetivos são decompostos em subobjetivos, e “Os subobjetivos de um objetivo e as relações entre eles é denominada de plano”, que pode ser de sequência fixa, de seleção ou decisão, ou em paralelo (BARBOSA; SILVA, 2010, cap. 6, seção 6.4.1, p. 193, 2º parágrafo), conforme a Figura 9. O segundo procedimento é a comparação da HTA com as evidências das entrevistas do Capítulo 1: os passos que os participantes disseram executar na prática foram confrontados com os planos da HTA.
 
-**Figura 9 – Barbosa e Silva (2010), cap. 6, seção 6.4.1, pp. 192–193: Análise Hierárquica de Tarefas.**
+??? quote "Figura 9 – Barbosa e Silva (2010), cap. 6, seção 6.4.1, pp. 192–193: Análise Hierárquica de Tarefas"
 
-![Barbosa e Silva (2010), cap. 6, seção 6.4.1, pp. 192–193: Análise Hierárquica de Tarefas.](imagens/relatorio/figura-09a-barbosa-silva-2010-p192.png)
+    ![Barbosa e Silva (2010), cap. 6, seção 6.4.1, pp. 192–193: Análise Hierárquica de Tarefas.](imagens/relatorio/figura-09a-barbosa-silva-2010-p192.png)
 
-![Barbosa e Silva (2010), cap. 6, seção 6.4.1, pp. 192–193: Análise Hierárquica de Tarefas.](imagens/relatorio/figura-09b-barbosa-silva-2010-p193.png)
+    ![Barbosa e Silva (2010), cap. 6, seção 6.4.1, pp. 192–193: Análise Hierárquica de Tarefas.](imagens/relatorio/figura-09b-barbosa-silva-2010-p193.png)
 
-Fonte: BARBOSA; SILVA (2010, pp. 192–193).
+    Fonte: BARBOSA; SILVA (2010, pp. 192–193).
 
 A inspeção é adequada aqui porque permite “examinar (ou inspecionar) uma solução de IHC para tentar antever as possíveis consequências de certas decisões de design” (BARBOSA; SILVA, 2010, cap. 9, seção 9.6, p. 301, 3º parágrafo). Como o avaliador não é o usuário (BARBOSA; SILVA, 2010, cap. 9, p. 302, 1º parágrafo), a comparação com os dados das entrevistas compensa essa limitação.
 
@@ -409,13 +412,13 @@ O estado das correções da Tabela 13 é apresentado por fluxo. Há correções 
 
 O planejamento segue o framework DECIDE, de Sharp, Rogers e Preece, apresentado por Barbosa e Silva (BARBOSA; SILVA, 2010, cap. 9, seção 9.8, pp. 312–313), conforme a Figura 10. As seis atividades do framework estão descritas nas seções 3.1 a 3.6.
 
-**Figura 10 – Barbosa e Silva (2010), cap. 9, seção 9.8, pp. 312–313: atividades do framework DECIDE.**
+??? quote "Figura 10 – Barbosa e Silva (2010), cap. 9, seção 9.8, pp. 312–313: atividades do framework DECIDE"
 
-![Barbosa e Silva (2010), cap. 9, seção 9.8, pp. 312–313: atividades do framework DECIDE.](imagens/relatorio/figura-10a-barbosa-silva-2010-p312.png)
+    ![Barbosa e Silva (2010), cap. 9, seção 9.8, pp. 312–313: atividades do framework DECIDE.](imagens/relatorio/figura-10a-barbosa-silva-2010-p312.png)
 
-![Barbosa e Silva (2010), cap. 9, seção 9.8, pp. 312–313: atividades do framework DECIDE.](imagens/relatorio/figura-10b-barbosa-silva-2010-p313.png)
+    ![Barbosa e Silva (2010), cap. 9, seção 9.8, pp. 312–313: atividades do framework DECIDE.](imagens/relatorio/figura-10b-barbosa-silva-2010-p313.png)
 
-Fonte: BARBOSA; SILVA (2010, pp. 312–313).
+    Fonte: BARBOSA; SILVA (2010, pp. 312–313).
 
 ### 3.1. D — Determinar os Objetivos
 
@@ -427,11 +430,11 @@ O protótipo de papel representará as soluções do reprojeto definidas na seç
 
 O método é adequado a esses objetivos porque, segundo Barbosa e Silva, “Simular o uso em papel é um modo rápido e barato de identificar problemas de usabilidade antes mesmo de construir uma solução de IHC executável” (BARBOSA; SILVA, 2010, cap. 10, seção 10.2.3, p. 358, 1º parágrafo da seção), conforme a Figura 11.
 
-**Figura 11 – Barbosa e Silva (2010), cap. 10, seção 10.2.3, p. 358: prototipação em papel.**
+??? quote "Figura 11 – Barbosa e Silva (2010), cap. 10, seção 10.2.3, p. 358: prototipação em papel"
 
-![Barbosa e Silva (2010), cap. 10, seção 10.2.3, p. 358: prototipação em papel.](imagens/relatorio/figura-11-barbosa-silva-2010-p358.png)
+    ![Barbosa e Silva (2010), cap. 10, seção 10.2.3, p. 358: prototipação em papel.](imagens/relatorio/figura-11-barbosa-silva-2010-p358.png)
 
-Fonte: BARBOSA; SILVA (2010, p. 358).
+    Fonte: BARBOSA; SILVA (2010, p. 358).
 
 ### 3.2. E — Explorar as Questões de Avaliação
 
@@ -454,11 +457,11 @@ Fonte: Elaborado pelos autores (2026).
 
 O método escolhido é a prototipação em papel, um método de observação em que o participante executa tarefas em telas desenhadas em papel enquanto um avaliador simula o comportamento do sistema (BARBOSA; SILVA, 2010, cap. 10, seção 10.2.3, p. 358). As atividades do método estão na Tabela 10.7 de Barbosa e Silva, apresentada na Figura 12: preparação, coleta de dados e interpretação, consolidação e relato dos resultados (BARBOSA; SILVA, 2010, cap. 10, p. 359). Ao final de cada sessão, será feita uma entrevista pós-teste para colher a opinião do participante (BARBOSA; SILVA, 2010, cap. 10, p. 361, 1º parágrafo).
 
-**Figura 12 – Barbosa e Silva (2010), cap. 10, p. 359: Tabela 10.7, atividades do método de prototipação em papel.**
+??? quote "Figura 12 – Barbosa e Silva (2010), cap. 10, p. 359: Tabela 10.7, atividades do método de prototipação em papel"
 
-![Barbosa e Silva (2010), cap. 10, p. 359: Tabela 10.7, atividades do método de prototipação em papel.](imagens/relatorio/figura-12-barbosa-silva-2010-p359.png)
+    ![Barbosa e Silva (2010), cap. 10, p. 359: Tabela 10.7, atividades do método de prototipação em papel.](imagens/relatorio/figura-12-barbosa-silva-2010-p359.png)
 
-Fonte: BARBOSA; SILVA (2010, p. 359).
+    Fonte: BARBOSA; SILVA (2010, p. 359).
 
 ### 3.4. I — Identificar e Administrar as Questões Práticas
 
@@ -469,11 +472,11 @@ Fonte: BARBOSA; SILVA (2010, p. 359).
 - **Materiais:** telas desenhadas à mão, recortes para menus, mensagens e listas, notas adesivas, canetas, cenários das tarefas impressos, TCLE, roteiro de entrevista pré e pós-teste e celular para gravação de áudio.
 - **Orçamento:** custo limitado a papel e material de escritório.
 
-**Figura 13 – Barbosa e Silva (2010), cap. 10, seção 10.2.3, p. 360: papéis dos avaliadores na prototipação em papel.**
+??? quote "Figura 13 – Barbosa e Silva (2010), cap. 10, seção 10.2.3, p. 360: papéis dos avaliadores na prototipação em papel"
 
-![Barbosa e Silva (2010), cap. 10, seção 10.2.3, p. 360: papéis dos avaliadores na prototipação em papel.](imagens/relatorio/figura-13-barbosa-silva-2010-p360.png)
+    ![Barbosa e Silva (2010), cap. 10, seção 10.2.3, p. 360: papéis dos avaliadores na prototipação em papel.](imagens/relatorio/figura-13-barbosa-silva-2010-p360.png)
 
-Fonte: BARBOSA; SILVA (2010, p. 360).
+    Fonte: BARBOSA; SILVA (2010, p. 360).
 
 A Tabela 15 apresenta o cronograma geral previsto para a avaliação.
 
@@ -498,11 +501,11 @@ A avaliação seguirá a diretriz do framework DECIDE de que “Os participantes
 - os participantes serão identificados por códigos no relato, sem nome ou dado pessoal;
 - o participante poderá pausar ou encerrar a sessão a qualquer momento, sem prejuízo; os participantes “nunca devem se sentir desconfortáveis, seja física ou psicologicamente” (BARBOSA; SILVA, 2010, cap. 5, seção 5.4, p. 141, 2º parágrafo).
 
-**Figura 14 – Barbosa e Silva (2010), cap. 5, seção 5.4, p. 141: termo de consentimento e conforto dos participantes.**
+??? quote "Figura 14 – Barbosa e Silva (2010), cap. 5, seção 5.4, p. 141: termo de consentimento e conforto dos participantes"
 
-![Barbosa e Silva (2010), cap. 5, seção 5.4, p. 141: termo de consentimento e conforto dos participantes.](imagens/relatorio/figura-14-barbosa-silva-2010-p141.png)
+    ![Barbosa e Silva (2010), cap. 5, seção 5.4, p. 141: termo de consentimento e conforto dos participantes.](imagens/relatorio/figura-14-barbosa-silva-2010-p141.png)
 
-Fonte: BARBOSA; SILVA (2010, p. 141).
+    Fonte: BARBOSA; SILVA (2010, p. 141).
 
 ### 3.6. E — Avaliar, Interpretar e Apresentar os Dados
 
@@ -530,11 +533,11 @@ O protótipo de papel de Henrique Schneider representa a tarefa do seu storyboar
 
 Além das telas, serão preparadas as partes da interface que mudam durante a simulação, porque, segundo Barbosa e Silva, “Além das telas estáticas, o avaliador também deve preparar outros pedaços de papel com partes da interface que se modificam durante a interação, como menus, dicas sobre elementos de interface, itens de alguma lista, resultados de busca e diálogos” (BARBOSA; SILVA, 2010, cap. 10, seção 10.2.3, p. 358, 3º parágrafo da seção), conforme a Figura 15. No protótipo do autor, essas partes são: a mensagem de data sem horário, com a sugestão da data livre mais próxima (plano 3 da HTA); o aviso de tempo restante da reserva e a mensagem de reserva expirada (plano 4); um item de pré-requisito pendente, com o caminho para resolvê-lo (objetivo 2); e a notificação de confirmação (objetivo 5).
 
-**Figura 15 – Barbosa e Silva (2010), cap. 10, seção 10.2.3, p. 358: preparação das telas e das partes móveis do protótipo de papel.**
+??? quote "Figura 15 – Barbosa e Silva (2010), cap. 10, seção 10.2.3, p. 358: preparação das telas e das partes móveis do protótipo de papel"
 
-![Barbosa e Silva (2010), cap. 10, seção 10.2.3, p. 358: preparação das telas e das partes móveis do protótipo de papel.](imagens/relatorio/figura-15-barbosa-silva-2010-p358-preparacao.png)
+    ![Barbosa e Silva (2010), cap. 10, seção 10.2.3, p. 358: preparação das telas e das partes móveis do protótipo de papel.](imagens/relatorio/figura-15-barbosa-silva-2010-p358-preparacao.png)
 
-Fonte: BARBOSA; SILVA (2010, p. 358).
+    Fonte: BARBOSA; SILVA (2010, p. 358).
 
 Autor do item de conteúdo (Figura 15): Henrique Schneider.
 
@@ -570,6 +573,10 @@ Fonte: Elaborado pelos autores (2026).
 
 A preparação da parte de Alexandre utiliza o [HTA do redesign de vistoria](integrantes/alexandre-vilar/hta-redesign.md) e os resultados de P2. O escopo disponível permite definir os seguintes cenários e telas; a construção e as sessões ainda não estão registradas como realizadas.
 
+A Tabela 17 resume os cenários, os objetivos, os materiais e as evidências previstas.
+
+**Tabela 17 – Preparação dos cenários do protótipo de papel de Alexandre Vilar**
+
 | Cenário proposto | Objetivos do redesign | Material a preparar | Evidência que se pretende coletar |
 | --- | --- | --- | --- |
 | Precisa providenciar a vistoria para transferir o veículo e quer identificar o serviço e seus requisitos | 1 e 2 | Acesso por finalidade e orientações/dados solicitados | Se a pessoa entende a finalidade e a próxima ação sem ajuda |
@@ -584,12 +591,18 @@ O autor pretende realizar o piloto e as sessões **até 28/10/2026, possivelment
 
 **Apoio e revisão:** João Vitor dará apoio e foi indicado como revisor previsto. A distribuição de papéis proposta é Alexandre como “computador”, simulando as telas, e João Vitor como observador responsável pelas anotações; a divisão deverá ser confirmada antes das sessões. Não há revisão concluída registrada. Permanecem a definir o tempo estimado das tarefas e os recursos específicos de registro do protótipo.
 
+A Tabela 18 mostra a situação de cada atividade dessa preparação.
+
+**Tabela 18 – Atividades de Alexandre Vilar na preparação da avaliação**
+
 | Atividade de Alexandre | Base disponível | Situação |
 | --- | --- | --- |
 | Preparar as telas e partes móveis | Objetivos 1–5 do redesign e cenários acima | Escopo definido; construção não comprovada |
 | Definir participantes, papéis e logística | Meta provisória de duas pessoas habilitadas; possível retorno de P2; apoio de João Vitor | Até 28/10/2026 e casa de Alexandre são previsões provisórias; confirmar participantes, horários, local e papéis |
 | Ensaiar a avaliação | Método coletivo e roteiro a adaptar ao protótipo | Piloto futuro a planejar; não é o piloto do storyboard já realizado |
 | Realizar as sessões e registrar os achados | Cenários e critérios de compreensão/execução | Sem datas ou registros de execução disponíveis |
+
+Fonte: elaborado pelos autores (2026), a partir dos materiais de Alexandre Vilar na Entrega 5.
 
 ## 4. Planejamento do Relato dos Resultados da Avaliação do Protótipo de Papel
 
@@ -605,19 +618,19 @@ O relato dos resultados da avaliação do protótipo de papel, a ser apresentado
 - a lista de problemas ainda não corrigidos (seção 4.3);
 - as partes do sistema que podem ser mais bem elaboradas.
 
-**Figura 16 – Barbosa e Silva (2010), cap. 10, seção 10.2.3, pp. 361–362: relato dos resultados da prototipação em papel.**
+??? quote "Figura 16 – Barbosa e Silva (2010), cap. 10, seção 10.2.3, pp. 361–362: relato dos resultados da prototipação em papel"
 
-![Barbosa e Silva (2010), cap. 10, seção 10.2.3, pp. 361–362: relato dos resultados da prototipação em papel.](imagens/relatorio/figura-16a-barbosa-silva-2010-p361.png)
+    ![Barbosa e Silva (2010), cap. 10, seção 10.2.3, pp. 361–362: relato dos resultados da prototipação em papel.](imagens/relatorio/figura-16a-barbosa-silva-2010-p361.png)
 
-![Barbosa e Silva (2010), cap. 10, seção 10.2.3, pp. 361–362: relato dos resultados da prototipação em papel.](imagens/relatorio/figura-16b-barbosa-silva-2010-p362.png)
+    ![Barbosa e Silva (2010), cap. 10, seção 10.2.3, pp. 361–362: relato dos resultados da prototipação em papel.](imagens/relatorio/figura-16b-barbosa-silva-2010-p362.png)
 
-Fonte: BARBOSA; SILVA (2010, pp. 361–362).
+    Fonte: BARBOSA; SILVA (2010, pp. 361–362).
 
 ### 4.2. Modelo da Lista de Problemas Corrigidos durante os Ciclos de Avaliação
 
-A Tabela 17 apresenta o modelo para registrar os problemas corrigidos no protótipo entre uma sessão e outra.
+A Tabela 19 apresenta o modelo para registrar os problemas corrigidos no protótipo entre uma sessão e outra.
 
-**Tabela 17 – Modelo da lista de problemas corrigidos**
+**Tabela 19 – Modelo da lista de problemas corrigidos**
 
 | ID | Local (tela e elemento) | Fatores de usabilidade prejudicados | Descrição e justificativa | Correção realizada no protótipo | Voltou a ocorrer após a correção? |
 | --- | --- | --- | --- | --- | --- |
@@ -627,9 +640,9 @@ Fonte: Elaborado pelos autores com base em Barbosa e Silva (2010, cap. 10, p. 36
 
 ### 4.3. Modelo da Lista de Problemas Não Corrigidos e Prioridade de Correção
 
-A Tabela 18 apresenta o modelo para os problemas que permanecerem ao final das sessões, com a prioridade de correção definida pela escala da Tabela 7.
+A Tabela 20 apresenta o modelo para os problemas que permanecerem ao final das sessões, com a prioridade de correção definida pela escala da Tabela 7.
 
-**Tabela 18 – Modelo da lista de problemas não corrigidos**
+**Tabela 20 – Modelo da lista de problemas não corrigidos**
 
 | ID | Local (tela e elemento) | Fatores de usabilidade prejudicados | Descrição e justificativa | Prioridade (gravidade 1–4 e frequência) | Sugestão de correção |
 | --- | --- | --- | --- | --- | --- |
@@ -639,9 +652,9 @@ Fonte: Elaborado pelos autores com base em Barbosa e Silva (2010, cap. 10, p. 36
 
 ### 4.4. Cronograma do Planejamento do Relato por Integrante
 
-Cada integrante acrescenta à Tabela 19 as tarefas e as datas do seu relato. As linhas atuais são de Henrique Schneider: o relato dele seguirá a estrutura da seção 4.1, registrará os problemas nos modelos das Tabelas 17 e 18 e identificará os participantes apenas por códigos, como prevê a seção 3.5.
+Cada integrante acrescenta à Tabela 21 as tarefas e as datas do seu relato. As linhas atuais são de Henrique Schneider: o relato dele seguirá a estrutura da seção 4.1, registrará os problemas nos modelos das Tabelas 19 e 20 e identificará os participantes apenas por códigos, como prevê a seção 3.5.
 
-**Tabela 19 – Cronograma do relato dos resultados por integrante**
+**Tabela 21 – Cronograma do relato dos resultados por integrante**
 
 | Tarefa | Integrante | Início | Fim |
 | --- | --- | --- | --- |
@@ -652,7 +665,11 @@ Cada integrante acrescenta à Tabela 19 as tarefas e as datas do seu relato. As 
 
 Fonte: Elaborado pelos autores (2026).
 
-**Parte de Alexandre Vilar:** o relato do protótipo utilizará a estrutura da seção 4.1 e os modelos das Tabelas 17 e 18, separando problemas corrigidos entre sessões dos que permanecerem. As evidências serão vinculadas às telas, às tarefas e aos códigos dos participantes. O autor prevê provisoriamente realizar as sessões até 28/10/2026; não definiu as datas da análise, da redação e da publicação do relato. João Vitor foi indicado como revisor previsto. As etapas abaixo não são apresentadas como executadas.
+**Parte de Alexandre Vilar:** o relato do protótipo utilizará a estrutura da seção 4.1 e os modelos das Tabelas 19 e 20, separando problemas corrigidos entre sessões dos que permanecerem. As evidências serão vinculadas às telas, às tarefas e aos códigos dos participantes. O autor prevê provisoriamente realizar as sessões até 28/10/2026; não definiu as datas da análise, da redação e da publicação do relato. João Vitor foi indicado como revisor previsto. As etapas abaixo não são apresentadas como executadas.
+
+A Tabela 22 traz as etapas desse relato.
+
+**Tabela 22 – Cronograma do relato da parte de Alexandre Vilar**
 
 | Tarefa | Integrante | Início | Fim |
 | --- | --- | --- | --- |
@@ -665,9 +682,9 @@ Fonte: etapas derivadas da estrutura coletiva do relato; datas dependem da defin
 
 ## 5. Cronograma Executado
 
-A Tabela 20 registra as atividades realmente executadas nesta entrega, com o responsável e as datas de início e fim, para comparação com o cronograma planejado na Entrega 1.
+A Tabela 23 registra as atividades realmente executadas nesta entrega, com o responsável e as datas de início e fim, para comparação com o cronograma planejado na Entrega 1.
 
-**Tabela 20 – Cronograma executado da Entrega 5**
+**Tabela 23 – Cronograma executado da Entrega 5**
 
 | Atividade | Responsável | Início | Fim | Situação |
 | --- | --- | --- | --- | --- |
@@ -691,7 +708,7 @@ Fonte: Elaborado pelos autores (2026).
 
 Esta entrega fecha o ciclo iniciado na Entrega 4: os storyboards e a HTA, planejados com o framework DECIDE, foram avaliados com participantes compatíveis com os perfis de usuário do projeto, e os problemas encontrados foram organizados em uma lista priorizada e em um planejamento de reprojeto. Por ser formativa, a avaliação permitiu discutir problemas de interação do portal do Detran-DF a um custo baixo, antes da construção de qualquer protótipo. O planejamento da avaliação do protótipo de papel prepara a próxima etapa, em que as correções propostas serão representadas em telas e testadas com usuários.
 
-## Agradecimentos, Uso de IA, Ferramentas e Referências Bibliográficas
+## Agradecimentos, uso de IA e ferramentas
 
 ### 1. Agradecimentos
 
@@ -706,7 +723,7 @@ A realização desta Quinta Entrega do projeto de Interação Humano-Computador 
 
 Em conformidade com o Código de Conduta da Sociedade Brasileira de Computação adotado no Plano de Ensino (SALES, 2026a, p. 3), declaramos o uso de ferramentas de Inteligência Artificial generativa nesta entrega. O conteúdo, as decisões metodológicas e a validação final dos artefatos são de responsabilidade do grupo.
 
-- **Claude (Anthropic):** utilizado na estruturação dos capítulos deste relatório, na redação das seções coletivas, na elaboração das tabelas-modelo, na conferência das citações de Barbosa e Silva (2010) e de Preece, Rogers e Sharp (2005), na formatação do documento e na elaboração de um storyboard de referência. Em 25/10/2026, a pedido de Henrique Schneider, também foi utilizado para redigir a parte dele no planejamento da avaliação do protótipo de papel (seção 3.8.1 e linhas de Henrique nas Tabelas 16 e 19) a partir da HTA e do storyboard do autor, e para recortar a página 358 de Barbosa e Silva (2010) usada na Figura 15; as datas, o número de participantes e a construção do protótipo foram definidos pelo autor. Ainda em 25/10/2026, foi utilizado para organizar os resultados da entrevista de P3 (storyboard de Henrique Schneider) a partir da transcrição automática e da gravação da sessão, preenchendo a seção 1.4.1 e as linhas de P3 e de Henrique nas Tabelas 4, 6, 8, 9, 12 e 13; a gravidade dos problemas PS02 a PS05 é uma proposta a confirmar pelo autor. Na parte de Henrique Schneider, também foi utilizado para redigir as análises do Fluxo 3 nas seções 1.6, 2.5 e 2.7, verificar a HTA do Fluxo 3 com os critérios da Tabela 10 (Tabela 12 e PH03), registrar as atividades de Henrique no cronograma executado (Tabela 20) e anonimizar a transcrição da entrevista de P3. Também organizou os resultados da segunda entrevista de Henrique (P4), atualizou as tabelas e análises correspondentes e retirou do relatório os textos de instrução que restavam (“inserir aqui”, “a preencher”).
+- **Claude (Anthropic):** utilizado na estruturação dos capítulos deste relatório, na redação das seções coletivas, na elaboração das tabelas-modelo, na conferência das citações de Barbosa e Silva (2010) e de Preece, Rogers e Sharp (2005), na formatação do documento e na elaboração de um storyboard de referência. Em 25/10/2026, a pedido de Henrique Schneider, também foi utilizado para redigir a parte dele no planejamento da avaliação do protótipo de papel (seção 3.8.1 e linhas de Henrique nas Tabelas 16 e 19) a partir da HTA e do storyboard do autor, e para recortar a página 358 de Barbosa e Silva (2010) usada na Figura 15; as datas, o número de participantes e a construção do protótipo foram definidos pelo autor. Ainda em 25/10/2026, foi utilizado para organizar os resultados da entrevista de P3 (storyboard de Henrique Schneider) a partir da transcrição automática e da gravação da sessão, preenchendo a seção 1.4.1 e as linhas de P3 e de Henrique nas Tabelas 4, 6, 8, 9, 12 e 13; a gravidade dos problemas PS02 a PS05 é uma proposta a confirmar pelo autor. Na parte de Henrique Schneider, também foi utilizado para redigir as análises do Fluxo 3 nas seções 1.6, 2.5 e 2.7, verificar a HTA do Fluxo 3 com os critérios da Tabela 10 (Tabela 12 e PH03), registrar as atividades de Henrique no cronograma executado (Tabela 23) e anonimizar a transcrição da entrevista de P3. Também organizou os resultados da segunda entrevista de Henrique (P4), atualizou as tabelas e análises correspondentes e retirou do relatório os textos de instrução que restavam (“inserir aqui”, “a preencher”).
 - **Gemini (Google):** utilizado na validação do documento e na redação dos relatórios de entrevistas
 
 - **ChatGPT (OpenAI), na parte de Alexandre Vilar:** utilizado na organização do relato individual a partir da transcrição automática e, nesta atualização, no preenchimento das Tabelas 5, 6, 8, 9 e 11–13, na conferência documental do Fluxo 5, no registro das evidências e no escopo preparatório do protótipo. A classificação PS08 é uma proposta de julgamento a revisar, não uma medição. Perfil e data da sessão foram sincronizados com a Tabela 4 já publicada; não foram inventados dados de recrutamento, local, modalidade ou datas futuras. A revisão por outro integrante ainda não está registrada para esta contribuição.
@@ -718,7 +735,7 @@ Em conformidade com o Código de Conduta da Sociedade Brasileira de Computação
 - **Microsoft Teams:** reuniões de alinhamento e gravação das sessões e apresentações.
 - Claude (Anthropic) e Microsoft Teams, no material de Henrique Schneider: o storyboard foi desenhado com o Claude e exportado em PDF, e a entrevista foi gravada e transcrita automaticamente pelo Teams; o protótipo de papel será feito com folhas, canetas e notas adesivas.
 
-### 4. Referências Bibliográficas
+## Referências
 
 ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. **NBR 6023**: informação e documentação: referências: elaboração. Rio de Janeiro: ABNT, 2018.
 
@@ -771,3 +788,9 @@ SNYDER, Carolyn. **Paper prototyping**: the fast and easy way to design and refi
 Em 10/11/2026 e 15/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para substituir, no histórico de versões, o revisor genérico ou vazio por Gabriel Robson, indicado por Henrique Schneider como revisor, sem alterar o conteúdo da página. O uso de IA generativa pelos autores no conteúdo desta página.
 
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para trocar o revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar e João Vitor no histórico de versões e sinalizar os ex-integrantes na tabela de contribuição; os revisores foram indicados por Henrique Schneider. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 29/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir legenda, chamada e fonte em três tabelas, renumerar as tabelas seguintes e separar as referências em seção própria, sem alterar o conteúdo. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para juntar cada foto de fonte e a sua legenda em um bloco recolhível, sem alterar o texto, as imagens ou as citações. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para preencher os campos de revisor que estavam por verificar com o nome sorteado entre Alexandre Vilar e João Vitor, marcado como “revisão pendente”; nenhuma revisão foi registrada como feita. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

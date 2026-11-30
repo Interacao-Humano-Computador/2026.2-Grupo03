@@ -2,6 +2,8 @@
 
 ## Quadro de contribuição
 
+O Quadro 1 registra a contribuição de cada integrante.
+
 **Quadro 1 – Contribuição no artefato Planejamento do Teste de Usabilidade – Henrique Schneider**
 
 | Integrante | Contribuição | Atividade (link) | Gravação (link) |
@@ -21,9 +23,13 @@ Fonte: elaborado pelo autor (2026).
 | 03/11/2026 | 1.2 | Novo cronograma (Tabela 4): construção em 07 e 08/11, piloto em 08/11, sessões de 09 a 11/11, consolidação e relato até 15/11; número de participantes e observador definidos; piloto passa a considerar a experiência do piloto do protótipo de papel | Henrique Schneider, com apoio do Claude (IA generativa) | João Vitor Tavares de Sá Lima |
 | 10/11/2026 | 1.3 | Registro do protótipo construído no Figma (link e fluxos de início das tarefas); a T1 passa a começar na Tela 0 | Henrique Schneider, com apoio do Claude (IA generativa) | João Vitor |
 | 15/11/2026 | 1.4 | Mudança da modalidade das sessões: remota pelo Microsoft Teams, com o participante usando o protótipo pelo controle remoto do Teams, no computador do avaliador (Seção 5); registro do efeito dessa escolha nos tempos medidos | Henrique Schneider, com apoio do Claude (IA generativa) | João Vitor |
-
 | 22/11/2026 | 1.5 | Inclusão das legendas e fontes das tabelas que não as tinham, com a renumeração das tabelas seguintes, a partir da inspeção de Fagan da Entrega 8 | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
 | 22/11/2026 | 1.6 | Troca do revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
+| 29/11/2026 | 1.7 | Inclusão da fonte das Tabelas 8, 9 e 11 (folhas de medição e de consolidação) | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 1.8 | Fotos das fontes passadas para o formato recolhível (botão que abre a imagem), padrão das abas | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 1.9 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 1.10 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+
 Fonte: elaborado pelo autor (2026).
 
 ## 1. Introdução
@@ -32,11 +38,11 @@ Este roteiro detalha a parte do autor no planejamento da avaliação do protóti
 
 O documento segue a ordem do framework DECIDE usada nos planejamentos do grupo: objetivos e questões (Seções 2 e 3), método (Seção 4), questões práticas (Seção 5), questões éticas (Seção 6), interpretação dos dados (Seção 7), teste-piloto (Seção 8) e roteiro da sessão (Seção 9). Os apêndices trazem o material de apoio que, segundo Barbosa e Silva (2010, cap. 9, seç. 9.7.2, p. 306, 1º parágrafo), deve ser preparado e impresso antes da coleta (Figura 1).
 
-**Figura 1 – Trecho de Barbosa e Silva (2010, cap. 9, seç. 9.7.2, p. 306) sobre o material de apoio**
+??? quote "Figura 1 – Trecho de Barbosa e Silva (2010, cap. 9, seç. 9.7.2, p. 306) sobre o material de apoio"
 
-![Figura 1 – Trecho de Barbosa e Silva (2010, cap. 9, seç. 9.7.2, p. 306) sobre o material de apoio](arquivos/fonte-barbosa-silva-2010-p306-material-apoio.png)
+    ![Figura 1 – Trecho de Barbosa e Silva (2010, cap. 9, seç. 9.7.2, p. 306) sobre o material de apoio](arquivos/fonte-barbosa-silva-2010-p306-material-apoio.png)
 
-Fonte: Barbosa e Silva (2010, p. 306).
+    Fonte: Barbosa e Silva (2010, p. 306).
 
 **Tabela 2 – Material de apoio e onde está**
 
@@ -54,11 +60,11 @@ Fonte: elaborado pelo autor (2026).
 
 Os objetivos são os do capítulo 2 do relatório da Entrega 6: (a) verificar em que grau o protótipo atinge as metas de usabilidade da Entrega 3; (b) identificar os problemas que ainda ocorrem quando a interação é conduzida pelo próprio usuário; (c) verificar se as correções feitas a partir do protótipo de papel resolveram os problemas encontrados. O método é o teste de usabilidade, que “visa a avaliar a usabilidade de um sistema interativo a partir de experiências de uso dos seus usuários-alvo” (Rubin, 1994; Rubin; Chisnell, 2008 apud Barbosa; Silva, 2010, cap. 10, seç. 10.2.1, p. 341, 1º parágrafo da seção), e nele “Os objetivos da avaliação determinam quais critérios de usabilidade devem ser medidos” (Barbosa; Silva, 2010, p. 341, 1º parágrafo da seção), conforme a Figura 2.
 
-**Figura 2 – Trecho de Barbosa e Silva (2010, cap. 10, seç. 10.2.1, p. 341) sobre o teste de usabilidade**
+??? quote "Figura 2 – Trecho de Barbosa e Silva (2010, cap. 10, seç. 10.2.1, p. 341) sobre o teste de usabilidade"
 
-![Figura 2 – Trecho de Barbosa e Silva (2010, cap. 10, seç. 10.2.1, p. 341) sobre o teste de usabilidade](arquivos/fonte-barbosa-silva-2010-p341-teste-usabilidade.png)
+    ![Figura 2 – Trecho de Barbosa e Silva (2010, cap. 10, seç. 10.2.1, p. 341) sobre o teste de usabilidade](arquivos/fonte-barbosa-silva-2010-p341-teste-usabilidade.png)
 
-Fonte: Barbosa e Silva (2010, p. 341).
+    Fonte: Barbosa e Silva (2010, p. 341).
 
 **Autor do item de conteúdo (Figura 2):** Henrique Schneider Fernandes da Rosa.
 
@@ -66,11 +72,11 @@ Fonte: Barbosa e Silva (2010, p. 341).
 
 Cada tarefa é ligada às metas de usabilidade da Entrega 3 (Grupo 03, Metas de usabilidade, seç. 2) e a medidas que podem ser registradas durante a sessão. Barbosa e Silva citam como medidas por tarefa e por participante o grau de sucesso, o total e o tipo de erros, o tempo de conclusão, as consultas à ajuda e o grau de satisfação (Barbosa; Silva, 2010, cap. 10, seç. 10.2.1, p. 342, 2º parágrafo após a Tabela 10.4), conforme a Figura 3.
 
-**Figura 3 – Tabela 10.4 e coleta de dados em Barbosa e Silva (2010, cap. 10, seç. 10.2.1, p. 342)**
+??? quote "Figura 3 – Tabela 10.4 e coleta de dados em Barbosa e Silva (2010, cap. 10, seç. 10.2.1, p. 342)"
 
-![Figura 3 – Tabela 10.4 e coleta de dados em Barbosa e Silva (2010, cap. 10, seç. 10.2.1, p. 342)](arquivos/fonte-barbosa-silva-2010-p342-tabela-10-4.png)
+    ![Figura 3 – Tabela 10.4 e coleta de dados em Barbosa e Silva (2010, cap. 10, seç. 10.2.1, p. 342)](arquivos/fonte-barbosa-silva-2010-p342-tabela-10-4.png)
 
-Fonte: Barbosa e Silva (2010, p. 342).
+    Fonte: Barbosa e Silva (2010, p. 342).
 
 As metas do grupo não têm valores numéricos (Grupo 03, Metas de usabilidade, seç. 2). Para que o teste diga se uma meta foi atingida, a Tabela 3 propõe valores-alvo iniciais. Eles são uma proposta do autor e devem ser confirmados ou ajustados depois do teste-piloto, que mostra o tempo real das tarefas.
 
@@ -98,11 +104,11 @@ As atividades seguem a Tabela 10.4 de Barbosa e Silva (Figura 3): preparação, 
 - **Sem exploração livre antes das tarefas.** O livro admite alguns minutos de exploração no primeiro contato (Barbosa; Silva, 2010, p. 309, 4º parágrafo), mas a T1 mede justamente a facilidade de aprendizado no primeiro uso; explorar antes mudaria esse dado.
 - **Sem pedir “pensar em voz alta”.** O think aloud dá acesso ao que o participante pensa, mas, “Se não for aplicada de forma adequada, essa técnica pode interferir nos resultados da avaliação”, por exemplo no número de erros e no tempo das tarefas (Barbosa; Silva, 2010, cap. 9, seç. 9.7.3, pp. 309–310, último parágrafo da p. 309 e 1º da p. 310). Como o tempo é medido, comentários espontâneos são anotados, e as dúvidas sobre intenções ficam para a entrevista pós-teste.
 
-**Figura 4 – Trecho de Barbosa e Silva (2010, cap. 9, seç. 9.7.3, p. 309) sobre o pré-teste e o início da sessão de observação**
+??? quote "Figura 4 – Trecho de Barbosa e Silva (2010, cap. 9, seç. 9.7.3, p. 309) sobre o pré-teste e o início da sessão de observação"
 
-![Figura 4 – Trecho de Barbosa e Silva (2010, cap. 9, seç. 9.7.3, p. 309) sobre o pré-teste e o início da sessão de observação](arquivos/fonte-barbosa-silva-2010-p309-sessao.png)
+    ![Figura 4 – Trecho de Barbosa e Silva (2010, cap. 9, seç. 9.7.3, p. 309) sobre o pré-teste e o início da sessão de observação](arquivos/fonte-barbosa-silva-2010-p309-sessao.png)
 
-Fonte: Barbosa e Silva (2010, p. 309).
+    Fonte: Barbosa e Silva (2010, p. 309).
 
 ## 5. Participantes e questões práticas
 
@@ -131,35 +137,37 @@ Fonte: elaborado pelo autor (2026). As datas foram redefinidas em 03/11/2026, de
 
 O participante lê o material do participante do teste de usabilidade e assina o TCLE em duas vias antes de começar; a gravação se limita à tela do protótipo e ao áudio, e só se autorizada, porque gravar a imagem dos participantes sem analisá-la “pode intimidá-los desnecessariamente” (Barbosa; Silva, 2010, cap. 9, seç. 9.7.2, p. 307, 2º parágrafo). O protótipo usa apenas dados fictícios. O participante não deve ser interrompido nem questionado durante as tarefas (Barbosa; Silva, 2010, cap. 9, seç. 9.7.3, p. 309, 5º parágrafo), mas, se gastar muito tempo sem concluir uma tarefa ou demonstrar constrangimento, o avaliador sugere passar para a próxima, e o participante pode pausar quando quiser (Barbosa; Silva, 2010, p. 310, 2º parágrafo), conforme a Figura 5. Para o teste, considera-se “muito tempo” o dobro do valor-alvo da Tabela 3.
 
-**Figura 5 – Trecho de Barbosa e Silva (2010, cap. 9, seç. 9.7.3, p. 310) sobre a intervenção do avaliador**
+??? quote "Figura 5 – Trecho de Barbosa e Silva (2010, cap. 9, seç. 9.7.3, p. 310) sobre a intervenção do avaliador"
 
-![Figura 5 – Trecho de Barbosa e Silva (2010, cap. 9, seç. 9.7.3, p. 310) sobre a intervenção do avaliador](arquivos/fonte-barbosa-silva-2010-p310-intervencao.png)
+    ![Figura 5 – Trecho de Barbosa e Silva (2010, cap. 9, seç. 9.7.3, p. 310) sobre a intervenção do avaliador](arquivos/fonte-barbosa-silva-2010-p310-intervencao.png)
 
-Fonte: Barbosa e Silva (2010, p. 310).
+    Fonte: Barbosa e Silva (2010, p. 310).
 
 ## 7. Interpretação e consolidação
 
 Primeiro, os dados de cada participante são interpretados individualmente; depois, consolidados em conjunto, buscando recorrências (Barbosa; Silva, 2010, cap. 9, seç. 9.7.4 e 9.7.5, pp. 310–311). As medidas da Tabela 3 são resumidas por tarefa (número de participantes que concluíram, tempo médio e desvio, erros, pedidos de ajuda) e comparadas aos valores-alvo, como no exemplo de Barbosa e Silva para uma meta de tempo, avaliada “através do número de usuários que concluíram a tarefa dentro do tempo desejado, do tempo médio despendido por eles e do desvio padrão correspondente” (Barbosa; Silva, 2010, cap. 10, seç. 10.2.1, p. 342, 3º parágrafo após a Tabela 10.4), conforme a Figura 6. Cada problema observado é explicado a partir do conjunto de registros (anotações, gravação e comentários) para justificar a recomendação de reprojeto (Barbosa; Silva, 2010, p. 343, 2º parágrafo). O Apêndice E é a tabela de consolidação, que alimenta as Tabelas 11 a 13 do relatório.
 
-**Figura 6 – Trecho de Barbosa e Silva (2010, cap. 10, seç. 10.2.1, p. 342) sobre a verificação das metas de usabilidade**
+??? quote "Figura 6 – Trecho de Barbosa e Silva (2010, cap. 10, seç. 10.2.1, p. 342) sobre a verificação das metas de usabilidade"
 
-![Figura 6 – Trecho de Barbosa e Silva (2010, cap. 10, seç. 10.2.1, p. 342) sobre a verificação das metas de usabilidade](arquivos/fonte-barbosa-silva-2010-p342-metas.png)
+    ![Figura 6 – Trecho de Barbosa e Silva (2010, cap. 10, seç. 10.2.1, p. 342) sobre a verificação das metas de usabilidade](arquivos/fonte-barbosa-silva-2010-p342-metas.png)
 
-Fonte: Barbosa e Silva (2010, p. 342).
+    Fonte: Barbosa e Silva (2010, p. 342).
 
 O relato na Entrega 7 seguirá os itens de Barbosa e Silva para o teste de usabilidade: objetivos e escopo, método, número e perfil de avaliadores e participantes, tarefas, tabelas e gráficos com as medições e lista de problemas com local, descrição e justificativa, fatores de usabilidade prejudicados e sugestões de solução (Barbosa; Silva, 2010, cap. 10, seç. 10.2.1, p. 343), conforme a Figura 7.
 
-**Figura 7 – Trecho de Barbosa e Silva (2010, cap. 10, seç. 10.2.1, p. 343) sobre o relato do teste de usabilidade**
+??? quote "Figura 7 – Trecho de Barbosa e Silva (2010, cap. 10, seç. 10.2.1, p. 343) sobre o relato do teste de usabilidade"
 
-![Figura 7 – Trecho de Barbosa e Silva (2010, cap. 10, seç. 10.2.1, p. 343) sobre o relato do teste de usabilidade](arquivos/fonte-barbosa-silva-2010-p343-relato.png)
+    ![Figura 7 – Trecho de Barbosa e Silva (2010, cap. 10, seç. 10.2.1, p. 343) sobre o relato do teste de usabilidade](arquivos/fonte-barbosa-silva-2010-p343-relato.png)
 
-Fonte: Barbosa e Silva (2010, p. 343).
+    Fonte: Barbosa e Silva (2010, p. 343).
 
 ## 8. Teste-piloto
 
 O piloto é conduzido como uma sessão normal, com alguém que “não deve ter se envolvido no planejamento e na preparação da avaliação” (Barbosa; Silva, 2010, cap. 9, seç. 9.7.2, p. 308, 1º parágrafo). Além da clareza dos cenários e do tempo, o livro pede que o avaliador faça “uma breve análise dos dados coletados” para conferir se eles respondem às questões (Barbosa; Silva, 2010, p. 307, 2º parágrafo). No piloto deste teste, conferir também: (a) se os links de início de cada tarefa e os atalhos de “PIX compensado” e “expiração” funcionam (Especificação, Tabela 11); (b) se o observador consegue cronometrar e anotar ao mesmo tempo; (c) se os valores-alvo da Tabela 3 são realistas. Pela experiência do piloto do protótipo de papel, feito pelo próprio autor em 03/11/2026, o piloto deste teste deve ser feito por alguém que não participou da construção do protótipo nem do planejamento, para que também confira se os cenários são entendidos sem explicação. Os dados do piloto são descartados (Barbosa; Silva, 2010, p. 307, 3º parágrafo), e as mudanças entram na Tabela 1.
 
 ## 9. Roteiro da sessão
+
+A Tabela 5 apresenta o roteiro da sessão.
 
 **Tabela 5 – Roteiro da sessão do teste de usabilidade**
 
@@ -181,6 +189,8 @@ Fonte: elaborado pelo autor (2026), com a sequência de Barbosa e Silva (2010, c
 ## Apêndice A – Questionário pré-teste
 
 O questionário coleta informações que podem influenciar a interação: características pessoais, experiência com tecnologia e conhecimento do domínio (Barbosa; Silva, 2010, cap. 9, seç. 9.7.2, p. 306, 1º parágrafo).
+
+A Tabela 6 é o questionário pré-teste.
 
 **Tabela 6 – Apêndice A – Questionário pré-teste**
 
@@ -210,6 +220,8 @@ Mesmos textos do protótipo de papel (Grupo 03, Relatório da Entrega 5, seç. 3
 
 ## Apêndice C – Folha de medição (uma por participante)
 
+A Tabela 7 é o cabeçalho da folha de medição de cada participante.
+
 **Tabela 7 – Apêndice C – Folha de medição (uma por participante)**
 
 |                               |                          |                                                   |
@@ -218,6 +230,8 @@ Mesmos textos do protótipo de papel (Grupo 03, Relatório da Entrega 5, seç. 3
 | Avaliador: Henrique Schneider | Observador:              | ☐ TCLE ☐ áudio ☐ tela · Dispositivo: \_\_\_\_\_\_ |
 
 Fonte: elaborado pelo autor (2026).
+
+A Tabela 8 é o quadro de medidas de cada tarefa.
 
 **Tabela 8 – Medidas por tarefa**
 
@@ -296,6 +310,8 @@ Fonte: elaborado pelo autor (2026).
 </tbody>
 </table>
 
+Fonte: elaborado pelo autor (2026).
+
 Definições: **sem ajuda** = chega à tela-alvo sem intervenção; **com ajuda** = precisou de uma dica ou o avaliador sugeriu um caminho; **erro** = ação que não leva à tela-alvo (por exemplo, tocar num dia sem vagas sem perceber o aviso); **desvio** = passo fora do caminho previsto na HTA, mesmo que depois corrigido.
 
 **Tabela 9 – Momentos a retomar na entrevista**
@@ -305,6 +321,8 @@ Definições: **sem ajuda** = chega à tela-alvo sem intervenção; **com ajuda*
 |                |                 |
 |                |                 |
 |                |                 |
+
+Fonte: elaborado pelo autor (2026).
 
 ## Apêndice D – Entrevista pós-teste
 
@@ -334,6 +352,8 @@ Fonte: elaborado pelo autor (2026).
 | T2     |                            |                      |               |               |            |                      |
 | T3     |                            |                      |               |               |            |                      |
 | T4     |                            |                      |               |               |            |                      |
+
+Fonte: elaborado pelo autor (2026).
 
 **Tabela 12 – Lista de problemas do teste de usabilidade**
 
@@ -382,3 +402,11 @@ A versão em PDF deste artefato está disponível para download: [Planejamento d
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para incluir as legendas e as fontes das tabelas que não as tinham e renumerar as tabelas seguintes, a partir da inspeção de Fagan da Entrega 8, sem alterar o conteúdo do autor. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
 
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para trocar o revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões; os revisores foram indicados por Henrique Schneider. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 29/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir a linha de fonte nas tabelas que não a tinham, sem alterar o conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para juntar cada foto de fonte e a sua legenda em um bloco recolhível, sem alterar o texto, as imagens ou as citações. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para preencher os campos de revisor que estavam por verificar com o nome sorteado entre Alexandre Vilar e João Vitor, marcado como “revisão pendente”; nenhuma revisão foi registrada como feita. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

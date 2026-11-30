@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="426" viewBox="0 0 900 426" font-family="DejaVu Sans, Arial, sans-serif">
+<defs><marker id="s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1F1F1F"/></marker></defs>
+<rect width="900" height="426" fill="#FFFFFF"/>
+<text x="30" y="38" font-size="20" text-anchor="start" fill="#1F1F1F" font-weight="bold">Prioridade das metas de usabilidade (decisão de projeto)</text>
+<text x="30" y="92" font-size="16" text-anchor="start" fill="#1F1F1F">Eficácia</text>
+<rect x="260" y="66" width="600" height="40" rx="8" fill="#C00000"/>
+<text x="846" y="92" font-size="16" text-anchor="end" fill="#FFFFFF" font-weight="bold">Alta</text>
+<text x="30" y="148" font-size="16" text-anchor="start" fill="#1F1F1F">Segurança no uso</text>
+<rect x="260" y="122" width="600" height="40" rx="8" fill="#C00000"/>
+<text x="846" y="148" font-size="16" text-anchor="end" fill="#FFFFFF" font-weight="bold">Alta</text>
+<text x="30" y="204" font-size="16" text-anchor="start" fill="#1F1F1F">Eficiência</text>
+<rect x="260" y="178" width="420" height="40" rx="8" fill="#C55A11"/>
+<text x="666" y="204" font-size="16" text-anchor="end" fill="#FFFFFF" font-weight="bold">Média</text>
+<text x="30" y="260" font-size="16" text-anchor="start" fill="#1F1F1F">Facilidade de aprendizado</text>
+<rect x="260" y="234" width="420" height="40" rx="8" fill="#C55A11"/>
+<text x="666" y="260" font-size="16" text-anchor="end" fill="#FFFFFF" font-weight="bold">Média</text>
+<text x="30" y="316" font-size="16" text-anchor="start" fill="#1F1F1F">Utilidade</text>
+<rect x="260" y="290" width="420" height="40" rx="8" fill="#C55A11"/>
+<text x="666" y="316" font-size="16" text-anchor="end" fill="#FFFFFF" font-weight="bold">Média</text>
+<text x="30" y="372" font-size="16" text-anchor="start" fill="#1F1F1F">Memorização</text>
+<rect x="260" y="346" width="240" height="40" rx="8" fill="#2E7D32"/>
+<text x="486" y="372" font-size="16" text-anchor="end" fill="#FFFFFF" font-weight="bold">Baixa</text>
+</svg>

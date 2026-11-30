@@ -2,6 +2,8 @@
 
 ## Quadro de contribuição
 
+O Quadro 1 registra a contribuição de cada integrante.
+
 **Quadro 1 – Contribuição no artefato Roteiro da Sessão do Protótipo de Papel – Henrique Schneider**
 
 | Integrante | Contribuição | Atividade (link) | Gravação (link) |
@@ -22,9 +24,13 @@ Fonte: elaborado pelo autor (2026).
 | 03/11/2026 | 1.3 | Registro da execução: teste-piloto e Sessão 1 (P5) em 03/11/2026, com links das gravações; Tabela 3 com as datas realizadas; papéis, recrutamento e ética ajustados ao que ocorreu; limitações; Apêndices C e D preenchidos com os problemas PC01, PC02 e PN01 a PN04 | Henrique Schneider, com apoio do Claude (IA generativa) | João Vitor Tavares de Sá Lima |
 | 05/11/2026 | 1.4 | Inclusão da seção 9, com as fotos do protótipo de papel construído (Figuras 10 a 13) | Claude (IA generativa), a pedido de Henrique Schneider Fernandes da Rosa | João Vitor |
 | 10/11/2026 | 1.5 | Inclusão do Apêndice E, que liga as telas e as peças do protótipo de papel aos quadros do protótipo de alta fidelidade no Figma (Tabelas 10 e 10), e do link do Figma na introdução | Henrique Schneider, com apoio do Claude (IA generativa) | João Vitor |
-
 | 22/11/2026 | 1.6 | Inclusão das legendas e fontes das tabelas que não as tinham, com a renumeração das tabelas seguintes, a partir da inspeção de Fagan da Entrega 8 | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
 | 22/11/2026 | 1.7 | Troca do revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
+| 29/11/2026 | 1.8 | Inclusão da fonte da Tabela 6 (folha do observador) | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.9 | Fotos das fontes passadas para o formato recolhível (botão que abre a imagem), padrão das abas | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.10 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.11 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+
 Fonte: elaborado pelo autor (2026).
 
 ## 1. Introdução
@@ -37,37 +43,37 @@ O protótipo avaliado é o redesenhado à mão pelo autor a partir do modelo das
 
 A prototipação em papel avalia a usabilidade de um design representado em papel por meio de simulações de uso com potenciais usuários. Segundo Barbosa e Silva, “Simular o uso em papel é um modo rápido e barato de identificar problemas de usabilidade antes mesmo de construir uma solução de IHC executável” (Barbosa; Silva, 2010, cap. 10, seç. 10.2.3, p. 358, 1º parágrafo da seção), conforme a Figura 1. Durante a simulação, um avaliador atua como “computador” e expressa as reações do sistema às ações do usuário (Barbosa; Silva, 2010, p. 358, 2º parágrafo).
 
-**Figura 1 – Trecho de Barbosa e Silva (2010, cap. 10, seç. 10.2.3, p. 358) sobre a prototipação em papel**
+??? quote "Figura 1 – Trecho de Barbosa e Silva (2010, cap. 10, seç. 10.2.3, p. 358) sobre a prototipação em papel"
 
-![Figura 1 – Trecho de Barbosa e Silva (2010, cap. 10, seç. 10.2.3, p. 358) sobre a prototipação em papel](arquivos/fonte-barbosa-silva-2010-p358-prototipacao-papel.png)
+    ![Figura 1 – Trecho de Barbosa e Silva (2010, cap. 10, seç. 10.2.3, p. 358) sobre a prototipação em papel](arquivos/fonte-barbosa-silva-2010-p358-prototipacao-papel.png)
 
-Fonte: Barbosa e Silva (2010, p. 358).
+    Fonte: Barbosa e Silva (2010, p. 358).
 
 As atividades do método estão na Tabela 11.7 do livro, reproduzida na Figura 2: na preparação, definir tarefas, recrutar participantes, criar os protótipos e executar um teste-piloto; na coleta e interpretação, cada usuário executa as tarefas mediado pelo avaliador, que lista os problemas e refina o protótipo para resolver os mais simples; na consolidação, priorizar e sugerir correções; e, por fim, relatar (Barbosa; Silva, 2010, cap. 10, seç. 10.2.3, p. 359, Tabela 11.7).
 
-**Figura 2 – Tabela 11.7 de Barbosa e Silva (2010, cap. 10, seç. 10.2.3, p. 359): atividades da prototipação em papel**
+??? quote "Figura 2 – Tabela 11.7 de Barbosa e Silva (2010, cap. 10, seç. 10.2.3, p. 359): atividades da prototipação em papel"
 
-![Figura 2 – Tabela 11.7 de Barbosa e Silva (2010, cap. 10, seç. 10.2.3, p. 359): atividades da prototipação em papel](arquivos/fonte-barbosa-silva-2010-p359-tabela-10-7.png)
+    ![Figura 2 – Tabela 11.7 de Barbosa e Silva (2010, cap. 10, seç. 10.2.3, p. 359): atividades da prototipação em papel](arquivos/fonte-barbosa-silva-2010-p359-tabela-10-7.png)
 
-Fonte: Barbosa e Silva (2010, p. 359).
+    Fonte: Barbosa e Silva (2010, p. 359).
 
 A coleta de dados “deve ser realizada por pelo menos dois avaliadores: um responsável por simular o comportamento do sistema e outro por observar a experiência de uso” (Barbosa; Silva, 2010, cap. 10, seç. 10.2.3, p. 360, 2º parágrafo). Quem simula o sistema modifica a interface conforme o comportamento planejado, “sem, no entanto, fornecer explicações ou orientações para o usuário” (Barbosa; Silva, 2010, p. 360, 2º parágrafo), conforme a Figura 3. Por isso, todas as falas do “computador” da Seção 7 se limitam a apresentar o protótipo e a trocar as folhas.
 
-**Figura 3 – Trecho de Barbosa e Silva (2010, cap. 10, seç. 10.2.3, p. 360) sobre os dois avaliadores e a simulação do sistema**
+??? quote "Figura 3 – Trecho de Barbosa e Silva (2010, cap. 10, seç. 10.2.3, p. 360) sobre os dois avaliadores e a simulação do sistema"
 
-![Figura 3 – Trecho de Barbosa e Silva (2010, cap. 10, seç. 10.2.3, p. 360) sobre os dois avaliadores e a simulação do sistema](arquivos/fonte-barbosa-silva-2010-p360-simulacao.png)
+    ![Figura 3 – Trecho de Barbosa e Silva (2010, cap. 10, seç. 10.2.3, p. 360) sobre os dois avaliadores e a simulação do sistema](arquivos/fonte-barbosa-silva-2010-p360-simulacao.png)
 
-Fonte: Barbosa e Silva (2010, p. 360).
+    Fonte: Barbosa e Silva (2010, p. 360).
 
 Durante a simulação, o observador fica atento às partes da interface que funcionaram bem e mal, às tarefas concluídas, aos erros e aos comentários; ao final, os avaliadores podem fazer uma entrevista pós-teste, e os problemas fáceis de resolver podem ser corrigidos antes da próxima sessão, de modo que o protótipo é “aprimorado por ciclos sucessivos de avaliação e reprojeto” (Barbosa; Silva, 2010, cap. 10, seç. 10.2.3, pp. 360–361, último parágrafo da p. 360 e 2º parágrafo da p. 361), conforme a Figura 4.
 
-**Figura 4 – Trechos de Barbosa e Silva (2010, cap. 10, seç. 10.2.3, pp. 360–361) sobre o observador, a entrevista pós-teste e os ciclos de reprojeto**
+??? quote "Figura 4 – Trechos de Barbosa e Silva (2010, cap. 10, seç. 10.2.3, pp. 360–361) sobre o observador, a entrevista pós-teste e os ciclos de reprojeto"
 
-![Figura 4 – Trechos de Barbosa e Silva (2010, cap. 10, seç. 10.2.3, pp. 360–361) sobre o observador, a entrevista pós-teste e os ciclos de reprojeto](arquivos/fonte-barbosa-silva-2010-p360-observador.png)
+    ![Figura 4 – Trechos de Barbosa e Silva (2010, cap. 10, seç. 10.2.3, pp. 360–361) sobre o observador, a entrevista pós-teste e os ciclos de reprojeto](arquivos/fonte-barbosa-silva-2010-p360-observador.png)
 
-![Figura 4 – Trechos de Barbosa e Silva (2010, cap. 10, seç. 10.2.3, pp. 360–361) sobre o observador, a entrevista pós-teste e os ciclos de reprojeto](arquivos/fonte-barbosa-silva-2010-p361-ciclos.png)
+    ![Figura 4 – Trechos de Barbosa e Silva (2010, cap. 10, seç. 10.2.3, pp. 360–361) sobre o observador, a entrevista pós-teste e os ciclos de reprojeto](arquivos/fonte-barbosa-silva-2010-p361-ciclos.png)
 
-Fonte: Barbosa e Silva (2010, pp. 360–361).
+    Fonte: Barbosa e Silva (2010, pp. 360–361).
 
 **Autor do item de conteúdo (Figuras 3 e 4):** Henrique Schneider Fernandes da Rosa.
 
@@ -98,11 +104,11 @@ Fonte: elaborado pelo autor (2026), a partir do Relatório da Entrega 5 (Grupo 0
 - **Duração:** até 30 minutos por sessão, incluindo TCLE, pré-teste, tarefas e entrevista pós-teste (Grupo 03, Relatório da Entrega 5, seç. 3.4).
 - **Materiais:** Telas 1, 2, 2B, 3, 4 e 5 desenhadas à mão; peças soltas A a G em post-its; tiras em branco e caneta para a peça B; cartões de tarefa (Apêndice A); TCLE do protótipo de papel (duas vias); folha do observador (Apêndice B), uma por participante; celular para gravar áudio e vídeo, se autorizado; cronômetro.
 
-**Figura 5 – Trecho de Barbosa e Silva (2010, cap. 9, seç. 9.7.2, p. 308) sobre o recrutamento de participantes**
+??? quote "Figura 5 – Trecho de Barbosa e Silva (2010, cap. 9, seç. 9.7.2, p. 308) sobre o recrutamento de participantes"
 
-![Figura 5 – Trecho de Barbosa e Silva (2010, cap. 9, seç. 9.7.2, p. 308) sobre o recrutamento de participantes](arquivos/fonte-barbosa-silva-2010-p308-recrutamento.png)
+    ![Figura 5 – Trecho de Barbosa e Silva (2010, cap. 9, seç. 9.7.2, p. 308) sobre o recrutamento de participantes](arquivos/fonte-barbosa-silva-2010-p308-recrutamento.png)
 
-Fonte: Barbosa e Silva (2010, p. 308).
+    Fonte: Barbosa e Silva (2010, p. 308).
 
 A Tabela 3 é o cronograma realizado. A janela original (28/10 a 30/10/2026) vinha do cronograma geral do grupo e passou sem as sessões; todas as atividades ocorreram em 03/11/2026.
 
@@ -123,19 +129,19 @@ Fonte: elaborado pelo autor (2026), a partir da Tabela 14 do Relatório da Entre
 
 Antes de começar, o avaliador explica o objetivo do estudo, entrega o TCLE do protótipo de papel em duas vias e pede autorização para gravar o áudio e o vídeo (rosto do participante e as folhas de papel). O termo atesta que o participante entende as garantias e concorda em participar, e os participantes “nunca devem se sentir desconfortáveis, seja física ou psicologicamente” (Barbosa; Silva, 2010, cap. 5, seç. 5.4, p. 141, 2º parágrafo), conforme a Figura 6. O protótipo não usa dados reais do participante: o nome “Camila”, a unidade e as datas são fictícios. No relato, o participante aparece apenas pelo código P5 (Tabela 3); o nome do participante não é registrado.
 
-**Figura 6 – Trecho de Barbosa e Silva (2010, cap. 5, seç. 5.4, p. 141) sobre o termo de consentimento e o conforto dos participantes**
+??? quote "Figura 6 – Trecho de Barbosa e Silva (2010, cap. 5, seç. 5.4, p. 141) sobre o termo de consentimento e o conforto dos participantes"
 
-![Figura 6 – Trecho de Barbosa e Silva (2010, cap. 5, seç. 5.4, p. 141) sobre o termo de consentimento e o conforto dos participantes](arquivos/fonte-barbosa-silva-2010-p141-tcle.png)
+    ![Figura 6 – Trecho de Barbosa e Silva (2010, cap. 5, seç. 5.4, p. 141) sobre o termo de consentimento e o conforto dos participantes](arquivos/fonte-barbosa-silva-2010-p141-tcle.png)
 
-Fonte: Barbosa e Silva (2010, p. 141).
+    Fonte: Barbosa e Silva (2010, p. 141).
 
 Se o participante gastar muito tempo sem conseguir concluir uma tarefa ou demonstrar constrangimento, os avaliadores podem sugerir que ele passe para a próxima tarefa, e ele pode pedir uma pausa sempre que quiser (Barbosa; Silva, 2010, cap. 9, seç. 9.7.3, p. 310, 2º parágrafo), conforme a Figura 7. No protótipo de papel, os autores indicam a mesma saída para problemas de usabilidade complexos (Barbosa; Silva, 2010, cap. 10, seç. 10.2.3, p. 360, 5º parágrafo).
 
-**Figura 7 – Trecho de Barbosa e Silva (2010, cap. 9, seç. 9.7.3, p. 310) sobre a intervenção do avaliador**
+??? quote "Figura 7 – Trecho de Barbosa e Silva (2010, cap. 9, seç. 9.7.3, p. 310) sobre a intervenção do avaliador"
 
-![Figura 7 – Trecho de Barbosa e Silva (2010, cap. 9, seç. 9.7.3, p. 310) sobre a intervenção do avaliador](arquivos/fonte-barbosa-silva-2010-p310-intervencao.png)
+    ![Figura 7 – Trecho de Barbosa e Silva (2010, cap. 9, seç. 9.7.3, p. 310) sobre a intervenção do avaliador](arquivos/fonte-barbosa-silva-2010-p310-intervencao.png)
 
-Fonte: Barbosa e Silva (2010, p. 310).
+    Fonte: Barbosa e Silva (2010, p. 310).
 
 ## 6. Teste-piloto
 
@@ -143,11 +149,11 @@ O objetivo do teste-piloto “é avaliar o próprio planejamento, e analisar se 
 
 **Limitação.** O teste-piloto foi realizado em 03/11/2026, das 14h00 às 14h30, e teve o próprio autor como participante ([gravação](https://youtu.be/pOa8ROlt2jw)). Isso contraria a recomendação acima: o autor conhece as telas e as tarefas e, por isso, o piloto serve para conferir tempo e funcionamento dos materiais, mas não mostra se os cartões de tarefa são entendidos por quem não participou do planejamento. Os dados do piloto foram descartados e não entram no relato.
 
-**Figura 8 – Trecho de Barbosa e Silva (2010, cap. 9, seç. 9.7.2, p. 307) sobre o teste-piloto**
+??? quote "Figura 8 – Trecho de Barbosa e Silva (2010, cap. 9, seç. 9.7.2, p. 307) sobre o teste-piloto"
 
-![Figura 8 – Trecho de Barbosa e Silva (2010, cap. 9, seç. 9.7.2, p. 307) sobre o teste-piloto](arquivos/fonte-barbosa-silva-2010-p307-piloto.png)
+    ![Figura 8 – Trecho de Barbosa e Silva (2010, cap. 9, seç. 9.7.2, p. 307) sobre o teste-piloto](arquivos/fonte-barbosa-silva-2010-p307-piloto.png)
 
-Fonte: Barbosa e Silva (2010, p. 307).
+    Fonte: Barbosa e Silva (2010, p. 307).
 
 No piloto, conferir: (a) se os cartões de tarefa são entendidos sem explicação; (b) se cada tarefa cabe em poucos minutos; (c) se o “computador” encontra rápido cada folha e peça; (d) se a folha do observador cabe o que acontece. Os dados do piloto “devem ser descartados” (Barbosa; Silva, 2010, p. 307, 3º parágrafo) e não entram no relato; as mudanças nos materiais entram no histórico de versões (Tabela 1).
 
@@ -176,11 +182,11 @@ Fonte: elaborado pelo autor (2026), a partir do Modelo do protótipo de papel (v
 
 Na folha do Apêndice B, para cada tarefa, o observador registra: (a) se a tarefa foi concluída sem ajuda, com ajuda ou não concluída; (b) o tempo aproximado; (c) as telas ou peças em que o participante hesitou, errou o caminho ou pediu ajuda, com o nó da HTA correspondente; (d) os comentários espontâneos, com uma frase literal curta quando houver; (e) o que funcionou bem. Esses são os aspectos que, segundo Barbosa e Silva (2010, cap. 10, seç. 10.2.3, p. 360, último parágrafo), o observador deve acompanhar (Figura 4). Depois da sessão, cada problema recebe um fator de usabilidade prejudicado e uma severidade provisória pela escala de Nielsen, reproduzida na Figura 9 (Nielsen, 1994 apud Barbosa; Silva, 2010, cap. 10, seç. 10.1.1, p. 320).
 
-**Figura 9 – Escala de severidade de Nielsen em Barbosa e Silva (2010, cap. 10, seç. 10.1.1, p. 320)**
+??? quote "Figura 9 – Escala de severidade de Nielsen em Barbosa e Silva (2010, cap. 10, seç. 10.1.1, p. 320)"
 
-![Figura 9 – Escala de severidade de Nielsen em Barbosa e Silva (2010, cap. 10, seç. 10.1.1, p. 320)](arquivos/fonte-barbosa-silva-2010-p320-severidade.png)
+    ![Figura 9 – Escala de severidade de Nielsen em Barbosa e Silva (2010, cap. 10, seç. 10.1.1, p. 320)](arquivos/fonte-barbosa-silva-2010-p320-severidade.png)
 
-Fonte: Barbosa e Silva (2010, p. 320).
+    Fonte: Barbosa e Silva (2010, p. 320).
 
 Os problemas corrigidos entre sessões vão para o Apêndice C, e os que permanecerem ao final, para o Apêndice D. As duas tabelas seguem os modelos das Tabelas 16 e 17 do Relatório da Entrega 5 e alimentam diretamente as Tabelas 3 e 5 do relatório da Entrega 6.
 
@@ -243,6 +249,8 @@ Os textos das tarefas são os do planejamento (Grupo 03, Relatório da Entrega 5
 | Pré-teste (etapa da CNH, já agendou?, uso de celular/computador, gov.br, portal do Detran-DF): |                          |                                                |
 
 Fonte: elaborado pelo autor (2026).
+
+A Tabela 6 é o registro do observador em cada tarefa.
 
 **Tabela 6 – Registro por tarefa**
 
@@ -309,6 +317,10 @@ Fonte: elaborado pelo autor (2026).
 </tbody>
 </table>
 
+Fonte: elaborado pelo autor (2026).
+
+A Tabela 7 traz as perguntas da entrevista pós-teste.
+
 **Tabela 7 – Entrevista pós-teste**
 
 | Perg. | Resposta resumida / frase literal |
@@ -338,6 +350,8 @@ Fonte: elaborado pelo autor (2026), com base em Barbosa e Silva (2010, cap. 10, 
 ## Apêndice D – Consolidação dos problemas não corrigidos
 
 Preenchido ao final da Sessão 1, a única realizada. A prioridade combina a severidade da Figura 9 e o número de participantes em que o problema ocorreu, como orientam Barbosa e Silva (2010, cap. 10, seç. 10.2.3, p. 361, 4º parágrafo). Com um único participante, a frequência é sempre 1 de 1, e a severidade é a classificação adotada pelo autor; por isso, a priorização é provisória. A coluna “No protótipo de alta fidelidade” liga cada problema à tela da Especificação do protótipo de alta fidelidade e à linha da Tabela 12 dessa especificação.
+
+A Tabela 9 consolida os problemas não corrigidos e a prioridade de correção.
 
 **Tabela 9 – Problemas não corrigidos e prioridade de correção**
 
@@ -422,3 +436,11 @@ A versão em PDF deste artefato está disponível para download: [Roteiro da Ses
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para incluir as legendas e as fontes das tabelas que não as tinham e renumerar as tabelas seguintes, a partir da inspeção de Fagan da Entrega 8, sem alterar o conteúdo do autor. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
 
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para trocar o revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões; os revisores foram indicados por Henrique Schneider. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 29/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir a linha de fonte nas tabelas que não a tinham, sem alterar o conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para juntar cada foto de fonte e a sua legenda em um bloco recolhível, sem alterar o texto, as imagens ou as citações. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para preencher os campos de revisor que estavam por verificar com o nome sorteado entre Alexandre Vilar e João Vitor, marcado como “revisão pendente”; nenhuma revisão foi registrada como feita. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

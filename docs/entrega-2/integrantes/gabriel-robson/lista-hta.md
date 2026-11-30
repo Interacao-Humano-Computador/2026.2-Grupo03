@@ -25,6 +25,7 @@ Fonte: elaborado pelos autores (2026).
 | 17/10/2026 | 1.1 | Publicação no site: transcrição, fotos das fontes, citações e referências no padrão da disciplina | Henrique Schneider | Alexandre Vilar |
 | 10/11/2026 | 1.2 | Substituição do revisor genérico ou vazio por Gabriel Robson no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
 | 22/11/2026 | 1.3 | Troca do revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar no histórico de versões; sinalização dos ex-integrantes na tabela de contribuição | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
+| 30/11/2026 | 1.4 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
 
 Fonte: elaborado pelos autores (2026).
 
@@ -42,7 +43,7 @@ Os itens se fundamentam nos slides da aula 23 de Requisitos (Serrano e Serrano),
 
 O artefato apresenta uma coleta de fatos suficientemente clara e uma comunicação adequada das informações, permitindo verificar o que foi levantado e como essas informações foram compreendidas?
 
-**Fonte:** Serrano e Serrano ([20--], slide 5, “Loop da Análise”).
+**Fonte:** Serrano e Serrano ([20--], slide 5, “Loop da Análise”). Trecho na Figura 1.
 
 ??? quote "Figura 1 – Trecho que fundamenta o item 1"
 
@@ -54,7 +55,7 @@ O artefato apresenta uma coleta de fatos suficientemente clara e uma comunicaç�
 
 O artefato mantém o rastro entre as partes identificadas e as respectivas fontes de informação, de modo que seja possível relacionar cada parte às informações que a originaram?
 
-**Fonte:** Serrano e Serrano ([20--], slide 14, “Pré-rastreabilidade”).
+**Fonte:** Serrano e Serrano ([20--], slide 14, “Pré-rastreabilidade”). Trecho na Figura 2.
 
 ??? quote "Figura 2 – Trecho que fundamenta o item 2"
 
@@ -66,7 +67,7 @@ O artefato mantém o rastro entre as partes identificadas e as respectivas fonte
 
 O artefato foi submetido a uma inspeção, entendida como uma verificação estruturada do conteúdo, para identificar problemas antes da continuidade do processo de desenvolvimento?
 
-**Fonte:** Serrano e Serrano ([20--], slides 19 e 21, “Inspeções”).
+**Fonte:** Serrano e Serrano ([20--], slides 19 e 21, “Inspeções”). Trecho na Figura 3.
 
 ??? quote "Figura 3 – Trecho que fundamenta o item 3"
 
@@ -78,7 +79,7 @@ O artefato foi submetido a uma inspeção, entendida como uma verificação estr
 
 O artefato foi verificado por meio de uma estratégia formal quando essa estratégia foi definida para a atividade de verificação, em vez de depender apenas de uma conferência informal?
 
-**Fonte:** Serrano e Serrano ([20--], slide 22, “Verificação com uso de estratégias formais”).
+**Fonte:** Serrano e Serrano ([20--], slide 22, “Verificação com uso de estratégias formais”). Trecho na Figura 4.
 
 ??? quote "Figura 4 – Trecho que fundamenta o item 4"
 
@@ -90,7 +91,7 @@ O artefato foi verificado por meio de uma estratégia formal quando essa estrat�
 
 O artefato considera informações ou soluções já existentes no domínio quando elas podem ser reutilizadas, evitando reconstruir desnecessariamente informações que já estão disponíveis?
 
-**Fonte:** Serrano e Serrano ([20--], slide 25, “Verificação com reutilização de domínios”).
+**Fonte:** Serrano e Serrano ([20--], slide 25, “Verificação com reutilização de domínios”). Trecho na Figura 5.
 
 ??? quote "Figura 5 – Trecho que fundamenta o item 5"
 
@@ -102,7 +103,7 @@ O artefato considera informações ou soluções já existentes no domínio quan
 
 O artefato foi validado por meio de uma comprovação informal, isto é, houve uma análise destinada a confirmar se o conteúdo representa adequadamente o que deveria ser representado?
 
-**Fonte:** Serrano e Serrano ([20--], slides 28–29, “Validação”).
+**Fonte:** Serrano e Serrano ([20--], slides 28–29, “Validação”). Trecho na Figura 6.
 
 ??? quote "Figura 6 – Trecho que fundamenta o item 6"
 
@@ -114,7 +115,7 @@ O artefato foi validado por meio de uma comprovação informal, isto é, houve u
 
 O artefato foi analisado com apoio de prototipação quando uma representação preliminar poderia ajudar a verificar o comportamento esperado ou os fatos esperados do usuário?
 
-**Fonte:** Serrano e Serrano ([20--], slide 33, “Prototipação”).
+**Fonte:** Serrano e Serrano ([20--], slide 33, “Prototipação”). Trecho na Figura 7.
 
 ??? quote "Figura 7 – Trecho que fundamenta o item 7"
 
@@ -126,7 +127,7 @@ O artefato foi analisado com apoio de prototipação quando uma representação 
 
 O artefato foi analisado considerando diferentes pontos de vista dos envolvidos, especialmente quando diferentes usuários ou participantes podem ter expectativas ou fatos distintos sobre o mesmo universo de informações?
 
-**Fonte:** Serrano e Serrano ([20--], slides 35–36, “Análise de Pontos de Vista”).
+**Fonte:** Serrano e Serrano ([20--], slides 35–36, “Análise de Pontos de Vista”). Trecho na Figura 8.
 
 ??? quote "Figura 8 – Trecho que fundamenta o item 8"
 
@@ -149,3 +150,5 @@ SERRANO, Milene; SERRANO, Maurício. *Requisitos*: aula 23: análise, verificaç
 Em 10/11/2026 e 15/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para substituir, no histórico de versões, o revisor genérico ou vazio por Gabriel Robson, indicado por Henrique Schneider como revisor, sem alterar o conteúdo da página.
 
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para trocar o revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar no histórico de versões e sinalizar os ex-integrantes na tabela de contribuição; os revisores foram indicados por Henrique Schneider. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

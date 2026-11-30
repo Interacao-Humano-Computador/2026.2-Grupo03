@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="572" viewBox="0 0 900 572" font-family="DejaVu Sans, Arial, sans-serif">
+<defs><marker id="s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1F1F1F"/></marker></defs>
+<rect width="900" height="572" fill="#FFFFFF"/>
+<rect x="10" y="10" width="880" height="552" rx="18" fill="#FFFFFF" stroke="#7B4FA6" stroke-width="3"/>
+<rect x="10" y="10" width="880" height="150" rx="18" fill="#7B4FA6"/>
+<circle cx="95" cy="72" r="34" fill="#FFFFFF"/><path d="M35,150 a60,46 0 0 1 120,0 z" fill="#FFFFFF"/>
+<text x="190" y="62" font-size="30" text-anchor="start" fill="#FFFFFF" font-weight="bold">Marta Lopes, 46 anos</text>
+<text x="190" y="94" font-size="18" text-anchor="start" fill="#FFFFFF">Outro stakeholder · familiar que opera o portal</text>
+<text x="190" y="132" font-size="17" text-anchor="start" fill="#FFFFFF" font-weight="bold">“Quem marca as coisas aqui em casa sou eu.”</text>
+<text x="40" y="200" font-size="16" text-anchor="start" fill="#7B4FA6" font-weight="bold">Identidade</text>
+<text x="220" y="200" font-size="15" text-anchor="start" fill="#1F1F1F">Marta Lopes, 46 anos, mora em Samambaia; auxiliar administrativa</text>
+<text x="40" y="234" font-size="16" text-anchor="start" fill="#7B4FA6" font-weight="bold">Status</text>
+<text x="220" y="234" font-size="15" text-anchor="start" fill="#1F1F1F">Outro stakeholder: age em nome da filha</text>
+<text x="40" y="268" font-size="16" text-anchor="start" fill="#7B4FA6" font-weight="bold">Objetivos</text>
+<text x="220" y="268" font-size="15" text-anchor="start" fill="#1F1F1F">Agendar a biometria da filha em um horário que as duas consigam</text>
+<text x="40" y="302" font-size="16" text-anchor="start" fill="#7B4FA6" font-weight="bold">Habilidades</text>
+<text x="220" y="302" font-size="15" text-anchor="start" fill="#1F1F1F">Faz serviços digitais no computador do trabalho</text>
+<text x="40" y="336" font-size="16" text-anchor="start" fill="#7B4FA6" font-weight="bold">Tarefas</text>
+<text x="220" y="336" font-size="15" text-anchor="start" fill="#1F1F1F">Agendar serviços; ocasional, importante, depende da filha</text>
+<text x="40" y="370" font-size="16" text-anchor="start" fill="#7B4FA6" font-weight="bold">Relacionamentos</text>
+<text x="220" y="370" font-size="15" text-anchor="start" fill="#1F1F1F">A filha, a autoescola e a chefia, para combinar a saída</text>
+<text x="40" y="404" font-size="16" text-anchor="start" fill="#7B4FA6" font-weight="bold">Requisitos</text>
+<text x="220" y="404" font-size="15" text-anchor="start" fill="#1F1F1F">Saber em qual conta entrar e conferir o horário antes de confirmar</text>
+<text x="40" y="438" font-size="16" text-anchor="start" fill="#7B4FA6" font-weight="bold">Expectativas</text>
+<text x="220" y="438" font-size="15" text-anchor="start" fill="#1F1F1F">Receber um comprovante que possa enviar à filha</text>
+<text x="40" y="544" font-size="13" text-anchor="start" fill="#666666">Proto-persona: personagem fictício, a validar com usuários.</text>
+</svg>

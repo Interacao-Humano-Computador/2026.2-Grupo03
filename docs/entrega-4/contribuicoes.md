@@ -25,9 +25,12 @@ Fonte: elaborado pelos autores (2026).
 | 15/10/2026 | 1.3 | Correção do tema da entrega na introdução e das legendas (constavam "Entrega 2" e "Entrega 3"); inclusão da linha de Eduardo Ribeiro, das contribuições do planejamento (cronogramas individuais), dos vídeos registrados e da seção de uso de IA; atualização dos links das atas, que passaram para a aba "Atas" | Henrique Schneider | João Vitor |
 | 17/10/2026 | 1.4 | Organização por entrega; retirada da linha de Eduardo Ribeiro, que não integrava mais o grupo na Entrega 4; inclusão das listas individuais de verificação do storyboard | Henrique Schneider | João Vitor |
 | 10/11/2026 | 1.5 | Substituição do revisor genérico ou vazio por Gabriel Robson no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
-
 | 22/11/2026 | 1.6 | Citação da NBR 6023 e retirada de Barbosa e Silva (2010), que não é citado na página, a partir da inspeção de Fagan da Entrega 8 | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
 | 22/11/2026 | 1.7 | Troca do revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões; sinalização dos ex-integrantes na tabela de contribuição | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
+| 29/11/2026 | 1.8 | Correção da tabela do histórico, que estava partida por uma linha em branco | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 1.9 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 1.10 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+
 Fonte: elaborado pelos autores (2026).
 
 ## Introdução
@@ -92,6 +95,8 @@ SALES, André Barros de. *Plano de Ensino: Interação Humano Computador (FGA017
 
 ### Declaração de uso de inteligência artificial generativa na Entrega 4
 
+A Tabela 6 registra o uso de IA generativa nesta entrega.
+
 **Tabela 6 – Utilização de IA generativa na Entrega 4**
 
 | Ferramenta de IA Utilizada | Vantagens Identificadas | Desvantagens / Cuidados Tomados |
@@ -110,3 +115,9 @@ Em 10/11/2026 e 15/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic)
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para incluir a citação da NBR 6023 e retirar das referências uma obra não citada no texto, a partir da inspeção de Fagan da Entrega 8. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
 
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para trocar o revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões e sinalizar os ex-integrantes na tabela de contribuição; os revisores foram indicados por Henrique Schneider. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 29/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para juntar a tabela do histórico de versões, que aparecia partida em duas por uma linha em branco, sem alterar o conteúdo. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para preencher os campos de revisor que estavam por verificar com o nome sorteado entre Alexandre Vilar e João Vitor, marcado como “revisão pendente”; nenhuma revisão foi registrada como feita. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

@@ -60,7 +60,7 @@ plugins:
         'guia-estilo/contribuicao/contrib.md': 'entrega-3/contribuicoes.md'
         'guia-estilo/guia/guia.md': 'entrega-3/principios-metas-e-guia/guia-de-estilo.md'
         'guia-estilo/metas/metas.md': 'entrega-3/principios-metas-e-guia/metas-de-usabilidade.md'
-        'guia-estilo/plataforma/caracteristicas.md': 'entrega-3/principios-metas-e-guia/principios-gerais.md'
+        'guia-estilo/plataforma/caracteristicas.md': 'entrega-3/integrantes/henrique-schneider/caracteristicas-da-plataforma.md'
         'guia-estilo/principios/principios.md': 'entrega-3/principios-metas-e-guia/principios-gerais.md'
         'listas-verificacao/entrega-1.md': 'entrega-1/verificacao/listas.md'
         'listas-verificacao/entrega-2.md': 'entrega-2/verificacao/listas.md'
@@ -132,7 +132,10 @@ nav:
     - Apresentação do projeto: index.md
     - Relatórios das entregas: relatorios/index.md
     - Apresentações e gravações: apresentacoes.md
+    - Vídeos com tempos: videos-tempos.md
     - Plano de Ensino: disciplina/plano-de-ensino.md
+
+  - Índice: indice.md
 
   - "Entrega 1":
     - Relatório da entrega: entrega-1/relatorio.md
@@ -151,18 +154,27 @@ nav:
     - Material dos integrantes:
       - Alexandre Vilar:
         - Visão geral: entrega-1/integrantes/alexandre-vilar/index.md
-        - "Lista de verificação – DECIDE": entrega-1/integrantes/alexandre-vilar/lista-decide.md
-        - "Exercício – Verificação e validação": entrega-1/integrantes/alexandre-vilar/exercicio-verificacao-validacao.md
-        - "Exercício – SWEBOK": entrega-1/integrantes/alexandre-vilar/exercicio-swebok.md
-      - Gabriel Robson (ex-integrante): entrega-1/integrantes/gabriel-robson/index.md
+        - Lista de verificação – DECIDE: entrega-1/integrantes/alexandre-vilar/lista-decide.md
+        - Lista de verificação – Métodos de avaliação: entrega-1/integrantes/alexandre-vilar/lista-metodos-avaliacao.md
+        - Exercício – Planejamento da avaliação: entrega-1/integrantes/alexandre-vilar/exercicio-planejamento-avaliacao.md
+        - Exercício – Verificação e validação: entrega-1/integrantes/alexandre-vilar/exercicio-verificacao-validacao.md
+        - Exercício – SWEBOK: entrega-1/integrantes/alexandre-vilar/exercicio-swebok.md
       - Henrique Schneider:
         - Visão geral: entrega-1/integrantes/henrique-schneider/index.md
-        - "Exercício – Planejamento da avaliação": entrega-1/integrantes/henrique-schneider/exercicio-planejamento-avaliacao.md
+        - Lista de verificação – DECIDE: entrega-1/integrantes/henrique-schneider/lista-decide.md
+        - Lista de verificação – Métodos de avaliação: entrega-1/integrantes/henrique-schneider/lista-metodos-avaliacao.md
+        - Exercício – Planejamento da avaliação: entrega-1/integrantes/henrique-schneider/exercicio-planejamento-avaliacao.md
+        - Exercício – Verificação e validação: entrega-1/integrantes/henrique-schneider/exercicio-verificacao-validacao.md
+        - Exercício – SWEBOK: entrega-1/integrantes/henrique-schneider/exercicio-swebok.md
       - João Vitor:
         - Visão geral: entrega-1/integrantes/joao-vitor/index.md
-        - "Lista de verificação – DECIDE": entrega-1/integrantes/joao-vitor/lista-decide.md
-        - "Lista de verificação – Métodos de avaliação": entrega-1/integrantes/joao-vitor/lista-metodos-avaliacao.md
-        - "Exercício – Verificação e validação": entrega-1/integrantes/joao-vitor/exercicio-verificacao-validacao.md
+        - Lista de verificação – DECIDE: entrega-1/integrantes/joao-vitor/lista-decide.md
+        - Lista de verificação – Métodos de avaliação: entrega-1/integrantes/joao-vitor/lista-metodos-avaliacao.md
+        - Exercício – Planejamento da avaliação: entrega-1/integrantes/joao-vitor/exercicio-planejamento-avaliacao.md
+        - Exercício – Verificação e validação: entrega-1/integrantes/joao-vitor/exercicio-verificacao-validacao.md
+        - Exercício – SWEBOK: entrega-1/integrantes/joao-vitor/exercicio-swebok.md
+      - Gabriel Robson (ex-integrante):
+        - Visão geral: entrega-1/integrantes/gabriel-robson/index.md
 
   - "Entrega 2":
     - Relatório da entrega: entrega-2/relatorio.md
@@ -180,24 +192,50 @@ nav:
     - Material dos integrantes:
       - Alexandre Vilar:
         - Visão geral: entrega-2/integrantes/alexandre-vilar/index.md
-        - "Lista de verificação – Perfil de usuário": entrega-2/integrantes/alexandre-vilar/lista-perfil-usuario.md
-        - "Lista de verificação – Personas": entrega-2/integrantes/alexandre-vilar/lista-personas.md
-        - "Lista de verificação – Elenco de personas": entrega-2/integrantes/alexandre-vilar/lista-elenco-personas.md
-        - "Lista de verificação – HTA": entrega-2/integrantes/alexandre-vilar/lista-hta.md
-        - "Lista de verificação – CTT": entrega-2/integrantes/alexandre-vilar/lista-ctt.md
-      - Gabriel Robson (ex-integrante):
-        - Visão geral: entrega-2/integrantes/gabriel-robson/index.md
-        - "Lista de verificação – Personas": entrega-2/integrantes/gabriel-robson/lista-personas.md
-        - "Lista de verificação – Elenco de personas": entrega-2/integrantes/gabriel-robson/lista-elenco-personas.md
-        - "Lista de verificação – HTA": entrega-2/integrantes/gabriel-robson/lista-hta.md
-      - Henrique Schneider: entrega-2/integrantes/henrique-schneider/index.md
+        - Perfil de usuário: entrega-2/integrantes/alexandre-vilar/perfil-usuario.md
+        - Personas: entrega-2/integrantes/alexandre-vilar/personas.md
+        - Cenários: entrega-2/integrantes/alexandre-vilar/cenarios.md
+        - Aspectos éticos e TCLE: entrega-2/integrantes/alexandre-vilar/aspectos-eticos.md
+        - HTA: entrega-2/integrantes/alexandre-vilar/hta.md
+        - CTT: entrega-2/integrantes/alexandre-vilar/ctt.md
+        - Lista de verificação – Perfil de usuário: entrega-2/integrantes/alexandre-vilar/lista-perfil-usuario.md
+        - Lista de verificação – Personas: entrega-2/integrantes/alexandre-vilar/lista-personas.md
+        - Lista de verificação – Elenco de personas: entrega-2/integrantes/alexandre-vilar/lista-elenco-personas.md
+        - Lista de verificação – HTA: entrega-2/integrantes/alexandre-vilar/lista-hta.md
+        - Lista de verificação – CTT: entrega-2/integrantes/alexandre-vilar/lista-ctt.md
+      - Henrique Schneider:
+        - Visão geral: entrega-2/integrantes/henrique-schneider/index.md
+        - Perfil de usuário: entrega-2/integrantes/henrique-schneider/perfil-usuario.md
+        - Personas: entrega-2/integrantes/henrique-schneider/personas.md
+        - Cenários: entrega-2/integrantes/henrique-schneider/cenarios.md
+        - Aspectos éticos e TCLE: entrega-2/integrantes/henrique-schneider/aspectos-eticos.md
+        - HTA: entrega-2/integrantes/henrique-schneider/hta.md
+        - CTT: entrega-2/integrantes/henrique-schneider/ctt.md
+        - Lista de verificação – Perfil de usuário: entrega-2/integrantes/henrique-schneider/lista-perfil-usuario.md
+        - Lista de verificação – Personas: entrega-2/integrantes/henrique-schneider/lista-personas.md
+        - Lista de verificação – Elenco de personas: entrega-2/integrantes/henrique-schneider/lista-elenco-personas.md
+        - Lista de verificação – HTA: entrega-2/integrantes/henrique-schneider/lista-hta.md
+        - Lista de verificação – CTT: entrega-2/integrantes/henrique-schneider/lista-ctt.md
+        - Anexos:
+          - GOMS: entrega-2/integrantes/henrique-schneider/goms.md
       - João Vitor:
         - Visão geral: entrega-2/integrantes/joao-vitor/index.md
-        - "Lista de verificação – Perfil de usuário": entrega-2/integrantes/joao-vitor/lista-perfil-usuario.md
-        - "Lista de verificação – Personas": entrega-2/integrantes/joao-vitor/lista-personas.md
-        - "Lista de verificação – Elenco de personas": entrega-2/integrantes/joao-vitor/lista-elenco-personas.md
-        - "Lista de verificação – HTA": entrega-2/integrantes/joao-vitor/lista-hta.md
-        - "Lista de verificação – CTT": entrega-2/integrantes/joao-vitor/lista-ctt.md
+        - Perfil de usuário: entrega-2/integrantes/joao-vitor/perfil-usuario.md
+        - Personas: entrega-2/integrantes/joao-vitor/personas.md
+        - Cenários: entrega-2/integrantes/joao-vitor/cenarios.md
+        - Aspectos éticos e TCLE: entrega-2/integrantes/joao-vitor/aspectos-eticos.md
+        - HTA: entrega-2/integrantes/joao-vitor/hta.md
+        - CTT: entrega-2/integrantes/joao-vitor/ctt.md
+        - Lista de verificação – Perfil de usuário: entrega-2/integrantes/joao-vitor/lista-perfil-usuario.md
+        - Lista de verificação – Personas: entrega-2/integrantes/joao-vitor/lista-personas.md
+        - Lista de verificação – Elenco de personas: entrega-2/integrantes/joao-vitor/lista-elenco-personas.md
+        - Lista de verificação – HTA: entrega-2/integrantes/joao-vitor/lista-hta.md
+        - Lista de verificação – CTT: entrega-2/integrantes/joao-vitor/lista-ctt.md
+      - Gabriel Robson (ex-integrante):
+        - Visão geral: entrega-2/integrantes/gabriel-robson/index.md
+        - Lista de verificação – Personas: entrega-2/integrantes/gabriel-robson/lista-personas.md
+        - Lista de verificação – Elenco de personas: entrega-2/integrantes/gabriel-robson/lista-elenco-personas.md
+        - Lista de verificação – HTA: entrega-2/integrantes/gabriel-robson/lista-hta.md
 
   - "Entrega 3":
     - Relatório da entrega: entrega-3/relatorio.md
@@ -211,10 +249,26 @@ nav:
       - Avaliação da monitoria: entrega-3/verificacao/avaliacao-monitoria.md
       - Inspeção do Grupo 07: entrega-3/verificacao/inspecao-grupo-07.md
     - Material dos integrantes:
-      - Alexandre Vilar: entrega-3/integrantes/alexandre-vilar/index.md
-      - Gabriel Robson (ex-integrante): entrega-3/integrantes/gabriel-robson/index.md
-      - Henrique Schneider: entrega-3/integrantes/henrique-schneider/index.md
-      - João Vitor: entrega-3/integrantes/joao-vitor/index.md
+      - Alexandre Vilar:
+        - Visão geral: entrega-3/integrantes/alexandre-vilar/index.md
+        - Princípios gerais: entrega-3/integrantes/alexandre-vilar/principios-gerais.md
+        - Metas de usabilidade: entrega-3/integrantes/alexandre-vilar/metas-de-usabilidade.md
+        - Guia de estilo: entrega-3/integrantes/alexandre-vilar/guia-de-estilo.md
+        - Características da plataforma: entrega-3/integrantes/alexandre-vilar/caracteristicas-da-plataforma.md
+      - Henrique Schneider:
+        - Visão geral: entrega-3/integrantes/henrique-schneider/index.md
+        - Princípios gerais: entrega-3/integrantes/henrique-schneider/principios-gerais.md
+        - Metas de usabilidade: entrega-3/integrantes/henrique-schneider/metas-de-usabilidade.md
+        - Guia de estilo: entrega-3/integrantes/henrique-schneider/guia-de-estilo.md
+        - Características da plataforma: entrega-3/integrantes/henrique-schneider/caracteristicas-da-plataforma.md
+      - João Vitor:
+        - Visão geral: entrega-3/integrantes/joao-vitor/index.md
+        - Princípios gerais: entrega-3/integrantes/joao-vitor/principios-gerais.md
+        - Metas de usabilidade: entrega-3/integrantes/joao-vitor/metas-de-usabilidade.md
+        - Guia de estilo: entrega-3/integrantes/joao-vitor/guia-de-estilo.md
+        - Características da plataforma: entrega-3/integrantes/joao-vitor/caracteristicas-da-plataforma.md
+      - Gabriel Robson (ex-integrante):
+        - Visão geral: entrega-3/integrantes/gabriel-robson/index.md
 
   - "Entrega 4":
     - Relatório da entrega: entrega-4/relatorio.md
@@ -226,18 +280,19 @@ nav:
     - Material dos integrantes:
       - Alexandre Vilar:
         - Visão geral: entrega-4/integrantes/alexandre-vilar/index.md
-        - "Planejamento individual": entrega-4/integrantes/alexandre-vilar/planejamento-individual.md
-        - "Lista de verificação – Storyboard": entrega-4/integrantes/alexandre-vilar/lista-storyboard.md
-      - Gabriel Robson (ex-integrante):
-        - Visão geral: entrega-4/integrantes/gabriel-robson/index.md
-        - "Planejamento individual": entrega-4/integrantes/gabriel-robson/planejamento-individual.md
+        - Planejamento individual: entrega-4/integrantes/alexandre-vilar/planejamento-individual.md
+        - Lista de verificação – Storyboard: entrega-4/integrantes/alexandre-vilar/lista-storyboard.md
       - Henrique Schneider:
         - Visão geral: entrega-4/integrantes/henrique-schneider/index.md
-        - "Planejamento individual": entrega-4/integrantes/henrique-schneider/planejamento-individual.md
+        - Planejamento individual: entrega-4/integrantes/henrique-schneider/planejamento-individual.md
+        - Lista de verificação – Storyboard: entrega-4/integrantes/henrique-schneider/lista-storyboard.md
       - João Vitor:
         - Visão geral: entrega-4/integrantes/joao-vitor/index.md
-        - "Planejamento individual": entrega-4/integrantes/joao-vitor/planejamento-individual.md
-        - "Lista de verificação – Storyboard": entrega-4/integrantes/joao-vitor/lista-storyboard.md
+        - Planejamento individual: entrega-4/integrantes/joao-vitor/planejamento-individual.md
+        - Lista de verificação – Storyboard: entrega-4/integrantes/joao-vitor/lista-storyboard.md
+      - Gabriel Robson (ex-integrante):
+        - Visão geral: entrega-4/integrantes/gabriel-robson/index.md
+        - Planejamento individual: entrega-4/integrantes/gabriel-robson/planejamento-individual.md
 
   - "Entrega 5":
     - Relatório da entrega: entrega-5/relatorio.md
@@ -248,40 +303,43 @@ nav:
     - Material dos integrantes:
       - Alexandre Vilar:
         - Visão geral: entrega-5/integrantes/alexandre-vilar/index.md
-        - Avaliação do HTA e Storyboard: entrega-5/integrantes/alexandre-vilar/avaliacao.md
-        - HTA do processo atual: entrega-5/integrantes/alexandre-vilar/hta-atual.md
         - Storyboard: entrega-5/integrantes/alexandre-vilar/storyboard.md
+        - HTA do processo atual: entrega-5/integrantes/alexandre-vilar/hta-atual.md
         - HTA do redesign: entrega-5/integrantes/alexandre-vilar/hta-redesign.md
-        - Planejamento do protótipo de papel: entrega-5/integrantes/alexandre-vilar/prototipo-papel.md
-        - Roteiro de entrevista e fontes: entrega-5/integrantes/alexandre-vilar/roteiro-entrevista.md
+        - Roteiro de entrevista: entrega-5/integrantes/alexandre-vilar/roteiro-entrevista.md
         - Vídeo da entrevista: entrega-5/integrantes/alexandre-vilar/video-entrevista.md
         - Relatório pós-entrevista: entrega-5/integrantes/alexandre-vilar/relatorio-pos-entrevista.md
+        - Avaliação da HTA e do storyboard: entrega-5/integrantes/alexandre-vilar/avaliacao.md
+        - Planejamento do protótipo de papel: entrega-5/integrantes/alexandre-vilar/prototipo-papel.md
       - Henrique Schneider:
         - Visão geral: entrega-5/integrantes/henrique-schneider/index.md
         - Storyboard: entrega-5/integrantes/henrique-schneider/storyboard.md
-        - HTA: entrega-5/integrantes/henrique-schneider/hta.md
+        - HTA do processo atual: entrega-5/integrantes/henrique-schneider/hta-atual.md
+        - HTA do redesign: entrega-5/integrantes/henrique-schneider/hta.md
         - Roteiro de entrevista: entrega-5/integrantes/henrique-schneider/roteiro-entrevista.md
-        - Vídeos da entrevista: entrega-5/integrantes/henrique-schneider/video-entrevista.md
+        - Vídeo da entrevista: entrega-5/integrantes/henrique-schneider/video-entrevista.md
         - Relatório pós-entrevista: entrega-5/integrantes/henrique-schneider/relatorio-pos-entrevista.md
-        - Protótipo de papel: entrega-5/integrantes/henrique-schneider/prototipo-papel.md
+        - Avaliação da HTA e do storyboard: entrega-5/integrantes/henrique-schneider/avaliacao.md
+        - Planejamento do protótipo de papel: entrega-5/integrantes/henrique-schneider/prototipo-papel.md
       - João Vitor:
         - Visão geral: entrega-5/integrantes/joao-vitor/index.md
-        - Avaliação do HTA e Storyboard: entrega-5/integrantes/joao-vitor/avaliacao.md
-        - HTA do processo atual: entrega-5/integrantes/joao-vitor/hta-atual.md
         - Storyboard: entrega-5/integrantes/joao-vitor/storyboard.md
+        - HTA do processo atual: entrega-5/integrantes/joao-vitor/hta-atual.md
         - HTA do redesign: entrega-5/integrantes/joao-vitor/hta-redesign.md
-        - Roteiro de entrevista e fontes: entrega-5/integrantes/joao-vitor/roteiro-entrevista.md
+        - Roteiro de entrevista: entrega-5/integrantes/joao-vitor/roteiro-entrevista.md
         - Vídeo da entrevista: entrega-5/integrantes/joao-vitor/video-entrevista.md
         - Relatório pós-entrevista: entrega-5/integrantes/joao-vitor/relatorio-pos-entrevista.md
-
+        - Avaliação da HTA e do storyboard: entrega-5/integrantes/joao-vitor/avaliacao.md
+        - Planejamento do protótipo de papel: entrega-5/integrantes/joao-vitor/prototipo-papel.md
       - Gabriel Robson (ex-integrante):
         - Visão geral: entrega-5/integrantes/gabriel-robson/index.md
-        - HTA de referência: entrega-5/integrantes/gabriel-robson/hta-atual.md
-        - Storyboard textual: entrega-5/integrantes/gabriel-robson/storyboard.md
+        - Storyboard: entrega-5/integrantes/gabriel-robson/storyboard.md
+        - HTA do processo atual: entrega-5/integrantes/gabriel-robson/hta-atual.md
         - HTA do redesign: entrega-5/integrantes/gabriel-robson/hta-redesign.md
         - Roteiro de entrevista: entrega-5/integrantes/gabriel-robson/roteiro-entrevista.md
-        - Estado da avaliação: entrega-5/integrantes/gabriel-robson/avaliacao.md
-        - Protótipo demonstrativo: entrega-5/integrantes/gabriel-robson/prototipo.html
+        - Avaliação da HTA e do storyboard: entrega-5/integrantes/gabriel-robson/avaliacao.md
+        - Anexos:
+          - Protótipo demonstrativo: entrega-5/integrantes/gabriel-robson/prototipo.html
 
   - "Entrega 6":
     - Relatório da entrega: entrega-6/relatorio.md
@@ -289,63 +347,85 @@ nav:
     - Verificação:
       - Lista de verificação: entrega-6/verificacao/lista-de-verificacao.md
     - Material dos integrantes:
-      - Henrique Schneider:
-        - Visão geral: entrega-6/integrantes/henrique-schneider/index.md
-        - Roteiro do protótipo de papel: entrega-6/integrantes/henrique-schneider/prototipo-papel.md
-        - Especificação da alta fidelidade: entrega-6/integrantes/henrique-schneider/especificacao-alta-fidelidade.md
-        - Planejamento do teste de usabilidade: entrega-6/integrantes/henrique-schneider/planejamento-alta-fidelidade.md
       - Alexandre Vilar:
         - Visão geral: entrega-6/integrantes/alexandre-vilar/index.md
-        - Planejamento do papel (DECIDE): entrega-6/integrantes/alexandre-vilar/planejamento-papel.md
-        - Lista de verificação individual: entrega-6/integrantes/alexandre-vilar/verificacao.md
+        - Planejamento da avaliação do papel: entrega-6/integrantes/alexandre-vilar/planejamento-papel.md
         - Protótipo de papel: entrega-6/integrantes/alexandre-vilar/prototipo-papel.md
-        - Planejamento da alta fidelidade: entrega-6/integrantes/alexandre-vilar/planejamento-alta-fidelidade.md
         - Vídeo da avaliação: entrega-6/integrantes/alexandre-vilar/video-avaliacao.md
+        - Planejamento da alta fidelidade: entrega-6/integrantes/alexandre-vilar/planejamento-alta-fidelidade.md
+        - Especificação da alta fidelidade: entrega-6/integrantes/alexandre-vilar/especificacao-alta-fidelidade.md
+        - Lista de verificação: entrega-6/integrantes/alexandre-vilar/verificacao.md
+      - Henrique Schneider:
+        - Visão geral: entrega-6/integrantes/henrique-schneider/index.md
+        - Planejamento da avaliação do papel: entrega-6/integrantes/henrique-schneider/planejamento-papel.md
+        - Protótipo de papel: entrega-6/integrantes/henrique-schneider/prototipo-papel.md
+        - Vídeo da avaliação: entrega-6/integrantes/henrique-schneider/video-avaliacao.md
+        - Planejamento da alta fidelidade: entrega-6/integrantes/henrique-schneider/planejamento-alta-fidelidade.md
+        - Especificação da alta fidelidade: entrega-6/integrantes/henrique-schneider/especificacao-alta-fidelidade.md
+        - Lista de verificação: entrega-6/integrantes/henrique-schneider/verificacao.md
       - João Vitor:
         - Visão geral: entrega-6/integrantes/joao-vitor/index.md
+        - Planejamento da avaliação do papel: entrega-6/integrantes/joao-vitor/planejamento-papel.md
         - Protótipo de papel: entrega-6/integrantes/joao-vitor/prototipo-papel.md
-        - Planejamento da alta fidelidade: entrega-6/integrantes/joao-vitor/planejamento-alta-fidelidade.md
         - Vídeo da avaliação: entrega-6/integrantes/joao-vitor/video-avaliacao.md
+        - Planejamento da alta fidelidade: entrega-6/integrantes/joao-vitor/planejamento-alta-fidelidade.md
+        - Especificação da alta fidelidade: entrega-6/integrantes/joao-vitor/especificacao-alta-fidelidade.md
+        - Lista de verificação: entrega-6/integrantes/joao-vitor/verificacao.md
       - Gabriel Robson (ex-integrante):
         - Visão geral: entrega-6/integrantes/gabriel-robson/index.md
         - Protótipo de papel: entrega-6/integrantes/gabriel-robson/prototipo-papel.md
-        - Planejamento da alta fidelidade: entrega-6/integrantes/gabriel-robson/planejamento-alta-fidelidade.md
         - Vídeo da avaliação: entrega-6/integrantes/gabriel-robson/video-avaliacao.md
+        - Planejamento da alta fidelidade: entrega-6/integrantes/gabriel-robson/planejamento-alta-fidelidade.md
 
   - "Entrega 7":
     - Relatório da entrega: entrega-7/relatorio.md
     - Verificação:
       - Lista de verificação: entrega-7/verificacao/lista-de-verificacao.md
     - Material dos integrantes:
+      - Alexandre Vilar:
+        - Visão geral: entrega-7/integrantes/alexandre-vilar/index.md
+        - Planejamento da avaliação: entrega-7/integrantes/alexandre-vilar/planejamento.md
+        - Roteiro e instrumentos: entrega-7/integrantes/alexandre-vilar/roteiro.md
+        - Protótipo de alta fidelidade: entrega-7/integrantes/alexandre-vilar/prototipo.md
+        - Relato dos resultados: entrega-7/integrantes/alexandre-vilar/relato.md
+        - Transcrição das sessões: entrega-7/integrantes/alexandre-vilar/transcricoes.md
+        - Roteiro da apresentação: entrega-7/integrantes/alexandre-vilar/roteiro-apresentacao.md
+        - Lista de verificação: entrega-7/integrantes/alexandre-vilar/verificacao.md
       - Henrique Schneider:
         - Visão geral: entrega-7/integrantes/henrique-schneider/index.md
-        - Planejamento do teste: entrega-7/integrantes/henrique-schneider/planejamento.md
+        - Planejamento da avaliação: entrega-7/integrantes/henrique-schneider/planejamento.md
         - Roteiro e instrumentos: entrega-7/integrantes/henrique-schneider/roteiro.md
         - Protótipo de alta fidelidade: entrega-7/integrantes/henrique-schneider/prototipo.md
         - Relato dos resultados: entrega-7/integrantes/henrique-schneider/relato.md
-        - Lista de verificação: entrega-7/integrantes/henrique-schneider/verificacao.md
-        - Teste-piloto (ensaio técnico): entrega-7/integrantes/henrique-schneider/piloto.md
-        - Transcrição do piloto: entrega-7/integrantes/henrique-schneider/transcricao-piloto.md
-        - Sessão do participante P8: entrega-7/integrantes/henrique-schneider/sessao-p8.md
-        - Transcrição anonimizada do participante P8: entrega-7/integrantes/henrique-schneider/transcricao-p8.md
+        - Transcrição das sessões: entrega-7/integrantes/henrique-schneider/transcricoes.md
         - Roteiro da apresentação: entrega-7/integrantes/henrique-schneider/roteiro-apresentacao.md
-      - Alexandre Vilar:
-        - Visão Geral: entrega-7/integrantes/alexandre-vilar/index.md
-        - Planejamento DECIDE: entrega-7/integrantes/alexandre-vilar/planejamento.md
-        - Roteiro e Instrumentos: entrega-7/integrantes/alexandre-vilar/roteiro.md
-        - Protótipo: entrega-7/integrantes/alexandre-vilar/prototipo.md
-        - Relato dos Resultados: entrega-7/integrantes/alexandre-vilar/relato.md
-        - Lista de Verificação: entrega-7/integrantes/alexandre-vilar/verificacao.md
+        - Lista de verificação: entrega-7/integrantes/henrique-schneider/verificacao.md
       - João Vitor:
-        - Visão Geral: entrega-7/integrantes/joao-vitor/index.md
-        - Planejamento DECIDE: entrega-7/integrantes/joao-vitor/planejamento.md
-        - Roteiro e Instrumentos: entrega-7/integrantes/joao-vitor/roteiro.md
-        - Protótipo: entrega-7/integrantes/joao-vitor/prototipo.md
-        - Relato dos Resultados: entrega-7/integrantes/joao-vitor/relato.md
-        - Lista de Verificação: entrega-7/integrantes/joao-vitor/verificacao.md
+        - Visão geral: entrega-7/integrantes/joao-vitor/index.md
+        - Planejamento da avaliação: entrega-7/integrantes/joao-vitor/planejamento.md
+        - Roteiro e instrumentos: entrega-7/integrantes/joao-vitor/roteiro.md
+        - Protótipo de alta fidelidade: entrega-7/integrantes/joao-vitor/prototipo.md
+        - Relato dos resultados: entrega-7/integrantes/joao-vitor/relato.md
+        - Transcrição das sessões: entrega-7/integrantes/joao-vitor/transcricoes.md
+        - Roteiro da apresentação: entrega-7/integrantes/joao-vitor/roteiro-apresentacao.md
+        - Lista de verificação: entrega-7/integrantes/joao-vitor/verificacao.md
 
   - "Entrega 8":
+    - Relatório da entrega: entrega-8/relatorio.md
+    - Criação da lista de verificação: entrega-8/criacao-da-lista.md
+    - Verificação final (30/11/2026):
+      - Resumo: entrega-8/verificacao-final/index.md
+      - Itens gerais do projeto: entrega-8/verificacao-final/projeto.md
+      - Entrega 1: entrega-8/verificacao-final/entrega-1.md
+      - Entrega 2: entrega-8/verificacao-final/entrega-2.md
+      - Entrega 3: entrega-8/verificacao-final/entrega-3.md
+      - Entrega 4: entrega-8/verificacao-final/entrega-4.md
+      - Entrega 5: entrega-8/verificacao-final/entrega-5.md
+      - Entrega 6: entrega-8/verificacao-final/entrega-6.md
+      - Entrega 7: entrega-8/verificacao-final/entrega-7.md
+      - Entrega 8: entrega-8/verificacao-final/entrega-8.md
     - Verificação dos artefatos: entrega-8/verificacao-dos-artefatos.md
+    - Lista de verificação do Projeto Final: listas-verificacao/projeto-final.md
     - Inspeção do Grupo 03 (próprio grupo): entrega-8/inspecao-grupo-03.md
     - Inspeção do Grupo 05:
       - Visão geral: entrega-8/inspecao-grupo-05.md
@@ -376,6 +456,22 @@ nav:
       - Entrega 5: entrega-8/inspecao-fagan/entrega-5.md
       - Entrega 6: entrega-8/inspecao-fagan/entrega-6.md
       - Entrega 7: entrega-8/inspecao-fagan/entrega-7.md
+    - Material dos integrantes:
+      - Alexandre Vilar:
+        - Visão geral: entrega-8/integrantes/alexandre-vilar/index.md
+        - Artefatos inspecionados: entrega-8/integrantes/alexandre-vilar/artefatos-inspecionados.md
+        - Participação nas inspeções: entrega-8/integrantes/alexandre-vilar/participacao.md
+        - Verificação individual: entrega-8/integrantes/alexandre-vilar/verificacao-individual.md
+      - Henrique Schneider:
+        - Visão geral: entrega-8/integrantes/henrique-schneider/index.md
+        - Artefatos inspecionados: entrega-8/integrantes/henrique-schneider/artefatos-inspecionados.md
+        - Participação nas inspeções: entrega-8/integrantes/henrique-schneider/participacao.md
+        - Verificação individual: entrega-8/integrantes/henrique-schneider/verificacao-individual.md
+      - João Vitor:
+        - Visão geral: entrega-8/integrantes/joao-vitor/index.md
+        - Artefatos inspecionados: entrega-8/integrantes/joao-vitor/artefatos-inspecionados.md
+        - Participação nas inspeções: entrega-8/integrantes/joao-vitor/participacao.md
+        - Verificação individual: entrega-8/integrantes/joao-vitor/verificacao-individual.md
 
   - Trabalhos Avaliativos:
     - Visão geral: trabalhos-avaliativos/index.md
@@ -386,8 +482,14 @@ nav:
 
   - Listas de Verificação:
     - Visão geral: listas-verificacao/index.md
-    - Autoavaliação (Entregas 1 a 3): listas-verificacao/autoavaliacao.md
-    - Projeto Final: listas-verificacao/projeto-final.md
+    - Inspeções por grupo:
+      - Grupo 01: listas-verificacao/grupo-01.md
+      - Grupo 02: listas-verificacao/grupo-02.md
+      - Grupo 05: listas-verificacao/grupo-05.md
+      - Grupo 07: listas-verificacao/grupo-07.md
+      - Grupo 08: listas-verificacao/grupo-08.md
+      - Pendentes (Entregas 6 a 8): listas-verificacao/grupos-pendentes.md
+    - Grupo 03 (autoavaliação): listas-verificacao/autoavaliacao.md
 
   - Integrantes:
     - Visão geral: integrantes/index.md

@@ -17,9 +17,12 @@ Fonte: minha elaboração (2026).
 | Data | Versão | Descrição | Autor | Revisor |
 | --- | --- | --- | --- | --- |
 | 12/11/2026 | 1.0 | Organizei meus registros do papel e a conferência individual | Alexandre Vilar Valadares Fonsêca, com apoio do ChatGPT | João Vitor |
-
 | 22/11/2026 | 1.1 | Padronização das legendas das tabelas e figuras, a partir da inspeção de Fagan da Entrega 8 | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
 | 22/11/2026 | 1.2 | Troca do revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
+| 29/11/2026 | 1.3 | Correção da tabela do histórico, que estava partida por uma linha em branco | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.4 | Fotos das fontes passadas para o formato recolhível (botão que abre a imagem), padrão das abas | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.5 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+
 Fonte: meus registros (2026).
 
 ## 1. Introdução {#introducao}
@@ -30,11 +33,11 @@ Organizei nesta página o método, os instrumentos e os registros da minha avali
 
 Usei as seis atividades do DECIDE para organizar a avaliação. Na Figura 1, apresento o trecho que utilizei como referência.
 
-**Figura 1 – Atividades do Framework DECIDE**
+??? quote "Figura 1 – Atividades do Framework DECIDE"
 
-![Framework DECIDE no livro](../../../entrega-7/integrantes/alexandre-vilar/imagens/decide-p264.jpg)
+    ![Framework DECIDE no livro](../../../entrega-7/integrantes/alexandre-vilar/imagens/decide-p264.jpg)
 
-Fonte: Barbosa et al. (2021, p. 264).
+    Fonte: Barbosa et al. (2021, p. 264).
 
 ### D — Objetivos {#objetivos}
 
@@ -91,11 +94,11 @@ Usei o [protótipo com 12 fotos](prototipo-papel.md#3-prototipo-de-papel) e o [c
 
 Como apoio para conferir esses materiais, consultei a preparação da avaliação em Barbosa et al. (2021, p. 259), reproduzida na Figura 2.
 
-**Figura 2 – Preparação e materiais de apoio**
+??? quote "Figura 2 – Preparação e materiais de apoio"
 
-![Materiais de apoio no livro](../../../entrega-7/integrantes/alexandre-vilar/imagens/material-p259.jpg)
+    ![Materiais de apoio no livro](../../../entrega-7/integrantes/alexandre-vilar/imagens/material-p259.jpg)
 
-Fonte: Barbosa et al. (2021, p. 259).
+    Fonte: Barbosa et al. (2021, p. 259).
 
 ## 4. Teste-piloto {#piloto}
 
@@ -103,11 +106,11 @@ Entendo o piloto como um ensaio do procedimento para verificar o cenário, as in
 
 Na Figura 3, apresento o trecho de referência. **Autoria do item:** Alexandre Vilar Valadares Fonsêca.
 
-**Figura 3 – Teste-piloto da avaliação**
+??? quote "Figura 3 – Teste-piloto da avaliação"
 
-![Teste-piloto no livro](../../../entrega-7/integrantes/alexandre-vilar/imagens/piloto-p260.jpg)
+    ![Teste-piloto no livro](../../../entrega-7/integrantes/alexandre-vilar/imagens/piloto-p260.jpg)
 
-Fonte: Barbosa et al. (2021, p. 260).
+    Fonte: Barbosa et al. (2021, p. 260).
 
 ### Separação dos dados do piloto {#dados-piloto}
 
@@ -153,3 +156,9 @@ Utilizei o ChatGPT como apoio para organizar os materiais, adaptar o planejament
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para padronizar as legendas das tabelas e figuras (travessão, legenda em negrito antes da figura e fonte depois dela), a partir da inspeção de Fagan da Entrega 8, sem alterar o conteúdo do autor. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
 
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para trocar o revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões; os revisores foram indicados por Henrique Schneider. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 29/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para juntar a tabela do histórico de versões, que aparecia partida em duas por uma linha em branco, sem alterar o conteúdo. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para juntar cada foto de fonte e a sua legenda em um bloco recolhível, sem alterar o texto, as imagens ou as citações. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para preencher os campos de revisor que estavam por verificar com o nome sorteado entre Alexandre Vilar e João Vitor, marcado como “revisão pendente”; nenhuma revisão foi registrada como feita. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

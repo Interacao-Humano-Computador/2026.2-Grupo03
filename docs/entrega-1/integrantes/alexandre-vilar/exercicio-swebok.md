@@ -25,6 +25,7 @@ Fonte: elaborado pelos autores (2026).
 | 17/10/2026 | 1.1 | Publicação no site: transcrição, fotos das fontes, citações e referências no padrão da disciplina | Henrique Schneider | Alexandre Vilar |
 | 10/11/2026 | 1.2 | Substituição do revisor genérico ou vazio por Gabriel Robson no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
 | 22/11/2026 | 1.3 | Troca do revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar no histórico de versões; sinalização dos ex-integrantes na tabela de contribuição | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
+| 30/11/2026 | 1.4 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
 
 Fonte: elaborado pelos autores (2026).
 
@@ -58,7 +59,7 @@ Cada resposta traz a fonte (página, minuto do vídeo ou slide) e a foto do trec
 
 **Resposta:** O Guia para o Corpo de Conhecimento de Engenharia de Software (Guia SWEBOK), publicado pela IEEE Computer Society (IEEE CS), representa o estado atual do conhecimento geralmente aceito e baseado em consenso, emanado da interação entre a teoria e a prática da engenharia de software. Seus objetivos incluem o fornecimento de diretrizes para estudantes, pesquisadores e profissionais para identificar e compartilhar uma compreensão comum do "conhecimento geralmente aceito" em engenharia de software, definindo a fronteira entre a engenharia de software e disciplinas relacionadas, e fornecendo uma base para certificações e currículos educacionais.
 
-**Fonte:** Washizaki (2024, Foreword, p. 26 do arquivo PDF).
+**Fonte:** Washizaki (2024, Foreword, p. 26 do arquivo PDF). Trecho na Figura 1.
 
 ??? quote "Figura 1 – Evidência da resposta à pergunta 3"
 
@@ -72,7 +73,7 @@ Cada resposta traz a fonte (página, minuto do vídeo ou slide) e a foto do trec
 
 **Resposta:** O projeto de interface de usuário é uma parte essencial do processo de design de software. O projeto de interface de usuário deve garantir que a interação entre o ser humano e a máquina proporcione uma operação e um controle eficazes da máquina. Para que o software alcance todo o seu potencial, a interface de usuário deve ser projetada para corresponder às habilidades, à experiência e às expectativas de seus usuários previstos.
 
-**Fonte:** Bourque e Fairley (2014, cap. 2, item 4, p. 54 do arquivo PDF).
+**Fonte:** Bourque e Fairley (2014, cap. 2, item 4, p. 54 do arquivo PDF). Trecho na Figura 2.
 
 ??? quote "Figura 2 – Evidência da resposta à pergunta 4"
 
@@ -86,7 +87,7 @@ Cada resposta traz a fonte (página, minuto do vídeo ou slide) e a foto do trec
 
 **Resposta:** Capacidade de aprendizado (Learnability): O software deve ser fácil de aprender para que o usuário possa começar a trabalhar com ele rapidamente. Familiaridade do usuário: A interface deve usar termos e conceitos extraídos das experiências das pessoas que usarão o software. Consistência: A interface deve ser consistente para que operações comparáveis sejam acionadas da mesma forma. Mínima surpresa: O comportamento do software não deve surpreender os usuários. Capacidade de recuperação (Recoverability): A interface deve fornecer mecanismos que permitam aos usuários se recuperarem de erros. Orientação ao usuário: A interface deve fornecer feedback significativo quando ocorrerem erros e disponibilizar ajuda relacionada ao contexto para os usuários. Diversidade de usuários: A interface deve fornecer mecanismos de interação adequados para diversos tipos de usuários e para usuários com diferentes capacidades (cegos, com visão reduzida, surtos, daltônicos, etc. — nota: "poor eyesight" traduz-se melhor como visão reduzida/baixa visão).
 
-**Fonte:** Bourque e Fairley (2014, cap. 2, item 4.1, p. 55 do arquivo PDF).
+**Fonte:** Bourque e Fairley (2014, cap. 2, item 4.1, p. 55 do arquivo PDF). Trecho na Figura 3.
 
 ??? quote "Figura 3 – Evidência da resposta à pergunta 5"
 
@@ -100,7 +101,7 @@ Cada resposta traz a fonte (página, minuto do vídeo ou slide) e a foto do trec
 
 **Resposta:** Como o usuário deve interagir com o software? Como as informações do software devem ser apresentadas ao usuário?
 
-**Fonte:** Bourque e Fairley (2014, cap. 2, item 4.2, p. 55 do arquivo PDF).
+**Fonte:** Bourque e Fairley (2014, cap. 2, item 4.2, p. 55 do arquivo PDF). Trecho na Figura 4.
 
 ??? quote "Figura 4 – Evidência da resposta à pergunta 6"
 
@@ -114,7 +115,7 @@ Cada resposta traz a fonte (página, minuto do vídeo ou slide) e a foto do trec
 
 **Resposta:** O projeto de interface de usuário é um processo iterativo; protótipos de interface são frequentemente usados para determinar as funcionalidades, a organização e a aparência da interface de usuário do software. Esse processo inclui três atividades principais: Análise de usuários: Nesta fase, o designer analisa as tarefas dos usuários, o ambiente de trabalho, outros softwares e como os usuários interagem com outras pessoas. Prototipagem de software: O desenvolvimento de software protótipo ajuda os usuários a orientar a evolução da interface. Avaliação de interface: Os designers podem observar as experiências dos usuários com a interface em evolução.
 
-**Fonte:** Bourque e Fairley (2014, cap. 2, item 4.5, p. 56 do arquivo PDF).
+**Fonte:** Bourque e Fairley (2014, cap. 2, item 4.5, p. 56 do arquivo PDF). Trecho na Figura 5.
 
 ??? quote "Figura 5 – Evidência da resposta à pergunta 7"
 
@@ -128,7 +129,7 @@ Cada resposta traz a fonte (página, minuto do vídeo ou slide) e a foto do trec
 
 **Resposta:** O teste de software consiste na verificação dinâmica de que um programa fornece os comportamentos esperados em um conjunto finito de casos de teste, adequadamente selecionados a partir do domínio de execução, que geralmente é infinito.
 
-**Fonte:** Bourque e Fairley (2014, cap. 4, introdução, p. 82 do arquivo PDF).
+**Fonte:** Bourque e Fairley (2014, cap. 4, introdução, p. 82 do arquivo PDF). Trecho na Figura 6.
 
 ??? quote "Figura 6 – Evidência da resposta à pergunta 8"
 
@@ -142,7 +143,7 @@ Cada resposta traz a fonte (página, minuto do vídeo ou slide) e a foto do trec
 
 **Resposta:** A principal tarefa dos testes de usabilidade e de interação humano-computador é avaliar quão fácil é para os usuários finais aprenderem e usarem o software. Em geral, isso pode envolver testar as funções do software que dão suporte às tarefas do usuário, a documentação que auxilia os usuários e a capacidade do sistema de se recuperar de erros do usuário (consulte Projeto de Interface de Usuário na Área de Conhecimento de Projeto de Software).
 
-**Fonte:** Bourque e Fairley (2014, cap. 4, item 2.2.13, p. 88 do arquivo PDF).
+**Fonte:** Bourque e Fairley (2014, cap. 4, item 2.2.13, p. 88 do arquivo PDF). Trecho na Figura 7.
 
 ??? quote "Figura 7 – Evidência da resposta à pergunta 9"
 
@@ -156,7 +157,7 @@ Cada resposta traz a fonte (página, minuto do vídeo ou slide) e a foto do trec
 
 **Resposta:** Os princípios de usabilidade podem fornecer diretrizes para descobrir problemas no projeto da interface de usuário. Heurísticas especializadas, também chamadas de métodos de inspeção de usabilidade, são aplicadas para a observação sistemática do uso do sistema sob condições controladas, a fim de determinar quão bem as pessoas conseguem usar o sistema e suas interfaces. As heurísticas de usabilidade incluem walkthroughs cognitivos (análises passo a passo), análise de reivindicações (claims analysis), observações de campo, pensamento em voz alta (thinking aloud) e até abordagens indiretas, como questionários e entrevistas com usuários.
 
-**Fonte:** Bourque e Fairley (2014, cap. 4, item 3.5.2, p. 91 do arquivo PDF).
+**Fonte:** Bourque e Fairley (2014, cap. 4, item 3.5.2, p. 91 do arquivo PDF). Trecho na Figura 8.
 
 ??? quote "Figura 8 – Evidência da resposta à pergunta 10"
 
@@ -179,3 +180,5 @@ WASHIZAKI, Hironori (ed.). *Guide to the Software Engineering Body of Knowledge 
 Em 10/11/2026 e 15/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para substituir, no histórico de versões, o revisor genérico ou vazio por Gabriel Robson, indicado por Henrique Schneider como revisor, sem alterar o conteúdo da página.
 
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para trocar o revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar no histórico de versões e sinalizar os ex-integrantes na tabela de contribuição; os revisores foram indicados por Henrique Schneider. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

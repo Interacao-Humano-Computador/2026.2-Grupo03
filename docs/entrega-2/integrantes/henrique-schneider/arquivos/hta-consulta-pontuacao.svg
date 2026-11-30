@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1132" height="598" viewBox="0 0 1132 598" font-family="DejaVu Sans, Arial, sans-serif">
+<defs><marker id="s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1F1F1F"/></marker></defs>
+<rect width="1132" height="598" fill="#FFFFFF"/>
+<rect x="336.0" y="20" width="460" height="80" fill="#E8EEF6" stroke="#1F1F1F" stroke-width="2.4"/>
+<text x="566.0" y="55.0" font-size="15" text-anchor="middle" fill="#1F1F1F" font-weight="bold">0. Consultar a pontuação da CNH</text>
+<text x="566.0" y="77.0" font-size="15" text-anchor="middle" fill="#1F5FAD" font-weight="bold">1&gt;2&gt;3&gt;4</text>
+<line x1="566.0" y1="100" x2="566.0" y2="135" stroke="#1F1F1F" stroke-width="2.4"/>
+<line x1="155.0" y1="135" x2="977.0" y2="135" stroke="#1F1F1F" stroke-width="2.4"/>
+<line x1="155.0" y1="135" x2="155.0" y2="166" stroke="#1F1F1F" stroke-width="2.4" marker-end="url(#s)"/>
+<rect x="30.0" y="168" width="250" height="104" fill="#FFFFFF" stroke="#1F1F1F" stroke-width="2.4"/>
+<text x="155.0" y="215.0" font-size="15" text-anchor="middle" fill="#1F1F1F">1. Acessar o portal</text>
+<text x="155.0" y="237.0" font-size="15" text-anchor="middle" fill="#1F5FAD" font-weight="bold">1&gt;2</text>
+<polyline points="46.0,272 46.0,352.0 64.0,352.0" fill="none" stroke="#1F1F1F" stroke-width="2.4" marker-end="url(#s)"/>
+<rect x="66.0" y="312" width="214" height="80" fill="#FFFFFF" stroke="#1F1F1F" stroke-width="2.4"/>
+<line x1="66.0" y1="398" x2="280.0" y2="398" stroke="#1F1F1F" stroke-width="2.4"/>
+<text x="173.0" y="347.0" font-size="15" text-anchor="middle" fill="#1F1F1F">1.1 Abrir o portal e</text>
+<text x="173.0" y="369.0" font-size="15" text-anchor="middle" fill="#1F1F1F">fechar o aviso</text>
+<polyline points="46.0,272 46.0,464.0 64.0,464.0" fill="none" stroke="#1F1F1F" stroke-width="2.4" marker-end="url(#s)"/>
+<rect x="66.0" y="424" width="214" height="80" fill="#FFFFFF" stroke="#1F1F1F" stroke-width="2.4"/>
+<line x1="66.0" y1="510" x2="280.0" y2="510" stroke="#1F1F1F" stroke-width="2.4"/>
+<text x="173.0" y="459.0" font-size="15" text-anchor="middle" fill="#1F1F1F">1.2 Entrar com a</text>
+<text x="173.0" y="481.0" font-size="15" text-anchor="middle" fill="#1F1F1F">conta gov.br</text>
+<line x1="429.0" y1="135" x2="429.0" y2="166" stroke="#1F1F1F" stroke-width="2.4" marker-end="url(#s)"/>
+<rect x="304.0" y="168" width="250" height="104" fill="#FFFFFF" stroke="#1F1F1F" stroke-width="2.4"/>
+<text x="429.0" y="204.0" font-size="15" text-anchor="middle" fill="#1F1F1F">2. Localizar a</text>
+<text x="429.0" y="226.0" font-size="15" text-anchor="middle" fill="#1F1F1F">consulta</text>
+<text x="429.0" y="248.0" font-size="15" text-anchor="middle" fill="#1F5FAD" font-weight="bold">1/2</text>
+<polyline points="320.0,272 320.0,352.0 338.0,352.0" fill="none" stroke="#1F1F1F" stroke-width="2.4" marker-end="url(#s)"/>
+<rect x="340.0" y="312" width="214" height="80" fill="#FFFFFF" stroke="#1F1F1F" stroke-width="2.4"/>
+<line x1="340.0" y1="398" x2="554.0" y2="398" stroke="#1F1F1F" stroke-width="2.4"/>
+<text x="447.0" y="358.0" font-size="15" text-anchor="middle" fill="#1F1F1F">2.1 Pelo menu CNH</text>
+<polyline points="320.0,272 320.0,464.0 338.0,464.0" fill="none" stroke="#1F1F1F" stroke-width="2.4" marker-end="url(#s)"/>
+<rect x="340.0" y="424" width="214" height="80" fill="#FFFFFF" stroke="#1F1F1F" stroke-width="2.4"/>
+<line x1="340.0" y1="510" x2="554.0" y2="510" stroke="#1F1F1F" stroke-width="2.4"/>
+<text x="447.0" y="459.0" font-size="15" text-anchor="middle" fill="#1F1F1F">2.2 Pelo cartão</text>
+<text x="447.0" y="481.0" font-size="15" text-anchor="middle" fill="#1F1F1F">Consulta CNH</text>
+<line x1="703.0" y1="135" x2="703.0" y2="166" stroke="#1F1F1F" stroke-width="2.4" marker-end="url(#s)"/>
+<rect x="578.0" y="168" width="250" height="104" fill="#FFFFFF" stroke="#1F1F1F" stroke-width="2.4"/>
+<text x="703.0" y="204.0" font-size="15" text-anchor="middle" fill="#1F1F1F">3. Consultar a</text>
+<text x="703.0" y="226.0" font-size="15" text-anchor="middle" fill="#1F1F1F">situação</text>
+<text x="703.0" y="248.0" font-size="15" text-anchor="middle" fill="#1F5FAD" font-weight="bold">1&gt;2</text>
+<polyline points="594.0,272 594.0,352.0 612.0,352.0" fill="none" stroke="#1F1F1F" stroke-width="2.4" marker-end="url(#s)"/>
+<rect x="614.0" y="312" width="214" height="80" fill="#FFFFFF" stroke="#1F1F1F" stroke-width="2.4"/>
+<line x1="614.0" y1="398" x2="828.0" y2="398" stroke="#1F1F1F" stroke-width="2.4"/>
+<text x="721.0" y="347.0" font-size="15" text-anchor="middle" fill="#1F1F1F">3.1 Abrir os dados</text>
+<text x="721.0" y="369.0" font-size="15" text-anchor="middle" fill="#1F1F1F">da CNH</text>
+<polyline points="594.0,272 594.0,464.0 612.0,464.0" fill="none" stroke="#1F1F1F" stroke-width="2.4" marker-end="url(#s)"/>
+<rect x="614.0" y="424" width="214" height="80" fill="#FFFFFF" stroke="#1F1F1F" stroke-width="2.4"/>
+<line x1="614.0" y1="510" x2="828.0" y2="510" stroke="#1F1F1F" stroke-width="2.4"/>
+<text x="721.0" y="459.0" font-size="15" text-anchor="middle" fill="#1F1F1F">3.2 Ler pontos</text>
+<text x="721.0" y="481.0" font-size="15" text-anchor="middle" fill="#1F1F1F">e validade</text>
+<line x1="977.0" y1="135" x2="977.0" y2="166" stroke="#1F1F1F" stroke-width="2.4" marker-end="url(#s)"/>
+<rect x="852.0" y="168" width="250" height="104" fill="#FFFFFF" stroke="#1F1F1F" stroke-width="2.4"/>
+<text x="977.0" y="204.0" font-size="15" text-anchor="middle" fill="#1F1F1F">4. Decidir o</text>
+<text x="977.0" y="226.0" font-size="15" text-anchor="middle" fill="#1F1F1F">próximo passo</text>
+<text x="977.0" y="248.0" font-size="15" text-anchor="middle" fill="#1F5FAD" font-weight="bold">1/2</text>
+<polyline points="868.0,272 868.0,352.0 886.0,352.0" fill="none" stroke="#1F1F1F" stroke-width="2.4" marker-end="url(#s)"/>
+<rect x="888.0" y="312" width="214" height="80" fill="#FFFFFF" stroke="#1F1F1F" stroke-width="2.4"/>
+<line x1="888.0" y1="398" x2="1102.0" y2="398" stroke="#1F1F1F" stroke-width="2.4"/>
+<text x="995.0" y="347.0" font-size="15" text-anchor="middle" fill="#1F1F1F">4.1 Guardar a</text>
+<text x="995.0" y="369.0" font-size="15" text-anchor="middle" fill="#1F1F1F">informação</text>
+<polyline points="868.0,272 868.0,464.0 886.0,464.0" fill="none" stroke="#1F1F1F" stroke-width="2.4" marker-end="url(#s)"/>
+<rect x="888.0" y="424" width="214" height="80" fill="#FFFFFF" stroke="#1F1F1F" stroke-width="2.4"/>
+<line x1="888.0" y1="510" x2="1102.0" y2="510" stroke="#1F1F1F" stroke-width="2.4"/>
+<text x="995.0" y="459.0" font-size="15" text-anchor="middle" fill="#1F1F1F">4.2 Procurar</text>
+<text x="995.0" y="481.0" font-size="15" text-anchor="middle" fill="#1F1F1F">atendimento</text>
+<text x="30" y="578" font-size="14" text-anchor="start" fill="#555555">operação: linha dupla na base; 1&gt;2 sequência; 1/2 seleção; 1+2 paralelo</text>
+</svg>

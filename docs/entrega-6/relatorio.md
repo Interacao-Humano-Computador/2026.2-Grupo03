@@ -23,6 +23,7 @@ Fonte: elaborado pelos autores (2026), a partir das tabelas de contribuição de
 | 15/11/2026 | 1.1 | Inclusão do link para a versão em PDF da página | Henrique Schneider, com apoio do Claude (IA generativa) | João Vitor |
 | 22/11/2026 | 1.2 | Atualização da situação de Alexandre Vilar (sessão de 03/11/2026) e de João Vitor (teste-piloto publicado), inclusão da situação do planejamento de Gabriel Robson e correção de frase incompleta | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
 | 22/11/2026 | 1.3 | Troca do revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões; sinalização dos ex-integrantes na tabela de contribuição | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
+| 30/11/2026 | 1.4 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
 
 Fonte: elaborado pelos autores (2026).
 
@@ -33,6 +34,8 @@ Esta página reúne o que o Grupo 03 produziu na Entrega 6, que pede o “Relato
 O cenário de cada integrante continua o da Entrega 5. Henrique Schneider trabalha o agendamento da prova teórica com reserva de horário, Alexandre Vilar o agendamento de vistoria de transferência veicular e João Vitor Tavares de Sá Lima o agendamento e o gerenciamento da biometria. Gabriel Robson trabalha a proposta Renova CNH Fácil, de orientação guiada para a renovação da CNH.
 
 ## 2. Identificação e prazos
+
+A Tabela 3 mostra os prazos da entrega.
 
 **Tabela 3 – Prazos da Entrega 6**
 
@@ -46,6 +49,8 @@ O cenário de cada integrante continua o da Entrega 5. Henrique Schneider trabal
 Fonte: elaborado pelos autores (2026), com base em Sales (2026, pp. 4–5).
 
 ## 3. Artefatos da entrega
+
+A Tabela 4 lista os artefatos de cada integrante.
 
 **Tabela 4 – Artefatos da Entrega 6 por integrante**
 
@@ -65,6 +70,8 @@ Fonte: elaborado pelos autores (2026), com base em Sales (2026, pp. 4–5).
 Fonte: elaborado pelos autores (2026).
 
 ## 4. Situação do protótipo de papel
+
+A Tabela 5 mostra a situação da avaliação de cada integrante.
 
 **Tabela 5 – Situação da avaliação do protótipo de papel por integrante**
 
@@ -86,6 +93,8 @@ O protótipo de alta fidelidade de Henrique Schneider foi construído no Figma e
 Alexandre Vilar e João Vitor entregaram o planejamento da avaliação de alta fidelidade das suas propostas. Gabriel Robson publicou um planejamento inicial do teste de usabilidade, com as atividades ainda a combinar.
 
 ## 6. Vídeos e gravações
+
+A Tabela 6 reúne os vídeos e as gravações da entrega.
 
 **Tabela 6 – Vídeos e gravações da Entrega 6**
 
@@ -119,3 +128,5 @@ SALES, André Barros de. *Plano de Ensino: Interação Humano Computador (FGA017
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para atualizar a Tabela 5 e a Seção 5 com o que as páginas individuais já registram e corrigir uma frase que ficou incompleta depois da retirada dos marcadores de verificação, a partir da inspeção de Fagan da Entrega 8. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
 
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para trocar o revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões e sinalizar os ex-integrantes na tabela de contribuição; os revisores foram indicados por Henrique Schneider. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

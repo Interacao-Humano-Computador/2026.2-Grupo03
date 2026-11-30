@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="700" viewBox="0 0 1400 700" font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="1400" height="700" fill="#FFFFFF"/>
+<ellipse cx="700" cy="330" rx="200" ry="70" fill="#1F5FAD"/>
+<text x="700" y="324" font-size="22" font-weight="bold" text-anchor="middle" fill="#FFFFFF">Candidata à 1ª habilitação</text>
+<text x="700" y="352" font-size="16" text-anchor="middle" fill="#FFFFFF">persona Camila (Entrega 2)</text>
+<rect x="40" y="40" width="400" height="170" rx="14" fill="#F2F4F7" stroke="#1F1F1F" stroke-width="2.5"/>
+<text x="240.0" y="72" font-size="19" font-weight="bold" text-anchor="middle" fill="#1F1F1F">Conta gov.br</text>
+<text x="58" y="102" font-size="15" fill="#1F1F1F">Nível prata ou ouro, exigido pelo</text>
+<text x="58" y="126" font-size="15" fill="#1F1F1F">aplicativo CNH do Brasil (etapa 2)</text>
+<text x="58" y="150" font-size="15" fill="#1F1F1F">Login único dos serviços digitais</text>
+<rect x="960" y="40" width="400" height="170" rx="14" fill="#E7F3E7" stroke="#1F1F1F" stroke-width="2.5"/>
+<text x="1160.0" y="72" font-size="19" font-weight="bold" text-anchor="middle" fill="#1F1F1F">Aplicativo CNH do Brasil</text>
+<text x="978" y="102" font-size="15" fill="#1F1F1F">Requerimento da 1ª habilitação (etapa 3)</text>
+<text x="978" y="126" font-size="15" fill="#1F1F1F">Curso teórico gratuito (etapa 5)</text>
+<text x="978" y="150" font-size="15" fill="#1F1F1F">Licença de aprendizagem (etapa 12)</text>
+<text x="978" y="174" font-size="15" fill="#1F1F1F">Android e iOS</text>
+<rect x="40" y="470" width="420" height="190" rx="14" fill="#FCE8D6" stroke="#1F1F1F" stroke-width="2.5"/>
+<text x="250.0" y="502" font-size="19" font-weight="bold" text-anchor="middle" fill="#1F1F1F">Portal de Serviços (Detran Digital)</text>
+<text x="58" y="532" font-size="15" fill="#1F1F1F">Web, Angular 12.1.5, layout responsivo</text>
+<text x="58" y="556" font-size="15" fill="#1F1F1F">Menu horizontal no computador e</text>
+<text x="58" y="580" font-size="15" fill="#1F1F1F">recolhido no celular; botão Fazer login</text>
+<text x="58" y="604" font-size="15" fill="#1F1F1F">Agendamento da biometria (etapa 6)</text>
+<text x="58" y="628" font-size="15" fill="#1F1F1F">26 serviços em 4 categorias</text>
+<rect x="940" y="470" width="420" height="190" rx="14" fill="#E7F3E7" stroke="#1F1F1F" stroke-width="2.5"/>
+<text x="1150.0" y="502" font-size="19" font-weight="bold" text-anchor="middle" fill="#1F1F1F">Aplicativo Detran-DF Digital</text>
+<text x="958" y="532" font-size="15" fill="#1F1F1F">Agendamento da biometria (etapa 6)</text>
+<text x="958" y="556" font-size="15" fill="#1F1F1F">Acompanhamento das etapas</text>
+<text x="958" y="580" font-size="15" fill="#1F1F1F">CNH digital (etapa 18)</text>
+<text x="958" y="604" font-size="15" fill="#1F1F1F">Android e iOS</text>
+<rect x="500" y="540" width="400" height="120" rx="14" fill="#F2F4F7" stroke="#1F1F1F" stroke-width="2.5"/>
+<text x="700.0" y="572" font-size="19" font-weight="bold" text-anchor="middle" fill="#1F1F1F">Site institucional</text>
+<text x="518" y="602" font-size="15" fill="#1F1F1F">www.detran.df.gov.br: notícias,</text>
+<text x="518" y="626" font-size="15" fill="#1F1F1F">carta de serviços e tabela de preços</text>
+<line x1="440" y1="150" x2="560" y2="285" stroke="#1F5FAD" stroke-width="3"/>
+<text x="506.0" y="211.5" font-size="14" fill="#1F5FAD">autentica</text>
+<line x1="960" y1="150" x2="840" y2="285" stroke="#1F5FAD" stroke-width="3"/>
+<text x="906.0" y="211.5" font-size="14" fill="#1F5FAD">abre o processo</text>
+<line x1="460" y1="530" x2="580" y2="385" stroke="#1F5FAD" stroke-width="3"/>
+<text x="526.0" y="451.5" font-size="14" fill="#1F5FAD">agenda</text>
+<line x1="940" y1="530" x2="820" y2="385" stroke="#1F5FAD" stroke-width="3"/>
+<text x="886.0" y="451.5" font-size="14" fill="#1F5FAD">acompanha</text>
+<line x1="700" y1="540" x2="700" y2="400" stroke="#1F5FAD" stroke-width="3"/>
+<text x="706.0" y="464.0" font-size="14" fill="#1F5FAD">consulta</text>
+<text x="700.0" y="688" font-size="14" text-anchor="middle" fill="#555555">Etapas numeradas conforme “Como obter sua CNH do DF” (Detran-DF, 2026). Verde: aplicativos; laranja: portal; cinza: apoio.</text>
+</svg>

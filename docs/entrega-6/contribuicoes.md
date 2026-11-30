@@ -22,6 +22,7 @@ Fonte: elaborado pelos autores (2026), a partir da tabela de contribuição de c
 | 10/11/2026 | 1.0 | Criação da matriz de contribuições da Entrega 6, com os materiais e as evidências de cada integrante | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
 | 22/11/2026 | 1.1 | Atualização da situação dos vídeos de Alexandre Vilar e de João Vitor e do teste de usabilidade de Henrique Schneider, conforme as páginas individuais | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
 | 22/11/2026 | 1.2 | Troca do revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar no histórico de versões; sinalização dos ex-integrantes na tabela de contribuição | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
+| 30/11/2026 | 1.3 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
 
 Fonte: elaborado pelos autores (2026).
 
@@ -30,6 +31,8 @@ Fonte: elaborado pelos autores (2026).
 Esta matriz acompanha os materiais da [Entrega 6](relatorio.md) e segue o formato da [matriz da Entrega 5](../entrega-5/contribuicoes.md). Cada linha resume o que a página individual do integrante registra, com o link da evidência e da gravação. Quando uma página não traz a contribuição de um integrante, a linha fica com “—”, para que a ausência seja visível ao grupo.
 
 ## 2. Materiais de Henrique Schneider
+
+A Tabela 3 relaciona as evidências dos materiais de Henrique Schneider.
 
 **Tabela 3 – Evidências dos materiais de Henrique Schneider**
 
@@ -45,6 +48,8 @@ Fonte: elaborado pelos autores (2026).
 
 ## 3. Materiais de Alexandre Vilar e de João Vitor
 
+A Tabela 4 relaciona as evidências dos materiais de Alexandre Vilar e de João Vitor.
+
 **Tabela 4 – Evidências dos materiais de Alexandre Vilar e de João Vitor**
 
 | Integrante | Atividade | Evidência | Situação registrada na página |
@@ -59,6 +64,8 @@ Fonte: elaborado pelos autores (2026).
 Fonte: elaborado pelos autores (2026), com base nas páginas individuais da Entrega 6.
 
 ## 4. Materiais de Gabriel Robson
+
+A Tabela 5 relaciona as evidências dos materiais de Gabriel Robson.
 
 **Tabela 5 – Evidências dos materiais de Gabriel Robson**
 
@@ -81,3 +88,5 @@ SALES, André Barros de. *Plano de Ensino: Interação Humano Computador (FGA017
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para atualizar a situação das Tabelas 3 e 4 com o que as páginas individuais já registram, a partir da inspeção de Fagan da Entrega 8. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
 
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para trocar o revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar no histórico de versões e sinalizar os ex-integrantes na tabela de contribuição; os revisores foram indicados por Henrique Schneider. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

@@ -30,6 +30,8 @@ Fonte: elaborado pelos autores (2026).
 | 22/11/2026 | 2.6 | Citação do portal do Detran-DF e da NBR 6023, que estavam só nas referências, a partir da inspeção de Fagan da Entrega 8 | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
 | 22/11/2026 | 2.7 | Troca do revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar e João Vitor no histórico de versões; sinalização dos ex-integrantes na tabela de contribuição | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
 | 29/11/2026 | 2.8 | Adição do recorte de biometria ao perfil Condutor Habilitado, da proto-persona Carlos e de seu cenário de reagendamento | João Vitor | — |
+| 30/11/2026 | 2.9 | Apresentação das fotos das fontes (Figuras 1 a 3) no formato recolhível usado nas abas dos integrantes | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 2.10 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
 
 Fonte: elaborado pelos autores (2026).
 
@@ -86,25 +88,28 @@ Fonte: elaborado pelos autores (2026), com base em Barbosa e Silva (2010).
 <!-- Páginas conferidas no PDF de Barbosa e Silva (2010) em 15/10/2026: dados demográficos, educação e experiência com computadores estão na seç. 5.2, p. 134; atitudes, conhecimento do domínio e tarefas, na p. 135; os grupos de atributos (idade, experiência, atitudes e tarefas primárias), na p. 175. -->
 
 <a id="figura-1"></a>
-**Figura 1 – Trecho de Barbosa e Silva (2010, cap. 6, p. 175) sobre as características do perfil de usuário e os grupos de atributos**
 
-![Fotografia da página 175 de Barbosa e Silva (2010), com destaque para o trecho que define os grupos de usuários por idade, experiência, atitudes e tarefas primárias](assets/p175_6.1.png)
+??? quote "Figura 1 – Trecho de Barbosa e Silva (2010, cap. 6, p. 175) sobre as características do perfil de usuário e os grupos de atributos"
 
-Fonte: Barbosa e Silva (2010, cap. 6, p. 175).
+    ![Trecho de Barbosa e Silva (2010, cap. 6, p. 175) sobre as características do perfil de usuário e os grupos de atributos](assets/p175_6.1.png)
+
+    Fonte: Barbosa e Silva (2010, cap. 6, p. 175).
 
 <a id="figura-2"></a>
-**Figura 2 – Trecho de Barbosa e Silva (2010, cap. 5, seç. 5.2, p. 135) sobre atitudes, conhecimento do domínio, objetivos e tarefas do usuário**
 
-![Fotografia da página 135 de Barbosa e Silva (2010), com destaque para os itens atitudes e valores, conhecimento do domínio, objetivos, tarefas e idiomas e jargões](assets/p135_5.2.png)
+??? quote "Figura 2 – Trecho de Barbosa e Silva (2010, cap. 5, seç. 5.2, p. 135) sobre atitudes, conhecimento do domínio, objetivos e tarefas do usuário"
 
-Fonte: Barbosa e Silva (2010, cap. 5, seç. 5.2, p. 135).
+    ![Trecho de Barbosa e Silva (2010, cap. 5, seç. 5.2, p. 135) sobre atitudes, conhecimento do domínio, objetivos e tarefas do usuário](assets/p135_5.2.png)
+
+    Fonte: Barbosa e Silva (2010, cap. 5, seç. 5.2, p. 135).
 
 <a id="figura-3"></a>
-**Figura 3 – Trecho de Barbosa e Silva (2010, cap. 5, seç. 5.2, p. 134) sobre os tipos de dados coletados para caracterizar o usuário**
 
-![Trecho da página 134 de Barbosa e Silva (2010), seção 5.2, com os tipos de dados coletados: dados demográficos, experiência no cargo, informações sobre a empresa, educação, experiência com computadores, experiência com produtos semelhantes e tecnologia disponível](imagens/perfis-e-personas/01.jpg)
+??? quote "Figura 3 – Trecho de Barbosa e Silva (2010, cap. 5, seç. 5.2, p. 134) sobre os tipos de dados coletados para caracterizar o usuário"
 
-Fonte: Barbosa e Silva (2010, cap. 5, seç. 5.2, p. 134).
+    ![Trecho de Barbosa e Silva (2010, cap. 5, seç. 5.2, p. 134) sobre os tipos de dados coletados para caracterizar o usuário](imagens/perfis-e-personas/01.jpg)
+
+    Fonte: Barbosa e Silva (2010, cap. 5, seç. 5.2, p. 134).
 
 ## 3. Caracterização e Classificação das Tarefas do Usuário
 
@@ -381,3 +386,7 @@ Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado pa
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para trocar o revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar e João Vitor no histórico de versões e sinalizar os ex-integrantes na tabela de contribuição; os revisores foram indicados por Henrique Schneider. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
 
 Em 29/11/2026, João Vitor utilizou o ChatGPT (OpenAI) como apoio à redação e à organização da ficha de Carlos e do cenário de reagendamento, com base no storyboard e no protótipo de papel elaborados por João Vitor.
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para exibir as fotos das fontes (Figuras 1 a 3) no mesmo formato recolhível das abas dos integrantes, sem alterar o conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para preencher os campos de revisor que estavam por verificar com o nome sorteado entre Alexandre Vilar e João Vitor, marcado como “revisão pendente”; nenhuma revisão foi registrada como feita. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

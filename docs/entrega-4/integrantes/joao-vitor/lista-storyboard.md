@@ -25,6 +25,7 @@ Fonte: elaborado pelos autores (2026).
 | 17/10/2026 | 1.1 | Publicação no site: transcrição, fotos das fontes, citações e referências no padrão da disciplina | Henrique Schneider | Alexandre Vilar |
 | 10/11/2026 | 1.2 | Substituição do revisor genérico ou vazio por Gabriel Robson no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
 | 22/11/2026 | 1.3 | Troca do revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar no histórico de versões; sinalização dos ex-integrantes na tabela de contribuição | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
+| 30/11/2026 | 1.4 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
 
 Fonte: elaborado pelos autores (2026).
 
@@ -40,7 +41,7 @@ Cada item é uma pergunta autocontida, respondida com **Conforme**, **Não confo
 
 O Storyboard apresenta uma sequência de quadros estáticos (desenhos, colagens, fotografias ou ilustrações digitais dispostos em ordem cronológica) para representar e comunicar o encadeamento visual da história ou da solução?
 
-**Fonte:** Vianna et al. (2012, p. 135).
+**Fonte:** Vianna et al. (2012, p. 135). Trecho na Figura 1.
 
 ??? quote "Figura 1 – Trecho que fundamenta o item 1"
 
@@ -52,7 +53,7 @@ O Storyboard apresenta uma sequência de quadros estáticos (desenhos, colagens,
 
 O Storyboard é acompanhado por um roteiro escrito (descrições textuais, falas de personagens ou legendas em cada quadro) que orienta e explica a cena representada de forma clara?
 
-**Fonte:** Vianna et al. (2012, p. 135).
+**Fonte:** Vianna et al. (2012, p. 135). Trecho na Figura 2.
 
 ??? quote "Figura 2 – Trecho que fundamenta o item 2"
 
@@ -64,7 +65,7 @@ O Storyboard é acompanhado por um roteiro escrito (descrições textuais, falas
 
 A história representada no Storyboard está estruturada em seções/quadros que discriminam de forma visível o cenário (local), os atores (personas/usuários) e o enquadramento da ação?
 
-**Fonte:** Vianna et al. (2012, p. 135).
+**Fonte:** Vianna et al. (2012, p. 135). Trecho na Figura 3.
 
 ??? quote "Figura 3 – Trecho que fundamenta o item 3"
 
@@ -76,7 +77,7 @@ A história representada no Storyboard está estruturada em seções/quadros que
 
 O Storyboard é utilizado em conjunto com um Cenário de Uso (narrativa contextual detalhando um usuário tentando alcançar um objetivo), trazendo mais detalhes e permitindo simular a interação com o produto?
 
-**Fonte:** Preece, Rogers e Sharp (2005, p. 263).
+**Fonte:** Preece, Rogers e Sharp (2005, p. 263). Trecho na Figura 4.
 
 ??? quote "Figura 4 – Trecho que fundamenta o item 4"
 
@@ -88,7 +89,7 @@ O Storyboard é utilizado em conjunto com um Cenário de Uso (narrativa contextu
 
 As ilustrações do Storyboard detalham progressivamente os passos consecutivos que o usuário realiza ao longo do tempo para desempenhar e concluir uma tarefa com o sistema/produto?
 
-**Fonte:** Preece, Rogers e Sharp (2005, p. 263).
+**Fonte:** Preece, Rogers e Sharp (2005, p. 263). Trecho na Figura 5.
 
 ??? quote "Figura 5 – Trecho que fundamenta o item 5"
 
@@ -100,7 +101,7 @@ As ilustrações do Storyboard detalham progressivamente os passos consecutivos 
 
 O Storyboard é apresentado com caracterização de protótipo de baixa fidelidade (usando esboços simples, desenhos feitos à mão em papel/quadros ou colagens básicas, em vez de telas finais codificadas)?
 
-**Fonte:** Preece, Rogers e Sharp (2005, p. 263).
+**Fonte:** Preece, Rogers e Sharp (2005, p. 263). Trecho na Figura 6.
 
 ??? quote "Figura 6 – Trecho que fundamenta o item 6"
 
@@ -112,7 +113,7 @@ O Storyboard é apresentado com caracterização de protótipo de baixa fidelida
 
 O Storyboard explicita não apenas a tela ou interface do produto, mas a pessoa em seu contexto/ambiente real de uso (ex.: interagindo em casa, no trabalho ou em um estabelecimento comercial)?
 
-**Fonte:** Preece, Rogers e Sharp (2005, p. 263).
+**Fonte:** Preece, Rogers e Sharp (2005, p. 263). Trecho na Figura 7.
 
 ??? quote "Figura 7 – Trecho que fundamenta o item 7"
 
@@ -124,7 +125,7 @@ O Storyboard explicita não apenas a tela ou interface do produto, mas a pessoa 
 
 O Storyboard cumpre a finalidade de expor o conceito da ideia a terceiros e de permitir identificar aspectos em aberto ou lacunas não resolvidas no fluxo do produto/serviço?
 
-**Fonte:** Vianna et al. (2012, p. 135).
+**Fonte:** Vianna et al. (2012, p. 135). Trecho na Figura 8.
 
 ??? quote "Figura 8 – Trecho que fundamenta o item 8"
 
@@ -136,7 +137,7 @@ O Storyboard cumpre a finalidade de expor o conceito da ideia a terceiros e de p
 
 Os quadros do Storyboard empregam elementos visuais de fácil compreensão (como ícones simples, figuras tipo palito/stick figures, setas de ação ou balões de fala) para expressar ações humanas e movimentos?
 
-**Fonte:** Preece, Rogers e Sharp (2005, p. 264).
+**Fonte:** Preece, Rogers e Sharp (2005, p. 264). Trecho na Figura 9.
 
 ??? quote "Figura 9 – Trecho que fundamenta o item 9"
 
@@ -148,7 +149,7 @@ Os quadros do Storyboard empregam elementos visuais de fácil compreensão (como
 
 O Storyboard descreve uma jornada com início (gatilho/motivação inicial), meio (execução das ações com o sistema) e fim (conclusão do objetivo pelo usuário)?
 
-**Fonte:** Vianna et al. (2012, p. 136–137).
+**Fonte:** Vianna et al. (2012, p. 136–137). Trecho na Figura 10.
 
 ??? quote "Figura 10 – Trecho que fundamenta o item 10"
 
@@ -160,7 +161,7 @@ O Storyboard descreve uma jornada com início (gatilho/motivação inicial), mei
 
 A técnica de representação visual adotada no Storyboard (seja ilustrada, fotográfica ou esquemática) transmite o conceito de forma lúdica e compreensível para os envolvidos (usuários e equipe)?
 
-**Fonte:** Vianna et al. (2012, p. 136).
+**Fonte:** Vianna et al. (2012, p. 136). Trecho na Figura 11.
 
 ??? quote "Figura 11 – Trecho que fundamenta o item 11"
 
@@ -185,3 +186,5 @@ VIANNA, Maurício; VIANNA, Ysmar; ADLER, Isabel Krumholz; LUCENA, Brenda de Figu
 Em 10/11/2026 e 15/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para substituir, no histórico de versões, o revisor genérico ou vazio por Gabriel Robson, indicado por Henrique Schneider como revisor, sem alterar o conteúdo da página.
 
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para trocar o revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar no histórico de versões e sinalizar os ex-integrantes na tabela de contribuição; os revisores foram indicados por Henrique Schneider. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).

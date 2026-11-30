@@ -21,9 +21,12 @@ Fonte: materiais disponibilizados pelo responsável (2026).
 | 25/10/2026 | 1.2 | Registro do TCLE assinado e dos cuidados de privacidade | João Vitor Tavares, com apoio do ChatGPT | Alexandre Vilar |
 | 25/10/2026 | 1.3 | Remoção de marcadores pendentes e atualização do status da análise | João Vitor Tavares, com apoio do ChatGPT | Alexandre Vilar |
 | 10/11/2026 | 1.4 | Substituição do revisor genérico ou vazio por Gabriel Robson no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
-
 | 22/11/2026 | 1.5 | Inclusão da introdução e retirada dos parâmetros de rastreamento dos links do YouTube e inclusão das legendas e fontes das tabelas que não as tinham, com a renumeração das tabelas seguintes, a partir da inspeção de Fagan da Entrega 8 | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
 | 22/11/2026 | 1.6 | Troca do revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
+| 29/11/2026 | 1.7 | Correção da tabela do histórico, que estava partida por uma linha em branco | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.8 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.9 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+
 Fonte: registro desta versão (2026).
 
 ## Introdução
@@ -56,6 +59,8 @@ A entrevista definitiva foi realizada com o participante identificado como **P01
 
 ### 3.1 Registro da sessão definitiva
 
+A Tabela 3 registra os dados da sessão definitiva.
+
 **Tabela 3 – Registro da sessão definitiva**
 
 | Campo | Registro disponível |
@@ -76,6 +81,8 @@ Foi apresentado e assinado um **Termo de Consentimento Livre e Esclarecido (TCLE
 O documento informa a finalidade acadêmica da coleta, a participação voluntária, o direito de interrupção e o compromisso de privacidade e anonimato. Por conter identificação e assinaturas, a imagem do TCLE não é publicada neste repositório aberto. O participante é identificado na documentação apenas pelo código **P01**.
 
 ## 5. Materiais avaliados
+
+A Tabela 4 lista os materiais avaliados e a finalidade de cada um.
 
 **Tabela 4 – Materiais e finalidade**
 
@@ -125,3 +132,9 @@ Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado pa
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para incluir as legendas e as fontes das tabelas que não as tinham e renumerar as tabelas seguintes, a partir da inspeção de Fagan da Entrega 8, sem alterar o conteúdo do autor. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
 
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para trocar o revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar no histórico de versões; os revisores foram indicados por Henrique Schneider. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 29/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para juntar a tabela do histórico de versões, que aparecia partida em duas por uma linha em branco, sem alterar o conteúdo. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para preencher os campos de revisor que estavam por verificar com o nome sorteado entre Alexandre Vilar e João Vitor, marcado como “revisão pendente”; nenhuma revisão foi registrada como feita. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
