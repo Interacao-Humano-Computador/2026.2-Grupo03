@@ -39,6 +39,7 @@ Instruções para qualquer IA que trabalhe neste repositório. A base continua s
 | Data | Mudança |
 | --- | --- |
 | 30/11/2026 | Alexandre: proto-persona e cenário de vistoria presencial, HTA individual e do redesign e especificação de alta fidelidade alinhados à versão de referência da Entrega 7. |
+| 30/11/2026 | Alexandre: lista de métodos, exercício de planejamento, CTT, quatro artefatos da Entrega 3, roteiro da Entrega 7, índice das gravações e verificação documental individual. Transcrição integral e revisão humana seguem pendentes. |
 | 29/11/2026 | Página Apresentações: vídeos que faltavam e participantes corrigidos (commit `9a8990d` na `develop`). |
 | 29/11/2026 | Commit `ad83003` de João Vitor (persona e cenário de Carlos) trazido da `main` para a `develop` como `a6a96ca`. |
 | 29/11/2026 | Planilha: 10 participações registradas, links da Matriz refeitos por fórmula, abas Documentos e Participações atualizadas com o `ad83003`. |

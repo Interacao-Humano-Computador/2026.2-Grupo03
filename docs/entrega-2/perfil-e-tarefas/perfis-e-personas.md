@@ -32,6 +32,7 @@ Fonte: elaborado pelos autores (2026).
 | 29/11/2026 | 2.8 | Adição do recorte de biometria ao perfil Condutor Habilitado, da proto-persona Carlos e de seu cenário de reagendamento | João Vitor | — |
 | 30/11/2026 | 2.9 | Apresentação das fotos das fontes (Figuras 1 a 3) no formato recolhível usado nas abas dos integrantes | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
 | 30/11/2026 | 2.10 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 2.11 | Alinhamento da persona e do cenário de João Paulo ao agendamento de vistoria presencial | Alexandre Vilar (solicitante) | [VERIFICAR: revisor] |
 
 Fonte: elaborado pelos autores (2026).
 
@@ -152,21 +153,24 @@ Fonte: elaborado pelos autores (2026), com base em Barbosa e Silva (2010).
 * **Possíveis Obstáculos:** Siglas pouco conhecidas, dificuldade para distinguir serviços semelhantes, recuperação de acesso e incerteza sobre a conclusão da solicitação.
 * **Recorte de agendamento de biometria:** Condutores que precisam marcar a coleta biométrica acessam o serviço de forma pontual. A escolha da unidade, da data e do horário depende da disponibilidade para comparecer. Quando surge um imprevisto, precisam localizar a marcação, conseguir outro horário e saber qual agendamento está válido.
 
-#### B. Persona Vinculada: João Paulo (O Condutor com Pouco Tempo)
-* **Status:** Persona Primária (Representa o condutor comum).
-* **Identidade:** João Paulo, 43 anos, morador de Ceilândia. Concluiu o ensino médio e trabalha como taxista autônomo com renda variável.
-* **Frase de Impacto (*Quote*):**
-  > *"Preciso consultar minha CNH e entender se tenho algo para resolver."*
-* **Relação com Tecnologia e Contexto:** Experiência intermediária com aplicativos e bom conhecimento prático de condução. Acessa via celular com dados móveis durante pausas no trabalho.
-* **Frequência e Expectativas:** Acesso mensal ou mediante notificação. Busca entender sua situação sem perder tempo de trabalho.
+#### B. Persona Vinculada: João Paulo (Condutor que precisa agendar uma vistoria)
+
+João Paulo tem 43 anos, trabalha como taxista autônomo e costuma usar o celular durante as pausas. Nesta adaptação, ele precisa transferir a propriedade de um veículo e quer marcar a vistoria no Lago Sul em um horário que caiba na jornada de trabalho.
+
+- **Objetivo:** sair do portal sabendo se conseguiu marcar a vistoria e em qual data e horário deve comparecer.
+- **Contexto:** tem familiaridade intermediária com aplicativos e pouco tempo para comparar vagas.
+- **Necessidades:** distinguir o serviço de vistoria dos demais atendimentos, identificar opções sem vaga e reconhecer a confirmação final.
+
+[Perfil individual de Alexandre Vilar](../integrantes/alexandre-vilar/personas.md#joao-paulo).
 
 #### C. Fluxo de Tarefa da Persona (João Paulo)
-1. Durante uma pausa, acessa o canal oficial e localiza a consulta de CNH.
-2. Realiza a identificação exigida pelo serviço e consulta suas informações.
-3. Interpreta o resultado e verifica se existe uma orientação relevante.
-4. Se necessário, procura o serviço indicado ou um canal de atendimento.
-5. Guarda o registro disponível e sabe como retomar a consulta.
-* **Resultado Esperado:** Resumo claro da situação, explicação de termos técnicos e boa usabilidade em dispositivos móveis.
+
+1. Abre **Agendamento presencial**, entra em **Atendimento presencial** e escolhe **Novo agendamento**.
+2. Seleciona **Vistoria de Transferência Veicular** e a unidade **Lago Sul**.
+3. Escolhe uma data e um horário disponíveis. Se a opção desejada estiver sem vaga, procura outra.
+4. Seleciona **Concluir** e confere serviço, unidade, data e horário na confirmação.
+
+[Análise hierárquica de tarefas de Alexandre Vilar](../integrantes/alexandre-vilar/hta.md).
 
 <a id="persona-carlos"></a>
 
@@ -246,7 +250,7 @@ A Tabela 5 resume o foco e o critério de sucesso de cada persona.
 
 | Perfil / Persona | Foco Principal da Interação | Critério de Sucesso |
 | :--- | :--- | :--- |
-| **Condutor Habilitado**<br>(João Paulo) | Acompanhar a situação da CNH e resolver pendências. | Compreende o resultado da consulta e identifica a próxima ação sem perder tempo. |
+| **Condutor Habilitado**<br>(João Paulo) | Agendar uma vistoria presencial para transferência veicular no Lago Sul. | Encontra uma vaga compatível com sua rotina e reconhece a confirmação. |
 | **Condutor Habilitado**<br>(Carlos) | Agendar e reagendar a coleta biométrica. | Identifica a data e o horário válidos após o reagendamento. |
 | **Candidato à Habilitação**<br>(Camila) | Aprendizagem e orientação para obtenção da 1ª CNH. | Identifica o próximo passo oficial e o canal adequado para atendimento. |
 | **Servidor / Agente do Detran**<br>(Ricardo) | Execução de atividades institucionais autorizadas. | Verifica o estado e a rastreabilidade da operação sem duplicidade. |
@@ -258,25 +262,28 @@ Fonte: elaborado pelos autores (2026), com base em Rosa (2026) e no [storyboard 
 Os cenários a seguir descrevem situações de uso das quatro proto-personas e organizam cada narrativa pelos sete elementos característicos de um cenário: ambiente ou contexto, atores, objetivos, planejamento, ações, eventos e avaliação.
 
 ### 6.1. Cenário de João Paulo
-**Consulta da Situação da CNH Durante uma Pausa no Trabalho**
 
-> **Natureza do cenário:** Situação hipotética construída a partir da proto-persona. Os acontecimentos e as respostas do sistema são propostos para análise de IHC e precisam de validação; não descrevem telas ou procedimentos reais do Detran-DF.
+**Agendamento de vistoria presencial no Lago Sul**
+
+> **Natureza do cenário:** Situação hipotética com vagas simuladas no protótipo de alta fidelidade.
 
 **Narrativa do Cenário**
 
-Durante uma pausa entre corridas, João Paulo estaciona o táxi em um local seguro e utiliza o celular para consultar a situação de sua CNH no canal oficial do Detran-DF. Como depende da habilitação para trabalhar, deseja entender se existe alguma informação que exija uma providência.
+Durante uma pausa no trabalho, João Paulo abre o portal do Detran-DF pelo celular. Ele precisa fazer a vistoria para transferir um veículo e quer encontrar um horário no Lago Sul que caiba entre seus compromissos.
 
-Ele localiza a consulta de CNH, realiza a identificação solicitada e acessa o resultado. Ao encontrar um termo administrativo que não conhece, procura uma explicação nas orientações disponíveis. Nesse momento, a conexão móvel oscila e interrompe o carregamento. João retoma o acesso, confere novamente as informações e identifica o canal adequado para esclarecer sua dúvida. Antes de voltar ao trabalho, guarda as orientações para consultá-las depois.
+Ele abre **Agendamento presencial**, entra em **Atendimento presencial** e escolhe **Novo agendamento**. Em seguida, seleciona **Vistoria de Transferência Veicular** e a unidade **Lago Sul**. Na simulação, João Paulo procura 23/11 às 11h00. Como esse horário está indisponível, escolhe 15h00 no mesmo dia e seleciona **Concluir**. Ao ver a confirmação, confere o serviço, a unidade, a data e o horário para saber quando comparecer.
 
 **Elementos Característicos do Cenário**
 
-* **Ambiente ou Contexto:** João está em uma pausa de sua jornada como taxista, com o veículo estacionado. Utiliza um celular com dados móveis e dispõe de pouco tempo. Sua necessidade é acompanhar a própria habilitação, independentemente de ser proprietário do veículo que dirige.
-* **Atores:** João Paulo, de 43 anos, morador de Ceilândia, taxista autônomo e com ensino médio completo. Possui experiência intermediária com aplicativos, conhece a prática da condução e tem dúvidas sobre procedimentos administrativos menos frequentes. Prefere linguagem direta e tenta resolver suas demandas sozinho.
-* **Objetivos:** Consultar a situação da CNH, compreender o resultado e identificar possíveis providências ou canais de atendimento, reduzindo o tempo de interrupção do trabalho.
-* **Planejamento:** João decide começar pela consulta de CNH no canal oficial. Pretende verificar o resultado, procurar explicações para termos desconhecidos e guardar as informações. Caso a dúvida permaneça, planeja buscar atendimento em outro momento.
-* **Ações:** Acessa o canal oficial, localiza o serviço, realiza a identificação exigida, lê o resultado e consulta as orientações. Após a interrupção, retoma o acesso, verifica as informações e guarda o conteúdo relevante.
-* **Eventos:** O serviço apresenta o resultado da consulta e um termo administrativo desconhecido por João. A conexão móvel oscila, interrompendo o carregamento. Quando o acesso é restabelecido, ele consegue continuar a consulta.
-* **Avaliação:** João interpreta as informações para decidir se precisa tomar alguma providência. Percebe que realizar uma consulta não significa ter feito uma solicitação. Considera a tarefa concluída quando entende sua situação e sabe onde esclarecer a dúvida restante.
+* **Ambiente ou Contexto:** Pausa no trabalho, com acesso pelo celular e pouco tempo para comparar vagas.
+* **Ator:** João Paulo, taxista autônomo, com familiaridade intermediária com aplicativos.
+* **Objetivo:** Agendar a vistoria da transferência veicular em um horário compatível com sua jornada.
+* **Planejamento:** Procurar uma vaga no Lago Sul e considerar outro horário se o preferido estiver indisponível.
+* **Ações:** Localiza o serviço, escolhe unidade, data e horário, conclui o agendamento e confere o resumo.
+* **Evento:** O horário de 11h00 em 23/11 está indisponível na simulação. João Paulo escolhe 15h00 no mesmo dia.
+* **Avaliação:** A tarefa termina quando ele reconhece a confirmação e confere os dados do agendamento.
+
+[Cenário individual de Alexandre Vilar](../integrantes/alexandre-vilar/cenarios.md#agendamento-vistoria).
 
 ### 6.2. Cenário de Camila
 **Identificação dos Primeiros Passos para Obter a Primeira CNH**
@@ -390,3 +397,5 @@ Em 29/11/2026, João Vitor utilizou o ChatGPT (OpenAI) como apoio à redação e
 Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para exibir as fotos das fontes (Figuras 1 a 3) no mesmo formato recolhível das abas dos integrantes, sem alterar o conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
 
 Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para preencher os campos de revisor que estavam por verificar com o nome sorteado entre Alexandre Vilar e João Vitor, marcado como “revisão pendente”; nenhuma revisão foi registrada como feita. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, a pedido de Alexandre Vilar, o ChatGPT auxiliou no alinhamento do perfil e do cenário de João Paulo com os artefatos individuais da Entrega 2.
