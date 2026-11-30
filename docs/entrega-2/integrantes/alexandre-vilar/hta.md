@@ -21,25 +21,34 @@ Fonte: elaborado pelo autor (2026).
 | --- | --- | --- | --- | --- |
 | 30/11/2026 | 1.0 | Criação da página que sinaliza o artefato individual ainda não publicado | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
 | 30/11/2026 | 1.1 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 1.2 | Detalhamento do HTA de vistoria presencial | Alexandre Vilar (solicitante) | [VERIFICAR: revisor] |
 
 Fonte: elaborado pelo autor (2026).
 
 ## 1. Introdução
 
-Esta página reserva o lugar do artefato individual **HTA** de Alexandre Vilar Valadares Fonsêca na Entrega 2. Em 30/11/2026, o artefato **não estava publicado**. Cada integrante faz o próprio artefato; por isso, nenhum conteúdo foi escrito aqui em nome de Alexandre Vilar.
+Esta análise hierárquica de tarefas detalha o [cenário de João Paulo](cenarios.md#agendamento-vistoria) com base no protótipo final. A tarefa começa na entrada do agendamento presencial e termina na tela de confirmação.
 
-## 2. Situação
+## 2. Objetivos, operações e planos
 
-**Tabela 3 – Situação do artefato**
+**Objetivo 0.** Agendar uma vistoria presencial para transferência veicular e conferir a confirmação.
 
-| O que existe no site | O que falta | Quem faz |
-| --- | --- | --- |
-| A [Matriz de Contribuição](../../contribuicoes.md), Tabela 3 atribui a Alexandre a tarefa “Emissão de Guia de Débitos do Veículo”, sem página individual | HTA individual | Alexandre Vilar Valadares Fonsêca |
+A Tabela 3 apresenta as operações e a ordem em que elas são executadas no protótipo.
 
-Fonte: elaborado pelo autor (2026), a partir das páginas publicadas.
+**Tabela 3 – Decomposição e planos do HTA**
 
-!!! warning "Ação de Alexandre Vilar"
-    **[AÇÃO DO INTEGRANTE: publicar o diagrama e a tabela HTA da tarefa atribuída.]**
+| Objetivo | Operações e plano |
+| --- | --- |
+| 1. Abrir um novo agendamento | 1.1 Selecionar **Agendamento presencial** → 1.2 **Atendimento presencial** → 1.3 **Novo agendamento**. |
+| 2. Definir serviço e unidade | 2.1 Selecionar **Vistoria de Transferência Veicular** → 2.2 escolher **Lago Sul**. |
+| 3. Selecionar uma vaga | 3.1 Consultar as datas → 3.2 escolher uma data com vaga → 3.3 consultar e selecionar um horário disponível. Se a data não tiver vaga, voltar a 3.1. Se o horário desejado não estiver disponível, escolher outro na mesma data ou voltar a 3.1. |
+| 4. Concluir e conferir | 4.1 Selecionar **Concluir** → 4.2 reconhecer a confirmação e conferir o serviço, a unidade, a data e o horário no resumo. |
+
+Fonte: [Fluxo do protótipo de alta fidelidade](../../../entrega-7/integrantes/alexandre-vilar/prototipo.md#versao).
+
+**Plano 0.** Executar **1 → 2 → 3 → 4**. O percurso termina quando a tela exibe a confirmação do agendamento simulado.
+
+O [HTA do redesign](../../../entrega-5/integrantes/alexandre-vilar/hta-redesign.md) registra como esse fluxo evoluiu a partir do storyboard.
 
 ## Referências
 
@@ -50,3 +59,5 @@ SALES, André Barros de. *Plano de Ensino*: Interação Humano Computador (FGA01
 Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para criar esta página de pendência a partir das páginas publicadas. Nenhum conteúdo do artefato foi produzido. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
 
 Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para preencher os campos de revisor que estavam por verificar com o nome sorteado entre Alexandre Vilar e João Vitor, marcado como “revisão pendente”; nenhuma revisão foi registrada como feita. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, a pedido de Alexandre Vilar, o ChatGPT apoiou a atualização deste artefato com base nas páginas do projeto e na documentação da versão de referência do protótipo. A revisão humana está pendente.
