@@ -22,8 +22,8 @@ Fonte: minha elaboração (2026).
 | 12/11/2026 | 1.3 | Reescrevi os textos em primeira pessoa e organizei minha verificação individual | Alexandre Vilar Valadares Fonsêca, com apoio do ChatGPT | João Vitor |
 | 22/11/2026 | 1.4 | Inclusão da introdução e padronização das legendas, a partir da inspeção de Fagan da Entrega 8 | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
 | 22/11/2026 | 1.5 | Troca do revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar e João Vitor no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
-| 29/11/2026 | 1.6 | Correção da tabela do histórico, que estava partida por uma linha em branco | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
-| 30/11/2026 | 1.7 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 29/11/2026 | 1.6 | Correção da tabela do histórico, que estava partida por uma linha em branco | Henrique Schneider Fernandes da Rosa | João Vitor |
+| 30/11/2026 | 1.7 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | João Vitor |
 
 Fonte: registro desta versão (2026).
 

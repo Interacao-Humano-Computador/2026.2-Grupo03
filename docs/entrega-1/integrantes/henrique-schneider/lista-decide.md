@@ -19,10 +19,10 @@ Fonte: elaborado pelo autor (2026).
 
 | Data | Versão | Descrição | Autor(es) | Revisor(es) |
 | --- | --- | --- | --- | --- |
-| 30/11/2026 | 1.0 | Elaboração da lista, depois do prazo da atividade, e aplicação ao artefato indicado | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
-| 30/11/2026 | 1.1 | Correção de concordância (“ao”, “à” e “às”) na tabela de contribuição, na frase de abertura da Seção 3 e no título da Tabela 3 | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
-| 30/11/2026 | 1.2 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
-| 30/11/2026 | 1.3 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.0 | Elaboração da lista, depois do prazo da atividade, e aplicação ao artefato indicado | Henrique Schneider Fernandes da Rosa | João Vitor |
+| 30/11/2026 | 1.1 | Correção de concordância (“ao”, “à” e “às”) na tabela de contribuição, na frase de abertura da Seção 3 e no título da Tabela 3 | Henrique Schneider Fernandes da Rosa | João Vitor |
+| 30/11/2026 | 1.2 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | João Vitor |
+| 30/11/2026 | 1.3 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | João Vitor |
 
 Fonte: elaborado pelo autor (2026).
 

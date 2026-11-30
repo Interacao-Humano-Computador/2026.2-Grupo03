@@ -9,7 +9,7 @@
 | Alexandre Vilar Valadares Fonsêca | Itens C12 a C14, propostos em 30/11/2026, com autoria pendente de confirmação | [Itens C12 a C14](#5-itens-do-grupo-com-autor-e-fonte) | — |
 | Gabriel Robson Nunes Neiva da Silva (ex-integrante) | — | — | — |
 | Henrique Schneider Fernandes da Rosa | Elaboração da lista: itens do desenvolvimento do projeto (Plano de Ensino), autoria dos itens de conteúdo C1 a C11 propostos para a Entrega 6 e quadros de registro das inspeções; inclusão das fotos das fontes (30/11/2026) | [Lista de verificação](lista-de-verificacao.md); [Itens C1 a C11](#5-itens-do-grupo-com-autor-e-fonte) | — |
-| João Vitor Tavares de Sá Lima | Itens C15 a C17, propostos em 30/11/2026, com autoria pendente de confirmação | [Itens C15 a C17](#5-itens-do-grupo-com-autor-e-fonte) | — |
+| João Vitor Tavares de Sá Lima | Itens C15 a C17, propostos em 30/11/2026, com autoria confirmada por João Vitor em 30/11/2026 | [Itens C15 a C17](#5-itens-do-grupo-com-autor-e-fonte) | — |
 
 Fonte: elaborado pelos autores (2026).
 
@@ -81,9 +81,9 @@ O Quadro 2 traz os itens de conteúdo propostos para a inspeção.
 | C12 | O relato do protótipo de papel declara que o método é uma avaliação formativa com protótipos de baixa fidelidade e indica quais partes da interface o protótipo cobriu (solução parcial)? | Barbosa e Silva (2010, cap. 10, seç. 10.2.3, p. 358); foto na Figura 9 | Alexandre Vilar Valadares Fonsêca (autoria pendente de confirmação) |
 | C13 | O planejamento do teste de usabilidade do protótipo de alta fidelidade traduz cada objetivo em perguntas específicas associadas a um dado mensurável (por exemplo, número de erros, tarefas concluídas, consultas à ajuda)? | Barbosa e Silva (2010, cap. 10, seç. 10.2.1, p. 341); foto na Figura 10 | Alexandre Vilar Valadares Fonsêca (autoria pendente de confirmação) |
 | C14 | O planejamento do teste de usabilidade segue as atividades do método: preparação, coleta de dados, interpretação, consolidação e relato dos resultados? | Barbosa e Silva (2010, cap. 10, seç. 10.2.1, p. 342, Tabela 10.4); foto na Figura 11 | Alexandre Vilar Valadares Fonsêca (autoria pendente de confirmação) |
-| C15 | O roteiro da sessão prevê pelo menos dois avaliadores na coleta de dados e determina que o participante não seja interrompido nem questionado enquanto realiza as tarefas? | Barbosa e Silva (2010, cap. 9, seç. 9.7.3, p. 309); foto na Figura 12 | João Vitor Tavares de Sá Lima (autoria pendente de confirmação) |
-| C16 | O planejamento decide se vai usar a técnica think aloud e, se usar, avalia o efeito dela sobre o número de erros e o tempo de execução das tarefas? | Barbosa e Silva (2010, cap. 9, seç. 9.7.3, p. 310); foto na Figura 13 | João Vitor Tavares de Sá Lima (autoria pendente de confirmação) |
-| C17 | O roteiro prevê a entrevista pós-teste para coletar a opinião do participante e esclarecer dúvidas sobre o comportamento, as intenções e as interpretações dele durante as tarefas? | Barbosa e Silva (2010, cap. 9, seç. 9.7.3, p. 310); foto na Figura 14 | João Vitor Tavares de Sá Lima (autoria pendente de confirmação) |
+| C15 | O roteiro da sessão prevê pelo menos dois avaliadores na coleta de dados e determina que o participante não seja interrompido nem questionado enquanto realiza as tarefas? | Barbosa e Silva (2010, cap. 9, seç. 9.7.3, p. 309); foto na Figura 12 | João Vitor Tavares de Sá Lima |
+| C16 | O planejamento decide se vai usar a técnica think aloud e, se usar, avalia o efeito dela sobre o número de erros e o tempo de execução das tarefas? | Barbosa e Silva (2010, cap. 9, seç. 9.7.3, p. 310); foto na Figura 13 | João Vitor Tavares de Sá Lima |
+| C17 | O roteiro prevê a entrevista pós-teste para coletar a opinião do participante e esclarecer dúvidas sobre o comportamento, as intenções e as interpretações dele durante as tarefas? | Barbosa e Silva (2010, cap. 9, seç. 9.7.3, p. 310); foto na Figura 14 | João Vitor Tavares de Sá Lima |
 
 Fonte: elaborado pelos autores (2026), a partir das fontes citadas nas páginas da Entrega 6 e em Barbosa e Silva (2010).
 
@@ -111,7 +111,7 @@ A inspeção do Grupo +1 estava prevista para 04/11/2026 (Sales, 2026, p. 5). Ne
 Em 30/11/2026, o grupo definiu três regras para toda lista de verificação: (1) cada integrante contribui com pelo menos 3 itens; (2) toda questão tem autor; e (3) toda questão tem fonte no formato do projeto, com obra, capítulo, seção e página e a foto do trecho em um bloco recolhível. Os itens C1 a C11 do Quadro 2 não traziam autor nem foto. A Tabela 1 registra que Henrique Schneider elaborou a lista, e por isso a coluna Autor do item passou a trazer o nome dele. Os itens C9 e C10 citavam páginas do próprio site; a fonte passou a ser o livro, e a página do site ficou como complemento. Alexandre Vilar e João Vitor Tavares de Sá Lima não tinham nenhum item: os itens C12 a C17 foram propostos para eles, 3 para cada um, e **ainda não foram aplicados** ao site de nenhum grupo.
 
 !!! warning "Ação dos integrantes"
-    **[AÇÃO DO INTEGRANTE: Alexandre Vilar e João Vitor Tavares de Sá Lima devem ler os itens que levam a marca “(autoria pendente de confirmação)”, confirmar a autoria ou trocá-los por itens próprios e retirar a marca. Até lá, esses itens são propostas e não contam como trabalho feito por eles.]**
+    **[AÇÃO DO INTEGRANTE: Alexandre Vilar deve ler os itens que levam a marca “(autoria pendente de confirmação)”, confirmar a autoria ou trocá-los por itens próprios e retirar a marca. Até lá, esses itens são propostas e não contam como trabalho feito por ele.]**
 
 ### 5.1 Fotos das fontes dos itens C1 a C11
 
@@ -217,7 +217,7 @@ Os itens C12 a C17 foram acrescentados ao Quadro 2, com a fonte, o autor e a fot
 
 #### C15 – Avaliadores na coleta de dados
 
-**Autor do item:** João Vitor Tavares de Sá Lima (autoria pendente de confirmação)
+**Autor do item:** João Vitor Tavares de Sá Lima
 
 **Fonte do item:** Barbosa e Silva (2010, cap. 9, seç. 9.7.3, p. 309). Recomenda-se que ao menos dois avaliadores trabalhem na coleta, anotando o que for relevante para a interpretação, sem interferir na atividade do usuário. Trecho na Figura 12.
 
@@ -229,7 +229,7 @@ Os itens C12 a C17 foram acrescentados ao Quadro 2, com a fonte, o autor e a fot
 
 #### C16 – Técnica think aloud
 
-**Autor do item:** João Vitor Tavares de Sá Lima (autoria pendente de confirmação)
+**Autor do item:** João Vitor Tavares de Sá Lima
 
 **Fonte do item:** Barbosa e Silva (2010, cap. 9, seç. 9.7.3, p. 310). O think aloud dá acesso ao que se passa na mente do participante, mas, aplicado sem cuidado, pode interferir no número de erros e no tempo de execução; por isso deve ser usado cuidadosamente. Trecho na Figura 13.
 
@@ -241,7 +241,7 @@ Os itens C12 a C17 foram acrescentados ao Quadro 2, com a fonte, o autor e a fot
 
 #### C17 – Entrevista pós-teste
 
-**Autor do item:** João Vitor Tavares de Sá Lima (autoria pendente de confirmação)
+**Autor do item:** João Vitor Tavares de Sá Lima
 
 **Fonte do item:** Barbosa e Silva (2010, cap. 9, seç. 9.7.3, p. 310). Ao fim da sessão, os avaliadores conduzem a entrevista pós-teste para colher a opinião do participante e esclarecer dúvidas sobre o que ele fez, pensou e percebeu. Trecho na Figura 14.
 

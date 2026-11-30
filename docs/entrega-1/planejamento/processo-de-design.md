@@ -26,8 +26,8 @@ Fonte: elaborado pelos autores (2026).
 | 17/10/2026 | 1.3 | Organização por entrega; foto do trecho de Barbosa e Silva (2010, p. 109) e citação indireta de Mayhew (1999); identificação do autor do item | Henrique Schneider | Alexandre Vilar |
 | 10/11/2026 | 1.4 | Substituição do revisor genérico ou vazio por Gabriel Robson no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
 | 22/11/2026 | 1.5 | Troca do revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar no histórico de versões; sinalização dos ex-integrantes na tabela de contribuição | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
-| 30/11/2026 | 1.6 | Fotos das fontes passadas para o formato recolhível (botão que abre a imagem), padrão das abas | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
-| 30/11/2026 | 1.7 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.6 | Fotos das fontes passadas para o formato recolhível (botão que abre a imagem), padrão das abas | Henrique Schneider Fernandes da Rosa | João Vitor |
+| 30/11/2026 | 1.7 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | João Vitor |
 
 Fonte: elaborado pelos autores (2026).
 

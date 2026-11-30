@@ -21,7 +21,7 @@ Fonte: elaborado pelo autor (2026).
 | 03/11/2026 | 1.0 | Criação da visão geral e estrutura inicial dos materiais individuais para a proposta de renovação da CNH | Gabriel Robson, com apoio do ChatGPT (IA generativa) | Alexandre Vilar |
 | 04/11/2026 | 1.1 | Organização das legendas e da sequência das sete fotografias; publicação das imagens originais ainda pendente | Gabriel Robson, com apoio do ChatGPT (IA generativa) | Alexandre Vilar |
 | 22/11/2026 | 1.2 | Troca do revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar no histórico de versões; sinalização dos ex-integrantes na tabela de contribuição | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
-| 30/11/2026 | 1.3 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.3 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | João Vitor |
 
 Fonte: elaborado pelo autor (2026).
 

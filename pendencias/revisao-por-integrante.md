@@ -16,7 +16,7 @@ Em 30/11/2026, as páginas sem revisor, inclusive as alteradas nesse dia, foram 
 | Revisor sorteado | Páginas | Versões |
 | --- | :---: | :---: |
 | Alexandre Vilar | 125 | 306 |
-| João Vitor | 127 | 302 |
+| João Vitor | 135 | 310 |
 
 ## Alexandre Vilar
 
@@ -174,156 +174,169 @@ Em 30/11/2026, as páginas sem revisor, inclusive as alteradas nesse dia, foram 
 
 ## João Vitor
 
+João Vitor confirmou as revisões listadas abaixo em 30/11/2026. A lista inclui as versões adicionadas ao site desde o sorteio.
+
 ### Páginas gerais
 
-- [ ] [Ata da Reunião 02 – 14/10/2026: Inspeção da Entrega 4 do Grupo -1 (Grupo 1)](../docs/atas/ata-reuniao-20261014-02.md) — versão 2.5
-- [ ] [Eduardo Ribeiro (ex-integrante)](../docs/integrantes/eduardo-ribeiro.md) — versão 1.4
-- [ ] [Grupo 02 – Inspeção](../docs/listas-verificacao/grupo-02.md) — versões 1.0, 1.1, 1.2
-- [ ] [Grupos a inspecionar – Pendências](../docs/listas-verificacao/grupos-pendentes.md) — versões 1.0, 1.1, 1.2
-- [ ] [Relatórios das Entregas](../docs/relatorios/index.md) — versões 1.7, 1.8, 1.9
-- [ ] [Trabalhos Avaliativos – Gabriel Robson](../docs/trabalhos-avaliativos/gabriel-robson.md) — versão 1.4
-- [ ] [Trabalhos Avaliativos – Henrique Schneider](../docs/trabalhos-avaliativos/henrique-schneider.md) — versão 1.3
-- [ ] [Trabalhos Avaliativos – João Vitor](../docs/trabalhos-avaliativos/joao-vitor.md) — versão 1.3
+- [x] [Ata da Reunião 02 – 14/10/2026: Inspeção da Entrega 4 do Grupo -1 (Grupo 1)](../docs/atas/ata-reuniao-20261014-02.md) — versão 2.5
+- [x] [Eduardo Ribeiro (ex-integrante)](../docs/integrantes/eduardo-ribeiro.md) — versão 1.4
+- [x] [Grupo 02 – Inspeção](../docs/listas-verificacao/grupo-02.md) — versões 1.0, 1.1, 1.2 — versões 1.0, 1.1, 1.2
+- [x] [Grupos a inspecionar – Pendências](../docs/listas-verificacao/grupos-pendentes.md) — versões 1.0, 1.1, 1.2 — versões 1.0, 1.1, 1.2
+- [x] [Relatórios das Entregas](../docs/relatorios/index.md) — versões 1.7, 1.8, 1.9 — versões 1.7, 1.8, 1.9
+- [x] [Trabalhos Avaliativos – Gabriel Robson](../docs/trabalhos-avaliativos/gabriel-robson.md) — versão 1.4
+- [x] [Trabalhos Avaliativos – Henrique Schneider](../docs/trabalhos-avaliativos/henrique-schneider.md) — versão 1.3
+- [x] [Trabalhos Avaliativos – João Vitor](../docs/trabalhos-avaliativos/joao-vitor.md) — versão 1.3
 
 ### Entrega 1
 
-- [ ] [Exercício – Planejamento da avaliação – Alexandre Vilar](../docs/entrega-1/integrantes/alexandre-vilar/exercicio-planejamento-avaliacao.md) — versões 1.0, 1.1, 1.2
-- [ ] [Lista de Exercícios – Fundamentos de IHC: SWEBOK](../docs/entrega-1/integrantes/alexandre-vilar/exercicio-swebok.md) — versão 1.4
-- [ ] [Lista de Exercícios – Qualidade de Software: Verificação](../docs/entrega-1/integrantes/alexandre-vilar/exercicio-verificacao-validacao.md) — versão 1.4
-- [ ] [Lista de Verificação – Planejamento da Avaliação com o Framework DECIDE](../docs/entrega-1/integrantes/alexandre-vilar/lista-decide.md) — versão 1.4
-- [ ] [Lista de verificação – Métodos de avaliação – Alexandre Vilar](../docs/entrega-1/integrantes/alexandre-vilar/lista-metodos-avaliacao.md) — versões 1.0, 1.1, 1.2
-- [ ] [Entrega 1 – Henrique Schneider](../docs/entrega-1/integrantes/henrique-schneider/index.md) — versões 1.3, 1.4, 1.5
-- [ ] [Lista de Verificação – Planejamento com o DECIDE](../docs/entrega-1/integrantes/henrique-schneider/lista-decide.md) — versões 1.0, 1.1, 1.2, 1.3
-- [ ] [Lista de Exercícios – Qualidade de Software: Verificação](../docs/entrega-1/integrantes/joao-vitor/exercicio-verificacao-validacao.md) — versão 1.4
-- [ ] [Lista de Verificação – Métodos de Avaliação de IHC](../docs/entrega-1/integrantes/joao-vitor/lista-metodos-avaliacao.md) — versão 1.4
-- [ ] [Processo de Design](../docs/entrega-1/planejamento/processo-de-design.md) — versões 1.6, 1.7
-- [ ] [Entrega 1 – Inspeção do Grupo 05](../docs/entrega-1/verificacao/inspecao-grupo-05.md) — versões 1.6, 1.7
+- [x] [Exercício – Planejamento da avaliação – Alexandre Vilar](../docs/entrega-1/integrantes/alexandre-vilar/exercicio-planejamento-avaliacao.md) — versões 1.0, 1.1, 1.2 — versões 1.0, 1.1, 1.2
+- [x] [Lista de Exercícios – Fundamentos de IHC: SWEBOK](../docs/entrega-1/integrantes/alexandre-vilar/exercicio-swebok.md) — versão 1.4
+- [x] [Lista de Exercícios – Qualidade de Software: Verificação](../docs/entrega-1/integrantes/alexandre-vilar/exercicio-verificacao-validacao.md) — versão 1.4
+- [x] [Lista de Verificação – Planejamento da Avaliação com o Framework DECIDE](../docs/entrega-1/integrantes/alexandre-vilar/lista-decide.md) — versão 1.4
+- [x] [Lista de verificação – Métodos de avaliação – Alexandre Vilar](../docs/entrega-1/integrantes/alexandre-vilar/lista-metodos-avaliacao.md) — versões 1.0, 1.1, 1.2 — versões 1.0, 1.1, 1.2
+- [x] [Entrega 1 – Henrique Schneider](../docs/entrega-1/integrantes/henrique-schneider/index.md) — versões 1.3, 1.4, 1.5 — versões 1.3, 1.4, 1.5
+- [x] [Lista de Verificação – Planejamento com o DECIDE](../docs/entrega-1/integrantes/henrique-schneider/lista-decide.md) — versões 1.0, 1.1, 1.2, 1.3 — versões 1.0, 1.1, 1.2, 1.3
+- [x] [Lista de Exercícios – Qualidade de Software: Verificação](../docs/entrega-1/integrantes/joao-vitor/exercicio-verificacao-validacao.md) — versão 1.4
+- [x] [Lista de Verificação – Métodos de Avaliação de IHC](../docs/entrega-1/integrantes/joao-vitor/lista-metodos-avaliacao.md) — versão 1.4
+- [x] [Processo de Design](../docs/entrega-1/planejamento/processo-de-design.md) — versões 1.6, 1.7 — versões 1.6, 1.7
+- [x] [Entrega 1 – Inspeção do Grupo 05](../docs/entrega-1/verificacao/inspecao-grupo-05.md) — versões 1.6, 1.7 — versões 1.6, 1.7
 
 ### Entrega 2
 
-- [ ] [CTT – Alexandre Vilar](../docs/entrega-2/integrantes/alexandre-vilar/ctt.md) — versões 1.0, 1.1
-- [ ] [Entrega 2 – Alexandre Vilar](../docs/entrega-2/integrantes/alexandre-vilar/index.md) — versão 1.3
-- [ ] [Lista de Verificação – Árvores de Tarefas Concorrentes (CTT)](../docs/entrega-2/integrantes/alexandre-vilar/lista-ctt.md) — versão 1.4
-- [ ] [Lista de Verificação – Perfil de Usuário](../docs/entrega-2/integrantes/alexandre-vilar/lista-perfil-usuario.md) — versão 1.4
-- [ ] [Perfil de usuário – Alexandre Vilar](../docs/entrega-2/integrantes/alexandre-vilar/perfil-usuario.md) — versões 1.0, 1.1, 1.2
-- [ ] [Entrega 2 – Gabriel Robson](../docs/entrega-2/integrantes/gabriel-robson/index.md) — versão 1.4
-- [ ] [Lista de Verificação – Análise Hierárquica de Tarefas (HTA)](../docs/entrega-2/integrantes/gabriel-robson/lista-hta.md) — versão 1.4
-- [ ] [Aspectos Éticos e TCLE – Henrique Schneider](../docs/entrega-2/integrantes/henrique-schneider/aspectos-eticos.md) — versões 1.0, 1.1, 1.2
-- [ ] [Árvore de Tarefas Concorrentes (CTT) – Henrique Schneider](../docs/entrega-2/integrantes/henrique-schneider/ctt.md) — versões 1.0, 1.1, 1.2
-- [ ] [Modelo GOMS – Henrique Schneider](../docs/entrega-2/integrantes/henrique-schneider/goms.md) — versões 1.0, 1.1, 1.2
-- [ ] [Análise Hierárquica de Tarefas – Henrique Schneider](../docs/entrega-2/integrantes/henrique-schneider/hta.md) — versões 1.0, 1.1, 1.2
-- [ ] [Entrega 2 – Henrique Schneider](../docs/entrega-2/integrantes/henrique-schneider/index.md) — versões 1.3, 1.4, 1.5, 1.6
-- [ ] [Lista de Verificação – Árvores de Tarefas Concorrentes (CTT)](../docs/entrega-2/integrantes/henrique-schneider/lista-ctt.md) — versões 1.0, 1.1, 1.2, 1.3
-- [ ] [Lista de Verificação – Personas](../docs/entrega-2/integrantes/henrique-schneider/lista-personas.md) — versões 1.0, 1.1, 1.2, 1.3
-- [ ] [Aspectos éticos e TCLE – João Vitor](../docs/entrega-2/integrantes/joao-vitor/aspectos-eticos.md) — versões 1.0, 1.1, 1.2
-- [ ] [Cenários – João Vitor](../docs/entrega-2/integrantes/joao-vitor/cenarios.md) — versões 1.0, 1.1, 1.2
-- [ ] [HTA – João Vitor](../docs/entrega-2/integrantes/joao-vitor/hta.md) — versões 1.0, 1.1
-- [ ] [Entrega 2 – João Vitor](../docs/entrega-2/integrantes/joao-vitor/index.md) — versão 1.3
-- [ ] [Lista de Verificação – Árvores de Tarefas Concorrentes (CTT)](../docs/entrega-2/integrantes/joao-vitor/lista-ctt.md) — versão 1.4
-- [ ] [Lista de Verificação – Análise Hierárquica de Tarefas (HTA)](../docs/entrega-2/integrantes/joao-vitor/lista-hta.md) — versão 1.4
-- [ ] [Lista de Verificação – Personas](../docs/entrega-2/integrantes/joao-vitor/lista-personas.md) — versão 1.4
-- [ ] [Análise de Tarefas e Fluxos de Trabalho do Usuário](../docs/entrega-2/perfil-e-tarefas/analise-de-tarefas.md) — versões 1.8, 1.9
+- [x] [CTT – Alexandre Vilar](../docs/entrega-2/integrantes/alexandre-vilar/ctt.md) — versões 1.0, 1.1 — versões 1.0, 1.1
+- [x] [Entrega 2 – Alexandre Vilar](../docs/entrega-2/integrantes/alexandre-vilar/index.md) — versão 1.3
+- [x] [Lista de Verificação – Árvores de Tarefas Concorrentes (CTT)](../docs/entrega-2/integrantes/alexandre-vilar/lista-ctt.md) — versão 1.4
+- [x] [Lista de Verificação – Perfil de Usuário](../docs/entrega-2/integrantes/alexandre-vilar/lista-perfil-usuario.md) — versão 1.4
+- [x] [Perfil de usuário – Alexandre Vilar](../docs/entrega-2/integrantes/alexandre-vilar/perfil-usuario.md) — versões 1.0, 1.1, 1.2 — versões 1.0, 1.1, 1.2
+- [x] [Entrega 2 – Gabriel Robson](../docs/entrega-2/integrantes/gabriel-robson/index.md) — versão 1.4
+- [x] [Lista de Verificação – Análise Hierárquica de Tarefas (HTA)](../docs/entrega-2/integrantes/gabriel-robson/lista-hta.md) — versão 1.4
+- [x] [Aspectos Éticos e TCLE – Henrique Schneider](../docs/entrega-2/integrantes/henrique-schneider/aspectos-eticos.md) — versões 1.0, 1.1, 1.2 — versões 1.0, 1.1, 1.2
+- [x] [Árvore de Tarefas Concorrentes (CTT) – Henrique Schneider](../docs/entrega-2/integrantes/henrique-schneider/ctt.md) — versões 1.0, 1.1, 1.2 — versões 1.0, 1.1, 1.2
+- [x] [Modelo GOMS – Henrique Schneider](../docs/entrega-2/integrantes/henrique-schneider/goms.md) — versões 1.0, 1.1, 1.2 — versões 1.0, 1.1, 1.2
+- [x] [Análise Hierárquica de Tarefas – Henrique Schneider](../docs/entrega-2/integrantes/henrique-schneider/hta.md) — versões 1.0, 1.1, 1.2 — versões 1.0, 1.1, 1.2
+- [x] [Entrega 2 – Henrique Schneider](../docs/entrega-2/integrantes/henrique-schneider/index.md) — versões 1.3, 1.4, 1.5, 1.6 — versões 1.3, 1.4, 1.5, 1.6
+- [x] [Lista de Verificação – Árvores de Tarefas Concorrentes (CTT)](../docs/entrega-2/integrantes/henrique-schneider/lista-ctt.md) — versões 1.0, 1.1, 1.2, 1.3 — versões 1.0, 1.1, 1.2, 1.3
+- [x] [Lista de Verificação – Personas](../docs/entrega-2/integrantes/henrique-schneider/lista-personas.md) — versões 1.0, 1.1, 1.2, 1.3 — versões 1.0, 1.1, 1.2, 1.3
+- [x] [Aspectos éticos e TCLE – João Vitor](../docs/entrega-2/integrantes/joao-vitor/aspectos-eticos.md) — versões 1.0, 1.1, 1.2 — versões 1.0, 1.1, 1.2
+- [x] [Cenários – João Vitor](../docs/entrega-2/integrantes/joao-vitor/cenarios.md) — versões 1.0, 1.1, 1.2 — versões 1.0, 1.1, 1.2
+- [x] [HTA – João Vitor](../docs/entrega-2/integrantes/joao-vitor/hta.md) — versões 1.0, 1.1 — versões 1.0, 1.1
+- [x] [Entrega 2 – João Vitor](../docs/entrega-2/integrantes/joao-vitor/index.md) — versão 1.3
+- [x] [Lista de Verificação – Árvores de Tarefas Concorrentes (CTT)](../docs/entrega-2/integrantes/joao-vitor/lista-ctt.md) — versão 1.4
+- [x] [Lista de Verificação – Análise Hierárquica de Tarefas (HTA)](../docs/entrega-2/integrantes/joao-vitor/lista-hta.md) — versão 1.4
+- [x] [Lista de Verificação – Personas](../docs/entrega-2/integrantes/joao-vitor/lista-personas.md) — versão 1.4
+- [x] [Análise de Tarefas e Fluxos de Trabalho do Usuário](../docs/entrega-2/perfil-e-tarefas/analise-de-tarefas.md) — versões 1.8, 1.9 — versões 1.8, 1.9
 
 ### Entrega 3
 
-- [ ] [Características da plataforma – Alexandre Vilar](../docs/entrega-3/integrantes/alexandre-vilar/caracteristicas-da-plataforma.md) — versões 1.0, 1.1, 1.2
-- [ ] [Metas de usabilidade – Alexandre Vilar](../docs/entrega-3/integrantes/alexandre-vilar/metas-de-usabilidade.md) — versões 1.0, 1.1, 1.2
-- [ ] [Características da Plataforma – Henrique Schneider](../docs/entrega-3/integrantes/henrique-schneider/caracteristicas-da-plataforma.md) — versões 1.0, 1.1, 1.2, 1.3
-- [ ] [Entrega 3 – Henrique Schneider](../docs/entrega-3/integrantes/henrique-schneider/index.md) — versões 1.3, 1.4, 1.5
-- [ ] [Características da plataforma – João Vitor](../docs/entrega-3/integrantes/joao-vitor/caracteristicas-da-plataforma.md) — versões 1.0, 1.1, 1.2
-- [ ] [Guia de estilo – João Vitor](../docs/entrega-3/integrantes/joao-vitor/guia-de-estilo.md) — versões 1.0, 1.1, 1.2
-- [ ] [Metas de usabilidade – João Vitor](../docs/entrega-3/integrantes/joao-vitor/metas-de-usabilidade.md) — versões 1.0, 1.1, 1.2
-- [ ] [Princípios Gerais de Projeto](../docs/entrega-3/principios-metas-e-guia/principios-gerais.md) — versões 1.7, 1.8
-- [ ] [Relatório da Entrega 3 – Princípios Gerais de Projeto, Metas de Usabilidade e Guia de Estilo](../docs/entrega-3/relatorio.md) — versões 2.5, 2.6, 2.7
+- [x] [Características da plataforma – Alexandre Vilar](../docs/entrega-3/integrantes/alexandre-vilar/caracteristicas-da-plataforma.md) — versões 1.0, 1.1, 1.2 — versões 1.0, 1.1, 1.2
+- [x] [Metas de usabilidade – Alexandre Vilar](../docs/entrega-3/integrantes/alexandre-vilar/metas-de-usabilidade.md) — versões 1.0, 1.1, 1.2 — versões 1.0, 1.1, 1.2
+- [x] [Características da Plataforma – Henrique Schneider](../docs/entrega-3/integrantes/henrique-schneider/caracteristicas-da-plataforma.md) — versões 1.0, 1.1, 1.2, 1.3 — versões 1.0, 1.1, 1.2, 1.3
+- [x] [Entrega 3 – Henrique Schneider](../docs/entrega-3/integrantes/henrique-schneider/index.md) — versões 1.3, 1.4, 1.5 — versões 1.3, 1.4, 1.5
+- [x] [Características da plataforma – João Vitor](../docs/entrega-3/integrantes/joao-vitor/caracteristicas-da-plataforma.md) — versões 1.0, 1.1, 1.2 — versões 1.0, 1.1, 1.2
+- [x] [Guia de estilo – João Vitor](../docs/entrega-3/integrantes/joao-vitor/guia-de-estilo.md) — versões 1.0, 1.1, 1.2 — versões 1.0, 1.1, 1.2
+- [x] [Metas de usabilidade – João Vitor](../docs/entrega-3/integrantes/joao-vitor/metas-de-usabilidade.md) — versões 1.0, 1.1, 1.2 — versões 1.0, 1.1, 1.2
+- [x] [Princípios Gerais de Projeto](../docs/entrega-3/principios-metas-e-guia/principios-gerais.md) — versões 1.7, 1.8 — versões 1.7, 1.8
+- [x] [Relatório da Entrega 3 – Princípios Gerais de Projeto, Metas de Usabilidade e Guia de Estilo](../docs/entrega-3/relatorio.md) — versões 2.5, 2.6, 2.7 — versões 2.5, 2.6, 2.7
 
 ### Entrega 4
 
-- [ ] [Entrega 4 – Alexandre Vilar](../docs/entrega-4/integrantes/alexandre-vilar/index.md) — versão 1.3
-- [ ] [Entrega 4 – Gabriel Robson](../docs/entrega-4/integrantes/gabriel-robson/index.md) — versão 1.3
-- [ ] [Lista de Verificação – Storyboard](../docs/entrega-4/integrantes/henrique-schneider/lista-storyboard.md) — versões 1.0, 1.1, 1.2, 1.3
-- [ ] [Lista de Verificação – Storyboard](../docs/entrega-4/integrantes/joao-vitor/lista-storyboard.md) — versão 1.4
+- [x] [Entrega 4 – Alexandre Vilar](../docs/entrega-4/integrantes/alexandre-vilar/index.md) — versão 1.3
+- [x] [Entrega 4 – Gabriel Robson](../docs/entrega-4/integrantes/gabriel-robson/index.md) — versão 1.3
+- [x] [Lista de Verificação – Storyboard](../docs/entrega-4/integrantes/henrique-schneider/lista-storyboard.md) — versões 1.0, 1.1, 1.2, 1.3 — versões 1.0, 1.1, 1.2, 1.3
+- [x] [Lista de Verificação – Storyboard](../docs/entrega-4/integrantes/joao-vitor/lista-storyboard.md) — versão 1.4
 
 ### Entrega 5
 
-- [ ] [Contribuições da Entrega 5](../docs/entrega-5/contribuicoes.md) — versões 1.9, 1.10, 1.11
-- [ ] [Avaliação da HTA e do Storyboard – Alexandre Vilar](../docs/entrega-5/integrantes/alexandre-vilar/avaliacao.md) — versões 1.7, 1.8, 1.9
-- [ ] [HTA do Processo Atual – Alexandre Vilar](../docs/entrega-5/integrantes/alexandre-vilar/hta-atual.md) — versões 1.6, 1.7, 1.8
-- [ ] [Relatório Pós-Entrevista – Alexandre Vilar](../docs/entrega-5/integrantes/alexandre-vilar/relatorio-pos-entrevista.md) — versões 1.7, 1.8, 1.9
-- [ ] [Roteiro de Entrevista – Alexandre Vilar](../docs/entrega-5/integrantes/alexandre-vilar/roteiro-entrevista.md) — versões 1.5, 1.6, 1.7, 1.8, 1.9
-- [ ] [Storyboard – Alexandre Vilar](../docs/entrega-5/integrantes/alexandre-vilar/storyboard.md) — versões 1.5, 1.6, 1.7
-- [ ] [Vídeo da Entrevista – Alexandre Vilar](../docs/entrega-5/integrantes/alexandre-vilar/video-entrevista.md) — versões 1.6, 1.7, 1.8, 1.9
-- [ ] [Estado da avaliação – Gabriel Robson](../docs/entrega-5/integrantes/gabriel-robson/avaliacao.md) — versões 1.4, 1.5, 1.6
-- [ ] [Entrega 5 – Gabriel Robson](../docs/entrega-5/integrantes/gabriel-robson/index.md) — versões 1.4, 1.5, 1.6
-- [ ] [Roteiro proposto de avaliação – Gabriel Robson](../docs/entrega-5/integrantes/gabriel-robson/roteiro-entrevista.md) — versões 1.4, 1.5, 1.6
-- [ ] [HTA do Processo Atual – Henrique Schneider](../docs/entrega-5/integrantes/henrique-schneider/hta-atual.md) — versões 1.0, 1.1, 1.2, 1.3
-- [ ] [HTA do Agendamento da Prova Teórica – Henrique Schneider](../docs/entrega-5/integrantes/henrique-schneider/hta.md) — versões 1.4, 1.5, 1.6, 1.7
-- [ ] [Storyboard – Henrique Schneider](../docs/entrega-5/integrantes/henrique-schneider/storyboard.md) — versões 1.3, 1.4, 1.5
-- [ ] [Vídeos da Entrevista – Henrique Schneider](../docs/entrega-5/integrantes/henrique-schneider/video-entrevista.md) — versões 1.3, 1.4, 1.5, 1.6
-- [ ] [Avaliação da HTA e do Storyboard – João Vitor](../docs/entrega-5/integrantes/joao-vitor/avaliacao.md) — versões 1.7, 1.8, 1.9
-- [ ] [HTA do Processo Atual – João Vitor](../docs/entrega-5/integrantes/joao-vitor/hta-atual.md) — versões 1.4, 1.5, 1.6
-- [ ] [HTA do Redesign – João Vitor](../docs/entrega-5/integrantes/joao-vitor/hta-redesign.md) — versões 1.4, 1.5, 1.6
-- [ ] [Planejamento do protótipo de papel – João Vitor](../docs/entrega-5/integrantes/joao-vitor/prototipo-papel.md) — versões 1.0, 1.1, 1.2
-- [ ] [Roteiro de Entrevista – João Vitor](../docs/entrega-5/integrantes/joao-vitor/roteiro-entrevista.md) — versões 1.5, 1.6, 1.7, 1.8
+- [x] [Contribuições da Entrega 5](../docs/entrega-5/contribuicoes.md) — versões 1.9, 1.10, 1.11 — versões 1.9, 1.10, 1.11
+- [x] [Avaliação da HTA e do Storyboard – Alexandre Vilar](../docs/entrega-5/integrantes/alexandre-vilar/avaliacao.md) — versões 1.7, 1.8, 1.9 — versões 1.7, 1.8, 1.9
+- [x] [HTA do Processo Atual – Alexandre Vilar](../docs/entrega-5/integrantes/alexandre-vilar/hta-atual.md) — versões 1.6, 1.7, 1.8 — versões 1.6, 1.7, 1.8
+- [x] [Relatório Pós-Entrevista – Alexandre Vilar](../docs/entrega-5/integrantes/alexandre-vilar/relatorio-pos-entrevista.md) — versões 1.7, 1.8, 1.9 — versões 1.7, 1.8, 1.9
+- [x] [Roteiro de Entrevista – Alexandre Vilar](../docs/entrega-5/integrantes/alexandre-vilar/roteiro-entrevista.md) — versões 1.5, 1.6, 1.7, 1.8, 1.9 — versões 1.5, 1.6, 1.7, 1.8, 1.9
+- [x] [Storyboard – Alexandre Vilar](../docs/entrega-5/integrantes/alexandre-vilar/storyboard.md) — versões 1.5, 1.6, 1.7 — versões 1.5, 1.6, 1.7
+- [x] [Vídeo da Entrevista – Alexandre Vilar](../docs/entrega-5/integrantes/alexandre-vilar/video-entrevista.md) — versões 1.6, 1.7, 1.8, 1.9 — versões 1.6, 1.7, 1.8, 1.9
+- [x] [Estado da avaliação – Gabriel Robson](../docs/entrega-5/integrantes/gabriel-robson/avaliacao.md) — versões 1.4, 1.5, 1.6 — versões 1.4, 1.5, 1.6
+- [x] [Entrega 5 – Gabriel Robson](../docs/entrega-5/integrantes/gabriel-robson/index.md) — versões 1.4, 1.5, 1.6 — versões 1.4, 1.5, 1.6
+- [x] [Roteiro proposto de avaliação – Gabriel Robson](../docs/entrega-5/integrantes/gabriel-robson/roteiro-entrevista.md) — versões 1.4, 1.5, 1.6 — versões 1.4, 1.5, 1.6
+- [x] [HTA do Processo Atual – Henrique Schneider](../docs/entrega-5/integrantes/henrique-schneider/hta-atual.md) — versões 1.0, 1.1, 1.2, 1.3 — versões 1.0, 1.1, 1.2, 1.3
+- [x] [HTA do Agendamento da Prova Teórica – Henrique Schneider](../docs/entrega-5/integrantes/henrique-schneider/hta.md) — versões 1.4, 1.5, 1.6, 1.7 — versões 1.4, 1.5, 1.6, 1.7
+- [x] [Storyboard – Henrique Schneider](../docs/entrega-5/integrantes/henrique-schneider/storyboard.md) — versões 1.3, 1.4, 1.5 — versões 1.3, 1.4, 1.5
+- [x] [Vídeos da Entrevista – Henrique Schneider](../docs/entrega-5/integrantes/henrique-schneider/video-entrevista.md) — versões 1.3, 1.4, 1.5, 1.6 — versões 1.3, 1.4, 1.5, 1.6
+- [x] [Avaliação da HTA e do Storyboard – João Vitor](../docs/entrega-5/integrantes/joao-vitor/avaliacao.md) — versões 1.7, 1.8, 1.9 — versões 1.7, 1.8, 1.9
+- [x] [HTA do Processo Atual – João Vitor](../docs/entrega-5/integrantes/joao-vitor/hta-atual.md) — versões 1.4, 1.5, 1.6 — versões 1.4, 1.5, 1.6
+- [x] [HTA do Redesign – João Vitor](../docs/entrega-5/integrantes/joao-vitor/hta-redesign.md) — versões 1.4, 1.5, 1.6 — versões 1.4, 1.5, 1.6
+- [x] [Planejamento do protótipo de papel – João Vitor](../docs/entrega-5/integrantes/joao-vitor/prototipo-papel.md) — versões 1.0, 1.1, 1.2 — versões 1.0, 1.1, 1.2
+- [x] [Roteiro de Entrevista – João Vitor](../docs/entrega-5/integrantes/joao-vitor/roteiro-entrevista.md) — versões 1.5, 1.6, 1.7, 1.8 — versões 1.5, 1.6, 1.7, 1.8
 
 ### Entrega 6
 
-- [ ] [Contribuições da Entrega 6](../docs/entrega-6/contribuicoes.md) — versão 1.3
-- [ ] [Entrega 6 – Alexandre Vilar](../docs/entrega-6/integrantes/alexandre-vilar/index.md) — versões 1.6, 1.7
-- [ ] [Planejamento da Avaliação do Protótipo de Alta Fidelidade – Alexandre Vilar](../docs/entrega-6/integrantes/alexandre-vilar/planejamento-alta-fidelidade.md) — versões 1.6, 1.7
-- [ ] [Planejamento e organização da avaliação do papel – Alexandre Vilar](../docs/entrega-6/integrantes/alexandre-vilar/planejamento-papel.md) — versões 1.3, 1.4, 1.5
-- [ ] [Protótipo de Papel – Alexandre Vilar](../docs/entrega-6/integrantes/alexandre-vilar/prototipo-papel.md) — versões 1.6, 1.7, 1.8, 1.9
-- [ ] [Lista de verificação da Entrega 6 – Alexandre Vilar](../docs/entrega-6/integrantes/alexandre-vilar/verificacao.md) — versões 1.3, 1.4
-- [ ] [Entrega 6 – Gabriel Robson](../docs/entrega-6/integrantes/gabriel-robson/index.md) — versão 1.3
-- [ ] [Especificação do Protótipo de Alta Fidelidade – Henrique Schneider](../docs/entrega-6/integrantes/henrique-schneider/especificacao-alta-fidelidade.md) — versões 1.6, 1.7, 1.8
-- [ ] [Planejamento da Avaliação do Protótipo de Papel – Henrique Schneider](../docs/entrega-6/integrantes/henrique-schneider/planejamento-papel.md) — versões 1.0, 1.1, 1.2
-- [ ] [Roteiro da Sessão do Protótipo de Papel – Henrique Schneider](../docs/entrega-6/integrantes/henrique-schneider/prototipo-papel.md) — versões 1.8, 1.9, 1.10, 1.11
-- [ ] [Vídeo da Avaliação do Protótipo de Papel – Henrique Schneider](../docs/entrega-6/integrantes/henrique-schneider/video-avaliacao.md) — versões 1.0, 1.1, 1.2
-- [ ] [Especificação da alta fidelidade – João Vitor](../docs/entrega-6/integrantes/joao-vitor/especificacao-alta-fidelidade.md) — versões 1.0, 1.1, 1.2
-- [ ] [Planejamento da avaliação do papel – João Vitor](../docs/entrega-6/integrantes/joao-vitor/planejamento-papel.md) — versões 1.0, 1.1, 1.2
-- [ ] [Relatório da Entrega 6 – Relato do Protótipo de Papel e Planejamento do Protótipo de Alta Fidelidade](../docs/entrega-6/relatorio.md) — versão 1.4
+- [x] [Contribuições da Entrega 6](../docs/entrega-6/contribuicoes.md) — versão 1.3
+- [x] [Entrega 6 – Alexandre Vilar](../docs/entrega-6/integrantes/alexandre-vilar/index.md) — versões 1.6, 1.7 — versões 1.6, 1.7
+- [x] [Planejamento da Avaliação do Protótipo de Alta Fidelidade – Alexandre Vilar](../docs/entrega-6/integrantes/alexandre-vilar/planejamento-alta-fidelidade.md) — versões 1.6, 1.7 — versões 1.6, 1.7
+- [x] [Planejamento e organização da avaliação do papel – Alexandre Vilar](../docs/entrega-6/integrantes/alexandre-vilar/planejamento-papel.md) — versões 1.3, 1.4, 1.5 — versões 1.3, 1.4, 1.5
+- [x] [Protótipo de Papel – Alexandre Vilar](../docs/entrega-6/integrantes/alexandre-vilar/prototipo-papel.md) — versões 1.6, 1.7, 1.8, 1.9 — versões 1.6, 1.7, 1.8, 1.9
+- [x] [Lista de verificação da Entrega 6 – Alexandre Vilar](../docs/entrega-6/integrantes/alexandre-vilar/verificacao.md) — versões 1.3, 1.4 — versões 1.3, 1.4
+- [x] [Entrega 6 – Gabriel Robson](../docs/entrega-6/integrantes/gabriel-robson/index.md) — versão 1.3
+- [x] [Especificação do Protótipo de Alta Fidelidade – Henrique Schneider](../docs/entrega-6/integrantes/henrique-schneider/especificacao-alta-fidelidade.md) — versões 1.6, 1.7, 1.8 — versões 1.6, 1.7, 1.8
+- [x] [Planejamento da Avaliação do Protótipo de Papel – Henrique Schneider](../docs/entrega-6/integrantes/henrique-schneider/planejamento-papel.md) — versões 1.0, 1.1, 1.2 — versões 1.0, 1.1, 1.2
+- [x] [Roteiro da Sessão do Protótipo de Papel – Henrique Schneider](../docs/entrega-6/integrantes/henrique-schneider/prototipo-papel.md) — versões 1.8, 1.9, 1.10, 1.11 — versões 1.8, 1.9, 1.10, 1.11
+- [x] [Vídeo da Avaliação do Protótipo de Papel – Henrique Schneider](../docs/entrega-6/integrantes/henrique-schneider/video-avaliacao.md) — versões 1.0, 1.1, 1.2 — versões 1.0, 1.1, 1.2
+- [x] [Especificação da alta fidelidade – João Vitor](../docs/entrega-6/integrantes/joao-vitor/especificacao-alta-fidelidade.md) — versões 1.0, 1.1, 1.2 — versões 1.0, 1.1, 1.2
+- [x] [Planejamento da avaliação do papel – João Vitor](../docs/entrega-6/integrantes/joao-vitor/planejamento-papel.md) — versões 1.0, 1.1, 1.2 — versões 1.0, 1.1, 1.2
+- [x] [Relatório da Entrega 6 – Relato do Protótipo de Papel e Planejamento do Protótipo de Alta Fidelidade](../docs/entrega-6/relatorio.md) — versão 1.4
 
 ### Entrega 7
 
-- [ ] [Entrega 7 - Alexandre Vilar](../docs/entrega-7/integrantes/alexandre-vilar/index.md) — versões 1.7, 1.8
-- [ ] [Relato da avaliação de alta fidelidade - Alexandre Vilar](../docs/entrega-7/integrantes/alexandre-vilar/relato.md) — versões 1.6, 1.7, 1.8, 1.9, 1.10
-- [ ] [Roteiro da apresentação – Alexandre Vilar](../docs/entrega-7/integrantes/alexandre-vilar/roteiro-apresentacao.md) — versões 1.0, 1.1, 1.2
-- [ ] [Roteiro e instrumentos - Alexandre Vilar](../docs/entrega-7/integrantes/alexandre-vilar/roteiro.md) — versões 1.7, 1.8, 1.9
-- [ ] [Transcrição das sessões – Alexandre Vilar](../docs/entrega-7/integrantes/alexandre-vilar/transcricoes.md) — versões 1.0, 1.1, 1.2
-- [ ] [Planejamento DECIDE da avaliação de alta fidelidade – João Vitor](../docs/entrega-7/integrantes/joao-vitor/planejamento.md) — versões 1.4, 1.5
-- [ ] [Relato dos resultados da avaliação – João Vitor](../docs/entrega-7/integrantes/joao-vitor/relato.md) — versões 1.5, 1.6, 1.7, 1.8
-- [ ] [Lista de verificação da Entrega 7 – João Vitor](../docs/entrega-7/integrantes/joao-vitor/verificacao.md) — versões 1.6, 1.7
+- [x] [Entrega 7 - Alexandre Vilar](../docs/entrega-7/integrantes/alexandre-vilar/index.md) — versões 1.7, 1.8 — versões 1.7, 1.8
+- [x] [Relato da avaliação de alta fidelidade - Alexandre Vilar](../docs/entrega-7/integrantes/alexandre-vilar/relato.md) — versões 1.6, 1.7, 1.8, 1.9, 1.10 — versões 1.6, 1.7, 1.8, 1.9, 1.10
+- [x] [Roteiro da apresentação – Alexandre Vilar](../docs/entrega-7/integrantes/alexandre-vilar/roteiro-apresentacao.md) — versões 1.0, 1.1, 1.2 — versões 1.0, 1.1, 1.2
+- [x] [Roteiro e instrumentos - Alexandre Vilar](../docs/entrega-7/integrantes/alexandre-vilar/roteiro.md) — versões 1.7, 1.8, 1.9 — versões 1.7, 1.8, 1.9
+- [x] [Transcrição das sessões – Alexandre Vilar](../docs/entrega-7/integrantes/alexandre-vilar/transcricoes.md) — versões 1.0, 1.1, 1.2 — versões 1.0, 1.1, 1.2
+- [x] [Planejamento DECIDE da avaliação de alta fidelidade – João Vitor](../docs/entrega-7/integrantes/joao-vitor/planejamento.md) — versões 1.4, 1.5 — versões 1.4, 1.5
+- [x] [Relato dos resultados da avaliação – João Vitor](../docs/entrega-7/integrantes/joao-vitor/relato.md) — versões 1.5, 1.6, 1.7, 1.8 — versões 1.5, 1.6, 1.7, 1.8
+- [x] [Lista de verificação da Entrega 7 – João Vitor](../docs/entrega-7/integrantes/joao-vitor/verificacao.md) — versões 1.6, 1.7 — versões 1.6, 1.7
 
 ### Entrega 8
 
-- [ ] [Inspeção da Entrega 1 – Planejamento do Projeto](../docs/entrega-8/inspecao-fagan/entrega-1.md) — versões 0.4, 0.5
-- [ ] [Inspeção da Entrega 3 – Princípios Gerais, Metas de Usabilidade e Guia de Estilo](../docs/entrega-8/inspecao-fagan/entrega-3.md) — versões 0.4, 0.5
-- [ ] [Inspeção da Entrega 4 – Planejamento da Avaliação do Storyboard e da Análise de Tarefas](../docs/entrega-8/inspecao-fagan/entrega-4.md) — versões 0.4, 0.5
-- [ ] [Inspeção da Entrega 5 – Relato do Storyboard e da HTA e Planejamento do Protótipo de Papel](../docs/entrega-8/inspecao-fagan/entrega-5.md) — versões 0.4, 0.5
-- [ ] [Inspeção da Entrega 6 – Relato do Protótipo de Papel e Planejamento do Protótipo de Alta Fidelidade](../docs/entrega-8/inspecao-fagan/entrega-6.md) — versões 0.4, 0.5
-- [ ] [Inspeção da Entrega 7 – Relato dos Resultados do Protótipo de Alta Fidelidade](../docs/entrega-8/inspecao-fagan/entrega-7.md) — versões 0.4, 0.5
-- [ ] [Inspeção de Fagan – Material Conceitual e Planejamento](../docs/entrega-8/inspecao-fagan/index.md) — versões 0.7, 0.8, 0.9
-- [ ] [Inspeção dos Itens Gerais do Projeto](../docs/entrega-8/inspecao-fagan/projeto.md) — versões 0.4, 0.5
-- [ ] [Inspeção do Grupo 02](../docs/entrega-8/inspecao-grupo-02.md) — versão 0.2
-- [ ] [Inspeção da Entrega 3 do Grupo 02 – Princípios Gerais de Projeto, Metas de Usabilidade e Guia de Estilo](../docs/entrega-8/inspecao-grupo-02/entrega-3.md) — versões 0.2, 0.3, 0.4
-- [ ] [Inspeção da Entrega 4 do Grupo 02 – Planejamento da Avaliação do Storyboard e da Análise de Tarefas](../docs/entrega-8/inspecao-grupo-02/entrega-4.md) — versões 0.2, 0.3, 0.4
-- [ ] [Inspeção dos itens gerais do projeto do Grupo 02](../docs/entrega-8/inspecao-grupo-02/projeto.md) — versões 0.2, 0.3, 0.4
-- [ ] [Inspeção do Grupo 03 (próprio grupo)](../docs/entrega-8/inspecao-grupo-03.md) — versões 0.2, 0.3, 0.4
-- [ ] [Inspeção do Grupo 05](../docs/entrega-8/inspecao-grupo-05.md) — versão 0.2
-- [ ] [Inspeção da Entrega 2 do Grupo 05 – Análise de Requisitos](../docs/entrega-8/inspecao-grupo-05/entrega-2.md) — versão 0.2
-- [ ] [Inspeção da Entrega 8 do Grupo 05 – Verificação dos Artefatos e Entrega Final](../docs/entrega-8/inspecao-grupo-05/entrega-8.md) — versão 0.2
-- [ ] [Inspeção dos itens gerais do projeto do Grupo 05](../docs/entrega-8/inspecao-grupo-05/projeto.md) — versão 0.2
-- [ ] [Participação nas Inspeções – Alexandre Vilar](../docs/entrega-8/integrantes/alexandre-vilar/participacao.md) — versões 1.0, 1.1, 1.2
-- [ ] [Verificação individual – Alexandre Vilar](../docs/entrega-8/integrantes/alexandre-vilar/verificacao-individual.md) — versões 1.0, 1.1, 1.2
-- [ ] [Artefatos Inspecionados – Henrique Schneider](../docs/entrega-8/integrantes/henrique-schneider/artefatos-inspecionados.md) — versões 1.0, 1.1, 1.2
-- [ ] [Participação nas Inspeções – Henrique Schneider](../docs/entrega-8/integrantes/henrique-schneider/participacao.md) — versões 1.0, 1.1, 1.2
-- [ ] [Participação nas Inspeções – João Vitor](../docs/entrega-8/integrantes/joao-vitor/participacao.md) — versões 1.0, 1.1, 1.2
-- [ ] [Relatório da Entrega 8 – Verificação dos Artefatos](../docs/entrega-8/relatorio.md) — versões 1.0, 1.1, 1.2
-- [ ] [Verificação dos Artefatos – Entrega 8](../docs/entrega-8/verificacao-dos-artefatos.md) — versão 0.4
-- [ ] [Verificação Final – Entrega 2](../docs/entrega-8/verificacao-final/entrega-2.md) — versão 1.0
-- [ ] [Verificação Final – Entrega 3](../docs/entrega-8/verificacao-final/entrega-3.md) — versão 1.0
-- [ ] [Verificação Final – Entrega 4](../docs/entrega-8/verificacao-final/entrega-4.md) — versão 1.0
-- [ ] [Verificação Final – Entrega 5](../docs/entrega-8/verificacao-final/entrega-5.md) — versão 1.0
-- [ ] [Verificação Final – Entrega 6](../docs/entrega-8/verificacao-final/entrega-6.md) — versão 1.0
-- [ ] [Verificação Final – Entrega 7](../docs/entrega-8/verificacao-final/entrega-7.md) — versão 1.0
-- [ ] [Verificação Final – Entrega 8](../docs/entrega-8/verificacao-final/entrega-8.md) — versão 1.0
-- [ ] [Verificação Final – Resumo](../docs/entrega-8/verificacao-final/index.md) — versão 1.0
+- [x] [Inspeção da Entrega 1 – Planejamento do Projeto](../docs/entrega-8/inspecao-fagan/entrega-1.md) — versões 0.4, 0.5 — versões 0.4, 0.5
+- [x] [Inspeção da Entrega 3 – Princípios Gerais, Metas de Usabilidade e Guia de Estilo](../docs/entrega-8/inspecao-fagan/entrega-3.md) — versões 0.4, 0.5 — versões 0.4, 0.5
+- [x] [Inspeção da Entrega 4 – Planejamento da Avaliação do Storyboard e da Análise de Tarefas](../docs/entrega-8/inspecao-fagan/entrega-4.md) — versões 0.4, 0.5 — versões 0.4, 0.5
+- [x] [Inspeção da Entrega 5 – Relato do Storyboard e da HTA e Planejamento do Protótipo de Papel](../docs/entrega-8/inspecao-fagan/entrega-5.md) — versões 0.4, 0.5 — versões 0.4, 0.5
+- [x] [Inspeção da Entrega 6 – Relato do Protótipo de Papel e Planejamento do Protótipo de Alta Fidelidade](../docs/entrega-8/inspecao-fagan/entrega-6.md) — versões 0.4, 0.5 — versões 0.4, 0.5
+- [x] [Inspeção da Entrega 7 – Relato dos Resultados do Protótipo de Alta Fidelidade](../docs/entrega-8/inspecao-fagan/entrega-7.md) — versões 0.4, 0.5 — versões 0.4, 0.5
+- [x] [Inspeção de Fagan – Material Conceitual e Planejamento](../docs/entrega-8/inspecao-fagan/index.md) — versões 0.7, 0.8, 0.9 — versões 0.7, 0.8, 0.9
+- [x] [Inspeção dos Itens Gerais do Projeto](../docs/entrega-8/inspecao-fagan/projeto.md) — versões 0.4, 0.5 — versões 0.4, 0.5
+- [x] [Inspeção do Grupo 02](../docs/entrega-8/inspecao-grupo-02.md) — versão 0.2
+- [x] [Inspeção da Entrega 3 do Grupo 02 – Princípios Gerais de Projeto, Metas de Usabilidade e Guia de Estilo](../docs/entrega-8/inspecao-grupo-02/entrega-3.md) — versões 0.2, 0.3, 0.4 — versões 0.2, 0.3, 0.4
+- [x] [Inspeção da Entrega 4 do Grupo 02 – Planejamento da Avaliação do Storyboard e da Análise de Tarefas](../docs/entrega-8/inspecao-grupo-02/entrega-4.md) — versões 0.2, 0.3, 0.4 — versões 0.2, 0.3, 0.4
+- [x] [Inspeção dos itens gerais do projeto do Grupo 02](../docs/entrega-8/inspecao-grupo-02/projeto.md) — versões 0.2, 0.3, 0.4 — versões 0.2, 0.3, 0.4
+- [x] [Inspeção do Grupo 03 (próprio grupo)](../docs/entrega-8/inspecao-grupo-03.md) — versões 0.2, 0.3, 0.4 — versões 0.2, 0.3, 0.4
+- [x] [Inspeção do Grupo 05](../docs/entrega-8/inspecao-grupo-05.md) — versão 0.2
+- [x] [Inspeção da Entrega 2 do Grupo 05 – Análise de Requisitos](../docs/entrega-8/inspecao-grupo-05/entrega-2.md) — versão 0.2
+- [x] [Inspeção da Entrega 8 do Grupo 05 – Verificação dos Artefatos e Entrega Final](../docs/entrega-8/inspecao-grupo-05/entrega-8.md) — versão 0.2
+- [x] [Inspeção dos itens gerais do projeto do Grupo 05](../docs/entrega-8/inspecao-grupo-05/projeto.md) — versão 0.2
+- [x] [Participação nas Inspeções – Alexandre Vilar](../docs/entrega-8/integrantes/alexandre-vilar/participacao.md) — versões 1.0, 1.1, 1.2 — versões 1.0, 1.1, 1.2
+- [x] [Verificação individual – Alexandre Vilar](../docs/entrega-8/integrantes/alexandre-vilar/verificacao-individual.md) — versões 1.0, 1.1, 1.2 — versões 1.0, 1.1, 1.2
+- [x] [Artefatos Inspecionados – Henrique Schneider](../docs/entrega-8/integrantes/henrique-schneider/artefatos-inspecionados.md) — versões 1.0, 1.1, 1.2 — versões 1.0, 1.1, 1.2
+- [x] [Participação nas Inspeções – Henrique Schneider](../docs/entrega-8/integrantes/henrique-schneider/participacao.md) — versões 1.0, 1.1, 1.2 — versões 1.0, 1.1, 1.2
+- [x] [Participação nas Inspeções – João Vitor](../docs/entrega-8/integrantes/joao-vitor/participacao.md) — versões 1.0, 1.1, 1.2 — versões 1.0, 1.1, 1.2
+- [x] [Relatório da Entrega 8 – Verificação dos Artefatos](../docs/entrega-8/relatorio.md) — versões 1.0, 1.1, 1.2 — versões 1.0, 1.1, 1.2
+- [x] [Verificação dos Artefatos – Entrega 8](../docs/entrega-8/verificacao-dos-artefatos.md) — versão 0.4
+- [x] [Verificação Final – Entrega 2](../docs/entrega-8/verificacao-final/entrega-2.md) — versão 1.0
+- [x] [Verificação Final – Entrega 3](../docs/entrega-8/verificacao-final/entrega-3.md) — versão 1.0
+- [x] [Verificação Final – Entrega 4](../docs/entrega-8/verificacao-final/entrega-4.md) — versão 1.0
+- [x] [Verificação Final – Entrega 5](../docs/entrega-8/verificacao-final/entrega-5.md) — versão 1.0
+- [x] [Verificação Final – Entrega 6](../docs/entrega-8/verificacao-final/entrega-6.md) — versão 1.0
+- [x] [Verificação Final – Entrega 7](../docs/entrega-8/verificacao-final/entrega-7.md) — versão 1.0
+- [x] [Verificação Final – Entrega 8](../docs/entrega-8/verificacao-final/entrega-8.md) — versão 1.0
+- [x] [Verificação Final – Resumo](../docs/entrega-8/verificacao-final/index.md) — versão 1.0
+
+### Páginas acrescidas após o sorteio
+
+- [x] [Listas de Verificação – Entrega 1: Planejamento do Projeto](../docs/entrega-1/verificacao/listas.md) — versão 1.5
+- [x] [Entrega 2 – Inspeção do Grupo 03 (próprio grupo)](../docs/entrega-2/verificacao/inspecao-grupo-03.md) — versão 1.0
+- [x] [Entrega 3 – Inspeção do Grupo 07](../docs/entrega-3/verificacao/inspecao-grupo-07.md) — versão 1.5
+- [x] [Entrega 4 – Inspeção do Grupo 03 (próprio grupo)](../docs/entrega-4/verificacao/inspecao-grupo-03.md) — versão 1.0
+- [x] [Entrega 6 – Inspeção do Grupo 03 (próprio grupo)](../docs/entrega-6/verificacao/inspecao-grupo-03.md) — versão 1.0
+- [x] [Entrega 6 – Inspeção do Grupo 08](../docs/entrega-6/verificacao/inspecao-grupo-08.md) — versão 1.0
+- [x] [Entrega 7 – Inspeção do grupo a confirmar](../docs/entrega-7/verificacao/inspecao-grupo-a-confirmar.md) — versão 1.0
+- [x] [Lista de Verificação – Entrega 7: Relato dos Resultados do Protótipo de Alta Fidelidade](../docs/entrega-7/verificacao/lista-de-verificacao.md) — versão 1.6

@@ -19,9 +19,9 @@ Fonte: elaborado pelos autores (2026), a partir das páginas de inspeção.
 
 | Data | Versão | Descrição | Autor(es) | Revisor(es) |
 | --- | --- | --- | --- | --- |
-| 22/11/2026 | 1.0 | Relatório em documento do Google Docs, com a fundamentação, a aplicação da inspeção de Fagan, os resultados e os aprendizados | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
-| 30/11/2026 | 1.1 | Publicação do texto no site, com o resumo do que foi aplicado, a atualização dos limites depois da reunião gravada, as inspeções dos Grupos 05 e 02 e a verificação final | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
-| 30/11/2026 | 1.2 | Registro das correções dos itens D4 e D5 (G4 e G5) e da nova execução da verificação automática | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 22/11/2026 | 1.0 | Relatório em documento do Google Docs, com a fundamentação, a aplicação da inspeção de Fagan, os resultados e os aprendizados | Henrique Schneider Fernandes da Rosa | João Vitor |
+| 30/11/2026 | 1.1 | Publicação do texto no site, com o resumo do que foi aplicado, a atualização dos limites depois da reunião gravada, as inspeções dos Grupos 05 e 02 e a verificação final | Henrique Schneider Fernandes da Rosa | João Vitor |
+| 30/11/2026 | 1.2 | Registro das correções dos itens D4 e D5 (G4 e G5) e da nova execução da verificação automática | Henrique Schneider Fernandes da Rosa | João Vitor |
 
 Fonte: elaborado pelo autor (2026).
 

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="324" viewBox="0 0 900 324" role="img" aria-labelledby="titulo descricao" font-family="DejaVu Sans, Arial, sans-serif">
+<title id="titulo">Situação dos artefatos individuais de João Vitor</title>
+<desc id="descricao">Em 30/11/2026, de 56 artefatos, 31 feitos, 8 parciais e 17 faltantes. Onze exigiam ação direta.</desc>
+<rect width="900" height="324" rx="16" fill="#f6f8fa"/>
+<text x="38" y="50" font-size="24" font-weight="700" fill="#102d42">Situação dos artefatos individuais</text>
+<text x="38" y="77" font-size="15" fill="#3b5568">João Vitor · 56 artefatos · 30/11/2026</text>
+<text x="38" y="130" font-size="17" font-weight="700" fill="#102d42">Feito</text>
+<rect x="160" y="107" width="570" height="34" rx="5" fill="#e0e8ee"/>
+<rect x="160" y="107" width="315.5" height="34" rx="5" fill="#226a4d"/>
+<text x="753" y="130" font-size="20" font-weight="700" fill="#102d42">31</text>
+<text x="38" y="182" font-size="17" font-weight="700" fill="#102d42">Parcial</text>
+<rect x="160" y="159" width="570" height="34" rx="5" fill="#e0e8ee"/>
+<rect x="160" y="159" width="81.4" height="34" rx="5" fill="#8a5800"/>
+<text x="753" y="182" font-size="20" font-weight="700" fill="#102d42">8</text>
+<text x="38" y="234" font-size="17" font-weight="700" fill="#102d42">Falta</text>
+<rect x="160" y="211" width="570" height="34" rx="5" fill="#e0e8ee"/>
+<rect x="160" y="211" width="173.0" height="34" rx="5" fill="#a33848"/>
+<text x="753" y="234" font-size="20" font-weight="700" fill="#102d42">17</text>
+<text x="38" y="283" font-size="15" fill="#3b5568">11 dos 25 itens parciais ou faltantes exigem ação direta.</text>
+</svg>

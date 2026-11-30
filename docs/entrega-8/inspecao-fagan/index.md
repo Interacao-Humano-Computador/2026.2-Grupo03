@@ -25,9 +25,9 @@ Fonte: elaborado pelos autores (2026).
 | 22/11/2026 | 0.4 | Exclusão da inspeção dos itens de ex-integrantes (Camile Barbosa, Eduardo Ribeiro e Gabriel Robson) e novo cálculo do resultado | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
 | 22/11/2026 | 0.5 | Inclusão da foto da página do SWEBOK (nova Figura 2) e renumeração das figuras seguintes, conforme a exigência do Plano de Ensino de trazer a foto de cada fonte | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
 | 22/11/2026 | 0.6 | Registro da reunião gravada de inspeção do próprio grupo (passos 2, 4 e 6), com o link do vídeo, o título e a descrição; registro de que a inspeção dos grupos +1 e −1, prevista para a mesma reunião, ficou para outra reunião por causa do tamanho da lista de verificação | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
-| 29/11/2026 | 0.7 | Separação da linha de fonte, que estava colada à tabela do histórico | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
-| 30/11/2026 | 0.8 | Fotos das fontes passadas para o formato recolhível (botão que abre a imagem), padrão das abas | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
-| 30/11/2026 | 0.9 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 29/11/2026 | 0.7 | Separação da linha de fonte, que estava colada à tabela do histórico | Henrique Schneider Fernandes da Rosa | João Vitor |
+| 30/11/2026 | 0.8 | Fotos das fontes passadas para o formato recolhível (botão que abre a imagem), padrão das abas | Henrique Schneider Fernandes da Rosa | João Vitor |
+| 30/11/2026 | 0.9 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | João Vitor |
 
 Fonte: elaborado pelos autores (2026).
 

@@ -22,8 +22,8 @@ Fonte: elaboração do autor (2026).
 | 15/11/2026 | 1.3 | Atualização das respostas de D6, D7, D8, D9 e dos itens de conteúdo 5, 8 e 11, conforme revisão do autor | João Vitor | Alexandre Vilar |
 | 22/11/2026 | 1.4 | Inclusão da introdução, a partir da inspeção de Fagan da Entrega 8 | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
 | 22/11/2026 | 1.5 | Troca do revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
-| 29/11/2026 | 1.6 | Correção da tabela do histórico, que estava partida por uma linha em branco | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
-| 30/11/2026 | 1.7 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 29/11/2026 | 1.6 | Correção da tabela do histórico, que estava partida por uma linha em branco | Henrique Schneider Fernandes da Rosa | João Vitor |
+| 30/11/2026 | 1.7 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | João Vitor |
 
 Fonte: registro desta versão (2026).
 

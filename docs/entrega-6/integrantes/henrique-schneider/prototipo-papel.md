@@ -26,10 +26,10 @@ Fonte: elaborado pelo autor (2026).
 | 10/11/2026 | 1.5 | Inclusão do Apêndice E, que liga as telas e as peças do protótipo de papel aos quadros do protótipo de alta fidelidade no Figma (Tabelas 10 e 10), e do link do Figma na introdução | Henrique Schneider, com apoio do Claude (IA generativa) | João Vitor |
 | 22/11/2026 | 1.6 | Inclusão das legendas e fontes das tabelas que não as tinham, com a renumeração das tabelas seguintes, a partir da inspeção de Fagan da Entrega 8 | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
 | 22/11/2026 | 1.7 | Troca do revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
-| 29/11/2026 | 1.8 | Inclusão da fonte da Tabela 6 (folha do observador) | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
-| 30/11/2026 | 1.9 | Fotos das fontes passadas para o formato recolhível (botão que abre a imagem), padrão das abas | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
-| 30/11/2026 | 1.10 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
-| 30/11/2026 | 1.11 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 29/11/2026 | 1.8 | Inclusão da fonte da Tabela 6 (folha do observador) | Henrique Schneider Fernandes da Rosa | João Vitor |
+| 30/11/2026 | 1.9 | Fotos das fontes passadas para o formato recolhível (botão que abre a imagem), padrão das abas | Henrique Schneider Fernandes da Rosa | João Vitor |
+| 30/11/2026 | 1.10 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | João Vitor |
+| 30/11/2026 | 1.11 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | João Vitor |
 
 Fonte: elaborado pelo autor (2026).
 

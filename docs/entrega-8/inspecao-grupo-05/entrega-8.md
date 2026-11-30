@@ -20,7 +20,7 @@ Fonte: elaborado pelos autores (2026).
 | Data | Versão | Descrição | Autor(es) | Revisor(es) |
 | --- | --- | --- | --- | --- |
 | 23/11/2026 | 0.1 | Criação da página com a preparação da inspeção dos artefatos da Entrega 8 do Grupo 05 (18 páginas, 0 PDFs e 10 vídeos) | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
-| 30/11/2026 | 0.2 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 0.2 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | João Vitor |
 
 Fonte: elaborado pelos autores (2026).
 

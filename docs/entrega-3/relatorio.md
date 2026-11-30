@@ -25,9 +25,9 @@ Fonte: elaborado pelos autores (2026), com base nos históricos de versão, nos 
 | 10/11/2026 | 2.2 | Substituição do revisor genérico ou vazio por Gabriel Robson no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
 | 22/11/2026 | 2.3 | Inclusão da introdução | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
 | 22/11/2026 | 2.4 | Troca do revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões; sinalização dos ex-integrantes na tabela de contribuição | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
-| 29/11/2026 | 2.5 | Inclusão do artefato Características da plataforma na Tabela 4 | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
-| 30/11/2026 | 2.6 | Atualização do link das características da plataforma, que passou para a pasta de Henrique Schneider | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
-| 30/11/2026 | 2.7 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 29/11/2026 | 2.5 | Inclusão do artefato Características da plataforma na Tabela 4 | Henrique Schneider Fernandes da Rosa | João Vitor |
+| 30/11/2026 | 2.6 | Atualização do link das características da plataforma, que passou para a pasta de Henrique Schneider | Henrique Schneider Fernandes da Rosa | João Vitor |
+| 30/11/2026 | 2.7 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | João Vitor |
 
 Fonte: elaborado pelos autores (2026).
 

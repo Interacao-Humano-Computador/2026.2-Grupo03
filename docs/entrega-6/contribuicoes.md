@@ -22,7 +22,7 @@ Fonte: elaborado pelos autores (2026), a partir da tabela de contribuição de c
 | 10/11/2026 | 1.0 | Criação da matriz de contribuições da Entrega 6, com os materiais e as evidências de cada integrante | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
 | 22/11/2026 | 1.1 | Atualização da situação dos vídeos de Alexandre Vilar e de João Vitor e do teste de usabilidade de Henrique Schneider, conforme as páginas individuais | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
 | 22/11/2026 | 1.2 | Troca do revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar no histórico de versões; sinalização dos ex-integrantes na tabela de contribuição | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
-| 30/11/2026 | 1.3 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.3 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | João Vitor |
 
 Fonte: elaborado pelos autores (2026).
 

@@ -20,9 +20,9 @@ Fonte: elaborado pelos autores (2026).
 | Data | Versão | Descrição | Autor(es) | Revisor(es) |
 | --- | --- | --- | --- | --- |
 | 23/11/2026 | 0.1 | Criação da página com o registro da reunião gravada de inspeção do próprio grupo, o título e a descrição do vídeo e a explicação da mudança no planejamento | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
-| 30/11/2026 | 0.2 | Inclusão dos links para os tempos dos vídeos | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
-| 30/11/2026 | 0.3 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
-| 30/11/2026 | 0.4 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 0.2 | Inclusão dos links para os tempos dos vídeos | Henrique Schneider Fernandes da Rosa | João Vitor |
+| 30/11/2026 | 0.3 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | João Vitor |
+| 30/11/2026 | 0.4 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | João Vitor |
 
 Fonte: elaborado pelos autores (2026).
 

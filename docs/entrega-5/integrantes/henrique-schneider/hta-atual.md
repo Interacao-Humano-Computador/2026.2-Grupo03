@@ -19,10 +19,10 @@ Fonte: elaborado pelo autor (2026).
 
 | Data | Versão | Descrição | Autor(es) | Revisor(es) |
 | --- | --- | --- | --- | --- |
-| 29/11/2026 | 1.0 | Criação como seção 7 da página da HTA do agendamento (versão 1.4), a partir da página oficial da CNH do DF e das entrevistas de 25/10/2026 | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
-| 30/11/2026 | 1.1 | Separação em página própria, com a renumeração de figuras e tabelas | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
-| 30/11/2026 | 1.2 | Fotos das fontes passadas para o formato recolhível (botão que abre a imagem), padrão das abas | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
-| 30/11/2026 | 1.3 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 29/11/2026 | 1.0 | Criação como seção 7 da página da HTA do agendamento (versão 1.4), a partir da página oficial da CNH do DF e das entrevistas de 25/10/2026 | Henrique Schneider Fernandes da Rosa | João Vitor |
+| 30/11/2026 | 1.1 | Separação em página própria, com a renumeração de figuras e tabelas | Henrique Schneider Fernandes da Rosa | João Vitor |
+| 30/11/2026 | 1.2 | Fotos das fontes passadas para o formato recolhível (botão que abre a imagem), padrão das abas | Henrique Schneider Fernandes da Rosa | João Vitor |
+| 30/11/2026 | 1.3 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | João Vitor |
 
 Fonte: elaborado pelo autor (2026).
 

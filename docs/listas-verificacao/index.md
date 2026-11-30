@@ -29,6 +29,7 @@ Fonte: elaborado pelos autores (2026), com base nas páginas de verificação de
 | 30/11/2026 | 2.6 | Separação por grupo inspecionado (Tabela 3 e uma página por grupo), inclusão das listas individuais de Henrique Schneider no Quadro 2 e passagem da lista do Projeto Final para a aba da Entrega 8 | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
 | 30/11/2026 | 2.7 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
 | 30/11/2026 | 2.8 | Inclusão das regras das listas e do Quadro 5 de conferência (seção 7), remoção de “+1” e “-1” dos nomes dos grupos e referência à aba Inspeção de cada entrega | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 2.9 | Atualização do Quadro 5 após a confirmação dos itens de João Vitor | João Vitor Tavares de Sá Lima | [VERIFICAR: revisor] |
 
 Fonte: elaborado pelos autores (2026).
 
@@ -150,20 +151,20 @@ Fonte: elaborado pelos autores (2026), com base nas páginas de verificação da
 
 ## 7. Regras das listas e conferência
 
-Em 30/11/2026, o grupo definiu três regras para toda lista de verificação: (1) cada integrante contribui com pelo menos 3 itens; (2) toda questão tem autor; e (3) toda questão tem fonte no formato do projeto, com obra, capítulo, seção e página e a foto do trecho em bloco recolhível. O Quadro 5 mostra a conferência feita pelo script `ferramentas/auditoria-listas/auditoria_listas.py`. Itens com “pend.” foram propostos para Alexandre Vilar e João Vitor Tavares de Sá Lima e dependem da confirmação deles. A Entrega 2 não cumpre as regras 2 e 3 porque o relatório entregue não registra o autor dos itens 13 a 21 nem a fonte do item 16.
+Em 30/11/2026, o grupo definiu três regras para toda lista de verificação: (1) cada integrante contribui com pelo menos 3 itens; (2) toda questão tem autor; e (3) toda questão tem fonte no formato do projeto, com obra, capítulo, seção e página e a foto do trecho em bloco recolhível. O Quadro 5 mostra a conferência feita pelo script `ferramentas/auditoria-listas/auditoria_listas.py`. João Vitor confirmou os itens atribuídos a ele em 30/11/2026. A indicação “pend.” continua nos itens de Alexandre Vilar que aguardam confirmação. A Entrega 2 não cumpre as regras 2 e 3 porque o relatório entregue não registra o autor dos itens 13 a 21 nem a fonte do item 16.
 
 **Quadro 5 – Conferência das três regras das listas de verificação**
 
 | Entrega | Itens do grupo | Alexandre Vilar | Henrique Schneider | João Vitor | Regra 1 (3 itens por integrante) | Regra 2 (autor) | Regra 3 (fonte, página e foto) |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [Entrega 1](../entrega-1/verificacao/listas.md) | 9 | 3 (3 pend.) | 3 | 3 (3 pend.) | Cumpre | Cumpre | Cumpre |
-| [Entrega 2](../entrega-2/verificacao/listas.md) | 18 | 3 (3 pend.) | 3 | 3 (3 pend.) | Cumpre | Não cumpre | Não cumpre |
+| [Entrega 1](../entrega-1/verificacao/listas.md) | 9 | 3 (3 pend.) | 3 | 3 | Cumpre | Cumpre | Cumpre |
+| [Entrega 2](../entrega-2/verificacao/listas.md) | 18 | 3 (3 pend.) | 3 | 3 | Cumpre | Não cumpre | Não cumpre |
 | [Entrega 3](../entrega-3/verificacao/listas.md) | 12 | 3 | 5 | 4 | Cumpre | Cumpre | Cumpre |
-| [Entrega 4](../entrega-4/verificacao/listas.md) | 11 | 3 (2 pend.) | 3 | 3 (2 pend.) | Cumpre | Cumpre | Cumpre |
+| [Entrega 4](../entrega-4/verificacao/listas.md) | 11 | 3 (2 pend.) | 3 | 3 | Cumpre | Cumpre | Cumpre |
 | [Entrega 5](../entrega-5/verificacao/lista-de-verificacao.md) | 36 | 3 | 26 | 4 | Cumpre | Cumpre | Cumpre |
-| [Entrega 6](../entrega-6/verificacao/lista-de-verificacao.md) | 17 | 3 (3 pend.) | 11 | 3 (3 pend.) | Cumpre | Cumpre | Cumpre |
-| [Entrega 7](../entrega-7/verificacao/lista-de-verificacao.md) | 18 | 3 (3 pend.) | 12 | 3 (3 pend.) | Cumpre | Cumpre | Cumpre |
-| [Entrega 8](../entrega-8/criacao-da-lista.md) | 9 | 3 (3 pend.) | 3 | 3 (3 pend.) | Cumpre | Cumpre | Cumpre |
+| [Entrega 6](../entrega-6/verificacao/lista-de-verificacao.md) | 17 | 3 (3 pend.) | 11 | 3 | Cumpre | Cumpre | Cumpre |
+| [Entrega 7](../entrega-7/verificacao/lista-de-verificacao.md) | 18 | 3 (3 pend.) | 12 | 3 | Cumpre | Cumpre | Cumpre |
+| [Entrega 8](../entrega-8/criacao-da-lista.md) | 9 | 3 (3 pend.) | 3 | 3 | Cumpre | Cumpre | Cumpre |
 
 Fonte: elaborado pelos autores (2026), com ferramentas/auditoria-listas/auditoria_listas.py.
 
@@ -204,3 +205,5 @@ Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para criar 
 Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para preencher os campos de revisor que estavam por verificar com o nome sorteado entre Alexandre Vilar e João Vitor, marcado como “revisão pendente”; nenhuma revisão foi registrada como feita. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
 
 Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para montar a seção 7 e o Quadro 5 a partir do resultado do script de conferência e para retirar “+1” e “-1” dos nomes dos grupos. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, João Vitor utilizou o ChatGPT (OpenAI) para atualizar o Quadro 5 com a saída do script de auditoria após confirmar os itens atribuídos a ele.

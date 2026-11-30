@@ -9,7 +9,7 @@
 | Alexandre Vilar Valadares Fonsêca | Não se aplica (atividade individual) | — | — |
 | Gabriel Robson Nunes Neiva da Silva (ex-integrante) | Não se aplica (atividade individual) | — | — |
 | Henrique Schneider Fernandes da Rosa | Organização da página a partir dos registros do site | [Artefatos Inspecionados – João Vitor](artefatos-inspecionados.md) | — |
-| João Vitor Tavares de Sá Lima | — | — | — |
+| João Vitor Tavares de Sá Lima | Atualização do resumo de completude com os dados da planilha do grupo | [Situação atual dos artefatos](#situacao-atual) | — |
 
 Fonte: elaborado pelo autor (2026).
 
@@ -22,6 +22,7 @@ Fonte: elaborado pelo autor (2026).
 | 30/11/2026 | 1.0 | Criação da página com os resultados da inspeção de Fagan sobre os artefatos individuais | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
 | 30/11/2026 | 1.1 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
 | 30/11/2026 | 1.2 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 1.3 | Inclusão do resumo de completude e da figura com dados do Sheets | João Vitor Tavares de Sá Lima | [VERIFICAR: revisor] |
 
 Fonte: elaborado pelo autor (2026).
 
@@ -31,7 +32,7 @@ Esta página separa, das [listas de inspeção do grupo](../../inspecao-fagan/in
 
 ## 2. Resumo
 
-A Figura 1 mostra, por entrega, a quantidade de itens em cada avaliação.
+A Figura 1 mostra, por entrega, a quantidade de itens em cada avaliação da preparação de 19/11/2026. A Seção 4 mostra a situação atual do material individual.
 
 **Figura 1 – Itens por avaliação em cada entrega**
 
@@ -87,6 +88,33 @@ A Tabela 4 lista os itens não conformes e a situação de cada um.
 
 Fonte: elaborado pelo autor (2026), a partir das listas de inspeção e das tabelas de correção.
 
+## 4. Situação atual dos artefatos {#situacao-atual}
+
+A Figura 2 e a Tabela 5 resumem os **56 artefatos individuais** de João Vitor na aba Completude em 30/11/2026. A unidade aqui é o **artefato**. A Figura 1 usa **itens de inspeção de Fagan** avaliados em 19/11/2026.
+
+**Figura 2 – Situação dos artefatos individuais de João Vitor**
+
+![Em 30 de novembro de 2026, 31 artefatos estavam feitos, 8 parciais e 17 faltavam, de um total de 56](arquivos/completude.svg)
+
+Fonte: Planilha de Contribuições do Grupo 03 (2026), [aba Completude, resumo do mapa](https://docs.google.com/spreadsheets/d/1PPor7f4ewErbJuzRBGBQTuVKfk42pA3PUvflS4BXDm4/edit#gid=900000003&range=K2:O5).
+
+**Tabela 5 – Situação na aba Completude**
+
+| Situação | Artefatos |
+| --- | ---: |
+| Feito | 31 |
+| Parcial | 8 |
+| Falta | 17 |
+| **Total** | **56** |
+| Entre os parciais e faltantes, exigem ação direta | 11 |
+
+Fonte: Planilha de Contribuições do Grupo 03 (2026), aba Completude, resumo do mapa.
+
+A especificação v2.0 de biometria passou a constar na matriz com link publicado (E106). As participações nas inspeções do próprio grupo nas Entregas 5 e 6 também foram vinculadas na Matriz (E81 e E102). Os artefatos coletivos com contribuição documentada, como a persona e o cenário de Carlos, seguem como parciais na aba Completude até a publicação individual.
+
+- [Especificação v2.0 da biometria](../../../entrega-6/integrantes/joao-vitor/especificacao-alta-fidelidade.md)
+- [Inspeção da Entrega 5](../../../entrega-5/verificacao/inspecao-grupo-03.md) e [inspeção da Entrega 6](../../../entrega-6/verificacao/inspecao-grupo-03.md)
+
 ## Referências
 
 SALES, André Barros de. *Plano de Ensino*: Interação Humano Computador (FGA0173), 02/2026, Turma 01, v1. Brasília: Universidade de Brasília, 2026.
@@ -98,3 +126,5 @@ Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para montar
 Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para preencher os campos de revisor que estavam por verificar com o nome sorteado entre Alexandre Vilar e João Vitor, marcado como “revisão pendente”; nenhuma revisão foi registrada como feita. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
 
 Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, João Vitor utilizou o ChatGPT (OpenAI) para conferir os valores na planilha e montar a Figura 2 e a Tabela 5. A Figura 1 preserva os dados da inspeção histórica.

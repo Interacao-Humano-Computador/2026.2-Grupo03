@@ -9,7 +9,7 @@
 | Alexandre Vilar Valadares Fonsêca | Itens C13 a C15, propostos em 30/11/2026, com autoria pendente de confirmação | [Itens C13 a C15](#5-itens-do-grupo-com-autor-e-fonte) | — |
 | Gabriel Robson Nunes Neiva da Silva (ex-integrante) | — | — | — |
 | Henrique Schneider Fernandes da Rosa | Elaboração da lista: itens do desenvolvimento do projeto (Plano de Ensino), autoria dos itens de conteúdo C1 a C12 propostos para a Entrega 7 e quadros de registro das inspeções; inclusão das fotos das fontes (30/11/2026) | [Lista de verificação](lista-de-verificacao.md); [Itens C1 a C12](#5-itens-do-grupo-com-autor-e-fonte) | — |
-| João Vitor Tavares de Sá Lima | Itens C16 a C18, propostos em 30/11/2026, com autoria pendente de confirmação | [Itens C16 a C18](#5-itens-do-grupo-com-autor-e-fonte) | — |
+| João Vitor Tavares de Sá Lima | Itens C16 a C18, propostos em 30/11/2026, com autoria confirmada por João Vitor em 30/11/2026 | [Itens C16 a C18](#5-itens-do-grupo-com-autor-e-fonte) | — |
 
 Fonte: elaborado pelos autores (2026).
 
@@ -26,7 +26,7 @@ Fonte: elaborado pelos autores (2026).
 | 22/11/2026 | 1.4 | Registro de que o item D6 passou a ser atendido depois da inspeção de 15/11/2026 | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
 | 22/11/2026 | 1.5 | Troca do revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões; sinalização dos ex-integrantes na tabela de contribuição | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
 
-| 30/11/2026 | 1.6 | Indicação de Henrique Schneider como autor dos itens C1 a C12, inclusão das fotos das fontes, troca das fontes dos itens C9 e C10 por páginas do livro e inclusão dos itens C13 a C18, com autor, fonte e foto (seção 5), para cumprir as três regras das listas de verificação | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.6 | Indicação de Henrique Schneider como autor dos itens C1 a C12, inclusão das fotos das fontes, troca das fontes dos itens C9 e C10 por páginas do livro e inclusão dos itens C13 a C18, com autor, fonte e foto (seção 5), para cumprir as três regras das listas de verificação | Henrique Schneider Fernandes da Rosa | João Vitor |
 Fonte: elaborado pelo autor (2026).
 
 ## 1. Introdução
@@ -82,9 +82,9 @@ Cada item é uma pergunta completa, com a fonte que a justifica e a foto do trec
 | C13 | O relato apresenta os problemas como problemas reais enfrentados pelos participantes durante as sessões, e não como problemas apenas previstos pelo avaliador? | Barbosa e Silva (2010, cap. 10, seç. 10.2, p. 341); foto na Figura 12 | Alexandre Vilar Valadares Fonsêca (autoria pendente de confirmação) |
 | C14 | O relato agrupa os problemas de todos os participantes em categorias, descrevendo em que partes da interface cada categoria ocorre, o impacto imediato na usabilidade e as hipóteses sobre as causas? | Barbosa e Silva (2010, cap. 10, seç. 10.2.1, p. 343); foto na Figura 13 | Alexandre Vilar Valadares Fonsêca (autoria pendente de confirmação) |
 | C15 | O relato justifica cada dado registrado pelo objetivo da avaliação e informa se a gravação em vídeo foi realmente analisada? | Barbosa e Silva (2010, cap. 9, seç. 9.7.2, p. 307); foto na Figura 14 | Alexandre Vilar Valadares Fonsêca (autoria pendente de confirmação) |
-| C16 | O relato informa que todos os participantes receberam o mesmo material, as mesmas informações e as mesmas orientações, para assegurar a validade do estudo? | Barbosa e Silva (2010, cap. 9, seç. 9.7.2, p. 306); foto na Figura 15 | João Vitor Tavares de Sá Lima (autoria pendente de confirmação) |
-| C17 | O relato indica quais dados foram analisados por programa (por exemplo, transcrição automática) e quais por avaliador humano, e reconhece o limite da análise automática? | Barbosa e Silva (2010, cap. 9, seç. 9.7.4, p. 311); foto na Figura 16 | João Vitor Tavares de Sá Lima (autoria pendente de confirmação) |
-| C18 | O relato registra também a experiência subjetiva dos participantes (por exemplo, satisfação, frustração e cansaço), e não só o desempenho nas tarefas? | Barbosa e Silva (2010, cap. 2, seç. 2.2.1, p. 32); foto na Figura 17 | João Vitor Tavares de Sá Lima (autoria pendente de confirmação) |
+| C16 | O relato informa que todos os participantes receberam o mesmo material, as mesmas informações e as mesmas orientações, para assegurar a validade do estudo? | Barbosa e Silva (2010, cap. 9, seç. 9.7.2, p. 306); foto na Figura 15 | João Vitor Tavares de Sá Lima |
+| C17 | O relato indica quais dados foram analisados por programa (por exemplo, transcrição automática) e quais por avaliador humano, e reconhece o limite da análise automática? | Barbosa e Silva (2010, cap. 9, seç. 9.7.4, p. 311); foto na Figura 16 | João Vitor Tavares de Sá Lima |
+| C18 | O relato registra também a experiência subjetiva dos participantes (por exemplo, satisfação, frustração e cansaço), e não só o desempenho nas tarefas? | Barbosa e Silva (2010, cap. 2, seç. 2.2.1, p. 32); foto na Figura 17 | João Vitor Tavares de Sá Lima |
 
 Fonte: elaborado pelos autores (2026), a partir das fontes citadas nas páginas da Entrega 7 e em Barbosa e Silva (2010).
 
@@ -147,7 +147,7 @@ A inspeção do Grupo +1 está prevista para 16/11/2026. Nenhum registro dela fo
 Em 30/11/2026, o grupo definiu três regras para toda lista de verificação: (1) cada integrante contribui com pelo menos 3 itens; (2) toda questão tem autor; e (3) toda questão tem fonte no formato do projeto, com obra, capítulo, seção e página e a foto do trecho em um bloco recolhível. Os itens C1 a C12 do Quadro 2 não traziam autor nem foto. A Tabela 1 registra que Henrique Schneider elaborou a lista, e por isso a coluna Autor do item passou a trazer o nome dele. Os itens C9 e C10 citavam o relatório da própria entrega e o apêndice do roteiro do papel; a fonte passou a ser o livro, e a página do site ficou como complemento. Alexandre Vilar e João Vitor Tavares de Sá Lima não tinham nenhum item: os itens C13 a C18 foram propostos para eles, 3 para cada um, e **ainda não foram aplicados** ao site de nenhum grupo.
 
 !!! warning "Ação dos integrantes"
-    **[AÇÃO DO INTEGRANTE: Alexandre Vilar e João Vitor Tavares de Sá Lima devem ler os itens que levam a marca “(autoria pendente de confirmação)”, confirmar a autoria ou trocá-los por itens próprios e retirar a marca. Até lá, esses itens são propostas e não contam como trabalho feito por eles.]**
+    **[AÇÃO DO INTEGRANTE: Alexandre Vilar deve ler os itens que levam a marca “(autoria pendente de confirmação)”, confirmar a autoria ou trocá-los por itens próprios e retirar a marca. Até lá, esses itens são propostas e não contam como trabalho feito por ele.]**
 
 ### 5.1 Fotos das fontes dos itens C1 a C12
 
@@ -269,7 +269,7 @@ Os itens C13 a C18 foram acrescentados ao Quadro 2, com a fonte, o autor e a fot
 
 #### C16 – Mesmo material para todos os participantes
 
-**Autor do item:** João Vitor Tavares de Sá Lima (autoria pendente de confirmação)
+**Autor do item:** João Vitor Tavares de Sá Lima
 
 **Fonte do item:** Barbosa e Silva (2010, cap. 9, seç. 9.7.2, p. 306). Para assegurar a validade do estudo, todos os participantes devem receber o mesmo material, as mesmas informações e as mesmas orientações. Trecho na Figura 15.
 
@@ -281,7 +281,7 @@ Os itens C13 a C18 foram acrescentados ao Quadro 2, com a fonte, o autor e a fot
 
 #### C17 – Análise automática e análise humana
 
-**Autor do item:** João Vitor Tavares de Sá Lima (autoria pendente de confirmação)
+**Autor do item:** João Vitor Tavares de Sá Lima
 
 **Fonte do item:** Barbosa e Silva (2010, cap. 9, seç. 9.7.4, p. 311). Os critérios de qualidade de uso analisáveis por programa ainda são muito limitados; a análise do avaliador humano continua fundamental, e as análises automáticas só agilizam aspectos pontuais. Trecho na Figura 16.
 
@@ -293,7 +293,7 @@ Os itens C13 a C18 foram acrescentados ao Quadro 2, com a fonte, o autor e a fot
 
 #### C18 – Experiência subjetiva do participante
 
-**Autor do item:** João Vitor Tavares de Sá Lima (autoria pendente de confirmação)
+**Autor do item:** João Vitor Tavares de Sá Lima
 
 **Fonte do item:** Barbosa e Silva (2010, cap. 2, seç. 2.2.1, p. 32). A experiência de uso é subjetiva e pode ser investigada por aspectos positivos e negativos, como satisfação, prazer, interesse, desafio, cansaço, frustração e ofensa. Trecho na Figura 17.
 

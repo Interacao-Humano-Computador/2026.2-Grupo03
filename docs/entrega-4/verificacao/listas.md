@@ -9,7 +9,7 @@
 | Alexandre Vilar Valadares Fonsêca | Autoria do item adicional N4; participação na inspeção do Grupo 01; lista individual de verificação do storyboard; itens N8 e N9 propostos em 30/11/2026, com autoria pendente de confirmação | [Inspeção do Grupo 01](inspecao-grupo-01.md), Tabela 5; [Lista de Verificação – Storyboard](../integrantes/alexandre-vilar/lista-storyboard.md); [Itens N8 e N9](#5-itens-do-grupo-com-autor-e-fonte) | [Inspeção de 14/10/2026](https://www.youtube.com/watch?v=uZxKqHfh_zI) |
 | Gabriel Robson Nunes Neiva da Silva (ex-integrante) | Autoria dos itens adicionais N6 e N7; participação na inspeção do Grupo 01 | [Inspeção do Grupo 01](inspecao-grupo-01.md), Tabela 5 | [Inspeção de 14/10/2026](https://www.youtube.com/watch?v=uZxKqHfh_zI) |
 | Henrique Schneider Fernandes da Rosa | Criação da lista da inspeção e autoria dos itens adicionais N1 a N3; condução da inspeção do Grupo 01; inclusão das fotos das fontes nesta página (30/11/2026) | [Inspeção do Grupo 01](inspecao-grupo-01.md), Tabela 5; [Fotos das fontes](#5-itens-do-grupo-com-autor-e-fonte) | [Inspeção de 14/10/2026](https://www.youtube.com/watch?v=uZxKqHfh_zI) |
-| João Vitor Tavares de Sá Lima | Autoria do item adicional N5; participação na inspeção do Grupo 01; lista individual de verificação do storyboard; itens N10 e N11 propostos em 30/11/2026, com autoria pendente de confirmação | [Inspeção do Grupo 01](inspecao-grupo-01.md), Tabela 5; [Lista de Verificação – Storyboard](../integrantes/joao-vitor/lista-storyboard.md); [Itens N10 e N11](#5-itens-do-grupo-com-autor-e-fonte) | [Inspeção de 14/10/2026](https://www.youtube.com/watch?v=uZxKqHfh_zI) |
+| João Vitor Tavares de Sá Lima | Autoria do item adicional N5; participação na inspeção do Grupo 01; lista individual de verificação do storyboard; itens N10 e N11 propostos em 30/11/2026, com autoria confirmada por João Vitor em 30/11/2026 | [Inspeção do Grupo 01](inspecao-grupo-01.md), Tabela 5; [Lista de Verificação – Storyboard](../integrantes/joao-vitor/lista-storyboard.md); [Itens N10 e N11](#5-itens-do-grupo-com-autor-e-fonte) | [Inspeção de 14/10/2026](https://www.youtube.com/watch?v=uZxKqHfh_zI) |
 
 Fonte: elaborado pelos autores (2026), com base na [ata da Reunião 02](../../atas/ata-reuniao-20261014-02.md) e nas listas individuais publicadas.
 
@@ -99,7 +99,7 @@ O Quadro 4 resume os itens de verificação de autoria de cada integrante na Ent
 | Alexandre Vilar | N4 (inspeção do Grupo 01); 12 itens da lista individual de storyboard; N8 e N9 (propostos em 30/11/2026, autoria pendente de confirmação) |
 | Gabriel Robson | N6 e N7 (inspeção do Grupo 01) |
 | Henrique Schneider | N1 a N3 (inspeção do Grupo 01) |
-| João Vitor | N5 (inspeção do Grupo 01); 11 itens da lista individual de storyboard; N10 e N11 (propostos em 30/11/2026, autoria pendente de confirmação) |
+| João Vitor | N5 (inspeção do Grupo 01); 11 itens da lista individual de storyboard; N10 e N11 (propostos em 30/11/2026, com autoria confirmada em 30/11/2026) |
 
 Fonte: elaborado pelos autores (2026), com base nos Quadros 2 e 3.
 
@@ -120,7 +120,7 @@ Fonte: elaborado pelos autores (2026).
 Em 30/11/2026, o grupo definiu três regras para toda lista de verificação: (1) cada integrante contribui com pelo menos 3 itens; (2) toda questão tem autor; e (3) toda questão tem fonte no formato do projeto, com obra, capítulo, seção e página e a foto do trecho em um bloco recolhível. Os itens N1 a N7 do Quadro 2 já tinham autor, fonte e foto (na inspeção do Grupo 01), mas Alexandre Vilar e João Vitor Tavares de Sá Lima tinham 1 item cada (N4 e N5), e a regra 1 pede 3. Henrique Schneider tem 3 itens (N1 a N3), e Gabriel Robson, ex-integrante, 2 (N6 e N7). Por isso foram criados os itens N8 a N11, 2 para cada um dos dois integrantes, no Quadro 6; eles **ainda não foram aplicados** ao site de nenhum grupo.
 
 !!! warning "Ação dos integrantes"
-    **[AÇÃO DO INTEGRANTE: Alexandre Vilar e João Vitor Tavares de Sá Lima devem ler os itens que levam a marca “(autoria pendente de confirmação)”, confirmar a autoria ou trocá-los por itens próprios e retirar a marca. Até lá, esses itens são propostas e não contam como trabalho feito por eles.]**
+    **[AÇÃO DO INTEGRANTE: Alexandre Vilar deve ler os itens que levam a marca “(autoria pendente de confirmação)”, confirmar a autoria ou trocá-los por itens próprios e retirar a marca. Até lá, esses itens são propostas e não contam como trabalho feito por ele.]**
 
 ### 5.1 Fotos das fontes dos itens N1 a N7
 
@@ -184,8 +184,8 @@ O Quadro 6 reúne os 4 itens novos, com a fonte, o autor e a foto de cada um (Fi
 | :---: | --- | --- | --- |
 | N8 | O planejamento informa como os participantes serão recrutados e evita (ou justifica) a escolha de amigos, alunos ou conhecidos dos avaliadores, para que a relação entre eles não contamine os dados? | Barbosa e Silva (2010, cap. 9, seç. 9.7.2, p. 308); foto na Figura 9 | Alexandre Vilar Valadares Fonsêca (autoria pendente de confirmação) |
 | N9 | O planejamento define o perfil dos participantes com fatores como idade, sexo, formação, conhecimento do domínio e experiência nas tarefas e no sistema, de modo que eles representem o público-alvo? | Barbosa e Silva (2010, cap. 9, seç. 9.7.2, p. 305); foto na Figura 10 | Alexandre Vilar Valadares Fonsêca (autoria pendente de confirmação) |
-| N10 | O planejamento lista as questões práticas da avaliação: pessoal (outros avaliadores e treinamento), equipamentos de registro (câmeras, gravadores) e programas de apoio à coleta e à análise dos dados? | Barbosa e Silva (2010, cap. 9, seç. 9.7.2, p. 305); foto na Figura 11 | João Vitor Tavares de Sá Lima (autoria pendente de confirmação) |
-| N11 | O planejamento da sessão prevê que, antes da coleta, o avaliador explica os objetivos, o procedimento e os cuidados éticos e entrega o termo de consentimento em duas vias, uma para cada parte? | Barbosa e Silva (2010, cap. 9, seç. 9.7.3, p. 309); foto na Figura 12 | João Vitor Tavares de Sá Lima (autoria pendente de confirmação) |
+| N10 | O planejamento lista as questões práticas da avaliação: pessoal (outros avaliadores e treinamento), equipamentos de registro (câmeras, gravadores) e programas de apoio à coleta e à análise dos dados? | Barbosa e Silva (2010, cap. 9, seç. 9.7.2, p. 305); foto na Figura 11 | João Vitor Tavares de Sá Lima |
+| N11 | O planejamento da sessão prevê que, antes da coleta, o avaliador explica os objetivos, o procedimento e os cuidados éticos e entrega o termo de consentimento em duas vias, uma para cada parte? | Barbosa e Silva (2010, cap. 9, seç. 9.7.3, p. 309); foto na Figura 12 | João Vitor Tavares de Sá Lima |
 
 Fonte: elaborado pelos autores (2026), com Barbosa e Silva (2010).
 
@@ -217,7 +217,7 @@ Fonte: elaborado pelos autores (2026), com Barbosa e Silva (2010).
 
 #### N10 – Pessoal, recursos e equipamentos
 
-**Autor do item:** João Vitor Tavares de Sá Lima (autoria pendente de confirmação)
+**Autor do item:** João Vitor Tavares de Sá Lima
 
 **Fonte do item:** Barbosa e Silva (2010, cap. 9, seç. 9.7.2, p. 305). O planejamento envolve alocar pessoal, recursos e equipamentos, preparar o material de apoio e, com usuários, preparar o ambiente, fazer um teste-piloto e recrutar participantes. Trecho na Figura 11.
 
@@ -229,7 +229,7 @@ Fonte: elaborado pelos autores (2026), com Barbosa e Silva (2010).
 
 #### N11 – Abertura da sessão e termo de consentimento
 
-**Autor do item:** João Vitor Tavares de Sá Lima (autoria pendente de confirmação)
+**Autor do item:** João Vitor Tavares de Sá Lima
 
 **Fonte do item:** Barbosa e Silva (2010, cap. 9, seç. 9.7.3, p. 309). Antes da sessão de observação, o avaliador explica os objetivos do estudo, o procedimento e os cuidados éticos e entrega o termo de consentimento em duas vias, uma que fica com ele e outra com o participante. Trecho na Figura 12.
 

@@ -20,9 +20,9 @@ Fonte: elaborado pelos autores (2026).
 | Data | Versão | Descrição | Autor(es) | Revisor(es) |
 | --- | --- | --- | --- | --- |
 | 23/11/2026 | 0.1 | Criação da página com as fichas de inspeção da Lista de Inspeção G02 (47 fichas e 831 julgamentos) | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
-| 29/11/2026 | 0.2 | Inclusão de legenda numerada em cada ficha (Tabelas 5 a 51), de chamada no texto da Seção 3 e de fonte completa nas fichas | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
-| 30/11/2026 | 0.3 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
-| 30/11/2026 | 0.4 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 29/11/2026 | 0.2 | Inclusão de legenda numerada em cada ficha (Tabelas 5 a 51), de chamada no texto da Seção 3 e de fonte completa nas fichas | Henrique Schneider Fernandes da Rosa | João Vitor |
+| 30/11/2026 | 0.3 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | João Vitor |
+| 30/11/2026 | 0.4 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | João Vitor |
 
 Fonte: elaborado pelos autores (2026).
 

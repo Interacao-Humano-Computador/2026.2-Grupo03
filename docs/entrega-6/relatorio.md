@@ -23,7 +23,7 @@ Fonte: elaborado pelos autores (2026), a partir das tabelas de contribuição de
 | 15/11/2026 | 1.1 | Inclusão do link para a versão em PDF da página | Henrique Schneider, com apoio do Claude (IA generativa) | João Vitor |
 | 22/11/2026 | 1.2 | Atualização da situação de Alexandre Vilar (sessão de 03/11/2026) e de João Vitor (teste-piloto publicado), inclusão da situação do planejamento de Gabriel Robson e correção de frase incompleta | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
 | 22/11/2026 | 1.3 | Troca do revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões; sinalização dos ex-integrantes na tabela de contribuição | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
-| 30/11/2026 | 1.4 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.4 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | João Vitor |
 
 Fonte: elaborado pelos autores (2026).
 

@@ -20,7 +20,7 @@ Fonte: elaborado pelos autores (2026), com base nas páginas de verificação e 
 
 | Data | Versão | Descrição | Autor(es) | Revisor(es) |
 | --- | --- | --- | --- | --- |
-| 30/11/2026 | 1.0 | Criação da página que reúne a inspeção do próprio grupo na Entrega 2, a partir dos registros já publicados | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.0 | Criação da página que reúne a inspeção do próprio grupo na Entrega 2, a partir dos registros já publicados | Henrique Schneider Fernandes da Rosa | João Vitor |
 
 Fonte: elaborado pelos autores (2026).
 

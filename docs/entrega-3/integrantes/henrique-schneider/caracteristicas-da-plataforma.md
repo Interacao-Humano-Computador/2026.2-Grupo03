@@ -19,10 +19,10 @@ Fonte: elaborado pelos autores (2026).
 
 | Data | Versão | Descrição | Autor(es) | Revisor(es) |
 | --- | --- | --- | --- | --- |
-| 29/11/2026 | 1.0 | Criação do artefato, com os canais da plataforma, as capacidades e restrições observadas no Portal de Serviços e nas páginas oficiais e as consequências para o projeto | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
-| 30/11/2026 | 1.1 | Mudança do artefato para a pasta de Henrique Schneider na Entrega 3, como artefato individual; os links passaram a apontar para os artefatos individuais | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
-| 30/11/2026 | 1.2 | Fotos das fontes passadas para o formato recolhível (botão que abre a imagem), padrão das abas | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
-| 30/11/2026 | 1.3 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 29/11/2026 | 1.0 | Criação do artefato, com os canais da plataforma, as capacidades e restrições observadas no Portal de Serviços e nas páginas oficiais e as consequências para o projeto | Henrique Schneider Fernandes da Rosa | João Vitor |
+| 30/11/2026 | 1.1 | Mudança do artefato para a pasta de Henrique Schneider na Entrega 3, como artefato individual; os links passaram a apontar para os artefatos individuais | Henrique Schneider Fernandes da Rosa | João Vitor |
+| 30/11/2026 | 1.2 | Fotos das fontes passadas para o formato recolhível (botão que abre a imagem), padrão das abas | Henrique Schneider Fernandes da Rosa | João Vitor |
+| 30/11/2026 | 1.3 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | João Vitor |
 
 Fonte: elaborado pelos autores (2026).
 

@@ -25,7 +25,7 @@ Fonte: elaborado pelos autores (2026), com base no relatório de inspeção (Gru
 | 10/11/2026 | 1.3 | Substituição do revisor genérico ou vazio por Gabriel Robson no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
 | 22/11/2026 | 1.4 | Troca do revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar e João Vitor no histórico de versões; sinalização dos ex-integrantes na tabela de contribuição | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
 
-| 30/11/2026 | 1.5 | Retirada de “+1” e “-1” do título, para a aba Inspeção da entrega usar só o número do grupo | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.5 | Retirada de “+1” e “-1” do título, para a aba Inspeção da entrega usar só o número do grupo | Henrique Schneider Fernandes da Rosa | João Vitor |
 Fonte: elaborado pelos autores (2026).
 
 ## 1. Introdução

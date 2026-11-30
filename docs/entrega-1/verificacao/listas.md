@@ -11,7 +11,7 @@
 | Eduardo Ribeiro Gomes da Silva (ex-integrante) | Inspeção do Grupo 05 seguindo a lista da Entrega 1; organização e formatação do relatório | [Inspeção do Grupo 05](inspecao-grupo-05.md) | Gravação de 07/09/2026 ([Apresentações e gravações](../../apresentacoes.md)) |
 | Gabriel Robson Nunes Neiva da Silva (ex-integrante) | Não se aplica (integrante a partir da Entrega 2) | — | — |
 | Henrique Schneider Fernandes da Rosa | Autoavaliação da Entrega 1 com a lista do Plano de Ensino; autoria dos itens N1 a N3 (30/11/2026) | [Autoavaliação](../../listas-verificacao/autoavaliacao.md), Tabela 3; [Itens N1 a N3](#5-itens-do-grupo-com-autor-e-fonte) | — |
-| João Vitor Tavares de Sá Lima | Listas de verificação individuais do framework DECIDE (13 itens) e de métodos de avaliação (15 itens); inspeção do Grupo 05; formatação e verificação de corretude do relatório; itens N7 a N9 propostos em 30/11/2026, com autoria pendente de confirmação | [Lista – DECIDE](../integrantes/joao-vitor/lista-decide.md); [Lista – Métodos de avaliação](../integrantes/joao-vitor/lista-metodos-avaliacao.md); [Inspeção do Grupo 05](inspecao-grupo-05.md); [Itens N7 a N9](#5-itens-do-grupo-com-autor-e-fonte) | Gravação de 07/09/2026 ([Apresentações e gravações](../../apresentacoes.md)) |
+| João Vitor Tavares de Sá Lima | Listas de verificação individuais do framework DECIDE (13 itens) e de métodos de avaliação (15 itens); inspeção do Grupo 05; formatação e verificação de corretude do relatório; itens N7 a N9 propostos em 30/11/2026, com autoria confirmada por João Vitor em 30/11/2026 | [Lista – DECIDE](../integrantes/joao-vitor/lista-decide.md); [Lista – Métodos de avaliação](../integrantes/joao-vitor/lista-metodos-avaliacao.md); [Inspeção do Grupo 05](inspecao-grupo-05.md); [Itens N7 a N9](#5-itens-do-grupo-com-autor-e-fonte) | Gravação de 07/09/2026 ([Apresentações e gravações](../../apresentacoes.md)) |
 
 Fonte: elaborado pelos autores (2026), com base nas páginas de inspeção, de autoavaliação e das listas individuais.
 
@@ -27,7 +27,7 @@ Fonte: elaborado pelos autores (2026), com base nas páginas de inspeção, de a
 | 10/11/2026 | 1.3 | Substituição do revisor genérico ou vazio por Gabriel Robson no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
 | 22/11/2026 | 1.4 | Troca do revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões; sinalização dos ex-integrantes na tabela de contribuição | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
 
-| 30/11/2026 | 1.5 | Inclusão dos itens N1 a N9, com autor, fonte e foto do trecho (seção 5), para cumprir as três regras das listas de verificação | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.5 | Inclusão dos itens N1 a N9, com autor, fonte e foto do trecho (seção 5), para cumprir as três regras das listas de verificação | Henrique Schneider Fernandes da Rosa | João Vitor |
 Fonte: elaborado pelos autores (2026).
 
 ## 1. Introdução
@@ -132,7 +132,7 @@ Em 30/11/2026, o grupo definiu três regras para toda lista de verificação: (1
 O Quadro 7 traz 9 itens novos, 3 por integrante, sobre os artefatos da Entrega 1: processo de design, sites avaliados e escolhido, equipe e cronograma. Eles foram elaborados depois das inspeções de 07/09/2026 e **ainda não foram aplicados** ao site de nenhum grupo; as respostas, quando houver, ficam nas páginas de aplicação. As Figuras 1 a 9 reproduzem o trecho que fundamenta cada item.
 
 !!! warning "Ação dos integrantes"
-    **[AÇÃO DO INTEGRANTE: Alexandre Vilar e João Vitor Tavares de Sá Lima devem ler os itens que levam a marca “(autoria pendente de confirmação)”, confirmar a autoria ou trocá-los por itens próprios e retirar a marca. Até lá, esses itens são propostas e não contam como trabalho feito por eles.]**
+    **[AÇÃO DO INTEGRANTE: Alexandre Vilar deve ler os itens que levam a marca “(autoria pendente de confirmação)”, confirmar a autoria ou trocá-los por itens próprios e retirar a marca. Até lá, esses itens são propostas e não contam como trabalho feito por ele.]**
 
 **Quadro 7 – Itens elaborados pelo Grupo 03 na Entrega 1 em 30/11/2026**
 
@@ -144,9 +144,9 @@ O Quadro 7 traz 9 itens novos, 3 por integrante, sobre os artefatos da Entrega 1
 | N4 | A motivação para a escolha do site informa quem são os usuários do portal e quais objetivos ele os ajuda a alcançar, como pede o princípio de foco no usuário? | Barbosa e Silva (2010, cap. 4, seç. 4.3, p. 100); foto na Figura 4 | Alexandre Vilar Valadares Fonsêca (autoria pendente de confirmação) |
 | N5 | A comparação dos sites avaliados usa critérios de qualidade de uso (usabilidade, experiência do usuário, acessibilidade e comunicabilidade) e indica o que cada critério significa para o projeto? | Barbosa e Silva (2010, cap. 2, seç. 2.2, p. 28); foto na Figura 5 | Alexandre Vilar Valadares Fonsêca (autoria pendente de confirmação) |
 | N6 | A avaliação dos sites selecionados vai além das funcionalidades e compara aspectos da experiência do usuário (estilo e características da interface, estrutura das tarefas, terminologia, satisfação e qualidade de uso) em uma tabela comparativa? | Barbosa e Silva (2010, cap. 5, seç. 5.3, p. 138); foto na Figura 6 | Alexandre Vilar Valadares Fonsêca (autoria pendente de confirmação) |
-| N7 | O site do projeto, ou a avaliação do site escolhido, trata da acessibilidade (por exemplo, com alternância de contraste de cores) para que a interface não imponha barreiras a pessoas com limitações? | Barbosa e Silva (2010, cap. 2, seç. 2.2.2, pp. 32–33); foto na Figura 7 | João Vitor Tavares de Sá Lima (autoria pendente de confirmação) |
-| N8 | A página da equipe apresenta o papel e a formação de cada integrante, de modo que se possa conferir se o grupo reúne as competências que o processo de design exige (equipe multidisciplinar e um responsável pela qualidade de uso)? | Barbosa e Silva (2010, cap. 4, seç. 4.4, p. 124); foto na Figura 8 | João Vitor Tavares de Sá Lima (autoria pendente de confirmação) |
-| N9 | O cronograma planejado reserva tempo para repetir atividades depois de cada avaliação (ciclos de reprojeto), em vez de prever uma única passagem por cada etapa? | Barbosa e Silva (2010, cap. 4, seç. 4.3.2, p. 109); foto na Figura 9 | João Vitor Tavares de Sá Lima (autoria pendente de confirmação) |
+| N7 | O site do projeto, ou a avaliação do site escolhido, trata da acessibilidade (por exemplo, com alternância de contraste de cores) para que a interface não imponha barreiras a pessoas com limitações? | Barbosa e Silva (2010, cap. 2, seç. 2.2.2, pp. 32–33); foto na Figura 7 | João Vitor Tavares de Sá Lima |
+| N8 | A página da equipe apresenta o papel e a formação de cada integrante, de modo que se possa conferir se o grupo reúne as competências que o processo de design exige (equipe multidisciplinar e um responsável pela qualidade de uso)? | Barbosa e Silva (2010, cap. 4, seç. 4.4, p. 124); foto na Figura 8 | João Vitor Tavares de Sá Lima |
+| N9 | O cronograma planejado reserva tempo para repetir atividades depois de cada avaliação (ciclos de reprojeto), em vez de prever uma única passagem por cada etapa? | Barbosa e Silva (2010, cap. 4, seç. 4.3.2, p. 109); foto na Figura 9 | João Vitor Tavares de Sá Lima |
 
 Fonte: elaborado pelos autores (2026), com Barbosa e Silva (2010).
 
@@ -228,7 +228,7 @@ Cada item traz o autor, a fonte com capítulo, seção e página, um resumo do t
 
 #### N7 – Acessibilidade e contraste de cores
 
-**Autor do item:** João Vitor Tavares de Sá Lima (autoria pendente de confirmação)
+**Autor do item:** João Vitor Tavares de Sá Lima
 
 **Fonte do item:** Barbosa e Silva (2010, cap. 2, seç. 2.2.2, pp. 32–33). O critério de acessibilidade trata da capacidade de o usuário acessar o sistema sem que a interface imponha obstáculos, no hardware ou no software. Trecho na Figura 7.
 
@@ -242,7 +242,7 @@ Cada item traz o autor, a fonte com capítulo, seção e página, um resumo do t
 
 #### N8 – Equipe multidisciplinar
 
-**Autor do item:** João Vitor Tavares de Sá Lima (autoria pendente de confirmação)
+**Autor do item:** João Vitor Tavares de Sá Lima
 
 **Fonte do item:** Barbosa e Silva (2010, cap. 4, seç. 4.4, p. 124). Entre os 12 princípios-chave de Gulliksen e colegas está a atitude profissional (equipe multidisciplinar) e o defensor da qualidade de uso, um profissional de IHC presente em todo o processo. Trecho na Figura 8.
 
@@ -254,7 +254,7 @@ Cada item traz o autor, a fonte com capítulo, seção e página, um resumo do t
 
 #### N9 – Ciclos de reprojeto no cronograma
 
-**Autor do item:** João Vitor Tavares de Sá Lima (autoria pendente de confirmação)
+**Autor do item:** João Vitor Tavares de Sá Lima
 
 **Fonte do item:** Barbosa e Silva (2010, cap. 4, seç. 4.3.2, p. 109). A cada iteração de design e avaliação, alguns problemas são corrigidos, e o processo se repete até que as metas de usabilidade sejam alcançadas. Trecho na Figura 9.
 

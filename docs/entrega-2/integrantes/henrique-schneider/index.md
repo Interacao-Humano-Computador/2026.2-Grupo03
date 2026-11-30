@@ -22,10 +22,10 @@ Fonte: elaborado pelos autores (2026).
 | 17/10/2026 | 1.0 | Criação da pasta do integrante na Entrega 2, com os trabalhos individuais e a participação nos artefatos do grupo | Henrique Schneider | João Vitor |
 | 10/11/2026 | 1.1 | Substituição do revisor genérico ou vazio por Gabriel Robson no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
 | 22/11/2026 | 1.2 | Troca do revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões; sinalização dos ex-integrantes na tabela de contribuição | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
-| 30/11/2026 | 1.3 | Inclusão da Tabela 3 com os artefatos individuais da entrega: perfil de usuário, personas, cenários, aspectos éticos, HTA, CTT e GOMS | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
-| 30/11/2026 | 1.4 | Inclusão das listas e exercícios individuais na tabela de trabalhos | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
-| 30/11/2026 | 1.5 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
-| 30/11/2026 | 1.6 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | João Vitor (revisão pendente) |
+| 30/11/2026 | 1.3 | Inclusão da Tabela 3 com os artefatos individuais da entrega: perfil de usuário, personas, cenários, aspectos éticos, HTA, CTT e GOMS | Henrique Schneider Fernandes da Rosa | João Vitor |
+| 30/11/2026 | 1.4 | Inclusão das listas e exercícios individuais na tabela de trabalhos | Henrique Schneider Fernandes da Rosa | João Vitor |
+| 30/11/2026 | 1.5 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | João Vitor |
+| 30/11/2026 | 1.6 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | João Vitor |
 
 Fonte: elaborado pelos autores (2026).
 

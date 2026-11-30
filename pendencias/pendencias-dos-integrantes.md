@@ -254,7 +254,8 @@ Os itens C5, C7, E2-5 e C17 são de texto e podem ser corrigidos no site, com re
 
 ## 5. Outras pendências
 
-- [ ] **Alexandre Vilar e João Vitor:** revisar as páginas sorteadas em [revisão por integrante](revisao-por-integrante.md) e confirmar, para sair a marcação “(revisão pendente)”.
+- [ ] **Alexandre Vilar:** revisar as páginas sorteadas em [revisão por integrante](revisao-por-integrante.md) e confirmar, para sair a marcação “(revisão pendente)”.
+- [x] **João Vitor:** confirmou as revisões marcadas em seu nome em 30/11/2026. O registro das versões está em [revisão por integrante](revisao-por-integrante.md#joão-vitor).
 - [ ] **João Vitor:** confirmar que os dez recortes do [roteiro de entrevista](../docs/entrega-5/integrantes/joao-vitor/roteiro-entrevista.md) são de Barbosa et al. (2021). A seção, a tabela e a página vieram impressas em nove imagens; no primeiro recorte, a página foi deduzida pela posição da pergunta na tabela.
 - [ ] **Alexandre Vilar e João Vitor:** conferir a edição usada nos roteiros de entrevista: eles citam a Tabela 11.1 nas pp. 250–251, e o PDF do capítulo 11 guardado em `Refatoração/` a numera nas pp. 266–267.
 - [ ] **Cada integrante:** conferir a própria linha nas tabelas de contribuição que estão com “—”.

@@ -10,7 +10,7 @@
 | Eduardo Ribeiro Gomes da Silva (ex-integrante) | — | — | — |
 | Gabriel Robson Nunes Neiva da Silva (ex-integrante) | Listas de verificação individuais de personas, elenco de personas e HTA (Quadro 2) | [Lista – Personas](../integrantes/gabriel-robson/lista-personas.md) e demais listas do Quadro 2 | — |
 | Henrique Schneider Fernandes da Rosa | Autoavaliação da Entrega 2 com a lista do Plano de Ensino; autoria dos itens 22 a 24 (30/11/2026) | [Autoavaliação](../../listas-verificacao/autoavaliacao.md), Tabela 4; [Itens 22 a 24](#6-itens-do-grupo-com-autor-e-fonte) | [Reunião 01](https://youtu.be/jhhM3LJIpgA) |
-| João Vitor Tavares de Sá Lima | Listas de verificação individuais de perfil de usuário, personas, elenco de personas, HTA e CTT (Quadro 2); itens 28 a 30 propostos em 30/11/2026, com autoria pendente de confirmação | [Lista – Perfil de usuário](../integrantes/joao-vitor/lista-perfil-usuario.md) e demais listas do Quadro 2; [Itens 28 a 30](#6-itens-do-grupo-com-autor-e-fonte) | — |
+| João Vitor Tavares de Sá Lima | Listas de verificação individuais de perfil de usuário, personas, elenco de personas, HTA e CTT (Quadro 2); itens 28 a 30 propostos em 30/11/2026, com autoria confirmada por João Vitor em 30/11/2026 | [Lista – Perfil de usuário](../integrantes/joao-vitor/lista-perfil-usuario.md) e demais listas do Quadro 2; [Itens 28 a 30](#6-itens-do-grupo-com-autor-e-fonte) | — |
 
 Fonte: elaborado pelos autores (2026).
 
@@ -134,7 +134,7 @@ Fonte: elaborado pelos autores (2026).
 Em 30/11/2026, o grupo definiu três regras para toda lista de verificação: (1) cada integrante contribui com pelo menos 3 itens; (2) toda questão tem autor; e (3) toda questão tem fonte no formato do projeto, com obra, capítulo, seção e página e a foto do trecho em um bloco recolhível. Os itens 13 a 21 do Quadro 3 foram elaborados para a inspeção do Grupo 02, mas o relatório entregue não registra quem escreveu cada um, e por isso eles não contam para a regra 1. Os itens 22 a 30, do Quadro 5, foram elaborados em 30/11/2026, 3 por integrante, sobre os artefatos da Entrega 2, e **ainda não foram aplicados** ao site de nenhum grupo.
 
 !!! warning "Ação dos integrantes"
-    **[AÇÃO DO INTEGRANTE: Alexandre Vilar e João Vitor Tavares de Sá Lima devem ler os itens que levam a marca “(autoria pendente de confirmação)”, confirmar a autoria ou trocá-los por itens próprios e retirar a marca. Até lá, esses itens são propostas e não contam como trabalho feito por eles.]**
+    **[AÇÃO DO INTEGRANTE: Alexandre Vilar deve ler os itens que levam a marca “(autoria pendente de confirmação)”, confirmar a autoria ou trocá-los por itens próprios e retirar a marca. Até lá, esses itens são propostas e não contam como trabalho feito por ele.]**
 
 !!! warning "Autor e fonte dos itens 13 a 21"
     **[AÇÃO DO INTEGRANTE: indicar quem elaborou cada um dos itens 13 a 21 (o relatório de inspeção entregue não registra o autor) e a fonte do item 16, para a coluna Autor do item do Quadro 3 deixar de trazer o marcador.]**
@@ -195,9 +195,9 @@ O Quadro 5 reúne os 9 itens novos, com a fonte, o autor e a foto de cada um (Fi
 | 25 | O questionário começa por informações demográficas básicas e de experiência, traz perguntas gerais antes das específicas e inclui respostas neutras (como “não sei”) nas perguntas fechadas? | Barbosa e Silva (2010, cap. 5, seç. 5.5.2, p. 151); foto na Figura 10 | Alexandre Vilar Valadares Fonsêca (autoria pendente de confirmação) |
 | 26 | Em cada HTA, o plano indica a ordem em que os subobjetivos são alcançados (sequência fixa, seleção ou paralelo) e cada subobjetivo do nível mais baixo termina em uma operação? | Barbosa e Silva (2010, cap. 6, seç. 6.4.1, p. 193); foto na Figura 11 | Alexandre Vilar Valadares Fonsêca (autoria pendente de confirmação) |
 | 27 | A modelagem em CTT identifica o tipo de cada tarefa (do usuário, do sistema, interativa ou abstrata) e lê a hierarquia como “para considerar T1 realizada, T2 e T3 devem ter sido realizadas”? | Barbosa e Silva (2010, cap. 6, seç. 6.4.3, p. 203); foto na Figura 12 | Alexandre Vilar Valadares Fonsêca (autoria pendente de confirmação) |
-| 28 | O perfil de usuário distingue usuários primários, usuários secundários e outras partes interessadas (stakeholders) afetadas pelo uso do portal? | Barbosa e Silva (2010, cap. 5, seç. 5.3, p. 136); foto na Figura 13 | João Vitor Tavares de Sá Lima (autoria pendente de confirmação) |
-| 29 | O elenco de personas indica ao menos uma persona primária, o foco principal do design, e explica por que as necessidades dela não podem ser atendidas por uma interface projetada para outra persona? | Barbosa e Silva (2010, cap. 6, seç. 6.2, pp. 179–180); foto na Figura 14 | João Vitor Tavares de Sá Lima (autoria pendente de confirmação) |
-| 30 | A escolha das técnicas de coleta de dados (entrevistas, questionários, grupos de foco etc.) é justificada pelo objetivo, pelas vantagens e pelo esforço de cada uma, como no quadro comparativo de técnicas? | Barbosa e Silva (2010, cap. 5, seç. 5.5, p. 144, Tabela 5.1); foto na Figura 15 | João Vitor Tavares de Sá Lima (autoria pendente de confirmação) |
+| 28 | O perfil de usuário distingue usuários primários, usuários secundários e outras partes interessadas (stakeholders) afetadas pelo uso do portal? | Barbosa e Silva (2010, cap. 5, seç. 5.3, p. 136); foto na Figura 13 | João Vitor Tavares de Sá Lima |
+| 29 | O elenco de personas indica ao menos uma persona primária, o foco principal do design, e explica por que as necessidades dela não podem ser atendidas por uma interface projetada para outra persona? | Barbosa e Silva (2010, cap. 6, seç. 6.2, pp. 179–180); foto na Figura 14 | João Vitor Tavares de Sá Lima |
+| 30 | A escolha das técnicas de coleta de dados (entrevistas, questionários, grupos de foco etc.) é justificada pelo objetivo, pelas vantagens e pelo esforço de cada uma, como no quadro comparativo de técnicas? | Barbosa e Silva (2010, cap. 5, seç. 5.5, p. 144, Tabela 5.1); foto na Figura 15 | João Vitor Tavares de Sá Lima |
 
 Fonte: elaborado pelos autores (2026), com Barbosa e Silva (2010).
 
@@ -279,7 +279,7 @@ Fonte: elaborado pelos autores (2026), com Barbosa e Silva (2010).
 
 #### 28 – Usuários e partes interessadas
 
-**Autor do item:** João Vitor Tavares de Sá Lima (autoria pendente de confirmação)
+**Autor do item:** João Vitor Tavares de Sá Lima
 
 **Fonte do item:** Barbosa e Silva (2010, cap. 5, seç. 5.3, p. 136). O termo usuário diz respeito aos usuários finais, primários ou secundários, e pode ser importante traçar também o perfil de outras partes interessadas, que não usam o produto diretamente mas são afetadas por ele. Trecho na Figura 13.
 
@@ -291,7 +291,7 @@ Fonte: elaborado pelos autores (2026), com Barbosa e Silva (2010).
 
 #### 29 – Persona primária
 
-**Autor do item:** João Vitor Tavares de Sá Lima (autoria pendente de confirmação)
+**Autor do item:** João Vitor Tavares de Sá Lima
 
 **Fonte do item:** Barbosa e Silva (2010, cap. 6, seç. 6.2, pp. 179–180). Cada elenco de personas tem ao menos uma persona primária, o indivíduo que é o foco principal do design e que não pode ser satisfeito por uma interface projetada para outra persona. Trecho na Figura 14.
 
@@ -305,7 +305,7 @@ Fonte: elaborado pelos autores (2026), com Barbosa e Silva (2010).
 
 #### 30 – Escolha das técnicas de coleta de dados
 
-**Autor do item:** João Vitor Tavares de Sá Lima (autoria pendente de confirmação)
+**Autor do item:** João Vitor Tavares de Sá Lima
 
 **Fonte do item:** Barbosa e Silva (2010, cap. 5, seç. 5.5, p. 144, Tabela 5.1). A Tabela 5.1 compara as técnicas de levantamento de requisitos pelo objetivo, pelas vantagens e pelo esforço de cada uma. Trecho na Figura 15.
 
