@@ -22,6 +22,7 @@ Fonte: materiais elaborados pelo responsável (2026).
 | 30/11/2026 | 1.3 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
 | 30/11/2026 | 1.4 | Inclusão do vínculo com a especificação individual da alta fidelidade e atualização da situação do protótipo de papel | João Vitor Tavares de Sá Lima | [VERIFICAR: revisor] |
 | 30/11/2026 | 1.5 | Inclusão do vídeo de apresentação individual | João Vitor Tavares de Sá Lima | [VERIFICAR: revisor] |
+| 30/11/2026 | 1.6 | Inclusão da lista de verificação da Entrega 6 no índice individual | João Vitor Tavares de Sá Lima | [VERIFICAR: revisor] |
 
 Fonte: registro desta versão (2026).
 
@@ -43,6 +44,7 @@ A Tabela 3 lista os materiais individuais desta entrega, com os links.
 | Especificação da alta fidelidade | Escopo, guia de estilo, fluxo, telas, estados de teste e checklist do protótipo de biometria | [Abrir especificação](especificacao-alta-fidelidade.md) |
 | Planejamento da alta fidelidade | Escopo, tarefas, dados a observar e cronograma da avaliação futura | [Abrir planejamento](planejamento-alta-fidelidade.md) |
 | Vídeo da avaliação | Piloto publicado e espaço para o registro da sessão definitiva | [Abrir vídeos](video-avaliacao.md) |
+| Lista de verificação individual | Critérios de desenvolvimento e conteúdo, com evidências e pendências | [Abrir lista](verificacao.md) |
 | Vídeo de apresentação | Apresentação dos materiais individuais da Entrega 6 | [Ver apresentação no YouTube](https://youtu.be/8QlxHni0lzY) |
 
 Fonte: materiais elaborados pelo responsável (2026).
@@ -70,3 +72,5 @@ Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para inclui
 Em 30/11/2026, João Vitor utilizou o ChatGPT (OpenAI) para vincular a especificação e atualizar a descrição das evidências disponíveis.
 
 Em 30/11/2026, João Vitor usou o ChatGPT (OpenAI) para publicar o link da apresentação individual.
+
+Em 30/11/2026, João Vitor usou o ChatGPT (OpenAI) para vincular a lista individual de verificação e suas evidências.

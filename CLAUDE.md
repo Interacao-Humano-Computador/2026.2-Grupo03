@@ -78,6 +78,7 @@ Instruções para qualquer IA que trabalhe neste repositório. A base continua s
 | 30/11/2026 | João Vitor confirmou as revisões atribuídas ao seu nome (310 marcações em 135 páginas) e os 17 itens propostos para ele nas listas de verificação. As marcas foram retiradas dos registros de João Vitor, e a lista de revisões, o Quadro 5 e a matriz da auditoria automática da Entrega 8 foram atualizados. A página individual de Artefatos Inspecionados mantém o gráfico histórico de Fagan e apresenta uma figura adicional baseada na aba Completude (31 feitos, 8 parciais, 17 faltantes). |
 | 30/11/2026 | João Vitor adicionou a conferência gravada da Entrega 2 do Grupo 02, preservando o relatório de outubro, e registrou a inspeção gravada da Entrega 6 do Grupo 08. As duas transcrições são baseadas nos DOCX enviados e têm links por fala. As apresentações individuais das Entregas 6 e 7 entraram no índice de vídeos, nas páginas de João Vitor e no acompanhamento da planilha. |
 | 30/11/2026 | A pedido de João Vitor: HTA e CTT de consulta de CFCs com diagramas e fundamentação, guia de estilo de biometria em seis partes, e verificações documentais individuais das Entregas 6 e 8. Os modelos se apoiam na página oficial de credenciados e deixam os controles internos do Portal de Serviços a confirmar. As listas registram as lacunas de evidência e a revisão humana pendente. |
+| 30/11/2026 | João Vitor autorizou publicar os cinco documentos na main. O acompanhamento registra quatro artefatos como feitos e a verificação individual da Entrega 8 como parcial até a revisão humana. A Figura 2 e a Tabela 5 da Entrega 8 passam a refletir 37 feitos, 9 parciais, 10 faltantes e 9 que exigem ação direta. |
 
 ## Histórico de versões
 
@@ -99,3 +100,4 @@ Instruções para qualquer IA que trabalhe neste repositório. A base continua s
 | 30/11/2026 | 1.13 | Registro da confirmação das revisões e autorias de João Vitor e da atualização da prévia da Entrega 8 | João Vitor Tavares de Sá Lima | [VERIFICAR: revisor] |
 | 30/11/2026 | 1.14 | Registro das inspeções das Entregas 2 e 6 e dos vídeos individuais das Entregas 6 e 7 | João Vitor Tavares de Sá Lima | [VERIFICAR: revisor] |
 | 30/11/2026 | 1.15 | Documentação dos modelos de CFCs e do guia de biometria e conferência individual das Entregas 6 e 8 | João Vitor Tavares de Sá Lima | [VERIFICAR: revisor] |
+| 30/11/2026 | 1.16 | Registro da publicação e da sincronização do mapa de completude de João Vitor | João Vitor Tavares de Sá Lima | [VERIFICAR: revisor] |

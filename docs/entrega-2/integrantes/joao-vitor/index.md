@@ -23,6 +23,7 @@ Fonte: elaborado pelos autores (2026).
 | 10/11/2026 | 1.1 | Substituição do revisor genérico ou vazio por Gabriel Robson no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
 | 22/11/2026 | 1.2 | Troca do revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar no histórico de versões; sinalização dos ex-integrantes na tabela de contribuição | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
 | 30/11/2026 | 1.3 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | João Vitor |
+| 30/11/2026 | 1.4 | Inclusão dos links da HTA e da CTT da consulta de CFCs | João Vitor Tavares de Sá Lima | [VERIFICAR: revisor] |
 
 Fonte: elaborado pelos autores (2026).
 
@@ -43,6 +44,8 @@ A Tabela 3 lista os trabalhos individuais de João Vitor nesta entrega. Cada pá
 | Lista de Verificação – Elenco de Personas | Lista de verificação (Moodle) | 21/09/2026 | [Abrir](lista-elenco-personas.md) |
 | Lista de Verificação – Análise Hierárquica de Tarefas (HTA) | Lista de verificação (Moodle) | 21/09/2026 | [Abrir](lista-hta.md) |
 | Lista de Verificação – Árvores de Tarefas Concorrentes (CTT) | Lista de verificação (Moodle) | 21/09/2026 | [Abrir](lista-ctt.md) |
+| HTA da consulta de CFCs | Análise de tarefas com diagrama e tabela | 30/11/2026 | [Abrir](hta.md) |
+| CTT da consulta de CFCs | Árvore de tarefas com papéis e operadores | 30/11/2026 | [Abrir](ctt.md) |
 
 Fonte: elaborado pelos autores (2026).
 
@@ -74,3 +77,5 @@ Em 10/11/2026 e 15/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic)
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para trocar o revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar no histórico de versões e sinalizar os ex-integrantes na tabela de contribuição; os revisores foram indicados por Henrique Schneider. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
 
 Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, João Vitor usou o ChatGPT (OpenAI) para vincular os modelos individuais da consulta de CFCs.

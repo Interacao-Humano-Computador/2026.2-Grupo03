@@ -24,6 +24,7 @@ Fonte: elaborado pelo autor (2026).
 | 30/11/2026 | 1.2 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
 | 30/11/2026 | 1.3 | Inclusão do resumo de completude e da figura com dados do Sheets | João Vitor Tavares de Sá Lima | [VERIFICAR: revisor] |
 | 30/11/2026 | 1.4 | Atualização da Figura 2 e da Tabela 5 com os vídeos das Entregas 6 e 7 | João Vitor Tavares de Sá Lima | [VERIFICAR: revisor] |
+| 30/11/2026 | 1.5 | Atualização da Figura 2, da Tabela 5 e dos links com os cinco documentos individuais | João Vitor Tavares de Sá Lima | [VERIFICAR: revisor] |
 
 Fonte: elaborado pelo autor (2026).
 
@@ -95,7 +96,7 @@ A Figura 2 e a Tabela 5 resumem os **56 artefatos individuais** de João Vitor n
 
 **Figura 2 – Situação dos artefatos individuais de João Vitor**
 
-![Em 30 de novembro de 2026, 33 artefatos estavam feitos, 8 parciais e 15 faltavam, de um total de 56](arquivos/completude.svg)
+![Em 30 de novembro de 2026, 37 artefatos estavam feitos, 9 parciais e 10 faltavam, de um total de 56](arquivos/completude.svg)
 
 Fonte: Planilha de Contribuições do Grupo 03 (2026), [aba Completude, resumo do mapa](https://docs.google.com/spreadsheets/d/1PPor7f4ewErbJuzRBGBQTuVKfk42pA3PUvflS4BXDm4/edit#gid=900000003&range=K2:O5).
 
@@ -103,15 +104,17 @@ Fonte: Planilha de Contribuições do Grupo 03 (2026), [aba Completude, resumo d
 
 | Situação | Artefatos |
 | --- | ---: |
-| Feito | 33 |
-| Parcial | 8 |
-| Falta | 15 |
+| Feito | 37 |
+| Parcial | 9 |
+| Falta | 10 |
 | **Total** | **56** |
 | Entre os parciais e faltantes, exigem ação direta | 9 |
 
 Fonte: Planilha de Contribuições do Grupo 03 (2026), aba Completude, resumo do mapa.
 
 A especificação v2.0 de biometria passou a constar na matriz com link publicado (E106). As participações nas inspeções do próprio grupo nas Entregas 5 e 6 também foram vinculadas na Matriz (E81 e E102). Os vídeos de apresentação das [Entregas 6](https://youtu.be/8QlxHni0lzY) e [7](https://youtu.be/jrl9VZoDqqY) passaram a constar como feitos. Os artefatos coletivos com contribuição documentada, como a persona e o cenário de Carlos, seguem como parciais na aba Completude até a publicação individual.
+
+Foram publicados a [HTA](../../../entrega-2/integrantes/joao-vitor/hta.md) e a [CTT da consulta de CFCs](../../../entrega-2/integrantes/joao-vitor/ctt.md), o [guia de estilo da biometria](../../../entrega-3/integrantes/joao-vitor/guia-de-estilo.md) e a [lista individual da Entrega 6](../../../entrega-6/integrantes/joao-vitor/verificacao.md). A [verificação individual da Entrega 8](verificacao-individual.md) foi publicada com a conferência documental. A revisão humana dessa verificação segue pendente.
 
 - [Especificação v2.0 da biometria](../../../entrega-6/integrantes/joao-vitor/especificacao-alta-fidelidade.md)
 - [Inspeção da Entrega 5](../../../entrega-5/verificacao/inspecao-grupo-03.md) e [inspeção da Entrega 6](../../../entrega-6/verificacao/inspecao-grupo-03.md)
@@ -131,3 +134,5 @@ Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para inclui
 Em 30/11/2026, João Vitor utilizou o ChatGPT (OpenAI) para conferir os valores na planilha e montar a Figura 2 e a Tabela 5. A Figura 1 preserva os dados da inspeção histórica.
 
 Em 30/11/2026, João Vitor usou o ChatGPT (OpenAI) para atualizar o resumo e o gráfico individual da aba Completude.
+
+Em 30/11/2026, João Vitor usou o ChatGPT (OpenAI) para sincronizar o gráfico e a tabela individual com a aba Completude e vincular os artefatos publicados.
