@@ -9,7 +9,7 @@
 | Alexandre Vilar Valadares Fonsêca | Não se aplica (atividade individual) | — | — |
 | Gabriel Robson Nunes Neiva da Silva (ex-integrante) | Não se aplica (atividade individual) | — | — |
 | Henrique Schneider Fernandes da Rosa | Organização do índice do site | [Índice](indice.md) | — |
-| João Vitor Tavares de Sá Lima | Não se aplica (atividade individual) | — | — |
+| João Vitor Tavares de Sá Lima | Inclusão da Entrega Final no sumário | [Entrega Final](entrega-final/relatorio.md) | — |
 
 Fonte: elaborado pelo autor (2026).
 
@@ -23,6 +23,7 @@ Fonte: elaborado pelo autor (2026).
 | 30/11/2026 | 1.1 | Inclusão do relatório e da verificação final da Entrega 8 no sumário e nos índices | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
 | 30/11/2026 | 1.2 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
 | 30/11/2026 | 1.3 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 1.4 | Inclusão da Entrega Final no sumário geral | João Vitor Tavares de Sá Lima | [VERIFICAR: revisor] |
 
 Fonte: elaborado pelo autor (2026).
 
@@ -104,6 +105,11 @@ Este índice funciona como o índice de um livro: o [sumário](#sumario) segue a
 - **9.7** Inspeção do Grupo 02: [Visão geral](entrega-8/inspecao-grupo-02.md) · [Itens gerais do projeto](entrega-8/inspecao-grupo-02/projeto.md) · [Entrega 1](entrega-8/inspecao-grupo-02/entrega-1.md) · [Entrega 2](entrega-8/inspecao-grupo-02/entrega-2.md) · [Entrega 3](entrega-8/inspecao-grupo-02/entrega-3.md) · [Entrega 4](entrega-8/inspecao-grupo-02/entrega-4.md) · [Entrega 5](entrega-8/inspecao-grupo-02/entrega-5.md) · [Entrega 6](entrega-8/inspecao-grupo-02/entrega-6.md) · [Entrega 7](entrega-8/inspecao-grupo-02/entrega-7.md) · [Entrega 8](entrega-8/inspecao-grupo-02/entrega-8.md)
 - **9.8** Inspeção de Fagan: [Material conceitual e planejamento](entrega-8/inspecao-fagan/index.md) · [Itens gerais do projeto](entrega-8/inspecao-fagan/projeto.md) · [Entrega 1](entrega-8/inspecao-fagan/entrega-1.md) · [Entrega 2](entrega-8/inspecao-fagan/entrega-2.md) · [Entrega 3](entrega-8/inspecao-fagan/entrega-3.md) · [Entrega 4](entrega-8/inspecao-fagan/entrega-4.md) · [Entrega 5](entrega-8/inspecao-fagan/entrega-5.md) · [Entrega 6](entrega-8/inspecao-fagan/entrega-6.md) · [Entrega 7](entrega-8/inspecao-fagan/entrega-7.md)
 - **9.9** [Material dos integrantes](#indice-por-integrante), separado por pessoa
+
+### Entrega Final
+
+- [Relatório da Entrega Final – 14 tópicos](entrega-final/relatorio.md)
+- [Lista de verificação do Projeto Final](listas-verificacao/projeto-final.md)
 
 ### 10. Trabalhos Avaliativos
 
@@ -279,3 +285,5 @@ Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para acresc
 Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para preencher os campos de revisor que estavam por verificar com o nome sorteado entre Alexandre Vilar e João Vitor, marcado como “revisão pendente”; nenhuma revisão foi registrada como feita. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
 
 Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, João Vitor utilizou o ChatGPT (OpenAI) para vincular a Entrega Final no sumário.

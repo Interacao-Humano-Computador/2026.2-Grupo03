@@ -494,6 +494,8 @@ nav:
         - Participação nas inspeções: entrega-8/integrantes/joao-vitor/participacao.md
         - Verificação individual: entrega-8/integrantes/joao-vitor/verificacao-individual.md
 
+  - Entrega Final: entrega-final/relatorio.md
+
   - Trabalhos Avaliativos:
     - Visão geral: trabalhos-avaliativos/index.md
     - Alexandre Vilar: trabalhos-avaliativos/alexandre-vilar.md
@@ -526,4 +528,4 @@ nav:
     - "Reunião 02 – 14/10/2026": atas/ata-reuniao-20261014-02.md
     - Modelo de ata: atas/modelo.md
 
-copyright: INTERAÇÃO HUMANO COMPUTADOR | Grupo 03
+copyright: 'INTERAÇÃO HUMANO COMPUTADOR | Grupo 03 · <a href="https://interacao-humano-computador.github.io/2026.2-Grupo03/entrega-final/relatorio/">Entrega Final</a>'

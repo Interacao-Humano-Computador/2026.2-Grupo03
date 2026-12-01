@@ -103,3 +103,4 @@ Instruções para qualquer IA que trabalhe neste repositório. A base continua s
 | 30/11/2026 | 1.15 | Documentação dos modelos de CFCs e do guia de biometria e conferência individual das Entregas 6 e 8 | João Vitor Tavares de Sá Lima | [VERIFICAR: revisor] |
 | 30/11/2026 | 1.16 | Registro da publicação e da sincronização do mapa de completude de João Vitor | João Vitor Tavares de Sá Lima | [VERIFICAR: revisor] |
 | 30/11/2026 | 1.17 | Registro do relatório da Entrega Final | João Vitor Tavares de Sá Lima | [VERIFICAR: revisor] |
+| 30/11/2026 | 1.18 | Registro dos acessos à Entrega Final no menu, no índice e no rodapé | João Vitor Tavares de Sá Lima | [VERIFICAR: revisor] |

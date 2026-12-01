@@ -71,14 +71,15 @@ A Tabela 3 leva a cada entrega, ao material de cada integrante, às listas de ve
 | 6 | [Relato do Protótipo de Papel e Planejamento da Alta Fidelidade](entrega-6/relatorio.md) | 03/11/2026 | [Alexandre](entrega-6/integrantes/alexandre-vilar/index.md) · [Henrique](entrega-6/integrantes/henrique-schneider/index.md) · [João](entrega-6/integrantes/joao-vitor/index.md) | [Listas](entrega-6/verificacao/lista-de-verificacao.md) | [Vídeos](videos-tempos.md#entrega-6) |
 | 7 | [Relato do Protótipo de Alta Fidelidade](entrega-7/relatorio.md) | 15/11/2026 | [Alexandre](entrega-7/integrantes/alexandre-vilar/index.md) · [Henrique](entrega-7/integrantes/henrique-schneider/index.md) · [João](entrega-7/integrantes/joao-vitor/index.md) | [Listas](entrega-7/verificacao/lista-de-verificacao.md) | [Vídeos](videos-tempos.md#entrega-7) |
 | 8 | [Verificação dos Artefatos](entrega-8/relatorio.md) | 22/11/2026 | [Alexandre](entrega-8/integrantes/alexandre-vilar/index.md) · [Henrique](entrega-8/integrantes/henrique-schneider/index.md) · [João](entrega-8/integrantes/joao-vitor/index.md) | [Listas](entrega-8/inspecao-fagan/index.md) | [Vídeos](videos-tempos.md#entrega-8) |
+| Final | [Projeto Final – síntese em 14 tópicos](entrega-final/relatorio.md) | 30/11/2026 | — | [Lista do Projeto Final](listas-verificacao/projeto-final.md) | [Gravações por etapa](entrega-final/relatorio.md#10-gravacoes-de-verificacoes-reunioes-e-apresentacoes) |
 
 Fonte: elaborado pelos autores (2026), com os prazos do Plano de Ensino (SALES, 2026, pp. 4–6).
 
-O projeto final, com prazo em 30/11/2026, tem a própria [lista de verificação](listas-verificacao/projeto-final.md).
+O [relatório da Entrega Final](entrega-final/relatorio.md) reúne a síntese do projeto e as evidências das oito entregas.
 
 ## Mapa do site
 
-Abaixo estão todas as abas do site, com as 283 páginas do menu. Os grupos de páginas abrem ao clicar.
+O mapa reúne as abas e os principais links do site. Os grupos de páginas abrem ao clicar.
 
 <div class="site-map">
 <section class="map-card">
@@ -180,6 +181,14 @@ Abaixo estão todas as abas do site, com as 283 páginas do menu. Os grupos de p
 <li><details><summary>Inspeção do Grupo 02 (10)</summary><ul><li><a href="entrega-8/inspecao-grupo-02/">Visão geral</a></li><li><a href="entrega-8/inspecao-grupo-02/projeto/">Itens gerais do projeto</a></li><li><a href="entrega-8/inspecao-grupo-02/entrega-1/">Entrega 1</a></li><li><a href="entrega-8/inspecao-grupo-02/entrega-2/">Entrega 2</a></li><li><a href="entrega-8/inspecao-grupo-02/entrega-3/">Entrega 3</a></li><li><a href="entrega-8/inspecao-grupo-02/entrega-4/">Entrega 4</a></li><li><a href="entrega-8/inspecao-grupo-02/entrega-5/">Entrega 5</a></li><li><a href="entrega-8/inspecao-grupo-02/entrega-6/">Entrega 6</a></li><li><a href="entrega-8/inspecao-grupo-02/entrega-7/">Entrega 7</a></li><li><a href="entrega-8/inspecao-grupo-02/entrega-8/">Entrega 8</a></li></ul></details></li>
 <li><details><summary>Inspeção de Fagan (9)</summary><ul><li><a href="entrega-8/inspecao-fagan/">Material conceitual e planejamento</a></li><li><a href="entrega-8/inspecao-fagan/projeto/">Itens gerais do projeto</a></li><li><a href="entrega-8/inspecao-fagan/entrega-1/">Entrega 1</a></li><li><a href="entrega-8/inspecao-fagan/entrega-2/">Entrega 2</a></li><li><a href="entrega-8/inspecao-fagan/entrega-3/">Entrega 3</a></li><li><a href="entrega-8/inspecao-fagan/entrega-4/">Entrega 4</a></li><li><a href="entrega-8/inspecao-fagan/entrega-5/">Entrega 5</a></li><li><a href="entrega-8/inspecao-fagan/entrega-6/">Entrega 6</a></li><li><a href="entrega-8/inspecao-fagan/entrega-7/">Entrega 7</a></li></ul></details></li>
 <li class="map-members">Material de: <a href="entrega-8/integrantes/alexandre-vilar/">Alexandre</a> <a href="entrega-8/integrantes/henrique-schneider/">Henrique</a> <a href="entrega-8/integrantes/joao-vitor/">João</a></li>
+</ul>
+</section>
+<section class="map-card">
+<h3>Entrega Final</h3>
+<p>Síntese do projeto em 14 tópicos</p>
+<ul>
+<li><a href="entrega-final/relatorio/">Relatório da Entrega Final</a></li>
+<li><a href="listas-verificacao/projeto-final/">Lista de verificação do Projeto Final</a></li>
 </ul>
 </section>
 <section class="map-card">
@@ -289,6 +298,7 @@ O ex-integrante Eduardo Ribeiro Gomes da Silva (Entregas 1 e 2) contribuiu para 
 | 29/11/2026 | 2.4 | Título “Introdução” na seção de abertura e fonte da Figura 1 no formato das demais páginas | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
 | 30/11/2026 | 2.5 | Nova página inicial, com acessos principais, tabela das entregas, mapa de todas as abas e equipe com os links de cada integrante | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
 | 30/11/2026 | 2.6 | Inclusão do relatório e da verificação final da Entrega 8 na tabela das entregas e no mapa do site | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 2.7 | Inclusão da Entrega Final na tabela das entregas e no mapa do site | João Vitor Tavares de Sá Lima | [VERIFICAR: revisor] |
 | 30/11/2026 | 2.7 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
 
 Fonte: elaborado pelos autores (2026).
@@ -316,3 +326,5 @@ Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para refaze
 Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para acrescentar à página inicial os links das páginas novas da Entrega 8. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
 
 Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para preencher os campos de revisor que estavam por verificar com o nome sorteado entre Alexandre Vilar e João Vitor, marcado como “revisão pendente”; nenhuma revisão foi registrada como feita. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, João Vitor utilizou o ChatGPT (OpenAI) para vincular a Entrega Final à navegação da página inicial.
