@@ -9,7 +9,7 @@
 | Alexandre Vilar Valadares Fonsêca | Inclusão do acesso à Entrega 5 | [E5](../entrega-5/relatorio.md) | — |
 | Gabriel Robson Nunes Neiva da Silva (ex-integrante) | Nenhuma até esta versão | — | — |
 | Henrique Schneider Fernandes da Rosa | Criação da página e dos relatórios das Entregas 1 a 4, 6 e 7; atualização para a organização por entrega | [E1](../entrega-1/relatorio.md) · [E2](../entrega-2/relatorio.md) · [E3](../entrega-3/relatorio.md) · [E4](../entrega-4/relatorio.md) | — |
-| João Vitor Tavares de Sá Lima | Nenhuma até esta versão | — | — |
+| João Vitor Tavares de Sá Lima | Inclusão do relatório do Projeto Final | [Entrega Final](../entrega-final/relatorio.md) | — |
 
 Fonte: elaborado pelos autores (2026).
 
@@ -29,6 +29,7 @@ Fonte: elaborado pelos autores (2026).
 | 29/11/2026 | 1.7 | Correção da tabela do histórico, que estava partida por uma linha em branco | Henrique Schneider Fernandes da Rosa | João Vitor |
 | 30/11/2026 | 1.8 | Link do relatório da Entrega 8 publicado no site | Henrique Schneider Fernandes da Rosa | João Vitor |
 | 30/11/2026 | 1.9 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | João Vitor |
+| 30/11/2026 | 1.10 | Inclusão do acesso ao relatório do Projeto Final | João Vitor Tavares de Sá Lima | [VERIFICAR: revisor] |
 
 Fonte: elaborado pelos autores (2026).
 
@@ -50,6 +51,7 @@ O Quadro 1 resume as entregas e leva a cada relatório.
 | 6 | Relato do protótipo de papel e planejamento do protótipo de alta fidelidade | 03/11/2026 | [Relatório da Entrega 6](../entrega-6/relatorio.md) ([PDF](../assets/pdfs/entregas/relatorio-entrega-6-grupo-03.pdf)) |
 | 7 | Relato dos resultados do protótipo de alta fidelidade | 15/11/2026 | [Relatório da Entrega 7](../entrega-7/relatorio.md) ([PDF](../assets/pdfs/entregas/relatorio-entrega-7-grupo-03.pdf)) |
 | 8 | Verificação dos artefatos | 22/11/2026 | [Relatório da Entrega 8](../entrega-8/relatorio.md) (PDF entregue no Moodle) |
+| Final | Síntese do projeto em 14 tópicos | 30/11/2026 | [Relatório da Entrega Final](../entrega-final/relatorio.md) |
 
 Fonte: elaborado pelos autores (2026), com os prazos de Sales (2026, pp. 4–5).
 
@@ -76,3 +78,5 @@ Em 29/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para juntar
 Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para trocar o link do relatório da Entrega 8. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
 
 Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para preencher os campos de revisor que estavam por verificar com o nome sorteado entre Alexandre Vilar e João Vitor, marcado como “revisão pendente”; nenhuma revisão foi registrada como feita. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, João Vitor utilizou o ChatGPT (OpenAI) para vincular o relatório final no índice das entregas.
