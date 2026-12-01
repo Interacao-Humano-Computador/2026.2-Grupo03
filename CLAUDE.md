@@ -104,3 +104,4 @@ Instruções para qualquer IA que trabalhe neste repositório. A base continua s
 | 30/11/2026 | 1.16 | Registro da publicação e da sincronização do mapa de completude de João Vitor | João Vitor Tavares de Sá Lima | [VERIFICAR: revisor] |
 | 30/11/2026 | 1.17 | Registro do relatório da Entrega Final | João Vitor Tavares de Sá Lima | [VERIFICAR: revisor] |
 | 30/11/2026 | 1.18 | Registro dos acessos à Entrega Final no menu, no índice e no rodapé | João Vitor Tavares de Sá Lima | [VERIFICAR: revisor] |
+| 30/11/2026 | 1.19 | Ajustes nas tabelas da Entrega Final solicitados por João Vitor | João Vitor Tavares de Sá Lima | Alexandre Vilar Valadares Fonsêca e Henrique Schneider Fernandes da Rosa |
