@@ -10,7 +10,7 @@
 | Eduardo Ribeiro Gomes da Silva (ex-integrante) | — | — | — |
 | Gabriel Robson Nunes Neiva da Silva (ex-integrante) | — | — | — |
 | Henrique Schneider Fernandes da Rosa | Criação da estrutura da página (06/10/2026) | [Commit a0d81cd](https://github.com/Interacao-Humano-Computador/2026.2-Grupo03/commit/a0d81cd) | — |
-| João Vitor Tavares de Sá Lima | — | — | — |
+| João Vitor Tavares de Sá Lima | Participação na conferência da Entrega 2 e organização do registro complementar | [Transcrição](transcricao-grupo-02.md) | [8:55](https://www.youtube.com/watch?v=lGhMApWJtFE&t=535s) |
 
 Fonte: elaborado pelos autores (2026).
 
@@ -25,8 +25,9 @@ Fonte: elaborado pelos autores (2026).
 | 17/10/2026 | 1.1 | Inclusão das fotos dos trechos citados como fonte dos itens adicionais (Figuras 1 a 5) e conferência das páginas dos itens 17, 18 e 19 | Henrique Schneider | Alexandre Vilar |
 | 10/11/2026 | 1.2 | Substituição do revisor genérico ou vazio por Gabriel Robson no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
 | 22/11/2026 | 1.3 | Troca do revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar no histórico de versões; sinalização dos ex-integrantes na tabela de contribuição | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
-
 | 30/11/2026 | 1.4 | Retirada de “+1” e “-1” do título, para a aba Inspeção da entrega usar só o número do grupo | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 1.5 | Inclusão da gravação da conferência e da transcrição com tempos | João Vitor Tavares de Sá Lima | [VERIFICAR: revisor] |
+
 Fonte: elaborado pelos autores (2026).
 
 ## 1. Introdução
@@ -41,8 +42,12 @@ Esta página registra a inspeção feita pelo Grupo 03 sobre a Entrega 2 (Perfil
 | Etapa avaliada | Entrega 2 – Perfil do usuário, Aspectos Éticos de Pesquisas Envolvendo Pessoas e Análise de tarefas |
 | Data da inspeção | 02/10/2026 |
 | Gravação da inspeção | <https://youtu.be/xNhCVgt2FE4> |
+| Conferência gravada, em 30/11/2026 | [YouTube](https://www.youtube.com/watch?v=lGhMApWJtFE) · [Transcrição com tempos](transcricao-grupo-02.md) |
+| Participantes da conferência | Alexandre Vilar, Henrique Schneider e João Vitor |
 
-Fonte: Grupo 03 (2026).
+Fonte: Grupo 03 (2026), relatório da inspeção de 02/10 e [registro da conferência](transcricao-grupo-02.md).
+
+Na gravação de 30/11/2026, a equipe retomou a lista e conferiu os resultados da Entrega 2. As respostas da Tabela 4 correspondem ao relatório de 02/10/2026.
 
 ## 2. Itens verificados
 
@@ -133,3 +138,5 @@ Em 10/11/2026 e 15/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic)
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para trocar o revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar no histórico de versões e sinalizar os ex-integrantes na tabela de contribuição; os revisores foram indicados por Henrique Schneider. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
 
 Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para retirar “+1” e “-1” do título desta página, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, João Vitor usou o ChatGPT (OpenAI) para vincular a conferência de 30/11 à inspeção original e organizar a transcrição da reunião.

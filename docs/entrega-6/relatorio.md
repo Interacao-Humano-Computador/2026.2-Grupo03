@@ -9,7 +9,7 @@
 | Alexandre Vilar Valadares Fonsêca | Protótipo de papel do agendamento de vistoria e planejamento da avaliação de alta fidelidade | [Material de Alexandre Vilar](integrantes/alexandre-vilar/index.md) | [Vídeo da avaliação](integrantes/alexandre-vilar/video-avaliacao.md) |
 | Gabriel Robson Nunes Neiva da Silva (ex-integrante) | Prototipação em papel da funcionalidade de renovação da CNH, especificação do protótipo de alta fidelidade e planejamento do teste de usabilidade (planejamento inicial) | [Material de Gabriel Robson](integrantes/gabriel-robson/index.md) | — |
 | Henrique Schneider Fernandes da Rosa | Roteiro e relato da avaliação do protótipo de papel, especificação e construção do protótipo de alta fidelidade no Figma, planejamento do teste de usabilidade e organização desta página | [Material de Henrique Schneider](integrantes/henrique-schneider/index.md) | [Apresentação da Entrega 6](https://youtu.be/sI_3rqIQbCU) |
-| João Vitor Tavares de Sá Lima | Protótipo de papel do fluxo de biometria e planejamento da avaliação do protótipo de alta fidelidade | [Material de João Vitor](integrantes/joao-vitor/index.md) | [Vídeo da avaliação](integrantes/joao-vitor/video-avaliacao.md) |
+| João Vitor Tavares de Sá Lima | Protótipo de papel do fluxo de biometria e planejamento da avaliação do protótipo de alta fidelidade | [Material de João Vitor](integrantes/joao-vitor/index.md) | [Vídeo da avaliação](integrantes/joao-vitor/video-avaliacao.md); [Apresentação da Entrega 6](https://youtu.be/8QlxHni0lzY) |
 
 Fonte: elaborado pelos autores (2026), a partir das tabelas de contribuição de cada página individual.
 
@@ -24,6 +24,7 @@ Fonte: elaborado pelos autores (2026), a partir das tabelas de contribuição de
 | 22/11/2026 | 1.2 | Atualização da situação de Alexandre Vilar (sessão de 03/11/2026) e de João Vitor (teste-piloto publicado), inclusão da situação do planejamento de Gabriel Robson e correção de frase incompleta | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
 | 22/11/2026 | 1.3 | Troca do revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões; sinalização dos ex-integrantes na tabela de contribuição | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
 | 30/11/2026 | 1.4 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | João Vitor |
+| 30/11/2026 | 1.5 | Inclusão da apresentação individual de João Vitor na tabela de contribuição | João Vitor Tavares de Sá Lima | [VERIFICAR: revisor] |
 
 Fonte: elaborado pelos autores (2026).
 
@@ -130,3 +131,5 @@ Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado pa
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para trocar o revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões e sinalizar os ex-integrantes na tabela de contribuição; os revisores foram indicados por Henrique Schneider. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
 
 Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, João Vitor usou o ChatGPT (OpenAI) para vincular sua apresentação individual à Tabela 1.

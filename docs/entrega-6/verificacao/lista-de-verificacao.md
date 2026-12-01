@@ -23,6 +23,7 @@ Fonte: elaborado pelos autores (2026).
 | 22/11/2026 | 1.1 | Atualização da situação do item D6, porque o cronograma executado passou a trazer a Entrega 6 | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
 | 22/11/2026 | 1.2 | Troca do revisor Gabriel Robson, que deixou o grupo, por João Vitor no histórico de versões; sinalização dos ex-integrantes na tabela de contribuição | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
 | 30/11/2026 | 1.3 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
+| 30/11/2026 | 1.4 | Atualização das evidências de vídeo de apresentação no item D9 | João Vitor Tavares de Sá Lima | [VERIFICAR: revisor] |
 
 | 30/11/2026 | 1.4 | Indicação de Henrique Schneider como autor dos itens C1 a C11, inclusão das fotos das fontes, troca das fontes dos itens C9 e C10 por páginas do livro e inclusão dos itens C12 a C17, com autor, fonte e foto (seção 5), para cumprir as três regras das listas de verificação | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
 Fonte: elaborado pelo autor (2026).
@@ -49,7 +50,7 @@ O Plano de Ensino traz a lista de referência só até a Entrega 4 (Sales, 2026,
 | D6 | O cronograma executado com quem realizou cada artefato/atividade com as datas de início e fim da construção/realização do artefato/atividade? | Incompleto | O [Cronograma executado](../../entrega-1/planejamento/cronograma-executado.md) registrava, em 10/11/2026, só as Entregas 1 a 4; desde 15/11/2026 (versão 1.3) traz também a Entrega 6, na Tabela 8 |
 | D7 | Ata(s) da(s) reuniões (com data, horário de início e do final, participantes, objetivo, atividades definidas etc.)? | Incompleto | As [atas publicadas](../../atas/index.md) são de 27/09/2026 e 14/10/2026; não há ata da semana da Entrega 6 |
 | D8 | A gravação da reunião do grupo? | Incompleto | Nenhum link de gravação de reunião do grupo na Entrega 6 |
-| D9 | Vídeo de apresentação na categoria “não listado” no YouTube? | Incompleto | A apresentação de Henrique Schneider está publicada como não listada, segundo a página dele. Os vídeos de Alexandre Vilar, de Gabriel Robson e de João Vitor não têm link nas páginas |
+| D9 | Vídeo de apresentação na categoria “não listado” no YouTube? | Incompleto | [Apresentação de Henrique Schneider](https://youtu.be/sI_3rqIQbCU) e [apresentação de João Vitor](https://youtu.be/8QlxHni0lzY) vinculadas. Alexandre Vilar e Gabriel Robson seguem sem link registrado. |
 | D10 | Tabela de contribuição no início do artefato com o nome de todos os integrantes com a contribuição de cada integrante com hiperligação da atividade e da gravação, se houver? | Incompleto | Todas as páginas têm tabela de contribuição. As páginas individuais listam só o próprio autor; o nome de todos os integrantes está nas 3 páginas da entrega |
 | D11 | A seção de agradecimentos apresentando o uso de Inteligência Artificial (IA) Generativa no artefato? | Sim | Todas as 18 páginas individuais e as 3 páginas da entrega têm a seção de uso de IA |
 
@@ -271,3 +272,5 @@ Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado pa
 Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
 
 Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para propor os itens C12 a C17, localizar no livro de Barbosa e Silva (2010) os trechos que fundamentam todos os itens, conferir página, capítulo e seção, recortar as fotos e trocar as fontes dos itens C9 e C10, que citavam páginas do próprio site, por páginas do livro. A autoria dos itens C1 a C11 foi indicada a partir da Tabela 1 desta página. Os itens C12 a C17 foram propostos para Alexandre Vilar e João Vitor Tavares de Sá Lima e dependem da confirmação deles; a ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, João Vitor usou o ChatGPT (OpenAI) para vincular sua apresentação ao item D9.

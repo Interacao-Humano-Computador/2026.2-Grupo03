@@ -30,6 +30,7 @@ Fonte: elaborado pelos autores (2026), com base nas páginas de verificação de
 | 30/11/2026 | 2.7 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
 | 30/11/2026 | 2.8 | Inclusão das regras das listas e do Quadro 5 de conferência (seção 7), remoção de “+1” e “-1” dos nomes dos grupos e referência à aba Inspeção de cada entrega | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
 | 30/11/2026 | 2.9 | Atualização do Quadro 5 após a confirmação dos itens de João Vitor | João Vitor Tavares de Sá Lima | [VERIFICAR: revisor] |
+| 30/11/2026 | 2.10 | Inclusão da inspeção gravada do Grupo 08 na Entrega 6 nos quadros de acompanhamento | João Vitor Tavares de Sá Lima | [VERIFICAR: revisor] |
 
 Fonte: elaborado pelos autores (2026).
 
@@ -56,7 +57,7 @@ O Quadro 1 mostra, para cada entrega, onde estão a lista do professor, a avalia
 | 3 – Princípios Gerais, Metas de Usabilidade e Guia de Estilo | [Listas da Entrega 3](../entrega-3/verificacao/listas.md): desenvolvimento do projeto e conteúdo (C10–C17) (Plano, pp. 11–12) | [Avaliação da monitoria](../entrega-3/verificacao/avaliacao-monitoria.md) (21 itens, 11/10/2026) | Lista adaptada do Plano (10 perguntas); itens 11 a 22 da inspeção do Grupo 07; [autoavaliação](autoavaliacao.md) (Tabela 5) | [Inspeção do Grupo 07](../entrega-3/verificacao/inspecao-grupo-07.md) |
 | 4 – Planejamento da Avaliação do Storyboard e da Análise de Tarefas | [Listas da Entrega 4](../entrega-4/verificacao/listas.md): desenvolvimento do projeto e conteúdo (C2–C13) (Plano, pp. 12–13) | — | Itens N1 a N7 da inspeção do Grupo 01 | [Inspeção do Grupo 01](../entrega-4/verificacao/inspecao-grupo-01.md) |
 | 5 – Avaliação do Storyboard e da Análise de Tarefas | [Lista da Entrega 5](../entrega-5/verificacao/lista-de-verificacao.md) | — | Itens adicionais da inspeção do Grupo 08 | [Inspeção do Grupo 08](../entrega-5/verificacao/inspecao-grupo-08.md) |
-| 6 – Relato do Protótipo de Papel e Planejamento da Alta Fidelidade | [Lista da Entrega 6](../entrega-6/verificacao/lista-de-verificacao.md) | — | — | Sem registro |
+| 6 – Relato do Protótipo de Papel e Planejamento da Alta Fidelidade | [Lista da Entrega 6](../entrega-6/verificacao/lista-de-verificacao.md) | — | — | [Inspeção do Grupo 08](../entrega-6/verificacao/inspecao-grupo-08.md) |
 | 7 – Relato dos Resultados do Protótipo de Alta Fidelidade | [Lista da Entrega 7](../entrega-7/verificacao/lista-de-verificacao.md) | — | — | Sem registro |
 | 8 – Verificação dos Artefatos | [Inspeção de Fagan](../entrega-8/inspecao-fagan/index.md): uma lista por artefato, com os itens gerais G1–G8, os itens do Plano de Ensino e os da monitoria | — | Itens E1 a E8 das listas de inspeção | Inspeção de todos os artefatos do próprio grupo |
 | Projeto Final | [Lista do Projeto Final](projeto-final.md): 14 tópicos e duração da apresentação (Plano, pp. 7–8) | — | — | — |
@@ -112,8 +113,8 @@ Cada grupo inspecionado ou a inspecionar tem a própria página, reunida na Tabe
 | Grupo 02 | 2 e 8 | Entrega 2 feita; reunião da Entrega 8 pendente | [Abrir](grupo-02.md) |
 | Grupo 05 | 1 e 8 | Entrega 1 feita; reunião da Entrega 8 pendente | [Abrir](grupo-05.md) |
 | Grupo 07 | 3 | Feita | [Abrir](grupo-07.md) |
-| Grupo 08 | 5 e 6 | Entrega 5 feita; Entrega 6 sem registro | [Abrir](grupo-08.md) |
-| Pendências | 6, 7 e 8 | A fazer | [Abrir](grupos-pendentes.md) |
+| Grupo 08 | 5 e 6 | Entregas 5 e 6 gravadas | [Abrir](grupo-08.md) |
+| Pendências | 7 e 8 | A fazer | [Abrir](grupos-pendentes.md) |
 | Grupo 03 (próprio) | 1 a 3 e 8 | Autoavaliação e inspeção de Fagan | [Autoavaliação](autoavaliacao.md); [Entrega 8](../entrega-8/inspecao-grupo-03.md) |
 
 Fonte: elaborado pelos autores (2026).
@@ -131,6 +132,7 @@ As inspeções seguem o cronograma do Plano de Ensino, que prevê a "Inspeção 
 | 3 – Princípios Gerais, Metas de Usabilidade e Guia de Estilo | Grupo 07 | 10/10/2026 | [Dupla](https://www.youtube.com/watch?v=ObXAAFdPD_I); [individual](https://youtu.be/TYv1vovnuYc) | [Inspeção do Grupo 07](../entrega-3/verificacao/inspecao-grupo-07.md) |
 | 4 – Planejamento da Avaliação do Storyboard e da Análise de Tarefas | Grupo 01 | 14/10/2026 | [YouTube](https://www.youtube.com/watch?v=uZxKqHfh_zI) | [Inspeção do Grupo 01](../entrega-4/verificacao/inspecao-grupo-01.md); [ata da Reunião 02](../atas/ata-reuniao-20261014-02.md) |
 | 5 – Avaliação do Storyboard e da Análise de Tarefas | Grupo 08 | 26/10/2026 | Gravada (ver o registro) | [Inspeção do Grupo 08](../entrega-5/verificacao/inspecao-grupo-08.md) |
+| 6 – Relato do Protótipo de Papel e Planejamento da Alta Fidelidade | Grupo 08 | 30/11/2026 | Gravada | [Inspeção do Grupo 08](../entrega-6/verificacao/inspecao-grupo-08.md) |
 
 Fonte: elaborado pelos autores (2026), com as datas do Plano de Ensino (SALES, 2026, pp. 4–5) e dos relatórios de inspeção.
 
@@ -207,3 +209,5 @@ Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para preenc
 Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para montar a seção 7 e o Quadro 5 a partir do resultado do script de conferência e para retirar “+1” e “-1” dos nomes dos grupos. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
 
 Em 30/11/2026, João Vitor utilizou o ChatGPT (OpenAI) para atualizar o Quadro 5 com a saída do script de auditoria após confirmar os itens atribuídos a ele.
+
+Em 30/11/2026, João Vitor usou o ChatGPT (OpenAI) para atualizar os quadros de acompanhamento a partir da inspeção gravada.

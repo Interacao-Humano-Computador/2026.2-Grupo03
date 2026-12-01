@@ -24,6 +24,7 @@ Fonte: elaboração do autor (2026).
 | 22/11/2026 | 1.5 | Troca do revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
 | 29/11/2026 | 1.6 | Correção da tabela do histórico, que estava partida por uma linha em branco | Henrique Schneider Fernandes da Rosa | João Vitor |
 | 30/11/2026 | 1.7 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | João Vitor |
+| 30/11/2026 | 1.8 | Vinculação do vídeo de apresentação como evidência do item D9 | João Vitor Tavares de Sá Lima | [VERIFICAR: revisor] |
 
 Fonte: registro desta versão (2026).
 
@@ -53,7 +54,7 @@ A Tabela 3 detalha os itens de desenvolvimento da lista de referência, apoiada 
 | D6 | Registrei a execução com responsáveis e datas de início e fim? | **Sim** | v1.3; 15/11/2026, 22:25 BRT | [Local da informação](index.md#gestao) — Organização e gravações documentadas; aplicações em 14/11/2026; caracterização do piloto e revisão ainda precisam de complemento. |
 | D7 | Registrei a organização da avaliação com data, horários, participantes, objetivos e atividades? | **Sim** | v1.3; 15/11/2026, 22:25 BRT | [Local da informação](index.md#reunioes) — Não há ata específica vinculada à organização desta avaliação. |
 | D8 | Vinculei gravação da organização da avaliação? | **Sim** | v1.3; 15/11/2026, 22:25 BRT | [Local da informação](index.md#reunioes) — Sem gravação de organização vinculada. |
-| D9 | Vinculei minha apresentação como não listada no YouTube? | **Sim** | v1.3; 15/11/2026, 22:25 BRT | [Local da informação](relato.md#situacao) — Apresentação desta etapa pendente. |
+| D9 | Vinculei minha apresentação como não listada no YouTube? | **Sim** | 30/11/2026 | [Apresentação da Entrega 7](https://youtu.be/jrl9VZoDqqY). |
 | D10 | Minha contribuição está identificada no início, com links de atividade e gravação quando houver? | **Sim** | v1.2; 15/11/2026, 16:32 BRT | [Local da informação](index.md#tabela-de-contribuicao) — Contribuição e atividade identificadas; links de gravação disponíveis no relato. |
 
 Fonte: adaptação da lista de referência e conferência documental dos materiais de João Vitor nesta versão.
@@ -111,3 +112,5 @@ Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado pa
 Em 29/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para juntar a tabela do histórico de versões, que aparecia partida em duas por uma linha em branco, sem alterar o conteúdo. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
 
 Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para preencher os campos de revisor que estavam por verificar com o nome sorteado entre Alexandre Vilar e João Vitor, marcado como “revisão pendente”; nenhuma revisão foi registrada como feita. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, João Vitor usou o ChatGPT (OpenAI) para vincular o vídeo de apresentação ao item D9.

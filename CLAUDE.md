@@ -76,6 +76,7 @@ Instruções para qualquer IA que trabalhe neste repositório. A base continua s
 | 30/11/2026 | Cada entrega ganhou a aba “Inspeção” (Grupo 03 e grupo inspecionado, sem “+1/-1”); novas páginas `inspecao-grupo-03.md` nas Entregas 1 a 7 e páginas de situação para as Entregas 6 (Grupo 08) e 7 (grupo a confirmar). Na Entrega 8, Fagan, Grupo 05 e Grupo 02 ficaram dentro de “Inspeção”. |
 | 30/11/2026 | Planilha de João Vitor: registradas as participações nas inspeções do próprio grupo nas Entregas 5 e 6 (Matriz E81 e E102). A especificação de biometria v2.0 (E106) passou a apontar para o Pages publicado e entrou em Documentos e Autoria e revisão. Completude agora aponta para as evidências coletivas de perfil, persona, cenário, TCLE e metas, mantendo as versões individuais como pendentes. |
 | 30/11/2026 | João Vitor confirmou as revisões atribuídas ao seu nome (310 marcações em 135 páginas) e os 17 itens propostos para ele nas listas de verificação. As marcas foram retiradas dos registros de João Vitor, e a lista de revisões, o Quadro 5 e a matriz da auditoria automática da Entrega 8 foram atualizados. A página individual de Artefatos Inspecionados mantém o gráfico histórico de Fagan e apresenta uma figura adicional baseada na aba Completude (31 feitos, 8 parciais, 17 faltantes). |
+| 30/11/2026 | João Vitor adicionou a conferência gravada da Entrega 2 do Grupo 02, preservando o relatório de outubro, e registrou a inspeção gravada da Entrega 6 do Grupo 08. As duas transcrições são baseadas nos DOCX enviados e têm links por fala. As apresentações individuais das Entregas 6 e 7 entraram no índice de vídeos, nas páginas de João Vitor e no acompanhamento da planilha. |
 
 ## Histórico de versões
 
@@ -95,3 +96,4 @@ Instruções para qualquer IA que trabalhe neste repositório. A base continua s
 | 30/11/2026 | 1.11 | Registro das regras das listas, dos 43 itens novos e da aba Inspeção | Henrique Schneider | [VERIFICAR: revisor] |
 | 30/11/2026 | 1.12 | Registro da atualização das participações e evidências de João Vitor na planilha | João Vitor Tavares de Sá Lima | [VERIFICAR: revisor] |
 | 30/11/2026 | 1.13 | Registro da confirmação das revisões e autorias de João Vitor e da atualização da prévia da Entrega 8 | João Vitor Tavares de Sá Lima | [VERIFICAR: revisor] |
+| 30/11/2026 | 1.14 | Registro das inspeções das Entregas 2 e 6 e dos vídeos individuais das Entregas 6 e 7 | João Vitor Tavares de Sá Lima | [VERIFICAR: revisor] |

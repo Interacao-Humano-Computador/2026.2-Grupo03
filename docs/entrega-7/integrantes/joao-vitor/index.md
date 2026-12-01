@@ -6,7 +6,7 @@
 
 | Integrante | Contribuição | Atividade | Gravação |
 | --- | --- | --- | --- |
-| João Vitor | Organização dos materiais, protótipo de biometria e planejamento da avaliação | [Minha entrega](index.md) | [Gravações da avaliação](relato.md#gravacoes) |
+| João Vitor | Organização dos materiais, protótipo de biometria e planejamento da avaliação | [Minha entrega](index.md) | [Gravações da avaliação](relato.md#gravacoes); [Apresentação](https://youtu.be/jrl9VZoDqqY) |
 
 Fonte: elaboração do autor (2026).
 
@@ -20,6 +20,7 @@ Fonte: elaboração do autor (2026).
 | 15/11/2026 | 1.1 | Vinculação das gravações e atualização da situação da análise preliminar | João Vitor | Alexandre Vilar |
 | 15/11/2026 | 1.2 | Atualização das datas de aplicação e da situação do relato com o complemento de P03 | João Vitor | Alexandre Vilar |
 | 22/11/2026 | 1.3 | Troca do revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
+| 30/11/2026 | 1.4 | Inclusão do vídeo de apresentação individual | João Vitor Tavares de Sá Lima | [VERIFICAR: revisor] |
 
 Fonte: registro desta versão (2026).
 
@@ -44,6 +45,7 @@ Na Tabela 3, reuni os materiais da minha parte.
 | Protótipo | Navegação dentro do Pages, download offline e capturas reais das telas | [Protótipo interativo](prototipo.md#prototipo-interativo) |
 | Relato dos resultados | Vídeos, relato de think-aloud e consolidação de P01/P02/P03 | [Relato](relato.md) |
 | Lista de verificação | Perguntas adaptadas, respostas documentais e links das evidências | [Verificação](verificacao.md) |
+| Vídeo de apresentação | Apresentação dos materiais individuais da Entrega 7 | [Ver apresentação no YouTube](https://youtu.be/jrl9VZoDqqY) |
 
 Fonte: organização do autor (2026).
 
@@ -110,3 +112,5 @@ Utilizei o ChatGPT (OpenAI) como apoio à implementação do protótipo em HTML,
 Em 15/11/2026, o ChatGPT apoiou a revisão da redação e das tabelas. Confirmei as aplicações em 14/11/2026 e complementei o relato de P03 com a mudança de data e o reagendamento. A responsabilidade pela conferência do material é minha.
 
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para trocar o revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar no histórico de versões; os revisores foram indicados por Henrique Schneider. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, João Vitor usou o ChatGPT (OpenAI) para publicar o link da apresentação individual.

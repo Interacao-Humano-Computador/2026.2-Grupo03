@@ -9,7 +9,7 @@
 | Alexandre Vilar Valadares Fonsêca | Planejamento, análise das três entrevistas e registro do ensaio técnico da vistoria veicular, com apoio do ChatGPT | [Relato individual](integrantes/alexandre-vilar/relato.md) | [Entrevistas e ensaio](integrantes/alexandre-vilar/relato.md#videos) |
 | Gabriel Robson Nunes Neiva da Silva (ex-integrante) | — | — | — |
 | Henrique Schneider Fernandes da Rosa | Estrutura desta página, protótipo de alta fidelidade (Figma) e registro da sessão com o participante P8 | [Protótipo no Figma](https://www.figma.com/design/ETq2iqXulJJ31NDKwYkzVT) | [Gravação da sessão com P8](https://youtu.be/OI7Bcn_aIPI) |
-| João Vitor Tavares de Sá Lima | Protótipo de biometria, planejamento, vídeos e relato de think-aloud de P01/P02/P03 | [Relato individual](integrantes/joao-vitor/relato.md) | [Gravações fornecidas](integrantes/joao-vitor/relato.md#gravacoes) |
+| João Vitor Tavares de Sá Lima | Protótipo de biometria, planejamento, vídeos e relato de think-aloud de P01/P02/P03 | [Relato individual](integrantes/joao-vitor/relato.md) | [Gravações fornecidas](integrantes/joao-vitor/relato.md#gravacoes); [Apresentação da Entrega 7](https://youtu.be/jrl9VZoDqqY) |
 
 Fonte: elaborado pelos autores (2026).
 
@@ -36,6 +36,7 @@ Fonte: elaborado pelos autores (2026).
 | 15/11/2026 | 1.5 | Inclusão do link da gravação do teste-piloto no YouTube | Henrique Schneider, com apoio do Claude (IA generativa) | João Vitor |
 | 22/11/2026 | 1.6 | Restauração do texto da Seção 4.7 (planejamento do reprojeto), correção de frase da introdução, retirada da instrução de preenchimento da Seção 4, reorganização do parágrafo dos vídeos e separação das declarações de uso de IA, a partir da inspeção de Fagan da Entrega 8 | Henrique Schneider, com apoio do Claude (IA generativa) | João Vitor |
 | 22/11/2026 | 1.7 | Troca do revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar e João Vitor no histórico de versões; sinalização dos ex-integrantes na tabela de contribuição | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
+| 30/11/2026 | 1.8 | Inclusão da apresentação individual de João Vitor na tabela de contribuição | João Vitor Tavares de Sá Lima | [VERIFICAR: revisor] |
 
 Fonte: elaborado pelos autores (2026).
 
@@ -194,3 +195,5 @@ Em 14/11/2026, o ChatGPT (OpenAI) apoiou João Vitor na integração de seus mat
 Em 15/11/2026, o ChatGPT apoiou João Vitor na revisão editorial do relato. A data de aplicação de 14/11/2026 e o reagendamento de P03 foram informados pelo responsável. Não foram criadas falas, métricas ou valores ausentes dos registros.
 
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para trocar o revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar e João Vitor no histórico de versões e sinalizar os ex-integrantes na tabela de contribuição; os revisores foram indicados por Henrique Schneider. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, João Vitor usou o ChatGPT (OpenAI) para vincular sua apresentação individual à Tabela 1.

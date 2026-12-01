@@ -25,6 +25,7 @@ Fonte: elaboração do autor (2026).
 | 30/11/2026 | 1.6 | Inclusão dos links para os tempos dos vídeos | Henrique Schneider Fernandes da Rosa | João Vitor |
 | 30/11/2026 | 1.7 | Fotos das fontes passadas para o formato recolhível (botão que abre a imagem), padrão das abas | Henrique Schneider Fernandes da Rosa | João Vitor |
 | 30/11/2026 | 1.8 | Indicação do revisor sorteado nos campos que aguardavam revisor, marcado como revisão pendente | Henrique Schneider Fernandes da Rosa | João Vitor |
+| 30/11/2026 | 1.9 | Vinculação do vídeo de apresentação individual da Entrega 7 | João Vitor Tavares de Sá Lima | [VERIFICAR: revisor] |
 
 Fonte: registro desta versão (2026).
 
@@ -204,7 +205,7 @@ As aplicações ocorreram em 14/11/2026. O [cronograma da Entrega 6](planejament
 
 A redação desta versão foi consolidada com os registros textuais de apoio e as informações fornecidas pelo responsável pela avaliação; esta revisão não incluiu uma auditoria audiovisual independente integral. Os trechos e o complemento de P03 permanecem identificados para permitir conferência, sem criar falas, valores ou métricas ausentes.
 
-Ainda preciso completar o perfil agregado, a logística detalhada, as autorizações, eventuais respostas pós-teste e a revisão humana. A apresentação específica da Entrega 7 continua sem identificação confirmada entre os vídeos vinculados.
+Ainda preciso completar o perfil agregado, a logística detalhada, as autorizações, eventuais respostas pós-teste e a revisão humana. Minha [apresentação da Entrega 7](https://youtu.be/jrl9VZoDqqY) cobre os materiais individuais desta etapa.
 
 !!! tip "Tempos para a correção"
     Cada vídeo tem uma tabela com os tempos dos principais momentos:
@@ -237,3 +238,5 @@ Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para inclui
 Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para juntar cada foto de fonte e a sua legenda em um bloco recolhível, sem alterar o texto, as imagens ou as citações. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
 
 Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para preencher os campos de revisor que estavam por verificar com o nome sorteado entre Alexandre Vilar e João Vitor, marcado como “revisão pendente”; nenhuma revisão foi registrada como feita. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, João Vitor usou o ChatGPT (OpenAI) para incluir o vídeo de apresentação no relato individual.

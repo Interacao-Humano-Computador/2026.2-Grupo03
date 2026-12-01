@@ -22,6 +22,7 @@ Fonte: elaborado pelos autores (2026), a partir das páginas de inspeção.
 | 22/11/2026 | 1.0 | Relatório em documento do Google Docs, com a fundamentação, a aplicação da inspeção de Fagan, os resultados e os aprendizados | Henrique Schneider Fernandes da Rosa | João Vitor |
 | 30/11/2026 | 1.1 | Publicação do texto no site, com o resumo do que foi aplicado, a atualização dos limites depois da reunião gravada, as inspeções dos Grupos 05 e 02 e a verificação final | Henrique Schneider Fernandes da Rosa | João Vitor |
 | 30/11/2026 | 1.2 | Registro das correções dos itens D4 e D5 (G4 e G5) e da nova execução da verificação automática | Henrique Schneider Fernandes da Rosa | João Vitor |
+| 30/11/2026 | 1.3 | Vínculo com os novos vídeos no índice de apresentações e gravações | João Vitor Tavares de Sá Lima | [VERIFICAR: revisor] |
 
 Fonte: elaborado pelo autor (2026).
 
@@ -443,7 +444,7 @@ Para o projeto final, ficam três encaminhamentos: completar a inspeção em reu
 
 ## 10. Vídeos e gravações
 
-A Tabela 12 reúne as gravações ligadas à Entrega 8.
+A Tabela 12 reúne as gravações ligadas à Entrega 8. As [apresentações e gravações](../apresentacoes.md) incluem também os vídeos de João Vitor nas Entregas 6 e 7 e as inspeções gravadas em 30/11/2026, referentes à Entrega 2 do Grupo 02 e à Entrega 6 do Grupo 08.
 
 **Tabela 12 – Gravações da Entrega 8**
 
@@ -493,3 +494,5 @@ Em 22/11/2026, o Claude (Anthropic) foi utilizado, a pedido de Henrique Schneide
 Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para passar o texto do relatório do Google Docs para o site, montar o resumo do que foi aplicado, atualizar os limites e a conclusão e redigir as seções sobre os outros grupos e sobre a verificação final. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
 
 Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para registrar as correções dos itens D4 e D5 e atualizar a verificação final neste relatório. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, João Vitor usou o ChatGPT (OpenAI) para incluir no relatório o acesso aos vídeos e às transcrições adicionados ao índice.

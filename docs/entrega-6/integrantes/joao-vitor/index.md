@@ -6,7 +6,7 @@
 
 | Integrante | Contribuição | Atividade (link) | Gravação (link) |
 | --- | --- | --- | --- |
-| João Vitor Tavares de Sá Lima | Protótipo de papel, especificação da alta fidelidade e planejamento da avaliação do fluxo de biometria | [Visão geral](index.md) | [Vídeo da avaliação](video-avaliacao.md) |
+| João Vitor Tavares de Sá Lima | Protótipo de papel, especificação da alta fidelidade e planejamento da avaliação do fluxo de biometria | [Visão geral](index.md) | [Vídeo da avaliação](video-avaliacao.md); [Apresentação](https://youtu.be/8QlxHni0lzY) |
 
 Fonte: materiais elaborados pelo responsável (2026).
 
@@ -21,6 +21,7 @@ Fonte: materiais elaborados pelo responsável (2026).
 | 22/11/2026 | 1.2 | Troca do revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar e João Vitor no histórico de versões | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | João Vitor |
 | 30/11/2026 | 1.3 | Chamada no texto das tabelas e figuras | Henrique Schneider Fernandes da Rosa | Alexandre Vilar (revisão pendente) |
 | 30/11/2026 | 1.4 | Inclusão do vínculo com a especificação individual da alta fidelidade e atualização da situação do protótipo de papel | João Vitor Tavares de Sá Lima | [VERIFICAR: revisor] |
+| 30/11/2026 | 1.5 | Inclusão do vídeo de apresentação individual | João Vitor Tavares de Sá Lima | [VERIFICAR: revisor] |
 
 Fonte: registro desta versão (2026).
 
@@ -42,6 +43,7 @@ A Tabela 3 lista os materiais individuais desta entrega, com os links.
 | Especificação da alta fidelidade | Escopo, guia de estilo, fluxo, telas, estados de teste e checklist do protótipo de biometria | [Abrir especificação](especificacao-alta-fidelidade.md) |
 | Planejamento da alta fidelidade | Escopo, tarefas, dados a observar e cronograma da avaliação futura | [Abrir planejamento](planejamento-alta-fidelidade.md) |
 | Vídeo da avaliação | Piloto publicado e espaço para o registro da sessão definitiva | [Abrir vídeos](video-avaliacao.md) |
+| Vídeo de apresentação | Apresentação dos materiais individuais da Entrega 6 | [Ver apresentação no YouTube](https://youtu.be/8QlxHni0lzY) |
 
 Fonte: materiais elaborados pelo responsável (2026).
 
@@ -66,3 +68,5 @@ Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado pa
 Em 30/11/2026, o Claude (Anthropic) foi usado por Henrique Schneider para incluir no texto a chamada das tabelas e figuras que não eram citadas, a partir das legendas, a partir dos itens D4 e D5 da verificação da Entrega 8, sem alterar o restante do conteúdo. A ferramenta não é autora do artefato e seu uso não exime o autor da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
 
 Em 30/11/2026, João Vitor utilizou o ChatGPT (OpenAI) para vincular a especificação e atualizar a descrição das evidências disponíveis.
+
+Em 30/11/2026, João Vitor usou o ChatGPT (OpenAI) para publicar o link da apresentação individual.

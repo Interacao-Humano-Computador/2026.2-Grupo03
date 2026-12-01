@@ -26,6 +26,7 @@ Fonte: elaborado pelos autores (2026).
 | 15/11/2026 | 1.3 | Inclusão das Entregas 5, 6 e 7 (Tabelas 7 a 9), a partir dos históricos de versão das páginas e das gravações; a escrita do relatório da Entrega 7 começou em 10/11/2026 | Henrique Schneider, com apoio do Claude (IA generativa) | Alexandre Vilar |
 | 15/11/2026 | 1.4 | Inclusão do teste-piloto da Entrega 7 | Henrique Schneider, com apoio do Claude (IA generativa) | Alexandre Vilar |
 | 22/11/2026 | 1.5 | Troca do revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar no histórico de versões; sinalização dos ex-integrantes na tabela de contribuição | Henrique Schneider (solicitante), com apoio do Claude (IA generativa) | Alexandre Vilar |
+| 30/11/2026 | 1.6 | Registro das reuniões de inspeção de 30/11 e dos vídeos de apresentação de João Vitor | João Vitor Tavares de Sá Lima | [VERIFICAR: revisor] |
 
 Fonte: elaborado pelos autores (2026).
 
@@ -75,6 +76,7 @@ Fonte: elaborado pelos autores (2026), com base nos históricos de versão, nos 
 | Autoavaliação (lista de verificação das Entregas 1 e 2) | Henrique Schneider | 27/09/2026 | 27/09/2026 | [Lista de Verificação](../../listas-verificacao/autoavaliacao.md), Tabela 1 |
 | Reunião 01 (gravação e validação das contribuições) | Henrique Schneider, Alexandre Vilar e Gabriel Robson | 27/09/2026 | 27/09/2026 | [Ata da Reunião 01](../../atas/ata-reuniao-20260927-01.md) |
 | Inspeção do Grupo -1 (Grupo 02) | — | 02/10/2026 | 02/10/2026 | [Inspeção do Grupo 02](../../entrega-2/verificacao/inspecao-grupo-02.md) |
+| Conferência gravada da Inspeção do Grupo 02 | Alexandre Vilar, Henrique Schneider e João Vitor | 30/11/2026 | 30/11/2026 | [Vídeo e transcrição](../../entrega-2/verificacao/transcricao-grupo-02.md) |
 | Revisão da versão 1.0 de Perfis e Personas e da versão 2.0 de Questionários | Eduardo Ribeiro | 17/09/2026 | 27/09/2026 | [Perfis e Personas](../../entrega-2/perfil-e-tarefas/perfis-e-personas.md), Tabela 2; [Questionários](../../entrega-2/perfil-e-tarefas/questionarios.md), Tabela 2 |
 
 Fonte: elaborado pelos autores (2026), com base nos históricos de versão, nos commits e no relatório da Entrega 2 (Grupo 03, 2026b).
@@ -135,8 +137,10 @@ Fonte: elaborado pelos autores (2026), com base nos históricos de versão das p
 | Protótipo de papel e planejamento da alta fidelidade (renovação da CNH) | Gabriel Robson | 03/11/2026 | 04/11/2026 | [Material de Gabriel Robson](../../entrega-6/integrantes/gabriel-robson/index.md) |
 | Relatório da Entrega 6, contribuições e lista de verificação | Henrique Schneider | 10/11/2026 | 10/11/2026 | [Relatório da Entrega 6](../../entrega-6/relatorio.md) |
 | Apresentação em vídeo de Henrique Schneider | Henrique Schneider | — | — | [Vídeo](https://youtu.be/sI_3rqIQbCU) |
+| Apresentação em vídeo de João Vitor | João Vitor | — | — | [Vídeo](https://youtu.be/8QlxHni0lzY) |
+| Inspeção do Grupo 08 da Entrega 6 | Alexandre Vilar, Henrique Schneider e João Vitor | 30/11/2026 | 30/11/2026 | [Inspeção e gravação](../../entrega-6/verificacao/inspecao-grupo-08.md) |
 
-Fonte: elaborado pelos autores (2026), com base nos históricos de versão das páginas da Entrega 6. A inspeção do Grupo +1, prevista para 04/11/2026, não tem registro publicado.
+Fonte: elaborado pelos autores (2026), a partir dos históricos de versão das páginas da Entrega 6 e das gravações. A inspeção do Grupo 08 estava planejada para 04/11/2026 e foi gravada em 30/11/2026.
 
 ## 9. Entrega 7 – Relato dos Resultados do Protótipo de Alta Fidelidade
 
@@ -155,6 +159,7 @@ Fonte: elaborado pelos autores (2026), com base nos históricos de versão das p
 | Lista de verificação da Entrega 7 e inspeção do próprio grupo | Henrique Schneider | 15/11/2026 | 15/11/2026 | [Lista de verificação](../../entrega-7/verificacao/lista-de-verificacao.md) |
 | Roteiro da apresentação em vídeo | Henrique Schneider | 15/11/2026 | 15/11/2026 | [Roteiro](../../entrega-7/integrantes/henrique-schneider/roteiro-apresentacao.md) |
 | Material de Gabriel Robson na Entrega 7 | Gabriel Robson | — | — | Sem registro nas páginas |
+| Apresentação em vídeo de João Vitor | João Vitor | — | — | [Vídeo](https://youtu.be/jrl9VZoDqqY) |
 
 Fonte: elaborado pelos autores (2026), com base nos históricos de versão das páginas da Entrega 7 e nas gravações. A inspeção do Grupo +1, prevista para 16/11/2026, ainda não aconteceu.
 
@@ -179,3 +184,5 @@ Em 10/11/2026 e 15/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic)
 Em 15/11/2026, também a pedido do autor, o Claude foi usado para incluir as Tabelas 7 a 9, com as atividades das Entregas 5, 6 e 7, a partir dos históricos de versão das páginas, dos links das gravações e das datas declaradas nos relatos de cada integrante.
 
 Em 22/11/2026, a pedido de Henrique Schneider, o Claude (Anthropic) foi usado para trocar o revisor Gabriel Robson, que deixou o grupo, por Alexandre Vilar no histórico de versões e sinalizar os ex-integrantes na tabela de contribuição; os revisores foram indicados por Henrique Schneider. A ferramenta não é autora do artefato e seu uso não exime os autores da responsabilidade sobre o conteúdo (SALES, 2026, p. 3).
+
+Em 30/11/2026, João Vitor usou o ChatGPT (OpenAI) para atualizar os registros de execução ligados às gravações fornecidas.
