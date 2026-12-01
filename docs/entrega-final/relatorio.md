@@ -18,7 +18,7 @@ Fonte: relatos individuais e informações fornecidas por João Vitor (2026).
 
 | Data | Versão | Descrição | Autor(es) | Revisor(es) |
 | --- | --- | --- | --- | --- |
-| 30/11/2026 | 1.0 | Consolidação dos 14 tópicos do Projeto Final e vinculação das evidências das Entregas 1 a 8 | João Vitor Tavares de Sá Lima | [VERIFICAR: revisor] |
+| 30/11/2026 | 1.0 | Consolidação dos 14 tópicos do Projeto Final e vinculação das evidências das Entregas 1 a 8 | João Vitor Tavares de Sá Lima | Alexandre Vilar e Henrique Schneider |
 
 Fonte: registro desta versão (2026).
 
@@ -119,7 +119,7 @@ A Tabela 6 identifica os responsáveis quando as fontes distinguem os papéis.
 | --- | --- | --- |
 | Inspeção heurística | Henrique Schneider no vídeo individual da Entrega 1 | Avaliação inicial do portal. [Gravação](https://youtu.be/ecoCELlSg28) |
 | Perfil, questionário e proto-personas | Alexandre Vilar na caracterização e nas proto-personas, com Henrique Schneider no mapeamento. Questionário publicado pelo Grupo 03. | [Contribuições da Entrega 2](../entrega-2/contribuicoes.md) · [Questionários](../entrega-2/perfil-e-tarefas/questionarios.md) |
-| Ética e TCLE | João Vitor, com participação de Gabriel Robson e contribuição inicial de Eduardo Ribeiro registrada na ata | [Aspectos éticos](../entrega-2/perfil-e-tarefas/aspectos-eticos-tcle.md) · [Contribuições](../entrega-2/contribuicoes.md) |
+| Ética e TCLE | João Vitor | [Aspectos éticos](../entrega-2/perfil-e-tarefas/aspectos-eticos-tcle.md) · [Contribuições](../entrega-2/contribuicoes.md) |
 | HTA e CTT | Gabriel Robson na análise coletiva. Alexandre Vilar, Henrique Schneider e João Vitor em tarefas individuais. | [Análise de tarefas](../entrega-2/perfil-e-tarefas/analise-de-tarefas.md) |
 | DECIDE, storyboard e entrevista | Alexandre Vilar, Henrique Schneider e João Vitor nos três fluxos com sessões descritas | [Planejamento](../entrega-4/relatorio.md) · [Aplicação](../entrega-5/relatorio-do-grupo.md) |
 | Prototipação em papel e teste-piloto | Alexandre Vilar, Henrique Schneider e João Vitor nos pilotos ou sessões documentados. Gabriel Robson no artefato de papel. | [Registros individuais do papel](../entrega-6/relatorio.md) |
@@ -182,7 +182,6 @@ A Tabela 9 reúne as gravações por etapa. O tópico 12 oferece uma tabela dedi
 | 6 | [Inspeção do Grupo 08 e transcrição](../entrega-6/verificacao/inspecao-grupo-08.md): Alexandre Vilar, Henrique Schneider e João Vitor. | [Henrique Schneider](https://youtu.be/sI_3rqIQbCU) e [João Vitor](https://youtu.be/8QlxHni0lzY). |
 | 7 | Gravação de inspeção externa ou reunião de organização a confirmar. Os testes estão no tópico 9. | [João Vitor](https://youtu.be/jrl9VZoDqqY). |
 | 8 | [Inspeção de Fagan do Grupo 03](https://youtu.be/PXa3Pye4lW4): Alexandre Vilar, Henrique Schneider e João Vitor. | Apresentação da Entrega 8 a confirmar. [Registro](../entrega-8/relatorio.md) |
-| Final | Reunião de fechamento a confirmar. | Gravação da apresentação final a confirmar. |
 
 Fonte: [Apresentações e gravações](../apresentacoes.md), [Atas](../atas/index.md) e [índice de tempos](../videos-tempos.md).
 
@@ -206,21 +205,20 @@ A Tabela 10 identifica as apresentações ou registros de apresentação dispon�
 | 6 | Henrique Schneider e João Vitor | [Parte de Henrique](https://youtu.be/sI_3rqIQbCU) · [Parte de João Vitor](https://youtu.be/8QlxHni0lzY) |
 | 7 | João Vitor | [Parte de João Vitor](https://youtu.be/jrl9VZoDqqY) |
 | 8 | A confirmar | Apresentação sem link no [relatório da Entrega 8](../entrega-8/relatorio.md). |
-| Final | A confirmar | Link e nomes dos integrantes da gravação a registrar após a apresentação. |
 
 Fonte: índice de gravações, ata da Reunião 01 e relatórios das entregas.
 
 ## 13. Facilidades e dificuldades da equipe
 
-A Tabela 11 reúne as dificuldades informadas por João Vitor para os integrantes atuais. A coluna de facilidades traz exemplos inferidos dos materiais produzidos e está aberta à confirmação de cada integrante.
+A Tabela 11 reúne as dificuldades informadas por João Vitor para os integrantes atuais.
 
-**Tabela 11 – Facilidades observáveis e dificuldades relatadas**
+**Tabela 11 – Dificuldades relatadas**
 
-| Integrante | Facilidades observáveis nos registros, a confirmar | Dificuldades relatadas |
-| --- | --- | --- |
-| Henrique Schneider | O Figma permitiu montar variantes para computador e celular e o Teams permitiu conduzir a sessão remota. [Relatório da alta fidelidade](../entrega-7/relatorio.md) | Elaborar a HTA, encontrar pessoas para entrevistar e executar o cronograma. |
-| Alexandre Vilar | As gravações e os relatos individuais permitiram relacionar entrevistas e ajustes no fluxo de vistoria. [Relato](../entrega-7/integrantes/alexandre-vilar/relato.md) | Organizar as entrevistas, organizar o Pages e elaborar a HTA. |
-| João Vitor | Os esboços serviram de referência para construir o fluxo navegável, e a versão offline facilitou a demonstração. [Protótipo e capturas](../entrega-7/integrantes/joao-vitor/prototipo.md) | Seguir o cronograma, organizar os entrevistados e, em algumas entregas, entender o que era solicitado. |
+| Integrante | Dificuldades relatadas |
+| --- | --- |
+| Henrique Schneider | Elaborar a HTA, encontrar pessoas para entrevistar e executar o cronograma. |
+| Alexandre Vilar | Organizar as entrevistas, organizar o Pages e elaborar a HTA. |
+| João Vitor | Seguir o cronograma, organizar os entrevistados e, em algumas entregas, entender o que era solicitado. |
 
 Fonte: dificuldades informadas por João Vitor e evidências indicadas na tabela.
 
@@ -248,4 +246,4 @@ SALES, André Barros de. *Plano de Ensino: Interação Humano Computador (FGA017
 
 ## Agradecimentos e uso de IA generativa
 
-João Vitor utilizou o ChatGPT (OpenAI) para consolidar os registros das oito entregas, organizar os quadros do relatório e conferir a correspondência entre as fontes e a síntese. As dificuldades foram informadas por João Vitor. As facilidades foram indicadas a partir dos materiais e aguardam confirmação dos integrantes. A revisão acadêmica do relatório permanece sob responsabilidade do grupo.
+João Vitor utilizou o ChatGPT (OpenAI) para consolidar os registros das oito entregas, organizar os quadros do relatório e conferir a correspondência entre as fontes e a síntese. As dificuldades foram informadas por João Vitor. A revisão acadêmica do relatório permanece sob responsabilidade do grupo.
