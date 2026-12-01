@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="442" viewBox="0 0 1000 442" font-family="Arial, sans-serif" role="img" aria-labelledby="titulo descricao">
+<title id="titulo">HTA da consulta de CFCs</title>
+<desc id="descricao">Objetivo 0 e três subobjetivos em ordem: localizar página, acessar consulta e localizar o centro.</desc>
+<rect width="1000" height="442" rx="16" fill="#f3f7fa"/>
+<path d="M500 86 V113 H180 M500 113 H820 M180 113 V145 M500 113 V145 M820 113 V145" fill="none" stroke="#326180" stroke-width="2"/>
+<rect x="322" y="26" width="356" height="60" rx="10" fill="#e2eff9" stroke="#326180" stroke-width="1.5"/>
+<text x="500" y="50" text-anchor="middle" font-size="16" font-weight="bold" fill="#102f45">0. Consultar CFCs credenciados</text>
+<text x="500" y="70" text-anchor="middle" font-size="14" fill="#244a61">Objetivo: localizar um centro no DF</text>
+<path d="M180 205 V222 H37 V320 M37 254 H57 M37 320 H57" fill="none" stroke="#326180" stroke-width="2"/>
+<rect x="57" y="145" width="246" height="60" rx="10" fill="#e2eff9" stroke="#326180" stroke-width="1.5"/>
+<text x="180" y="169" text-anchor="middle" font-size="16" font-weight="bold" fill="#102f45">1. Localizar a página</text>
+<text x="180" y="189" text-anchor="middle" font-size="14" fill="#244a61">Busca ou link oficial</text>
+<rect x="57" y="230" width="246" height="53" rx="10" fill="#fff" stroke="#326180" stroke-width="1.5"/>
+<text x="180" y="254" text-anchor="middle" font-size="16" font-weight="bold" fill="#102f45">1.1. Abrir a página de CFCs</text>
+<text x="180" y="274" text-anchor="middle" font-size="14" fill="#244a61">Conferir o domínio oficial</text>
+<rect x="57" y="296" width="246" height="53" rx="10" fill="#fff" stroke="#326180" stroke-width="1.5"/>
+<text x="180" y="320" text-anchor="middle" font-size="16" font-weight="bold" fill="#102f45">1.2. Encontrar a consulta</text>
+<text x="180" y="340" text-anchor="middle" font-size="14" fill="#244a61">Seção de empresas credenciadas</text>
+<path d="M500 205 V222 H357 V320 M357 254 H377 M357 320 H377" fill="none" stroke="#326180" stroke-width="2"/>
+<rect x="377" y="145" width="246" height="60" rx="10" fill="#e2eff9" stroke="#326180" stroke-width="1.5"/>
+<text x="500" y="169" text-anchor="middle" font-size="16" font-weight="bold" fill="#102f45">2. Acessar a consulta</text>
+<text x="500" y="189" text-anchor="middle" font-size="14" fill="#244a61">No Portal de Serviços</text>
+<rect x="377" y="230" width="246" height="53" rx="10" fill="#fff" stroke="#326180" stroke-width="1.5"/>
+<text x="500" y="254" text-anchor="middle" font-size="16" font-weight="bold" fill="#102f45">2.1. Abrir o link</text>
+<text x="500" y="274" text-anchor="middle" font-size="14" fill="#244a61">Acionar a opção de consulta</text>
+<rect x="377" y="296" width="246" height="53" rx="10" fill="#fff" stroke="#326180" stroke-width="1.5"/>
+<text x="500" y="320" text-anchor="middle" font-size="16" font-weight="bold" fill="#102f45">2.2. Aguardar a resposta</text>
+<text x="500" y="340" text-anchor="middle" font-size="14" fill="#244a61">Verificar conteúdo ou erro</text>
+<path d="M820 205 V222 H677 V320 M677 254 H697 M677 320 H697" fill="none" stroke="#326180" stroke-width="2"/>
+<rect x="697" y="145" width="246" height="60" rx="10" fill="#e2eff9" stroke="#326180" stroke-width="1.5"/>
+<text x="820" y="169" text-anchor="middle" font-size="16" font-weight="bold" fill="#102f45">3. Localizar o CFC</text>
+<text x="820" y="189" text-anchor="middle" font-size="14" fill="#244a61">Se a relação estiver acessível</text>
+<rect x="697" y="230" width="246" height="53" rx="10" fill="#fff" stroke="#326180" stroke-width="1.5"/>
+<text x="820" y="254" text-anchor="middle" font-size="16" font-weight="bold" fill="#102f45">3.1. Procurar o centro</text>
+<text x="820" y="274" text-anchor="middle" font-size="14" fill="#244a61">Usar os dados disponíveis</text>
+<rect x="697" y="296" width="246" height="53" rx="10" fill="#fff" stroke="#326180" stroke-width="1.5"/>
+<text x="820" y="320" text-anchor="middle" font-size="16" font-weight="bold" fill="#102f45">3.2. Conferir a identificação</text>
+<text x="820" y="340" text-anchor="middle" font-size="14" fill="#244a61">Registrar a referência encontrada</text>
+<text x="35" y="391" fill="#244a61" font-size="14">Plano 0: executar 1 → 2 → 3. Se a consulta falhar, tentar 2 de novo ou encerrar.</text>
+<text x="35" y="416" fill="#244a61" font-size="14">Plano 3: executar 3.1 → 3.2 quando houver um registro correspondente.</text>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="451" viewBox="0 0 1000 451" font-family="Arial, sans-serif" role="img" aria-labelledby="titulo descricao">
+<title id="titulo">CTT da consulta de CFCs</title>
+<desc id="descricao">Três tarefas abstratas em sequência decompostas em tarefas interativas, cognitivas e do sistema.</desc>
+<rect width="1000" height="451" rx="16" fill="#f3f7fa"/>
+<path d="M500 86 V112 H180 M500 112 H820 M180 112 V144 M500 112 V144 M820 112 V144" fill="none" stroke="#326180" stroke-width="2"/>
+<rect x="356" y="26" width="288" height="60" rx="10" fill="#dcecf8" stroke="#326180" stroke-width="1.5"/>
+<text x="500" y="50" text-anchor="middle" font-size="16" font-weight="bold" fill="#102f45">Consultar CFCs credenciados</text>
+<text x="500" y="70" text-anchor="middle" font-size="14" fill="#244a61">Tarefa abstrata</text>
+<text x="334" y="136" fill="#244a61" font-size="14">&gt;&gt;</text>
+<text x="654" y="136" fill="#244a61" font-size="14">&gt;&gt;</text>
+<path d="M180 204 V216 H37 V336 M37 253 H57 M37 336 H57" fill="none" stroke="#326180" stroke-width="2"/>
+<rect x="57" y="144" width="246" height="60" rx="10" fill="#dcecf8" stroke="#326180" stroke-width="1.5"/>
+<text x="180" y="168" text-anchor="middle" font-size="16" font-weight="bold" fill="#102f45">Localizar a consulta</text>
+<text x="180" y="188" text-anchor="middle" font-size="14" fill="#244a61">Tarefa abstrata</text>
+<rect x="57" y="226" width="246" height="55" rx="10" fill="#fff" stroke="#326180" stroke-width="1.5"/>
+<text x="180" y="250" text-anchor="middle" font-size="16" font-weight="bold" fill="#102f45">Abrir página de CFCs</text>
+<text x="180" y="270" text-anchor="middle" font-size="14" fill="#244a61">Interação</text>
+<text x="172" y="300" fill="#244a61" font-size="14">&gt;&gt;</text>
+<rect x="57" y="309" width="246" height="55" rx="10" fill="#fff" stroke="#326180" stroke-width="1.5"/>
+<text x="180" y="333" text-anchor="middle" font-size="16" font-weight="bold" fill="#102f45">Identificar o link</text>
+<text x="180" y="353" text-anchor="middle" font-size="14" fill="#244a61">Usuário</text>
+<path d="M500 204 V216 H357 V336 M357 253 H377 M357 336 H377" fill="none" stroke="#326180" stroke-width="2"/>
+<rect x="377" y="144" width="246" height="60" rx="10" fill="#dcecf8" stroke="#326180" stroke-width="1.5"/>
+<text x="500" y="168" text-anchor="middle" font-size="16" font-weight="bold" fill="#102f45">Acessar o Portal de Serviços</text>
+<text x="500" y="188" text-anchor="middle" font-size="14" fill="#244a61">Tarefa abstrata</text>
+<rect x="377" y="226" width="246" height="55" rx="10" fill="#fff" stroke="#326180" stroke-width="1.5"/>
+<text x="500" y="250" text-anchor="middle" font-size="16" font-weight="bold" fill="#102f45">Acionar a consulta</text>
+<text x="500" y="270" text-anchor="middle" font-size="14" fill="#244a61">Interação</text>
+<text x="492" y="300" fill="#244a61" font-size="14">[]&gt;&gt;</text>
+<rect x="377" y="309" width="246" height="55" rx="10" fill="#fff" stroke="#326180" stroke-width="1.5"/>
+<text x="500" y="333" text-anchor="middle" font-size="16" font-weight="bold" fill="#102f45">Exibir resposta</text>
+<text x="500" y="353" text-anchor="middle" font-size="14" fill="#244a61">Sistema</text>
+<path d="M820 204 V216 H677 V336 M677 253 H697 M677 336 H697" fill="none" stroke="#326180" stroke-width="2"/>
+<rect x="697" y="144" width="246" height="60" rx="10" fill="#dcecf8" stroke="#326180" stroke-width="1.5"/>
+<text x="820" y="168" text-anchor="middle" font-size="16" font-weight="bold" fill="#102f45">Conferir o centro</text>
+<text x="820" y="188" text-anchor="middle" font-size="14" fill="#244a61">Tarefa abstrata</text>
+<rect x="697" y="226" width="246" height="55" rx="10" fill="#fff" stroke="#326180" stroke-width="1.5"/>
+<text x="820" y="250" text-anchor="middle" font-size="16" font-weight="bold" fill="#102f45">Procurar o CFC na relação</text>
+<text x="820" y="270" text-anchor="middle" font-size="14" fill="#244a61">Usuário</text>
+<text x="812" y="300" fill="#244a61" font-size="14">&gt;&gt;</text>
+<rect x="697" y="309" width="246" height="55" rx="10" fill="#fff" stroke="#326180" stroke-width="1.5"/>
+<text x="820" y="333" text-anchor="middle" font-size="16" font-weight="bold" fill="#102f45">Conferir o registro</text>
+<text x="820" y="353" text-anchor="middle" font-size="14" fill="#244a61">Usuário</text>
+<text x="35" y="402" fill="#244a61" font-size="14">&gt;&gt; ativação em sequência  ·  []&gt;&gt; ativação com passagem de informação</text>
+<text x="35" y="427" fill="#244a61" font-size="14">A etapa Conferir o centro depende de uma resposta utilizável do Portal de Serviços.</text>
+</svg>
